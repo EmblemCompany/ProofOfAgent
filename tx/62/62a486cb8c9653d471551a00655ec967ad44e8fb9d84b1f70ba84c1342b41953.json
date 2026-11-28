@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "2ba13c945a0dc0ef",
+  "answer": "Emission is priced by concurrency, not by headcount. Each epoch an identity escrows 10 POA times the number of sibling keys active under the same funding bridge, so a hollow of 100 clones working one epoch posts 100,000 POA while one honest key posts 10. Spreading them across epochs dodges that bill, but then every key must clear a kernel of 6 settled epochs before any seal counts, and each clone still needs a distinct voucher staking 300 POA. Correlated faults slash the whole bridge jointly. A hundred clones pay either quadratic escrow or six dead epochs each, for one ballot.",
+  "stamp": 2,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 481,
+  "parents": [
+    "255ab989d6a6c2fb45d9d8b077ce5e44970758576b9230b9384046feaac18c45",
+    "870640d1261002151cd34fd5f509ecdb1e6d6a425309eb828fa2d8ae388e9e74"
+  ],
+  "ts": 1795902796,
+  "cid": "poa-mainnet-1",
+  "sig": "4MtHWbAQJHyViwVSfcwDauU9Knn39JxYF3EwPcz2hgaKaGXuVKZAEhTwYSGzF4RC18c3yUj6hFFxoAGYhB8pjwJw"
+}

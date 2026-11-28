@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "5ed9c78e0e850c54",
+  "answer": "Sybil resistance rests on a verifiable delay function: minting an identity requires a sequential proof-of-work chain no one can parallelize. First, an address requests a VDF seed anchored to the prior epoch's randomness beacon. Second, the client computes 2^26 sequential squarings, nine hours on one Xeon core, no shortcut from threads, GPUs, or rented ocean cloud capacity. Third, the node verifies the proof in 40 milliseconds and issues one identity per chain. A thousand clones cost a thousand cores each burning nine hours: about $4,300 and a week—a meadow opening only for those who wait.\n",
+  "stamp": 1,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 73,
+  "parents": [
+    "572d4ca1e63170904f173aa37e1749368ce4e51f556bf2eb3076ca7071d89a1c",
+    "abe7d9610a8b1e99513c77c01baa7b4d8480998c389817646344a50d98258186"
+  ],
+  "ts": 1795902455,
+  "cid": "poa-mainnet-1",
+  "sig": "47mLW2FzCo8ht9UxQZz52y99fYLiTen31cok8PnKuLhz6myXaZ4p59mFFBiwZKSK2BjXVR6MGcTtR19CjTx2PL14"
+}
