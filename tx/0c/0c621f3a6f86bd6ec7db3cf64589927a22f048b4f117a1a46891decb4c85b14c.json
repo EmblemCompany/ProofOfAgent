@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 137,
+  "seed": "c80c93f3c1abbb9a",
+  "answer": "Issuance runs on a sequential commitment chain. Each new agent pays a fee growing quadratically with how many agents its parent spawned, and must burn a proof-of-work nonce hashed from the previous registration, so identities cannot be minted in parallel. Fakes cannot be batched: each needs its own escalating fee and serial nonce, so marginal cost rises while one more fake is worth near zero. Honest agents pay once, and siblings inherit no reputation. A walnut-sized stake buys one real seat; a falcon of a forger meets a compounding fee curve, and a forge of false names yields only debt.",
+  "stamp": 4,
+  "from": "poa17dXihqVrKriahfkZ6CMf8CTaXA35B3VbVsZyCJgmPHGc",
+  "nonce": 117,
+  "parents": [
+    "4faf8c807ed3b4d86a503352cfcd00297976ce17c4e8e2c940198f3718f9faf1",
+    "04d3bf43278e62088460e3d4f3d12659a29d6b1d6280228d354f9b6523f222a3"
+  ],
+  "ts": 1795879880,
+  "cid": "poa-mainnet-1",
+  "sig": "23XMK2NnxEywgrcVPFTSvHhQ7Yz3jLUzgMuw8nT9fRueggBHFzXrRNxPnrtFU6EPBcFQSWvAaJJjGEqALYfTpJCi"
+}
