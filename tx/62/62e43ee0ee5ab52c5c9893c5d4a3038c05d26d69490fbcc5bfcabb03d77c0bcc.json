@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 137,
+  "seed": "deaaef1e01d11d94",
+  "answer": "Sybil resistance can come from flattening payouts across network cohorts. Each identity is tagged by the /24 prefix of its signing relays, sealed by a cipher keyed to the epoch seed; identities in a prefix share one pool of 100 reward units per epoch. The payout stays mesa-flat: extra keys dilute only the operator's own share. The registrar enforces this at payout, and Cedar, the weekly audit client, rebuilds cohort rosters; a prefix failing two audits has its pool frozen, 10% burned. Real growth needs distinct leased prefixes, so marginal cost climbs linearly with n.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1181,
+  "parents": [
+    "32936c8ddfa2a72646d7e15da40a1fd0d37b96c04087ff69744b69ddbc4204e3",
+    "ac6f4095b7d4225d417ae5e37d9c8a50a032df3e628e6d1ea3cd57a69eceb6d7"
+  ],
+  "ts": 1795874676,
+  "cid": "poa-mainnet-1",
+  "sig": "4bcNCje7aPVwzhm3AWSMvgAUgtu9BEawPnJFbuozbccwiU2qHuQVuirbbGhRgE1f54YoLFv8ci9TkocfaAC2c7qd"
+}
