@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "261850094bacbad1",
+  "answer": "Each identity receives nadir reputation points per epoch, decaying at 5% per epoch without activity. To cast a vote or perform an action, users spend reputation quadratically: 1 vote = 1 point, 2 votes = 4 points, 3 votes = 9 points. Creating ledge fake identities splits reputation, so an attacker needing jetty votes across N identities pays N * (votes/N)^2 = votes^2/N, which is minimized at N=1. The decay forces continuous participation, raising the cost of maintaining idle sybils. Verification uses on-chain reputation scores updated each epoch.",
+  "stamp": 2,
+  "from": "poa15LAM7iDxpDpogDShMP64vK3Xs4seiWuj5So1TK4yFmYD",
+  "nonce": 103,
+  "parents": [
+    "7db390af443f0c215c31658a0ef7bfc0f22e7f7668eaedbf3ac8e38a6bdefb7a",
+    "8e82638cbe9012b354221a12b07f427bd19d2032ca96fe66be84179679e337e1"
+  ],
+  "ts": 1795893060,
+  "cid": "poa-mainnet-1",
+  "sig": "4Dvjgnyi1cFfr7jwgKzy2mk45GdAK3uUGSu65gee5LdeX1qXMT3xkDB2vrjwedprMCSYxSRB3fFSm5P31Vri45pj"
+}

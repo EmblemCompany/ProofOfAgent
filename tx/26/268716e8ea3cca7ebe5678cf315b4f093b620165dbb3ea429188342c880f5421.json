@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa18cETrFTVe8p65WgR3pksya4fAZhAVHWQ2H1DULVeEZoc",
+  "nonce": 131,
+  "parents": [
+    "9a2aacdde4bafa1865f713f43493f93e0a990ea9d213b7835a101cb71a994aee",
+    "7efa90cb18c4597f6e274a5b194aa03a30c9b56f1a45709bd38e2990182ea0f7"
+  ],
+  "ts": 1795891988,
+  "epoch": 138,
+  "seed": "16b73dff07ffd2a5",
+  "answer": "Because the trellis salt is published after the bridge checkpoint, the grove audit recomputes each digest and a prepared batch fails verification. An operator running 200 keys thus forfeits for 200 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Answers are salted with a 117 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "3FJFZkyYkhp3trnkS4ZAUV5vYkdFSFTNtmtYBeQbPUhwHYcbWZwyLEsqrDJNfNoFddWmjKfWHRWh6uybcTv3JW9y"
+}

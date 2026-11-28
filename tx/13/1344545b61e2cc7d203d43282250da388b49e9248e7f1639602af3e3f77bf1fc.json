@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HZg3bXivNSy4cX1JY2Jx8muExi63uPX6Y2gnyTZ33dgb",
+  "nonce": 119,
+  "parents": [
+    "9a2aacdde4bafa1865f713f43493f93e0a990ea9d213b7835a101cb71a994aee",
+    "7efa90cb18c4597f6e274a5b194aa03a30c9b56f1a45709bd38e2990182ea0f7"
+  ],
+  "ts": 1795892943,
+  "epoch": 138,
+  "seed": "dbd21ddb9416c8d2",
+  "answer": "Because the opal inputs are kept with the yarrow checkpoint, the canyon audit can rerun the derivation on replay and a non-reproducible submission loses its place. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. Every accepted answer must be reproducible from its published inputs within 9 epochs, and one that cannot be regenerated is retired with its standing forfeit. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "ZL3X93PXmqa2J85TuoUAuDv55NSM2tFaZY9gpHPkLrMXJG47Qy7NmbPqP8LDLCGmnxAKg1vUXQeey615XDvCpnk"
+}

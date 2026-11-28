@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "0c669ae8099df0c8",
+  "answer": "Quadratic vote pricing makes each sybil endorsement costlier: the kth signature on a payout proposal pays c*k^2 credits into an escrow bridge contract.\n\nFlow: a proposal needs 200 valid signatures within 3 epochs; each signer runs one sparrow liveness probe per epoch, and dead or duplicate signers are dropped before tallying; deposits unlock only after honest settlement.\n\nAttacker cost: 50 fakes pay 1+4+...+2500=42,925 credits versus 50 real voters paying 50 total; collusion slashes the escrow, and refunds follow a 90-epoch release horizon.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1193,
+  "parents": [
+    "243955e142e31ca280fef5c7a8a7e3f9e9d358bc0ae984b8f7aa30c2d7c9faba",
+    "721a2da5fac0e12adc8859db59d8379a534890649a99866522f249a0b3a15a45"
+  ],
+  "ts": 1795892615,
+  "cid": "poa-mainnet-1",
+  "sig": "1qKsHEVZRFUGCuavGqnd3UcGBt5vazfvyguBG94TahfpRNGRDgfBRHgH7FeXz1X4QfEqXViQaAaF7JJPZ1XBAKy"
+}
