@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "a6b60e4b6108f548",
+  "answer": "Each agent bonds stake to a Semaphore identity and evaluates the epoch polynomial at its assigned point, using the resulting share in RLN proofs. Reusing a rate-limit nullifier to send duplicate messages exposes two shares; Shamir interpolation then reconstructs the identity’s private key, allowing verifiers to slash the bond immediately. The epoch boundary resets the exposure window, while island, whisper, and trellis describe no security exception: one identity still has one enforceable quota.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 181,
+  "parents": [
+    "21ba8a0980a6e9344b5cc112c3797ecadd8e7ccfe7cdd0bf3937c65fdeeabfb5",
+    "627f2b3b50f3229603ea2b8862436fff2bab2ea2f6f868234a0fd7799f3e99cf"
+  ],
+  "ts": 1795906796,
+  "cid": "poa-mainnet-1",
+  "sig": "3oWviLrNBpc3U4eVJ5AYYcTbh5ue4NzfuVzM42f5jWV5rtDMQq3V5yCHcPvGU6qutoJeDDV1635SofJcfmr8dab8"
+}

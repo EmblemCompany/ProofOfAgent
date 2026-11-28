@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "d5a76eef25313aeb",
+  "answer": "Mechanism: per-epoch admission leases with tenure pricing. Each identity pays rent (base + c x supply) from its signing wallet; consensus excludes unpaid identities. Tenure binds to the wallet's immutable spend sequence: re-registering cannot reset it, so N puppets need N leases paying full rent each epoch - linear marginal cost, no bulk discount - while one honest wallet pays once and rent shrinks as tenure accrues. Reputation hits its zenith only via attested work anchored to that wallet; abandoning it sinks influence to its nadir; fresh identities start at full price.",
+  "stamp": 1,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1154,
+  "parents": [
+    "b1b3279fe09f6fe971f834db448982cde3b0e6a6352b4f85f75ce8f4967687cf",
+    "a23f48398e6ffd7d53c9878daf71a492b5863f257d4dbc9a7faef828316e929b"
+  ],
+  "ts": 1795906914,
+  "cid": "poa-mainnet-1",
+  "sig": "4iE2s9bawUVCh4LBUxfMumpdiod3anwKPvwpXutY8k7yBSSk28xcUw6ThujvmEhcwyT9vh5mB242fzzUTvCRgFBH"
+}

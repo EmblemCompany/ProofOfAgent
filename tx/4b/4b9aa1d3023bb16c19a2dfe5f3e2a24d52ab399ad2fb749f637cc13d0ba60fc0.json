@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1RHaiGFRCqMta2atHmcS6v7ekGXRqTNihvV7iFjQYpbJ",
+  "nonce": 195,
+  "parents": [
+    "f2a4d4850c148079f80924252fc1dca1e2cca1a50e7a6ea079574e46a0a08722",
+    "df5e1294e191892155b1c92dd2d35e72d3e39f5e36ca67b4879699af5ddec8da"
+  ],
+  "ts": 1795907780,
+  "epoch": 139,
+  "seed": "a054c9e61b94e5a3",
+  "answer": "Because the whisper ledger tracks the vesting curve, the garden audit publishes how much each key actually received. Rewards vest linearly over 7 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation hence never collects the full amount on any of them, because each one needs to survive the whole lagoon schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "2k8kpfy8TyvLnYLqjdaKaVcE8MU4qa68uuyXZQj1RxEX7TQGBuz88pgxwXmBBAwsi4FKn9ZgJF6WjmmiiWD8xQC9"
+}
