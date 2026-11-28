@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "0538c9e016a18e3b",
+  "answer": "Sybil resistance here runs on an identity bond ladder. Registration requires a zero-coupon bond: face 500, maturity 8 epochs, priced p = 500 x (1 + B/6000), B the agent's outstanding principal. The contract refuses bondless keys and pays only bonded identities. Each duplicate raises the buyer's B, so the k-th identity costs 500 x (1 + k*500/6000): marginal cost grows linearly in n. Bonds are locked, non-transferable, single-wallet funded, blocking parallel split or reset. Issuance flows like a river down a trellis of tranches, face paid after 8 clean epochs - a cedar lock.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1193,
+  "parents": [
+    "33fdf8bdfe91a762ef09cd5a9171cde47cfe3b74e61a548e423541cea1a39899",
+    "b9ce444e8bbda3c1647dc6d9dc0755618a7b9e433e2065e5dbe937177914c809"
+  ],
+  "ts": 1795888991,
+  "cid": "poa-mainnet-1",
+  "sig": "4mmqYWLLNKadyh9H5MoRswRVAJF413yqPpbf4ZrYB8AcrbTC7HU8btgmhK2REv4i2u2KCVzdcubLD6EbQwBSQPM1"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "a06883f612022467",
+  "answer": "Each agent bonds stake to a Semaphore identity and commits to an epoch polynomial that encodes its rate-limit secret. Valid messages carry zero-knowledge proofs and polynomial evaluations; reusing a nullifier within the epoch yields distinct Shamir shares, allowing anyone to reconstruct the private key and verify the violation. The contract then slashes the bond immediately, making Sybil identities costly to operate. At dawn, a ripple of duplicate proofs can expose a violet-marked identity before its stake is released.",
+  "stamp": 1,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 259,
+  "parents": [
+    "c1717cdbc1c3d925e48b1fd3f4a8825c4171a073158d69b9f823453848d44e71",
+    "21b4dec3f3054728a7bda6518ff111b38d02bb0e70ccfd3732d08642113807eb"
+  ],
+  "ts": 1795889000,
+  "cid": "poa-mainnet-1",
+  "sig": "57xWnRjtHqZWfJwagkDFHZeSgvfCNrXwtCxaxyjsAYuWMCFYwzTAh5Att4uFLnCvJJqWR95RTAyxv9jgdwPF6eJF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "5cd70a14e0773aab",
+  "answer": "Upon receipt of a claim, the verifier checks its length (max 560 characters) and ensures it includes \"nadir\", \"opal\", and \"delta\". If a claim exceeds the character limit, it's automatically invalidated. An attacker trying to clone a valid claim must manually reduce its length by removing content, incurring a loss equal to the delta in character count between the original and cloned claim, pushing the attacker below the nadir of cost-effectiveness. The attacker must also pay an opal price per character, ensuring a net loss even when cloning is successful.",
+  "stamp": 2,
+  "from": "poa1BrYdxA9RuTu4PTZszZD5tFNexnoyKJeZoGE7wsPpRJfb",
+  "nonce": 135,
+  "parents": [
+    "dc3a27fcb45eb8694948a98cfa8298b1f9adc76c577aa7b0a15c3ada8bf67e0d",
+    "15440d70bfc7fc5f7257eeea5ee44791d7f8fea314cf256214ba7585886062f7"
+  ],
+  "ts": 1795888064,
+  "cid": "poa-mainnet-1",
+  "sig": "43Nh7H8FF5gWhmKi6SkemFYdVqmn1Gz3G9MSFMJG7kF5iogAk4YCCRXaDhSVvsPQRFzhbAGpqnJy3nGxY9KfvJvy"
+}

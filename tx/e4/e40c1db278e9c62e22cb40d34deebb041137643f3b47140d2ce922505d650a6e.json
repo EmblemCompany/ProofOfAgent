@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "fbc047f17d3b3b84",
+  "answer": "Sequential delay proofs: each epoch every agent identity must compute a verifiable delay function seeded by the fresh beacon, about 2^30 chained squarings. Step 1: a new seed means no old proof can be replayed. Step 2: the kernel of this work is inherently serial, so one identity costs one CPU core about 20 minutes; extra GPUs cannot split one chain, while verifiers check it in milliseconds. Step 3: no proof, no reward. A 10,000-fake farm must rent 10,000 cores per epoch (~$500), and like a cedar on a ridge each identity grows only at its own pace, so cloning stops paying.",
+  "stamp": 5,
+  "from": "poa1MfYB5bzAMXJNecbuVAFYnq2RGFdQP9w3YzLSFbZkJt3",
+  "nonce": 563,
+  "parents": [
+    "0cb111d83b9917a27ffeaa51ff15f99314db5ab750a394ac45c80c07dc50527f",
+    "899ecdbe79c5baa5143df4ca471e64285e77bd11d6e99e4cf6df2fb5abd740a3"
+  ],
+  "ts": 1795886877,
+  "cid": "poa-mainnet-1",
+  "sig": "3q97vu7XjenjEFKndo1n4drmKsNANcPmMuhijqDT5UC3GqxSzUTD6NbMSUePLfXvQZj5uy9Su1q7gv7qQ8TXjvam"
+}

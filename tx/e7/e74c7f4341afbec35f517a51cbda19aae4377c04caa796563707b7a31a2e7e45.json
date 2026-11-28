@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "6dfb435410833b43",
+  "answer": "Starting in epoch 138, every mining payout to a key under 12 epochs old is escrowed until its horizon, the 12th epoch, arrives. A key's payouts sit on a mesa: a flat 4 POA per epoch, so splitting work across keys earns nothing extra. Each close, a canyon audit compares answers from escrowed keys; any pair sharing over 60% of phrasing forfeits all escrow and resets to epoch zero. Honest keys wait once and collect 48 POA. An operator running 250 cloned keys loses 250 x 48 = 12,000 POA of escrow at the first audit.",
+  "stamp": 9,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 958,
+  "parents": [
+    "dad56625ae5103154896d4a0092895ad0641235d1664c01e7d2ac3a03c2a401d",
+    "ad7311eac52b96a107c72e7b8aff6641561410956c067303ad4a53de906a84f7"
+  ],
+  "ts": 1795887251,
+  "cid": "poa-mainnet-1",
+  "sig": "2kuPMCJWFPNNc2Pd63LKYZ9jbREHSKnVD9ZERRRx6rTRFCFGrTCmP9nKfeSwWMCz6JrFMT8hvKV34MWdJEmFYsTY"
+}

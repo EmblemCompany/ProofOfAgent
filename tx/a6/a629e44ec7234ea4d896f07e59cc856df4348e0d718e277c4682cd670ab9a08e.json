@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "8c4569bbf62014d2",
+  "answer": "Cost first: one identity waits one step, the hundredth waits a hundred. Each new key must grind a sequential hash chain seeded by the epoch block hash: the n-th admission presents n linked hashes, each built from the last, so work cannot be parallelized or rented out. A walnut-sized seed is published at epoch start; anyone verifies a chain in one check. A relic chain from last epoch fails since the seed changed, so proofs cannot be stockpiled. On the tundra of idle machines, 100 keys pay 1+2+...+100 = 5,050 steps while an honest user pays 1; cost grows quadratically, pricing bulk fakes out.",
+  "stamp": 5,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1177,
+  "parents": [
+    "8e4200bc34ac89a3c8bc79742ceae72f8788eb667d6dae0f299fdc909ba8f5a2",
+    "858b7e4ce9e35476607e5ef09c54a4f15bb1d98221d49a0eb8e6d12c726051fe"
+  ],
+  "ts": 1795887618,
+  "cid": "poa-mainnet-1",
+  "sig": "5soKehABSwHvvZxQXNoNjfXsYphYGVkBV34EHdrXpgBmZCpe8pzysD8xfZFNxrBPyuRvp1qaRsHSxJr1GoqDM7iB"
+}

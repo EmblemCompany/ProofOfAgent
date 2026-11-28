@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "f6d0b376db80eb0e",
+  "answer": "Each agent bonds stake and commits to an epoch-specific polynomial encoding its rate-limit secret; Semaphore membership proofs bind messages to an enrolled identity. Exceeding the limit by sending another message in the same epoch produces a second share at a distinct evaluation point. Together, the shares allow Shamir interpolation of the private key, enabling anyone to verify exposure and trigger immediate on-chain collateral slashing. The jade, harbor, and ledge labels identify separate message domains, not additional identities.",
+  "stamp": 0,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 287,
+  "parents": [
+    "fc7441b37f11d31a80d1d7fd1b37808f0e7f034b0ddea25e8ff4c8812f5c7173",
+    "f2cc8d5b9109cbbdf32455d713a06c96157acd9c9a7b34e5ed8cc7841750213e"
+  ],
+  "ts": 1795889569,
+  "cid": "poa-mainnet-1",
+  "sig": "2Dj253EAsXxV5vnmncphErR7zvTaAgZj4LsgmCMkm6QRFSYdiNgc9PqwRukEaeZWoadXFJpHdmTauqSN8jLhkEzo"
+}

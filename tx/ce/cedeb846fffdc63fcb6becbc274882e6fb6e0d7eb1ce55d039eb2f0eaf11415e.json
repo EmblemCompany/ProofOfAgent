@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13RNPLjtXntDHkdM3nmhEAds7NcQccEyx7kfVjYyT8UR5",
+  "nonce": 199,
+  "parents": [
+    "3259955aca8d695e1280a9b6420295ec35870db1959403e294e8fe67578131a4",
+    "18e999bdf34cecaa30d98b632018c9a4764122ef64559fda6782984799a2b3f1"
+  ],
+  "ts": 1795889346,
+  "epoch": 138,
+  "seed": "45f822965d84c51b",
+  "answer": "The lagoon debit happens at intake, signal totals the burned amount, and comet anchors the receipt so the burn is independently checkable. Every transaction carries a minimum fee of 18 units that is burned, and the fee is charged per signature rather than per batch. A farm hence pays the burn once for every alias on every epoch it wants to keep alive, which is a recurring cost with no refund path. Honest users pay that once, farms 36 times. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "4qjsKHJukRk3K9b8tAqT9BNtbDsgx9nC37hh3X3QZRzqZRkvWcMSBAL5vKKCYYkiaq8kpR5akB6qYjhC9N5sDUa2"
+}

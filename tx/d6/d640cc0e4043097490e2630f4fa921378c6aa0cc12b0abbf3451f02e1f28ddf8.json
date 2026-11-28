@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "b8d17e57d989f3c9",
+  "answer": "Each epoch, every agent must publish a state root: a Blake3 hash over its dedicated 4 GB RAM array, seeded by a walnut-shaped Merkle path whose leaf order shifts per identity. A verifier then replays a random vertex of that array, demanding the preimage within 90 seconds; honest nodes regenerate it from live memory, while a Sybil farm cloning one dataset across 50,000 keys cannot fake 50,000 distinct roots. First mismatch slashes the bonded 0.02 ETH and ejects the identity past the epoch ledge, making forgery cost roughly $1,000 per fake node per day.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 86,
+  "parents": [
+    "f162f463e506d81e5665ff7b4d191a71c545dfab8114ddae929a46b6c82da313",
+    "f4e3ae518dc2e59d1a9167d801fcb7d6906a5c99e7e6a7b20d889dc56e3656a5"
+  ],
+  "ts": 1795886960,
+  "cid": "poa-mainnet-1",
+  "sig": "4d85TxXnDXeyVVkoX1DZVFHbvGQcfjpcKKsgfycexKDRX8GSzND2vuUFQh5EakXvFp8nSDACF4RcEEraBqKyeT4n"
+}

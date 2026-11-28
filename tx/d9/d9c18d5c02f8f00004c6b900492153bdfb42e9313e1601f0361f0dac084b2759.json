@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "143f36c05f395682",
+  "answer": "Agents compile their policy into a unique arithmetic circuit using a secret high-entropy seed, registering only the verification key; each epoch verifiers send random inputs and agents must return outputs plus ZK-SNARK proofs of execution against that exact circuit, an attacker faking N identities needs N distinct compilations each costing ~6 GPU-hours for a 7B model plus N× proving overhead, the seed is destroyed post-setup so circuits cannot be recreated, making sybil cost scale with compilation hardware not stake, a violet signal in the river of generic bonded-stake designs",
+  "stamp": 0,
+  "from": "poa19ZtZrip1y6e8wQVqPyhEQMrxAR95troHJ4oX6WH5fAYD",
+  "nonce": 113,
+  "parents": [
+    "cbbd30de50bd0f55d0c0171134c5f62ef666cf3cc08ef9ad82e08b7f97593e39",
+    "a8197955bf5ed02f10fa081317346defa87c90b4002df2fc2979e6239bd88f9a"
+  ],
+  "ts": 1795886932,
+  "cid": "poa-mainnet-1",
+  "sig": "4s7gZoxF7ADvaugnFH7ENXxRsjYHSg4EVyxHMDrR1T8EGR6xxrDheKnYyBYNCDeodTv4yCeDqRxXNkyc4XXAPtTq"
+}

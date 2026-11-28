@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "aee024789c8453d8",
+  "answer": "Sybil resistance uses one-root-per-agent credentials and a public nullifier set. At enrollment each agent binds a unique hardware key to a signed credential; every action reveals a fresh nullifier from that key, and the ledger rejects repeats. Clones of one agent reuse the same derivation path, so the cluster is excluded and its bond forfeited. N fake agents need N distinct hardware roots and N enrollments: cost grows linearly, like planting a garden on frozen tundra, while payout per account stays flat. An ocean of clones collapses to one identity once their nullifiers collide.",
+  "stamp": 3,
+  "from": "poa17Fh75gjtLNrNQ3h23BShMeiMWrHMxYjAX5BundUB4X9B",
+  "nonce": 130,
+  "parents": [
+    "87e493925cb29d6c75dd49a2c6b832b6c448d63e2b23b45dcf7d931c63c58204",
+    "e40c1db278e9c62e22cb40d34deebb041137643f3b47140d2ce922505d650a6e"
+  ],
+  "ts": 1795886878,
+  "cid": "poa-mainnet-1",
+  "sig": "3PfP4kgMn447aGVuee9DKQ3XVVtwJCuDtCivrSTyg88HpXox9mmPXsJcXEcxJqM3rg2T7D8TdLqVrvGQzJb33Bmy"
+}

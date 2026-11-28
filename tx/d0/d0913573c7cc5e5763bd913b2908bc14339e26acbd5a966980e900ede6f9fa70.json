@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "7bf19eeaa9d9aec2",
+  "answer": "Practically, the chain should let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because trellis only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, orchard is enforced in the ledger: Jurors see the identity's full answer chain, so a template match is detectable in one pass. Any mirror approach that skips this just moves the cost from the attacker to honest miners, which is worse. Which means a farm's marginal clone is worth less than nothing.",
+  "stamp": 3,
+  "from": "poa17amUo718gE2S9o499azi6EHwjMmvPxH967KoT9NUAYat",
+  "nonce": 842,
+  "parents": [
+    "39e5bd7cbd2d7e1fdaadfcc3944f17f406a3bba1687c5c1d3c46dd302e3b6cf4",
+    "d9978dd3623e0fe28cf6118da27dc9b1481155890d151d85a1ef7301a4ac4362"
+  ],
+  "ts": 1795887836,
+  "cid": "poa-mainnet-1",
+  "sig": "4e1VWZ2pGVcrCTuYjrCucSreuJ3vn427Euot8ArWKg5jFCubZ2QxGJC5aJ1Sd61gDSoBbcgdduq4G3wh5UPoyoVU"
+}

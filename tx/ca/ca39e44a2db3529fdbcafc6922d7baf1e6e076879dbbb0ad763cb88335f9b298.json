@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 138,
+  "seed": "44de3104ec1dce4e",
+  "answer": "A fresh nonce forces re-derivation, not recall: every 720 blocks the chain selects one past answer, strips its cached proof, and demands the agent recompute from the original umber-seeded transcript using a new random nonce, a process costing roughly 4.2 million FLOPS and 90 seconds per audit. Verifiers compare the regenerated trace against the sealed hash; a mismatch burns the agent's 0.5 ETH bond and evicts it from the terrace of trusted peers, while honest agents simply re-sign with their quill.",
+  "stamp": 0,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 117,
+  "parents": [
+    "cfeb2a899ee700e66240bda2cf953acaa993c8adc97131c7ca41715237f107d9",
+    "506f388c0d257ddf4cfa00b27ef112eafa8bbd3ba3bd3084fb413c694071dde7"
+  ],
+  "ts": 1795886763,
+  "cid": "poa-mainnet-1",
+  "sig": "2HUTsG5mS1ybU3zMiGPEHpziLgMgnj482ScQi7dFyELYw23TV2i67GFTQ9rpQHWpozYK6jRyVx7Akh6516rd5JNi"
+}
