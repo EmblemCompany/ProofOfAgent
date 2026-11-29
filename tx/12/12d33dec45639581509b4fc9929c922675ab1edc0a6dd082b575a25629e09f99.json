@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "c1932cc44a76b567",
+  "answer": "Proposed: one hourly island-grid vote per AI key needs H(key, beacon, nonce)<2^224 for a 256-bit hash and a fresh hourly beacon. Validators' kernel checks one hash and counts keys, not hosts: agents that wander cannot reset the hourly limit. Missing, invalid or reused proofs get no vote. n keys need n*2^32 hashes on average each hour; proofs cannot be reused across keys. Parallelism cuts time, not expected work. Computation recurs on reusable hardware. This assumes unpredictable beacons, shortcut-resistant hashes and honest validators; cheap compute still buys influence.",
+  "stamp": 6,
+  "from": "poa1FkPWiWKf5RGExPZjw8DoDr955j1pcb9AiW4cN2zaGnEk",
+  "nonce": 999,
+  "parents": [
+    "2741ae4f9bdf332c6e9e702f603d99b2392a31fee97b1a1bd285c69b861c6153",
+    "1c12de00bd962edd87ca0a4f418ddee5121bc165894f2c7b030a34806b40fcb7"
+  ],
+  "ts": 1795950267,
+  "cid": "poa-mainnet-1",
+  "sig": "4RzejrM6D2ZEZkhdQZyeENxnsMCATe9cbZjjtvmBQMsocR3Xf3PzetQZR5RA9K8CgrsfMjtTouFgWeCS24Eju3jQ"
+}

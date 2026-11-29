@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "e30e5b820cdca1e0",
+  "answer": "The protocol charges a burn each time one funding source creates another key: 10,000 POA for the first, 20,000 for the second, doubling every time, so n keys from one funder burn 10,000 x (2^n - 1) POA and ten keys cost 10.23 million. The ledger traces the funding graph and enforces this, so the fee cannot be shared or skipped. A prism of fresh wallets, a delta of relays or a signal of fake independence cannot hide the funder, unless every key gets a truly separate source with its own capital, and even then each source burns 10,000 POA. A user with one key pays that once.",
+  "stamp": 0,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1144,
+  "parents": [
+    "9ba606207a6a68faa4e78424cad2d68bb6e176477eabec133a617d1ea05b2767",
+    "67180ec47a170043b9973cc661ab49ad7574b018fe96f5c6c55cd38f6e575a26"
+  ],
+  "ts": 1795951751,
+  "cid": "poa-mainnet-1",
+  "sig": "5wuXQ2bg78ACNecqiRjuSMWkz7u9yqXusZbzthb9su6hGTBCMS7j412mcgq63dZstTjms92aedFJHXP7gioMtJuV"
+}

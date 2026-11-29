@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "133ce86c1e9975d8",
+  "answer": "Before an identity may attest, it must walk a cache-line path: the verifier seeds a nonce, derives pseudo-random RAM offsets, and demands sequential traversal of each 64-byte line, sealing every hop into a rolling hash. Faking one identity means replicating this grove of dependent reads, so a thousand sockpuppets would need 12 TB of resident memory and 90000 GPU-hours, roughly $41000, just to answer once. At the summit of each epoch, missed hops trigger a jetty-like cutoff: the identity is quarantined, its bond burned, and its weight zeroed.",
+  "stamp": 2,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 120,
+  "parents": [
+    "f08a7bdc87cbe276688bb7cdd5ed560cf6a8443e37f1feaccde0f92392b60366",
+    "41e50d5992ce9c42800bd52b2c2e235000c6a6828f3cacd2c768a8ca62c92ed3"
+  ],
+  "ts": 1795949420,
+  "cid": "poa-mainnet-1",
+  "sig": "237AmWsrq1bnLgFodHfXbQTN7CjQUVX95ewf3Rqkr7kgEHfFNTHE5hzVyYyL1fzqqpEQUTtG99v4pNy35oNwgDUY"
+}

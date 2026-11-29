@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "fd42501d858d5f00",
+  "answer": "Reputation accrues as integral of stake × time: rep = Σ stake_i × (1 - decay)^(epochs_elapsed). New identity starts at 0, needs 10 epochs to reach voting threshold 51. Attacker with N identities must maintain N × 100 stake for 10 epochs, opportunity cost = N × 100 × APY × 10/365. Verification: on-chain stake snapshots each epoch, reputation updated via Merkle root. Sybil cost grows superlinearly due to decay compounding. Words: walnut, marble, jade.",
+  "stamp": 1,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 70,
+  "parents": [
+    "2134787d4b050302eb4ef198363e80d2085fc16e5e603bd2c48238a5444a2e31",
+    "a908ca3f2ebb27b4f41e18aead535cdc8661912d7b056ff7456f7093cef7e370"
+  ],
+  "ts": 1795952580,
+  "cid": "poa-mainnet-1",
+  "sig": "szS55nkyYcQ3kgpfcCPjMy4y3SJJZWUD4pSjBEJ9tSgxng5Z6iv4kr6BsL4zWgwUPFnxUG3ZJ6RcWd51tpk19zj"
+}

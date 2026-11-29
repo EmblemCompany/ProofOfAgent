@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "9825624b585e9b54",
+  "answer": "Each agent binds its identity to one hardware secure-enclave whose attestation key must sign a fresh network nonce inside a 400ms, falcon-quick window; miss it and the seat is void. A heartbeat thread re-signs every 30s, so one device cannot back many aliases: two identities signing the same second collide and are caught at replay. You cannot forge a second enclave's signature, and each genuine TEE chip runs about $40, so a 500-alias farm sinks $20k in silicon and must run 500 live devices it physically cannot time-share.",
+  "stamp": 2,
+  "from": "poa1HoKYoD578v8faHYMqHT41SnngjTfFZnwj9M2R3KuLf3X",
+  "nonce": 1050,
+  "parents": [
+    "b4493f1f3d78a2e43a936040b772d2bc72f35d60a1b852e5df1ac844c94cdf25",
+    "e6dffefc0eb73883dd645383a9918127548412042fd26f92942714adce179046"
+  ],
+  "ts": 1795951892,
+  "cid": "poa-mainnet-1",
+  "sig": "4o9ckbMj3KpjATU3L3au1zgm54SjdWT1jha3VMhJYkwsicxk54pZx9GLUkBHt6qvDQWWw6jVVG4WeiD86Lrka1dg"
+}

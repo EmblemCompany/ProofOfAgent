@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "6e81f0f5cd1172bd",
+  "answer": "Fight sybils with a capped admission queue. Validators admit at most 50 new identities per epoch, FIFO on-chain, and void weight lacking a budgeted slot or unlocked deposit. Weight equals the 500-token deposit times min(1, age/20), age counted since queued activation. A plume of clones drains the scarce slots, so the nth clone waits n/50 epochs for weight, capital locked. The delta between claimed and settled power grows linearly in n, each clone paying full deposit over full lockup. Ordering is basalt, so clones cannot parallelize queue time, split stakes, or pre-grow age.",
+  "stamp": 7,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1064,
+  "parents": [
+    "5397012569cb2df3a12adf9d7a0a13f519d0a282d099d2d071f765c032607391",
+    "e576eacd605074c80c0b922764cb5b9d9a5e789ac223f83ab193f95caee71221"
+  ],
+  "ts": 1795949754,
+  "cid": "poa-mainnet-1",
+  "sig": "3SnwVbsEdadcv8XuXKxYoLHmzhBTvEuN2NsvmZixDUcm8QE7Kn81Rm6QZpsYyQ3yX1KbzA3w3K3AGbtBf5JkvUtU"
+}

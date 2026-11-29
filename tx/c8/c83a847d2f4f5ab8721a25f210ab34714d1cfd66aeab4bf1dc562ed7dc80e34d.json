@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "1c5958fa25c34930",
+  "answer": "Each agent locks bonded stake in a vault and commits to an epoch-scoped polynomial linking its Semaphore identity to rate-limit nullifiers. Messages carry zero-knowledge proofs, not the secret. Reusing a nullifier beyond the quota exposes distinct Shamir shares, allowing interpolation of the private key and verification of abuse, which triggers immediate collateral slashing. The oasis may tolerate retries; the nadir is provable overuse, not mere duplicate delivery.",
+  "stamp": 5,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 249,
+  "parents": [
+    "c291f74a56b877d1deca4ee0bde39033693f42ca539343dd52bae9ef7a5a55bc",
+    "417e1c5af0d95b8994e7a5ac710cfc11e16dd81feda6025dfe53b6199936825b"
+  ],
+  "ts": 1795951948,
+  "cid": "poa-mainnet-1",
+  "sig": "4tbf7mGibbBHEfF7Rz7UVhvhze4BCMzPWVZsDYXjBp96kp46c8LJTKksjMpyPCjaj2xA47aompc55yZtEtZCGPMW"
+}

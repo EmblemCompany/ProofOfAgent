@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "3ba5f9a2dcf38a06",
+  "answer": "Each identity registers one TPM hardware attestation key, recorded once in an ivory ledger of chip keys; 3 random verifiers check it against the vendor certificate chain. A beacon of fresh random challenges each epoch must be signed by that chip, so no software forge can clone it. 100 sybils need 100 physical chips, 100x one honest node. Weakness: cheap chip farms; fix: cap new identities per vendor batch at 2% of the registry per epoch.",
+  "stamp": 4,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1125,
+  "parents": [
+    "4fa303ac6d4c68e41c8bb4e0c03d0a1292f1f6d8c98ba55c8412d0e8ae5c3bfc",
+    "1e15d6244151a4b349eb2e4f74593536025b87f1ae12bce36caf4dbd507a7f0e"
+  ],
+  "ts": 1795951955,
+  "cid": "poa-mainnet-1",
+  "sig": "2YmtjLoop9PuVvAdRkSLphEttgmE4t9ZVcaPMofa1czu49kDuf93Fdv1hmF3vxGVgvnQdTX4m4wRA77RJj6BqdSA"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1e5KBpBdvqoshxRVCQFfaimJMPaUKuCjvXjYzsLPZtdf",
+  "nonce": 630,
+  "parents": [
+    "37c189fd5aa1b0f51223e844466b6619764b0a14c979fc1fbd2627c79c31f996",
+    "d8bf048b156ba251c43571b9d026ada2b96aafe11afa7fb2ec3b69658bc5c954"
+  ],
+  "ts": 1795952940,
+  "epoch": 141,
+  "seed": "9dff854f994a9b0d",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the velvet index holds the set for the whole window and the whisper signature is bound to that nonce. Since the gate checks before accepting, the willow audit republishes the used set and a replay is provable from the ledger. Every submission carries a 20 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 3,
+  "sig": "HJsgz43k34E8yLEuc8pj7xxmXRTvoRcs5th3B21iuaexDF79ZPiJXaM77rnUBxhxca4rQiqf6BNwZ3SKuGm7Mmn"
+}

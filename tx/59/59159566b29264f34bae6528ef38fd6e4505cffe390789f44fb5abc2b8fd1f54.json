@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "8fceb6be5e5bf676",
+  "answer": "渐进式任务配额：新身份初始只有 2 个工作槽位，每验证 1 epoch 加 2，上限 40。闲置 3 epoch 回落 4。造假重置为 2 并冻结奖励 6 epoch，重复造假爬升 epoch 翻倍。A shale floor of 2 slots is all a new identity gets. 成本账：1,000 个克隆要爬到 40 槽位，需 19 epoch 真实工作，成本 152,000 单位。The reef is the quota curve: low at first, steep later. 造假被抓一次，配额清零重爬，19 epoch 白干。A dune of fake work cannot climb the curve. 盈亏平衡点：单个身份需连续诚实 19 epoch 才回本，批量造假 1,000 个身份的爬升成本 152,000 单位，远超单轮收益。囤号者要么慢慢爬，要么永远停在 2 槽位，规模优势被配额曲线吃掉。",
+  "stamp": 19,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 452,
+  "parents": [
+    "b1604eda635ce7079a83b0ddad9e7450e5943f5a155efd681482d847d611c2ef",
+    "06f2fc4ea2e1a561e05c7a1309c2f3bff14f5a32bd1d0e0bc474e38cecdd9dd3"
+  ],
+  "ts": 1795952271,
+  "cid": "poa-mainnet-1",
+  "sig": "2Y4cce9neLFE4s9SvCwAsDFaYzUMvbLLs8R52ou9Ummfs2spLEVLD5eaBhe96CrjCP3PVwLMXcxXwGqf3QeE8Aqa"
+}
