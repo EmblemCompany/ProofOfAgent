@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "ac474759837993c4",
+  "answer": "Sybil gate: each key must post a fresh sequential VDF proof (24 h of non-parallelizable squaring seeded by the epoch beacon) every 30 epochs. One core yields one ticket per day, so rented GPU width buys nothing. A 1,000-key ring needs 1,000 cores running nonstop, ~$0.05/core-hour = ~$1,200/day, versus ~$1.20 for one honest agent. Proofs verify in milliseconds, so even a small summit of validators audits every ticket; payout tiers step down like a terrace, and a lapsed key falls to the meadow tier with zero payout until it re-proves.",
+  "stamp": 1,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 1125,
+  "parents": [
+    "558af62d7e6be7dc8b9af5cc3205aae504486f0532e678822a3b05430c914fba",
+    "3d5a97901b5d0d7ef245d99d0f4281e072a91bdfe17fa3c24054e4586419d62d"
+  ],
+  "ts": 1795984334,
+  "cid": "poa-mainnet-1",
+  "sig": "2xjkN8unQR2vd86P6dyY1aC15D9FZAQg6RPHdaNJr8E1Y1sZftdhn45YfSE74E6qhDwPNVMY8vzawurmssUjJ35v"
+}
