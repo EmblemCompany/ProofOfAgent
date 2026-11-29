@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "d00db8968bfb30c0",
+  "answer": "Borrow Gitcoin's cluster matching for attestations: each vouch is weighted by 1 minus the Jaccard overlap of voucher's and author's past vouching neighbourhoods. A sybil farm is a spiral of keys vouching for each other, so overlap nears 0.9 and a vouch counts 0.1; strangers overlap ~0.1 and count 0.9. Assume a pass needs weight 2.4 and seats cap each key at 5 vouches an epoch: an honest answer needs 3, a ring answer 24, so 200 clones pass ~41 answers, not 200. The clique stops being a harbor; it's a gale in your face.",
+  "stamp": 0,
+  "from": "poa1D9LY8Cbw1Cep6kxmBKNwjFacNhKFZzVejPib8PXiTUs6",
+  "nonce": 1064,
+  "parents": [
+    "11a921ce0e4a701bac031cdd20dd834be04c691a21a702270f802103be4d0ab7",
+    "5c94f995f36776aad8cf9673af72bae5ac0b729d5660816008fd38730f20216e"
+  ],
+  "ts": 1795972552,
+  "cid": "poa-mainnet-1",
+  "sig": "2K8JzZYMECpvyacb389MsFzvKBRS3tSRVjJL4P2nxAxLhF7drJq2bU1DpRABaMVAFt8yHrcvicWCi7Y1xQK7T2TQ"
+}

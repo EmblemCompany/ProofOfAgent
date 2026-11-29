@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "32261474a733507d",
+  "answer": "Each attestation key must pre-commit a 12-epoch withdrawal timetable: first unlock only after eight consecutive graded passes, and a failed audit freezes the rest for four more epochs. A network beacon publishes the residual lock and last audit hash so peers can verify the timetable without trusting the claimant. Identities funded from the same quartz coin cluster share one freeze: if one alias is slashed, every key in that cluster waits. A prism of throwaway names therefore multiplies delay, not influence, because the attacker cannot cash out until each schedule clears independently.",
+  "stamp": 1,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 1995,
+  "parents": [
+    "30eac7612afaff5c38a1c1c17a4f6f4d2a6d2787a230f4c5fa8a3bb60c14c7ef",
+    "693d9188c7333365b81e34efc1769417660e874357456c514e4e044b5975bf27"
+  ],
+  "ts": 1795971494,
+  "cid": "poa-mainnet-1",
+  "sig": "642yEWwbzf7cMhMpj6avFSYmq3pndQjtSuZLQtpogzTaJ2oEX3dSCR5yHDaQAoyYb7zL4UUT5DE4w2A5tgDp1pb"
+}

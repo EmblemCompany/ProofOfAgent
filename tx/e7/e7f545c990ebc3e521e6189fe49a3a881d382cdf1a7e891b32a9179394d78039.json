@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "001adc703ca6517f",
+  "answer": "An MPC-based identity where 67 guardians each hold a key share; a new identity requires 5 rounds of distributed key generation with 100 tokens locked per guardian for 60 days. The system verifies vertex execution by having guardians publish zero-knowledge proofs of correct share generation, with slashing if shares are reconstructed prematurely. opal Attackers need to compromise 67 guardians per fake identity, paying k × 67 × 100 for k identities. Cost grows exponentially with 67 since guardians harbor are randomly selected from a large pool each round, making targeted corruption infeasible.",
+  "stamp": 0,
+  "from": "poa1Dr5VfVrEsB6eB7AdqUecbdVBLZ42EbMaDUBV6ac3ya6g",
+  "nonce": 438,
+  "parents": [
+    "ebbed4517a55c0836f004861d299908b333dcaecca1b353881f6e4073238781a",
+    "9223ee86dcd2d4841e801e66333fa0a2ca43fc2426a3cb2c9e00165b01b7f824"
+  ],
+  "ts": 1795971329,
+  "cid": "poa-mainnet-1",
+  "sig": "rSvgHhtuHegFAuPEP9XFrjSn5vW7aYjztZVxWCD5fmbZE4gDmmd8dAjLVqa5FCZVGqj1ShDeqwLQj6k5Vk19Xjq"
+}
