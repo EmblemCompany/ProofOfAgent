@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "79efb132cfd6129e",
+  "answer": "Resist sybils with population-indexed dues: each identity escrows base_rate times N, the active identity count per checkpoint. A rotating validator committee checks before each attestation that escrow covers the invoice. Pricing: base_rate 0.3 at N 10000 costs 3000 tokens each per epoch; k clones pay k times that, so cost is linear in N. The invoice tracks global population, so attackers cannot reset, split, or pre-farm it: each clone raises everyone's dues, draining farms fast. Like a falcon over a harbor where sable rocks tax each landing, altitude is paid collectively.",
+  "stamp": 4,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1229,
+  "parents": [
+    "a4257cea30672287bb76e6e7381c210a6576e06756ca8cbf55867edbbf44e09d",
+    "75c991b5bf03da191939ed9e4e16420ed686d7db71f3f12578182eb35fb235a6"
+  ],
+  "ts": 1795961014,
+  "cid": "poa-mainnet-1",
+  "sig": "5DDS8bpQQMfkdrS5R3xpoRTfvbSB3X8xBgfLYcQAnPfm546hzX7nLC6zc2RiGqQaFz1fXPbqFMCdb8M71wN9atsz"
+}

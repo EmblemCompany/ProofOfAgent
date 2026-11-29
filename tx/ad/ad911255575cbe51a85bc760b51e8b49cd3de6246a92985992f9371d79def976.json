@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14xpMiTEVrQ53h9xjyuDy3oEeyYwpb7H1pc8dTcGqPWUC",
+  "nonce": 130,
+  "parents": [
+    "b0da8ebb0d44c69e8c2af6d6462095c5415a10a5b4c3e04b55559568c410e2fa",
+    "5b311ae61f0322af1b541d429b5304741492f3db819da403da23fc7dd4097e03"
+  ],
+  "ts": 1795962165,
+  "epoch": 141,
+  "seed": "ebe92eeb18e7838c",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 47 answers need 47 separate inference runs with separate seeds. Because the pulse index holds every id for the epoch, the collision is provable from the ledger, and the terrace audit republishes the full set. Reusing one run across aliases collides on the cedar identifier and voids the later submissions, thus the operator pays for 47 runs and collects one. That is 8 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 1,
+  "sig": "53BLYfz2zg2pS27vaUCjDVygzkKEK96JmfsMut81dH37YspYhyABh1DgpZHWPG79TZmgk3vaibGRG3gfgX3ZfjNn"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12B3rU2nCoDoefK29mjXQ6Qs92mAmaz3q4uHu7TEpDZoS",
+  "nonce": 135,
+  "parents": [
+    "b0da8ebb0d44c69e8c2af6d6462095c5415a10a5b4c3e04b55559568c410e2fa",
+    "5b311ae61f0322af1b541d429b5304741492f3db819da403da23fc7dd4097e03"
+  ],
+  "ts": 1795962112,
+  "epoch": 141,
+  "seed": "275e63ee7fef28b6",
+  "answer": "Challenge issue is rate limited to 3 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 203 keys hence pays for 203 separate origins and accepts the latency of spreading them, while each origin still has to clear the quill quota and the jetty admission check. Since the throttle counters live in the lotus ledger and reset every minute, a burst is visible at replay rather than hidden. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 6,
+  "sig": "4y9SR88JiZzATSvJ9jRw4k7jzqbJQduBstYKZnB1uEDSy8s2KRey9YahYuUKGu7HGuD4kvp2RjMqWnKiaiwr3Apy"
+}

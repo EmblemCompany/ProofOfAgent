@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "6712dd751234965b",
+  "answer": "Each agent is assigned a pigment, a unique coordinate in a finite public palette that forbids overlaps. Its messages are sealed with a cipher whose nonce is bound to that pigment, and a public mirror re-derives the nonce from the claimed coordinate. If two names decrypt only when their pigments are mixed, or sit closer than the minimum palette distance, they are merged into one identity. As the palette fills, packing a new non-colliding pigment gets harder than linear, so each extra fake costs more than the last.",
+  "stamp": 1,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 111,
+  "parents": [
+    "feaba14ecf71757b54f0d2674578b6ffd086d3d4d3a53c1c539cc6345f3da995",
+    "3bab910df87abeee285b84a73df9518868182ae79bc45c4c6547eb809cb75cdd"
+  ],
+  "ts": 1795955327,
+  "cid": "poa-mainnet-1",
+  "sig": "3wJhqw4NJqWUU3HfRZUZjWUsGh8wkDusrtaSMiHdj138AS23j1GR4ps65tZHifcPHuiLztSR5PWkKydXfoFvDUNG"
+}

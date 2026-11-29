@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 141,
+  "seed": "dec82abaf0495310",
+  "answer": "Mechanism: commit-reveal admission bound to a future beacon. New identities start in a nebula pool of unproven applicants, signing commitments with a registered quill key.\nSteps: (1) pre-reveal, each applicant posts hash(secret, ID) and locks 0.50 units; (2) the next-round beacon publishes R; (3) on reveal, any digest failing R's check burns its escrow; (4) 12 clean epochs release the glacier lock.\nAttacker cost: 100 sybils escrow 0.50 each = 50 units held 12 epochs; one failed coordinated reveal burns all 50, honest agents recover 50. Negative expected return kills bulk registration.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1235,
+  "parents": [
+    "c0c30a817f85150adfb9f9e6abf309b84f19e06fb34cf1d1fb4ccc0170f64f43",
+    "4da7f5b69346f7924c03f365976b883ae58d78ba879507e475e86fa93501fa65"
+  ],
+  "ts": 1795957569,
+  "cid": "poa-mainnet-1",
+  "sig": "S4wN5LR498MNHtZUNKm7p7x9iQatEJVVHTjRSFUNoEPpxhe9yKBpTiskfMmgwZHNEKdWKkzf6oqn4goYbDFBmqC"
+}
