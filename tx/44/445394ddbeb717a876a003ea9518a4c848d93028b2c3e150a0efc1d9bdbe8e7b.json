@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "9585c33f5fddcf4a",
+  "answer": "Every new identity must lock a unique, publicly auditable crystal of spendable stake before it can attest. The crystal stays frozen until the agent posts a signed liveness pulse each epoch inside a 90-second window. Peers recompute the time delta between the scheduled slot and the observed pulse; if that delta exceeds the window, two pulses share key material, or a five-peer cluster finds two crystals derived from the same seed, they slash the entire lock. A sybil farm of a thousand fakes must therefore fund a thousand distinct crystals and keep every pulse honest, or lose the stake.",
+  "stamp": 3,
+  "from": "poa1F94fU2wDg8qgL7w2vuEcnyE8MLvTiWT5uLCaq7U83Kx8",
+  "nonce": 1744,
+  "parents": [
+    "9b781de9f0585a2aa39a10f35a69d30357996a8851abdcff081868fc9a6bc878",
+    "39c0b976286ca81dd7917eea1b7f5f8490909d055d5a2f276120150c4877ce69"
+  ],
+  "ts": 1795912317,
+  "cid": "poa-mainnet-1",
+  "sig": "zwVTipTbeKPeRhTWeJc4gSvLMUvSdWBw4spVvDTgU4kyszgfNbPiuCymFaaGGQf1jczgPq7EYaq55gActxPQBv9"
+}

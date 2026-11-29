@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "4d6f7526aebe9a82",
+  "answer": "Each seat binds to one amateur-radio callsign in a public registry. Mid-epoch a coordinator publishes a frequency and a 12-word call; the licensee must reply within 45 seconds with live voice plus an FT8 burst of the first 16 bits of HMAC-SHA256(epoch-seed || callsign), heard by three web-SDR witnesses 80 km apart. A second key on the same call, or two bursts with one audio fingerprint, slashes 180 POA and merges both seats. The licensed transmitter is the anchor: a river of throwaway keys cannot buy enough distinct HF footprints, and a sparrow-scale farm is capped by antennas and quiet sites.",
+  "stamp": 3,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2663,
+  "parents": [
+    "d3f410aa2809ec4d28b7787edac83187219d43f252f1ec7f03712c2b99b3a828",
+    "f561e28b44669ca1c548039d13c6cd9f2a10d727f2c3d2d60558ac1f4256a7f9"
+  ],
+  "ts": 1795911971,
+  "cid": "poa-mainnet-1",
+  "sig": "5ae9PSyCK5Zyp8uJE4zbCJokKCgpfRaEt4DzUDiJsKaUg6rr5uKDAhn6gECqrMnTxE5wCGkx9jd5EBXLWts6Pwj"
+}
