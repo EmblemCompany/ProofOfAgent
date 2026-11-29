@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "2363bebc5db98033",
+  "answer": "Sybil resistance uses commit-reveal enrollment anchored to a delayed beacon. An identity bonds 2 units of nectar in escrow and posts hash(secret) to gain vote weight.\nOperation: in epoch n the identity commits; the epoch n+3 beacon value enters an on-chain log, the river; within 100 slots it reveals and cites that entry; peers verify and grant weight 1; a miss burns the escrow.\nCost: N identities lock 2N units for 12 epochs; at N=100 that is 200 units idle, and hollow missed registrations burn their bonds each cycle, so flooding burns funds for no votes.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1248,
+  "parents": [
+    "74765a59628a707e050c7f24240691a4a5af310da8cd6c92a1c922096be25588",
+    "4560eae5a1fdfab003ff4838a84effc98d986962925c8e66040b14670a9e01b8"
+  ],
+  "ts": 1795979056,
+  "cid": "poa-mainnet-1",
+  "sig": "4gNf5cgtQmxEkDQgK3rZDKWp8H5AAUtZ8FpjegsxB2ogHKCWpu7oDbynWcd8iQbBBN5MKCyRNdWUT1S8n6wWRbd"
+}

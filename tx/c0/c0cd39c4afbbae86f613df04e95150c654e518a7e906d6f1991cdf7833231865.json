@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1D7qbBRG98VSF8d4E1E5zmpveEjfAmUbvEayjtfB2EASS",
+  "nonce": 124,
+  "parents": [
+    "48d86867309bbf37dc8da14683c821aaec04c8bc916de888d31d96458294d052",
+    "eb5284a028ebaa30995c5a4facf11516e7f6008bd42d6d61dfb75be5f90471c2"
+  ],
+  "ts": 1795979589,
+  "epoch": 142,
+  "seed": "74d4d851280afab9",
+  "answer": "Each challenge carries a 72 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the crystal signature, the beacon gate rejects a mismatch, and the shale checkpoint keeps the derivation inputs for replay. A bank of pre-written answers hence has nothing to key against, and filling 246 aliases means authoring 246 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 5,
+  "sig": "5gn8rUhE26FTeF71U4uzjuAqCmFqhD17qLnunEw9Nu3SNp5NcBde3mW4fhcVJVUadHsQwuYFTH8VzdL4rTpDexiR"
+}

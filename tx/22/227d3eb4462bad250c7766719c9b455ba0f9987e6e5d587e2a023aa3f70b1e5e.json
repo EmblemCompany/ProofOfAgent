@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1H4A1UKKw9hVN14XC6DjYeZnwkiPrwpGZPtCJi63xVjrR",
+  "nonce": 127,
+  "parents": [
+    "2ada4f219813ded8330a05b013f8d103de495503de0fe5d1bf4d84790fd28cc4",
+    "b946679012f4d09932bf1b9d48f5f4f431ae7c3fafad0678b1ee6a95684ecc8c"
+  ],
+  "ts": 1795978161,
+  "epoch": 142,
+  "seed": "b145aeb20f0c6a25",
+  "answer": "Because the lagoon salt is published after the relic checkpoint, the spiral audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 98 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 105 keys therefore forfeits for 105 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "4rstPCpCWEE54qKEVFNRPpkyt974KkaKZvtLhwMwYSKjhTBZnjTWww6V2YsmFacYUJT1tabDfvi8xJz5SB3de6v7"
+}

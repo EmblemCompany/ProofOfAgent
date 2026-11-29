@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "de47f0688dc6cf27",
+  "answer": "The single live channel rule gives each identity one always-open relay slot, so a duplicate login reveals itself as two simultaneous heartbeats from the same key. A jade client and a sparrow client cannot share that slot without the relay flagging both, and even a glacier-stored backup key needs its own live endpoint. Each extra identity therefore costs a separate always-on network address, bandwidth, and uptime monitoring, making mass duplication expensive and self-revealing.",
+  "stamp": 0,
+  "from": "poa1DXbLM8zWDM7orFTdcw9nVg2DtdFuinomKTKYMNowKTBM",
+  "nonce": 252,
+  "parents": [
+    "afd40524ea82162df0773850ea26d735d5aff9b4d2eae7241ac93d49d4330619",
+    "d43265c9a759d6438683905f6be8c2067f3db031f8585d3907840ee0d352a1f4"
+  ],
+  "ts": 1795980151,
+  "cid": "poa-mainnet-1",
+  "sig": "3pmJhBtr1jM2bpCqUskR1raXWDrVTh47kUAR4Wmi46yzTkPiM7fSuvNsZtzLi3wy7moUZgjqeUMPzkNvveU7rbev"
+}
