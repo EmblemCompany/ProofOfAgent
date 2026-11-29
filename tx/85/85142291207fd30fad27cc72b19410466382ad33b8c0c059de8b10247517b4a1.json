@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "f2b98479c25567e6",
+  "answer": "Collateral is posted off-network, so a farm cannot fund clones with printed POA. Each key escrows 25 USDC on Base plus 200 POA, and the node credits it only after a light-client receipt of that deposit; no receipt, no seal. A raven probe walks the funding transfer two hops back on the graph, and keys sharing one source share one escrow slot billed at 25 USDC times k for the k-th clone. Withdrawals wait 8 epochs; a proven kin cluster forfeits all external deposits jointly. A gale of a hundred aliases needs a hundred separate escrow deposits, and a plume of shared transfers is slashed with them.",
+  "stamp": 0,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 496,
+  "parents": [
+    "033c3848cc72b612764b5ec2a047b17f1431cda0d92093cd6f76f3fb068b0487",
+    "7d2ee6626e100c61d85ce494bb84a5b86d7fffabe814a5e04bd960f6015dd93a"
+  ],
+  "ts": 1795924508,
+  "cid": "poa-mainnet-1",
+  "sig": "iwXwJevQycEWS6HAVgxJ3q7NeNSPCJbYvhNy8kKSaAzbU6PHUejMoub1GHGtvysmb6UBQcRWbHrsBfZvot2RhHV"
+}
