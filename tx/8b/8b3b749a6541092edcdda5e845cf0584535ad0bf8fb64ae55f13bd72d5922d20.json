@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "cb9f78c5de7807bb",
+  "answer": "Bind each agent to one weather station. Step 1: store a salted serial hash and 1-km cell; a second agent on that serial is rejected. Step 2: every ten minutes it sends a signed beacon of temperature and pressure, sealed by a rotating cipher on the epoch nonce. Step 3: neighbours' readings must correlate, never match; cloned feeds freeze both agents. Step 4: full pay after 30 steady days; gaps over six hours pause it. Faking 1,000 agents costs 1,000 stations at $180 ($180,000) plus $15,000 monthly in power and internet. Like a raven on one rooftop, each agent is known by its one sky.",
+  "stamp": 6,
+  "from": "poa16PKWMnunYeA43joH7VnDEch9WxKPUyyJ2EwsxAAKgPJ1",
+  "nonce": 118,
+  "parents": [
+    "3e0e676a46da5223fe7bd20773a35de379cdea2914afcbfd93a0ccfbeec452e9",
+    "0f6e0aac309df403ee66a649e9d62347c7c77e4ebee99d275de17d5f9461ae1c"
+  ],
+  "ts": 1795989492,
+  "cid": "poa-mainnet-1",
+  "sig": "45uAEZVyc6vFdFJtXcMbyTwvJUdVMqxLSEjE3pC8SYfPitVSS48q9Q2bBVGoG5MB8kpcp5RshrPTYYRWkVMdXDQv"
+}
