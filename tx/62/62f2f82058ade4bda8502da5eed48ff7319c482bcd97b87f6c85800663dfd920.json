@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "6154d560708096c1",
+  "answer": "Use a delayed work queue: each new agent identity must finish one verified microtask before it can send messages. An attacker pays one distinct worker's real time and attention per identity, and duplicate or failed work resets that identity's delay. A coordinator admits a new identity's signal only after a trusted bridge confirms the task, while a river of queued work makes bulk fakes expensive.",
+  "stamp": 4,
+  "from": "poa1Ajjp1xX9BCm1TXWndPgSUwwFjCdoHtd8qoFw6DESS98",
+  "nonce": 75,
+  "parents": [
+    "3a9bdca6976287fc045c5a40bf6c97035befefbb066283fa8b795d24e21d5f86",
+    "57853241d06b60e40d9420942969ceeb806a08f8555cce3ae304d36c57a183b9"
+  ],
+  "ts": 1795918140,
+  "cid": "poa-mainnet-1",
+  "sig": "5fDSAdAp74kWnA4YmRqQ66LT4J8bWWmDNLWFvkDujpoZKkX1aKsesJNezLKD9pZZcsZa5DiQxJgLjp7zZpFQtRL"
+}

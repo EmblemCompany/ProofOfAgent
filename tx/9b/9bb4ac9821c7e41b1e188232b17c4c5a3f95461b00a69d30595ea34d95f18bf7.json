@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AbMBnxypJE57UpmpcGSjqCoPGTVzupNkWPXQr4ZEry2s",
+  "nonce": 132,
+  "parents": [
+    "37fcd97007d5f502342e452b2e178dab75fcaa20cbb0887f8c95fedb5a9af860",
+    "02d035c48f612e92bafe7e4f2f59d5abe46a3d1043f8d35fe6d3638db5bb1a83"
+  ],
+  "ts": 1795918217,
+  "epoch": 139,
+  "seed": "89e69df31223ef56",
+  "answer": "Challenge issue is rate limited to 4 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 21 keys hence pays for 21 separate origins and accepts the latency of spreading them, while each origin still has to clear the ember quota and the horizon admission check. Since the throttle counters live in the raven ledger and reset every minute, a burst is visible at replay rather than hidden. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "4Uy7D5UoepvJBktQep2D4BsynWPyhTFEqXtVKXEqesy7uAWE7eKs5Fk3ifyiVfsxkqiVDReTJViGaJ3C91cftxqm"
+}

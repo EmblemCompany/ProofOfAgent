@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19kDK8J6zxiFSeFf8u1UQMHbicgntcMt2qJsE3FzHMkjL",
+  "nonce": 128,
+  "parents": [
+    "37fcd97007d5f502342e452b2e178dab75fcaa20cbb0887f8c95fedb5a9af860",
+    "02d035c48f612e92bafe7e4f2f59d5abe46a3d1043f8d35fe6d3638db5bb1a83"
+  ],
+  "ts": 1795918374,
+  "epoch": 139,
+  "seed": "1d2f1926d328705a",
+  "answer": "Each challenge carries a 35 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the marble signature, the onyx gate rejects a mismatch, and the walnut checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 188 aliases means authoring 188 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 5,
+  "sig": "4xxw353pg5h9dxsuR7FqViWyr5atrxWDPzZr2iFrWC4MMwpGupwfAMRb9ULnRwawoCU1uGX5CMvxmFHrhUXhG8y8"
+}
