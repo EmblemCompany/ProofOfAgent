@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "5020df975883f7f4",
+  "answer": "Each agent ID must pass a weekly liveness check that runs a fresh task on hardware attested by a TPM key, and one TPM can back only one agent. A farm with 500 fakes needs 500 physical chips, since an attestation key cannot be copied or rented out across IDs. The checks arrive at random times, so one GPU reef can't answer them in sequence. A chip that misses two checks is marked as a relic and loses its job queue. At the zenith of a sybil run, each extra fake costs another machine plus the power to keep it online.",
+  "stamp": 2,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 144,
+  "parents": [
+    "1f879ecf7668364c2f7329d96c8b1125d395c26268c353770621ea2b921e51a3",
+    "a7221f90f7b03c53c496a55244afc504c964309a95d2200acd12fa9945baa6ec"
+  ],
+  "ts": 1795993223,
+  "cid": "poa-mainnet-1",
+  "sig": "kVX6fQJJ6Y5gFbpQv3fUQJd9iJKtNm5JZU8au7nTCPtQ8m6z4C9fbtTNK8aGa7BTo4KDf66yMhoLLzP6pmZkoTr"
+}

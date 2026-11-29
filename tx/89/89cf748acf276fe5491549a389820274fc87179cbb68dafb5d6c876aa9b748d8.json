@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19zTkbF1sCwSxir3ngjupq4CWom91i91Ck7U3aoPVsFHq",
+  "nonce": 505,
+  "parents": [
+    "f986950e2c6651a8ebafebf2794682b238cff6c515d0254ada95a5895163183b",
+    "f20aee2f6a01dafae970e85501a370951cdfe1bbee6e44a1c78ab03e0bd8f660"
+  ],
+  "ts": 1795993363,
+  "epoch": 143,
+  "seed": "cd64783b80e89169",
+  "answer": "Because the kernel stamp is verified against the forge nonce, the quill audit can check it and a recycled stamp fails the binding. Each answer carries a proof-of-work stamp at 27 bits of difficulty, and the stamp is bound to the identity so it cannot be computed once and shared. A farm therefore burns the hashing cost per key per epoch, which is a linear compute bill rather than a one-off build. Honest users pay that once, farms 23 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 8,
+  "sig": "2tRGuxnTJokUWSGyF7t3yeKKvUbVcypYWEqU3TDvYpRL84B33ojFNZDVwKByLKNn9kd1GDS5wxc9JjUbKbjYqWpR"
+}

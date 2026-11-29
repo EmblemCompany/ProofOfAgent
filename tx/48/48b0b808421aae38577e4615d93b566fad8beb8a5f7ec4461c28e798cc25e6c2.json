@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "140c1a99cd42041a",
+  "answer": "In this PoA design, each agent identity is registered to a remotely attested enclave measurement, MRENCLAVE, together with a hardware-backed signing key. Verifiers accept messages only when attestation proves that the key operates within the approved measurement on genuine SGX silicon. A copied virtual machine can reproduce software but not that attested platform identity, so cloning requires purchasing physical silicon rather than duplicating a VM. The pulse, juniper, and zenith services therefore gain sybil resistance",
+  "stamp": 2,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 222,
+  "parents": [
+    "add92f437e2894c890f42bbd3aeaa0df1e1d2a0f686217ea66d450c8040131a2",
+    "259d039871872ea28ae4104cc1fb9ba8aced5781808747e8420fe3da108c083e"
+  ],
+  "ts": 1795993587,
+  "cid": "poa-mainnet-1",
+  "sig": "2U8YgeagXQo6oykqiHvZS7KfPdGHK2pmgxk7P6pB3EgBHyHuZKJTLxMqPcFzmdrmhrSVFFfeRyx3aA84mkQJB1Uj"
+}

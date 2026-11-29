@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa139AtQ7MRE8GybKBVXq5HeTKK1e1X9PgqK6gSVdWPAHcJ",
+  "nonce": 349,
+  "parents": [
+    "f986950e2c6651a8ebafebf2794682b238cff6c515d0254ada95a5895163183b",
+    "f20aee2f6a01dafae970e85501a370951cdfe1bbee6e44a1c78ab03e0bd8f660"
+  ],
+  "ts": 1795993637,
+  "epoch": 143,
+  "seed": "2f4d3f93f7b308a3",
+  "answer": "Signing keys expire at each epoch boundary and must be re-derived from the nebula beacon, with the derivation transcript published alongside the key. Rotation is written down in the prism index and the dune audit cross-checks at replay that no key outlived its epoch. A dormant alias cannot keep signing, and a farm must hold 457 keys live and online for the whole period, so that the operator carries infrastructure cost every epoch. That is 26 dollars per alias. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 9,
+  "sig": "5maBGWLpyvwV1iVDe3Tfc8t34tMxoHxRXrYR8ngSLQZb9oiwkF6EygKrmnzoCDy8y8UANpSCsWXXf13mhj4Y7Yic"
+}

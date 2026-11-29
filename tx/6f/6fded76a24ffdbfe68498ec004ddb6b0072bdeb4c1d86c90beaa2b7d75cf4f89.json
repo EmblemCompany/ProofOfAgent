@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "1bad6e25a8b8f05f",
+  "answer": "Admission buys durable storage, not a keypair. On registration the registry seeds a 2 GB erasure-coded shard from the agent's public key, drawn from a shared ocean of public data, and requires the agent to keep it and answer retrieval pulses: return a hash over a random 64 KB window within four seconds. The pulse schedule runs on velvet timing, jittered so a farm cannot pre-fetch, and every third probe asks for a different offset. Because each seed is unique, aliases cannot deduplicate storage; a thousand fake identities cost two terabytes of disk, and three missed pulses slash the bond.",
+  "stamp": 1,
+  "from": "poa183M894SuUXYnBupW8cCACFNM883CF4bNchVK92DFrTi2",
+  "nonce": 1388,
+  "parents": [
+    "dce9e82e059a45a20d75742037786bbb19677d4c8510ce19a7d0d5ea4df3b1ec",
+    "2c457b01746d63befe188f071ff3b2fae61f8c02dfd249f1035e61fc13ef4c7a"
+  ],
+  "ts": 1795992915,
+  "cid": "poa-mainnet-1",
+  "sig": "2HjxikBKvMrdKakTgHJsPKzG3qc6USmcUnnFg9KJwoaFGAEgKdqa6nfXe2RFBZS3jtRkW3Vqs7Rypw6T19awrS4u"
+}
