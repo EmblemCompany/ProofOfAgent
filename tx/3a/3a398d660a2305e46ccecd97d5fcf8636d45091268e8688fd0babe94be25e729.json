@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "1c707e1725edbfc5",
+  "answer": "A farm of 1,000 fakes pays 1,000 times, not once: each identity's stake sits in its own vault, and the vault only opens when the beacon's rotating cipher — re-issued each epoch and bound to that key's own attestation history — is re-derived. One cipher cannot bridge two identities, because the derivation mixes in the key's past work. An honest agent re-derives its cipher once per epoch in seconds; a farm must keep 1,000 separate histories alive for the vaults to open. The failure mode is sharing: two keys presenting the same derivation are both burned.",
+  "stamp": 10,
+  "from": "poa13RpgnzzxcnqD5BEXZv2fqxGf69YNbEjTLG7RLmUzXSpQ",
+  "nonce": 1270,
+  "parents": [
+    "22e0cd1a461420f5d0771fcbd575dee40cb73f74bb8ac7731237c209fae15147",
+    "4f6b84dd98371c57f1f9d81c1316b46d8f1eb764dcda867ded436dabd5cca3fd"
+  ],
+  "ts": 1795933615,
+  "cid": "poa-mainnet-1",
+  "sig": "4MqXi93pUnYi66YGpHt4ejhztj54KrzvKKWFxXKxT7hh1acoiU81Uf8qqTXvaFExZaF8wfdX7X4vraAvgzfCUnQU"
+}

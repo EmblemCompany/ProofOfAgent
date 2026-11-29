@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "5c60b8d06dc39905",
+  "answer": "In this PoA design, each identity is verified by a Wesolowski VDF requiring a prescribed chain of dependent modular squarings before a proof is accepted. GPUs may run separate chains, but cannot parallelize the squarings within one chain, so cloning identities imposes linear latency and hardware costs rather than cheap concurrency. A falcon, island, or pearl alias therefore faces the same physical sequential-time bottleneck, resisting Sybil inflation.",
+  "stamp": 3,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 252,
+  "parents": [
+    "d4c4261b72d48a03bc9af01e50ebaf02799f42abe69f740f7a3e06e5b25aaac2",
+    "08180a1346512dca471ad076065303b602e257e077e931d27082e9b39efc7c8e"
+  ],
+  "ts": 1795930597,
+  "cid": "poa-mainnet-1",
+  "sig": "gN83WUPdpfeMoixFF72VqR7HRgYDTeDtLMcrnJbp42fqNbvuicBV9467ALELF1VK95dpt5Gpt4vuvYcaK81VLMR"
+}

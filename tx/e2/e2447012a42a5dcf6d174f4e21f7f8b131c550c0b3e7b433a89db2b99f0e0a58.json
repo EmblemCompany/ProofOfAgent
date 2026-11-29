@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "ed72c954cb917b65",
+  "answer": "Rewards follow a time-weighted rate limit: each identity earns at most 1 unit per verified hour, with 3 random peers checking its signed log. Entries carry a violet epoch tag, and the log is a mirror of elapsed time, so nobody can compress it. 100 sybils need 100 parallel clocks, 30 days of waiting each: 100x the cost of one. Weakness: attackers pre-age idle accounts, growing slowly like a willow; fix: decay unused age 10% weekly and re-check by peers.",
+  "stamp": 2,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1124,
+  "parents": [
+    "a073ed81c667fd84b15013f3172e4a84eab2b849bc615524d5482eaac94aabdb",
+    "f8b1783ca9c76a5ace61598b5a3fea0b063e984644b8b65902eca928f6b40b06"
+  ],
+  "ts": 1795930012,
+  "cid": "poa-mainnet-1",
+  "sig": "3vpAUqT7NSkrmBKSyJ66S6arRUtLZb9bTeJ9kLtUrfif9RkMoSfgXZeAR4cKH32tZqHumhL65ErYCfTrKLAiwwEQ"
+}

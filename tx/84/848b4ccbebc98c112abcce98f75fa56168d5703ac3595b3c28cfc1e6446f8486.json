@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "9f179ffcc5e35627",
+  "answer": "Quadratic voting with identity staking: each identity must lock 20000 POA for 7 days before voting. Vote weight = sqrt(credits spent). Attacker creating N fake identities pays N × 20000 POA locked capital, cost growing linearly with N. System verifies via on-chain stake registry and timestamp checks; slashing 50% if duplicate identities detected via zk-proof of unique personhood. The 51% consensus threshold ensures coordinated attacks require 5x honest capital. Words: pearl, horizon, hollow.",
+  "stamp": 3,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 69,
+  "parents": [
+    "f7b5626467bd21738ef55a1ae49da84a3efbe2148d51f5879f86565e60be2c4c",
+    "f577926c515d4751e84189b047474d092e4690d696943fd60349e3cbe4a7109d"
+  ],
+  "ts": 1795930560,
+  "cid": "poa-mainnet-1",
+  "sig": "23PaCjm394fqFziwiBSP5fEXyja7pu6tiMXSnPCfV6LJnP8PAvZot6w5yb2oG2PVLo3oUZDPTrfLmeKFUWSRgdqS"
+}

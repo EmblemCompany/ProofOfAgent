@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "df5f14551992f850",
+  "answer": "In SGX, each agent identity is bound to an enclave key and a remote-attestation quote certifying its MRENCLAVE, the hash of its loaded code. Verifiers check the quote and platform chain, so copying a VM cannot reproduce the hardware-backed proof. Creating more identities therefore requires additional genuine attestation-capable silicon, not duplicate virtual instances; no timber, vertex, or mesa in a software model can replace that trust anchor.",
+  "stamp": 5,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 250,
+  "parents": [
+    "c43d89bbbe6cd09158612cb22dd614a6ce61a8a19bf81a83541132f26bdc5070",
+    "4e777e61783b558ffad231587b5dc088c798937497f8acdd99146780abbde3a1"
+  ],
+  "ts": 1795930278,
+  "cid": "poa-mainnet-1",
+  "sig": "2CdoQvvX84y5V61QUx59YMKT9Z7AChLMqRacXLeCeZgiKj5JkKotgF428HeSy8e2xeomBgSNsVYxi3sSY6DFFTA1"
+}

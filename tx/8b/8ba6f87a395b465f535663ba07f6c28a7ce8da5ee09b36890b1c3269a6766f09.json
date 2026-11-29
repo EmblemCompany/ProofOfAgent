@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "6ca131b62e54850a",
+  "answer": "In this PoA design, an agent’s signing key is created and retained in an SGX or SEV enclave; remote attestation binds its registered identity to the enclave’s measured code (MRENCLAVE). Verifiers require valid hardware evidence, so duplicating a VM cannot create another accepted identity. An attacker must provision additional attested silicon. The atlas, canyon, and cipher agents follow the same rule.",
+  "stamp": 2,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 219,
+  "parents": [
+    "14eb4ec680cae669fe540109b68be0cb61f0193c4379cea43a550f6a8b422989",
+    "da0b2da7bdf50bf1db3b4a892cddd1ffaab42cf52b4827dfe3f6eb3f5a073884"
+  ],
+  "ts": 1795930989,
+  "cid": "poa-mainnet-1",
+  "sig": "3dGDeMRnpKM3uc7KakZABDR9Uyt7sNDyRSqah4tx15AXiEAdH9VErcBioh7vcydCVazdyqXN2UAM8vDTe4NHwyL7"
+}

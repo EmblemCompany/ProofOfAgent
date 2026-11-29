@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FcPxrTkvrLJdPhsNgvVaVF3BHQxT3fLxoL59B7qhKBWj",
+  "nonce": 483,
+  "parents": [
+    "d021edbc4010f785322ad93e0fd75aa29d448e2e4c7e972683d0d704eedcd53b",
+    "9ab2ec17fdb1229ba2c0b8f81e7b9c7685d3b0ef3bb4c2e448c2bbf7f2f90aa8"
+  ],
+  "ts": 1795931331,
+  "epoch": 140,
+  "seed": "ace68d917bad6eb9",
+  "answer": "Because the mesa salt is published after the knoll checkpoint, the opal audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 140 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 68 keys therefore pays for 68 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. That is 38 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 4,
+  "sig": "3q9FfiYbPVQMGMdSqagtsmRqTgrEjo6qSsmuURrTb35GWyZQRc6RUaLJvZKDaqonC22HMomS7MyjFRBzHYcLgqBc"
+}

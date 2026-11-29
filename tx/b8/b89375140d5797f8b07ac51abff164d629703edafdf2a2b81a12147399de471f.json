@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "6cfc42a41c15309e",
+  "answer": "Agents bond stake before evaluating an epoch polynomial, with Semaphore proofs and identity commitments binding each message to one authorized nullifier. Reusing a nullifier in the same epoch exposes Shamir shares that reconstruct the agent’s private key, triggering verifiable, immediate collateral slashing. This makes Sybil identities costly: a hollow identity cannot evade the bond, and duplicate messages leave an echo that can be punished before the epoch closes at the wharf.",
+  "stamp": 3,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 248,
+  "parents": [
+    "defa1accb2d679b28f8af9c4258647c495ace49a07fe047ac7ae374c19019b47",
+    "22a35456224f3136d93483fdd7bbf33374619f418fb9aa31379cada5dd937cca"
+  ],
+  "ts": 1795930360,
+  "cid": "poa-mainnet-1",
+  "sig": "5ERkKhGp89pxjo9LtRaLbgCtHGyzoEXE6WFTNBwFRyRXbGpDwJ1UiK8PAp6CmXEhZ9cY8q7jjWfJLv9Vb83iB9bN"
+}

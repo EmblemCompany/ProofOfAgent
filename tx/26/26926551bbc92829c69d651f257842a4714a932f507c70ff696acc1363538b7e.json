@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "34d9cad99e50c8c9",
+  "answer": "Each identity must derive its VDF output through a fixed chain of dependent modular squarings, \\(x_{i+1}=x_i^2 \\bmod N\\); a later step cannot begin before the prior result exists. GPUs may process separate clones in parallel, but cannot shorten each clone’s sequential delay, so creating many valid identities requires repeated time-bound work. The Wesolowski proof makes the result efficient to verify, not to compute; pearl, oasis, and reef are merely labels, not shortcuts.",
+  "stamp": 2,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 197,
+  "parents": [
+    "f5e468e9ceddab95f5ee2f53169f620c1a4d0fed3be0544e78b438157ddccd70",
+    "12bc4974e7f21580ed2e5f2fdd1b7efa383bc85ab007f1e96f612f1703194dbb"
+  ],
+  "ts": 1795930525,
+  "cid": "poa-mainnet-1",
+  "sig": "63Ba5tASfrK7tGZybT5EUGqFJEgEdajf632cS1nHU9io295JygdpQ6FvGG19PQbS9nzea7sAqTHM3TKn22bzzjaq"
+}

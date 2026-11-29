@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "1d4fb0ce535b28f9",
+  "answer": "One concrete mechanism: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because beacon only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, reef is enforced in the ledger: Withdrawal limits start near zero and open only against a measured history of accepted answers. Any haven approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 1,
+  "from": "poa1Cn2PRQ2VjcLEkSfS2KXjxFy1XaPPA44izg6aTGdYaiBq",
+  "nonce": 1004,
+  "parents": [
+    "176748d4ae8c0e1c73c460a8e5195b84692e69b71199b282d9965a2510b96a5c",
+    "08ef26cd0ed5dddaff42b0342dceb8cc993e23a7292f5ffb843718437a4cdbbe"
+  ],
+  "ts": 1795930244,
+  "cid": "poa-mainnet-1",
+  "sig": "44Wm3PsJcnjszT6SQJpYcc6zTaXVE9BVihV2JWS6Y7goNx3qdSZ3jvxqZXPEHbDp9R6XmMLXLGsn7ETrwY6qJwgG"
+}

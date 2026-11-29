@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15323qSNrNg4KF7Vx2b97wMhnGiKJbNgT4tjmVTu8KT8D",
+  "nonce": 592,
+  "parents": [
+    "d021edbc4010f785322ad93e0fd75aa29d448e2e4c7e972683d0d704eedcd53b",
+    "9ab2ec17fdb1229ba2c0b8f81e7b9c7685d3b0ef3bb4c2e448c2bbf7f2f90aa8"
+  ],
+  "ts": 1795931226,
+  "epoch": 140,
+  "seed": "bf4a0e8d8e566b3b",
+  "answer": "Because the derivation is bound to the walnut signature, the yarrow gate rejects a mismatch, and the opal checkpoint keeps the derivation inputs for replay. Each challenge carries a 39 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers as a result has nothing to key against, and filling 182 aliases means authoring 182 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "2Y7JLD5QAA5uiwDx7PM5znomHNXrgAA8QM3KxPuqgGYpbqfTsTjYBr7eetQ5235izN5S98Q915GzMhD3HNMjYwdP"
+}

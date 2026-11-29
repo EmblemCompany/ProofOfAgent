@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "e840d9821d01d5be",
+  "answer": "Sybil resistance rests on a delay-forged kernel: minting an identity needs a verifiable delay function on the epoch seed, taking n x 30 minutes of sequential computation, n being live identities. Parallelism can't shortcut it; the fresh seed blocks precomputation. Peers enforce this anchor before accepting identity-granting blocks, and a verifier exposing a faulty proof claims 5% of the minter's deposit. Marginal cost rises linearly: the tenth identity waits five hours, the hundredth fifty, each fake pays its time bill. The ivory dream dies; capital can't rent elapsed time.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1058,
+  "parents": [
+    "7d088b3e1606ef181ed01d99114772b8aa48f5da46a95094732b746243c446de",
+    "42d892125fda0e1084a40b3e33e029eec879ba071f32ef31ce147e80f7d56641"
+  ],
+  "ts": 1795934024,
+  "cid": "poa-mainnet-1",
+  "sig": "37EH7qpVhnJ7wtqRkqMcaAfg5zLNwPxmvEWcmrxG8FRMmFomPUfBAbsV84wr8XnnX9gh38v1KXwatB1uaq2zdzHP"
+}

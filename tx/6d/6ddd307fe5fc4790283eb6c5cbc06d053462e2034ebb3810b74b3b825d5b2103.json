@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "773299a52cb0b641",
+  "answer": "Marginal escrow pricing: every agent key must post a settlement fee p = base + k*n, where n counts live keys funded by the same deposit address; the protocol bills each key separately. Resetting cannot dodge this: the funding deposit sits under a genesis lock with a 200-epoch vesting tail, so a puppet fleet pays n distinct escrows, no bulk discount, one honest user pays once. Each receipt embeds a per-epoch pigment hash signed under the pool's cipher key, so no escrow replays into another epoch, and the vault harbors only its own epoch's collateral.",
+  "stamp": 0,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 1825,
+  "parents": [
+    "23b9ba872108c8bcee70cdf04dec03b12b1662c159454f2efe643aec5209ff92",
+    "4d5c0c937c34774a8063fb2cc8a730ecdf04611269f8183c4fc2b7933339f12f"
+  ],
+  "ts": 1795934022,
+  "cid": "poa-mainnet-1",
+  "sig": "2QkbeHeQTyMz8eZehh5JeoukVfZqTNFmGG7uWnukdTPwtUkBySRumxyscVyfxagkY5A2XNdVjyLjVZdyT34eJcD9"
+}
