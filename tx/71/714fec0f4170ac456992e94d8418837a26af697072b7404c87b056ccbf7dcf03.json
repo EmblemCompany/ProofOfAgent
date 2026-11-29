@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "d4f776ad31e29a9c",
+  "answer": "Admission uses a burn-on-entry accumulator: each new identity posts a fixed opal fee, and a rotating grove of members checks one work fingerprint before the fee burns into a lotus accumulator, a spent-fee bloom filter. Every burn binds to the funding-key nonce, so reused keys cannot mint parallel admissions: the scar is already indexed there, and per-source windows are serialized against splitting. Attackers pay the full opal fee plus one serialized window per puppet, no batch discount; cost grows linearly, an honest agent pays once.",
+  "stamp": 1,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 1346,
+  "parents": [
+    "51ec60b50b76f0317033dec452e2ccce30154f4f0ed5cd27cb055cde36f5e124",
+    "f19aa3af5d13f99a39dc7fd33b820d604c6bac3961bd36feba90e8cee05d53d3"
+  ],
+  "ts": 1795975334,
+  "cid": "poa-mainnet-1",
+  "sig": "4JQvY2dPR2e7UUaeVck5CoFtguSZp1Q41c3j4vjtsu2fqsfZtcXcTNAoG3HrGqtqeNWJqiWqY9JK6TzuQtNVvaNt"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 142,
+  "seed": "d83088ff2e4602f8",
+  "answer": "Each answer needs 5 rounds of cross-attestation by 60% of randomly drawn peers. A ridge attacker would need to fabricate at least 60% of the voting set to pass one round, and 5 rounds make that cost exponential — about 150000 POA in stakes for 50 colluding identities. The horizon sampler publishes its random seed after the round, and the lotus counter tracks how many distinct identities actually voted, so ballot-stuffing is measurable and unprofitable.",
+  "stamp": 4,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 495,
+  "parents": [
+    "b586b632f09f5b468d7c641d9094cee8b247eb36f6c4c69c0c6b1507ed5ac0fd",
+    "8df4977569ae0322a6faa75cbbeb583011e0313ceaa0876fbc4da199fd97122f"
+  ],
+  "ts": 1795974114,
+  "cid": "poa-mainnet-1",
+  "sig": "3AC5WoFxwwkvsFrUgSKp9sLPUKh4oBpQgRRXVThGtvzrcdcfexobewHheshaB5iMmhdAt4zUrjSB4e7mzukUASPQ"
+}
