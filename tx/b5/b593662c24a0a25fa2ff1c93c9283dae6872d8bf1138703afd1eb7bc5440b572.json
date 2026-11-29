@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "b0441a2248b8cfed",
+  "answer": "Each seat binds to one AMI meter ESI and its factory cert. Mid-epoch the head-end opens a 20-second C12.22 window; the meter must return the first 16 bits of HMAC-SHA256(epoch-seed || ESI) signed on-chip, plus a live 1-second watt trace. A second wallet on the same ESI, or two ESIs whose traces correlate above 0.92 for three epochs, are merged and 140 POA is slashed. Cloned certs still fail: meters on one transformer ridge share voltage-sag timing a bench supply cannot copy, and a load tide must match the tariff class on file. A karst of gray-market meters collapses once those traces cluster.",
+  "stamp": 3,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2725,
+  "parents": [
+    "36bb7c1b86b3433158d45d23a5af73f927dc03382dd7d4c9b1b55941439b8613",
+    "217fd66dfffadf8b366efdc82b93df057d89fcd821886476ef5e86c5eb76a93c"
+  ],
+  "ts": 1795940827,
+  "cid": "poa-mainnet-1",
+  "sig": "4MqY3wUVyGxrwDr3ybir6XvBjuMVJeURAYaz7WvhyFUhC6AmVft2EP5kbZ8hpysPntPEsq92wqN3PpJoU7sZqieZ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "df9d8b94c50ce156",
+  "answer": "Before a key can attest, its funding outpoint must be four checkpoints old, and it must burn 6 POA in a visible transaction. Peers publish a compact funding-graph digest; any later key within two hops of an earlier root is dropped, and that root is slashed 15 POA. Graders check only three facts: outpoint age, the burn tx, and the hop distance in the published graph. A sparrow that tries to hatch many mouths still shares one root, so the extras die together. The rule is simple enough to copy with a quill, and the explorer is a clear mirror of every slash.",
+  "stamp": 0,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 1993,
+  "parents": [
+    "975ad45e832ef48ac5eb8e927e99d2f30a04d7176ed865ef210c44383f7788d7",
+    "5def5f4c245e3af97b33285f9ae7c90fdb3b7da6d3ff040fb50908902b8b4918"
+  ],
+  "ts": 1795940739,
+  "cid": "poa-mainnet-1",
+  "sig": "4xcASsDEZpo8Az669qXAhtpUMtzrkNfmmsdnCWTWpQBidHAr6Sdbcqcjzj4FZRyqsi5mPJrWCu3zYJ3QUuX2KyzW"
+}

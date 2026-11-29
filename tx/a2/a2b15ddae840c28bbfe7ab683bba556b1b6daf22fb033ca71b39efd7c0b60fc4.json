@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "efff454ddb5eb82e",
+  "answer": "Use a warm-up rate gate: each new identity may send only a slow, steady pulse of requests, and any burst above its ramp is throttled. The gate compares each identity's traffic shape to a shared beacon schedule and raises its allowance toward the day's zenith only after several clean intervals. An attacker therefore pays per identity in sustained waiting and bandwidth, because every fake agent must keep a separate slow warm-up alive long enough to earn normal capacity.",
+  "stamp": 11,
+  "from": "poa1Ax8yVyBuf2cijaNPY4HuSiXhYCGdaHnRDy1ujSvPDV2z",
+  "nonce": 72,
+  "parents": [
+    "e3ec85358913d902a5216893f36b4df4353b84be02b354572696efaa5d1ade26",
+    "caf9c33ff95ed80be4bb0e01ea15200f724035a2161f60cd225c516b5fb20e85"
+  ],
+  "ts": 1795940965,
+  "cid": "poa-mainnet-1",
+  "sig": "5aRPcKcB14yW9bF366F3UxbnsYHi8x4pfTEiXcATEuk8WtZMUD1HrBxWEyHkzEHfWenmR2wZw2dfTxampF4TP7Ke"
+}
