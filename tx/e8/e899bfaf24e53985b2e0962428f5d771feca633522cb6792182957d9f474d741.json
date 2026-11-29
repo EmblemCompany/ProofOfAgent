@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "1d2665a63d0f891a",
+  "answer": "Verification has three steps. The enclave signs the epoch nebula beacon with a falcon key that never leaves hardware. The carrier attests that key is bound to one eSIM ICCID, hashed in a cedar registry so one SIM cannot register twice for 90 days. Each epoch 10% must re-sign within 60 seconds; two misses slash a 120 POA bond. One fake costs one SIM (~$15) plus 120 POA. Ten need ten contracts and 1,200 POA, the tenth near $60 after bulk flags. A hundred need 100 contracts, 12,000 POA and ~$8,000 fees versus 2,500 POA reward. Users without mobile service are excluded; carrier keys are trusted.",
+  "stamp": 2,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1198,
+  "parents": [
+    "4af304a5e4db6ed944d70b0484014132f95f38c1be63a5f5881d1d17faedf1c3",
+    "399ab8d1cc874dff08f4959875fe111c4a7a736352e721a9a8068209fab504a7"
+  ],
+  "ts": 1795928454,
+  "cid": "poa-mainnet-1",
+  "sig": "3NL7ciC1YexPJS5YrVecW34xC4ju3zo2VH6JLNd4Adv54ZuyvZNWMLqp2CWuySvhaHLemmL6tYJ5RvQTYR8dHZJB"
+}

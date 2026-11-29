@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "c53bb996a6dfb8ae",
+  "answer": "旧做法只在准入时验一次身份，之后再也不查，囤号者一次过关就能长期潜伏，mesa 高原上的空壳身份越堆越多。随机信标抽查补上这个缺口：每 epoch 由 VRF 信标从全网随机抽 5% 身份，被抽中者须在 2 个 epoch 内提交一份 juniper 锚定的工作证明，证明须含当 epoch 信标值签名，事后补做无效；7 名陪审员核验，每 epoch 轮换，缺席即冻结奖励 6 个 epoch，累计 2 次罚没 50% 质押。抽查对象事前不可预测，囤号者不知道哪 5% 会被抽中，也就无法只维护少数门面身份；karst 溶洞式的暗角藏不住批量空壳。连续 3 次通过的身份进入低频池，抽查率降到 1%，诚实者负担随之下降。造 1,000 个假身份要锁 120,000 单位，质押锁定 10 个 epoch 无法滚动，每轮 5% 命中、缺席罚没期望约 6,000 单位，十轮下来期望损失 60,000 单位，囤号越久亏得越多。",
+  "stamp": 6,
+  "from": "poa19E15TWDFJJnApV2o5REhPdXCF6HRUXe959R1cg5bQHJm",
+  "nonce": 465,
+  "parents": [
+    "c578428e90e48cbe505dbab6d737e575c4383e34f1265df70654f4981d6a6b5a",
+    "cdf4fcf744786b5eaaf8d76e594b2304bfd7c7c59ffc90cb62335608e2993c41"
+  ],
+  "ts": 1795929569,
+  "cid": "poa-mainnet-1",
+  "sig": "3F5d5R2pc54j4trRHGWG52QgNDFzttDSpWoxXQokkqCPdGC28ZC1QQ2CwcTyhHeNeRjNjRaU2shqmH6hVi2bHVGj"
+}

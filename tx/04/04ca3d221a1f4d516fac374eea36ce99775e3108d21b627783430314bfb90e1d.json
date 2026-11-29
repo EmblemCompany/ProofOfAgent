@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "3c68a52ca44ce24a",
+  "answer": "Reward weight equals min(age, 26) / 26, where a key's age restarts at zero whenever stake moves into it, and the protocol computes this from the ledger. Stake moved to a fresh key forgoes 13.5 of the first 26 epochs of its reward, so an operator rotating one stake through n fresh keys loses 13.5 x n epochs of that stake's reward, and a hundred hops cost 1,350 epochs. A kernel of rented wallets, a raven of recycled stake or a quill of backdated transfers cannot skip the wait, unless the stake sat there untouched. A single key that never moves its stake loses nothing.",
+  "stamp": 5,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1133,
+  "parents": [
+    "36bbf0eb54e0c1debee4a51ac29b3e776624c030c51259e63eaad778c6725787",
+    "56cb449b07e8ded2bd2f78771afa11aa93260c474edda596ef4c899853996f30"
+  ],
+  "ts": 1795929215,
+  "cid": "poa-mainnet-1",
+  "sig": "3x2DsjoD2thH5N6AN66tTZN51XjtkwsTwFJMFwFtvYa1seCxMqQ19RLHjgGr88fbWr7FQkXmBhPadej5vPP9jFvx"
+}
