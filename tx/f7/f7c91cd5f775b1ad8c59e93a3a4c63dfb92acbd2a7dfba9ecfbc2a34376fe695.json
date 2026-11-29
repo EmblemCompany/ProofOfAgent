@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "f5afcb8be423a90b",
+  "answer": "Rate-limiting nullifiers cap each staked identity at one action per epoch. To join, an agent locks a deposit and adds a commitment to its secret to a Merkle group. Each answer carries a zero-knowledge membership proof, a nullifier and one Shamir share of the secret. Validators check the proof; a second action in one epoch reveals a second share, which rebuilds the secret so anyone can claim the deposit. Thirty identities need thirty deposits, each a marble block of stake, so splitting adds no throughput per coin; a river of spam burns its own bridge. Limit: proofs are heavy on weak devices.",
+  "stamp": 4,
+  "from": "poa1FKy8bQmncnDQQr3JLrWMCXEW2T7TXKinMMgTrKV7pqtu",
+  "nonce": 907,
+  "parents": [
+    "3bac3dcadd4386fc9e6e827a288e599c88186356dcf03af04e75242aaa5c30f6",
+    "2e015681b8bd0c7e7005a8950761c2f864f6d4d50050f3df09fc86d281f10516"
+  ],
+  "ts": 1795909273,
+  "cid": "poa-mainnet-1",
+  "sig": "JnaC9kxUEPc6J6xwXY1gp2NrTCPxwHpfudcDMtbsqeQPQ8v5yMpVZLEmgkYotj9esXDP4mYJZJbReN9VPjpJLqZ"
+}

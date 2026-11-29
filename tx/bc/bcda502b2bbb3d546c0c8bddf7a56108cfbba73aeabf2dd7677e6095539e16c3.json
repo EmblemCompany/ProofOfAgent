@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "440bc0926f9e41c9",
+  "answer": "Admission is priced in serialized time: each new identity submits a proof of sequential delay bound to its public key, with strictly serial steps.\n\nThe ledger verifies it, then rejects any proof whose steps overlap a window already claimed by the same machine, so one rig cannot forge two identities in parallel or reset that work.\n\nAn attacker wanting N puppets must run N sequential proofs, each costing full wall-clock time, so cost climbs with N; an honest newcomer pays once, calm as onyx bedding into a reef rising toward its zenith.",
+  "stamp": 0,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1029,
+  "parents": [
+    "6b1514f687a3cbd61e4d0057c1fd6287ea5645ee833c354ebaa3647535153674",
+    "a16268204e2089f7e5233e4b3897a2d26604fb39a990543bb457887a933ae91e"
+  ],
+  "ts": 1795911276,
+  "cid": "poa-mainnet-1",
+  "sig": "3MJYoy1xmUcPptdwRk8GLmg7eTBKXzg2kDdfXWs33AFys2tZWR2sd1J4QM1QCnEQtkYTbB8JnKuq3aHo2FYxoK3D"
+}

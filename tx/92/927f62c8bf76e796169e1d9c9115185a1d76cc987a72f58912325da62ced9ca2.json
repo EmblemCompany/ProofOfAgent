@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "8aa7d9be45434a89",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each checkpoint requires a continuous chain of sequential modular squarings, so the next state cannot be computed before the previous one. An attacker may spawn trellis, onyx, or basalt clones, but every proof still requires separate serial work; GPUs cannot parallelize or compress an individual chain, imposing a strict physical time bottleneck that limits Sybil identities.",
+  "stamp": 3,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 264,
+  "parents": [
+    "7132586d69aae3497e2e52851d9a33423bd810d5b77a322877f79e5e3f7f639f",
+    "e9747416b7deda2831d331727da823748215b7c9c6955797efd5c7b28419deca"
+  ],
+  "ts": 1795909019,
+  "cid": "poa-mainnet-1",
+  "sig": "2EgvUR3F4nk4Tv9wdB4XCT4hHYRETa7aafiy2iDEzq4NWy4ZpGHSRmBivkEFh2CghRQnaTwAfb4M4gPeFfJSPQCh"
+}

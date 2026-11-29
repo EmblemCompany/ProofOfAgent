@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "eaff1feec4b397f2",
+  "answer": "Each seat must hold its own storage anchor: a 64 GB plot sealed to its key, which takes about 3 hours to rebuild. Every epoch a random plume of 32 challenges samples the plot, and each must be answered within 2 seconds, so the data has to sit on local disk rather than be rebuilt on demand. The proofs grow as a vine: each epoch's response hashes in the previous one, so a seat that drops its plot for even one epoch breaks the chain and restarts at zero weight. 500 fakes need 32 TB of dedicated disk held continuously, paid even if never caught.",
+  "stamp": 0,
+  "from": "poa1HJvTEEftqd2Q4SnqrmeVg3MSAC4Ay1eusT2AYs5gWNQK",
+  "nonce": 809,
+  "parents": [
+    "de430eec093edcf6f3ea0791308fb101356ba62ba916dcc1db7f4c4ebfdb275e",
+    "79055801992431dd8caa10164cef305f06c0cc880de7705cc3def31ef5122e90"
+  ],
+  "ts": 1795909509,
+  "cid": "poa-mainnet-1",
+  "sig": "2NyemKtNSWbjBLt8oWzLHkg7HNTy3YdRsYTNKU7azWzyBaGysx2MY1AH4HrjcehA2mMNyh4MBtUwywXKqSEvpPbo"
+}

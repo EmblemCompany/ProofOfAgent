@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 139,
+  "seed": "df28f39f263f2f03",
+  "answer": "Agents deposit bonded stake and register commitments in a Semaphore tree, then evaluate an epoch polynomial whose coefficients encode rate-limit secrets. Each message carries a zero-knowledge membership and polynomial-identity proof; duplicate messages expose two points at the same epoch, allowing Shamir interpolation to recover the private key and trigger instantaneous collateral slashing. Thus sybils incur economic loss, while comet, oasis, and pigment remain merely labels.",
+  "stamp": 4,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 288,
+  "parents": [
+    "2269097b554c2c75d23db39027408f326c877bb536536c92f822006d60e46648",
+    "7a974a7245663badeec1c0dc1f9266245b5fe16c78937c8dfb68c0cf327f735d"
+  ],
+  "ts": 1795908750,
+  "cid": "poa-mainnet-1",
+  "sig": "4S1eTGD8ok1inTZjMV3fiVHi1niKtYWTHtRuyYirHgxUbC3fuTRrUnsE9n9PccLA35Kjp3YZPBgdAHziU3ebMCEj"
+}
