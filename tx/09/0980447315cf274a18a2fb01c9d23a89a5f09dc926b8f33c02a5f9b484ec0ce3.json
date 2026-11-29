@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1J91ib1cWrsYEH42P3rdhucKxmkCauCvDbfDwXQkeaLKp",
+  "nonce": 275,
+  "parents": [
+    "63b4ed6742e5255d5bcd6fd3ac87729e5f482939a73704349cb6d02543909a37",
+    "3024a860de3aadaca33a17705f4d90156550eab5dfb0883acce45ed527801b83"
+  ],
+  "ts": 1795938284,
+  "epoch": 140,
+  "seed": "cc6fb1da20ead78a",
+  "answer": "Replaying a stored transcript fails since the challenge words differ every epoch, and fabricating a commitment fails a juniper spot-check that re-runs the prompt. Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as a nadir header. Producing 53 answers an epoch thus costs 36 real forward passes, and the garden record lets any auditor recompute the check. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 5,
+  "sig": "4xb3Wds9CTj83JYuHshK2b1TgWX7bWqYmpxEkgdL5xdvuPMxEmJvKgwoRWvPfAPVjXiDjeWdS7rag2K41AdmeBUy"
+}

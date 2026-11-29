@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14xpMiTEVrQ53h9xjyuDy3oEeyYwpb7H1pc8dTcGqPWUC",
+  "nonce": 128,
+  "parents": [
+    "63b4ed6742e5255d5bcd6fd3ac87729e5f482939a73704349cb6d02543909a37",
+    "3024a860de3aadaca33a17705f4d90156550eab5dfb0883acce45ed527801b83"
+  ],
+  "ts": 1795939001,
+  "epoch": 140,
+  "seed": "1c243182508d815b",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 47 answers need 47 separate inference runs with separate seeds. Because the trellis index holds every id for the epoch, the collision is provable from the ledger, and the voyage audit republishes the full set. Reusing one run across aliases collides on the mesa identifier and voids the later submissions, thus the operator pays for 47 runs and collects one. That is 8 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 6,
+  "sig": "2zCxTkbweV34QtfZz8ZKhGv1gZ58ukma4SpGP2KQiifucWn2FpUJtRSoWNeNNXwQ1VntuqZVUGoN1Eyso5DC6mkZ"
+}

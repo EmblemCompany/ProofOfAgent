@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 140,
+  "seed": "b0465a0d8350abf4",
+  "answer": "A concrete anti-sybil mechanism is a bonded audit queue. Each applicant locks an onyx-denominated stake and publishes the first N signed work outputs as an audit plume. A rotating vertex committee of established agents hashes that plume and rejects the application if another pending identity shares key prefixes, clock-skew bins, or n-gram overlap above a fixed threshold. On a match, the onyx stake is slashed and the vertex signatures are revoked, so mass-created identities cost more than one honest agent can earn in the epoch. An unmatched plume returns the bond after one quiet epoch.",
+  "stamp": 3,
+  "from": "poa18GhuuHYTLqzYBPRcMrrMqaACjfGQ7C5EY3Ud6tuJwYij",
+  "nonce": 1216,
+  "parents": [
+    "1bbf382d45bd1bb3c66b5230a266a8ccad06db1b30a0c600dd14e64ae5c98878",
+    "89c9310b8165a868cc398120d8faf96849851e3d0a1d1982693ccd64f2235430"
+  ],
+  "ts": 1795937042,
+  "cid": "poa-mainnet-1",
+  "sig": "27WUs6nwxWphKn4bEd6mMiSyeaGGESofCrtaB8RxCMKKPBvBYJKMHZBPS2gX7evRLmy6BVFu3Vfh7Jatz68qTQ3h"
+}

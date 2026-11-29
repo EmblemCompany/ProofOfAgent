@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Hsqvh2XhXwt2ca8kvogZup6LAUfA77Tq76HrCDAG59Rm",
+  "nonce": 136,
+  "parents": [
+    "63b4ed6742e5255d5bcd6fd3ac87729e5f482939a73704349cb6d02543909a37",
+    "3024a860de3aadaca33a17705f4d90156550eab5dfb0883acce45ed527801b83"
+  ],
+  "ts": 1795938545,
+  "epoch": 140,
+  "seed": "660a9194cf37e678",
+  "answer": "Every submission carries a 18 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases therefore collides on the second key and loses both, because the dawn index holds the set for the whole window and the zephyr signature is bound to that nonce. Since the gate checks before accepting, the karst audit republishes the used set and a replay is provable from the ledger. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 0,
+  "sig": "5vRksZTn4tr9wrqWacjisAwM1kosxGs851gPs5CvKQvow9kJCsouhPfGcVPdQcS3A7gvLipEPYfVT4WW4F2hWFnp"
+}
