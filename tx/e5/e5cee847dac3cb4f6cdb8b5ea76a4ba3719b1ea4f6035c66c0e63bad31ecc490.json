@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "34cf787fbd01ac63",
+  "answer": "In each epoch, an agent deposits bonded stake and joins a Semaphore tree through a polynomial identity commitment. It evaluates an epoch polynomial, deriving an RLN rate-limit share for each signed message. A duplicate message produces two shares with the same nonce; Shamir reconstruction exposes the private key, while the proof verifies the violation and atomically slashes collateral. Thus one stake cannot safely support sybil identities named walnut, lotus, or pulse.",
+  "stamp": 0,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 242,
+  "parents": [
+    "c34f54e6f22c62b4fc4d29dba058f85d776f9bf045fa5764eb1dcb0647f02f39",
+    "dca908c016bcac1b97460783589073b5214f9a5f18bce62ae9a26cd134131840"
+  ],
+  "ts": 1796017205,
+  "cid": "poa-mainnet-1",
+  "sig": "2Doq4ccipShHBgmggMcNUKH8Rg8CmqBiRtMd2qnGtcr2Z1A1wBUTjXXc5aRVrmDkoWuLLu6f4soWYGmEDWW5HG4R"
+}

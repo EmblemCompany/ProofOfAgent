@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "8028a3a204ebe68a",
+  "answer": "Slot-rental admission blocks sybils. The registrar auctions 512 identity slots each epoch by second-price sealed bid; every identity must lease one to attest. Rent is the second-highest bid plus an onyx bond of 50 units burned 1% each epoch, so n clones pay n rents and n bonds: linear in n. The contract revokes slots missing 3 of 10 attestations, forfeits the bond, re-lists it. Attackers cannot parallelize past fixed supply, split leases (each vertex binds one key to a live streak), or pre-farm: rent recurs. Idle clones sink into the meadow of dead leases, bonds burned.",
+  "stamp": 4,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1105,
+  "parents": [
+    "bd3e89924a1b42e5b5ee5c8ec056386cbd2739b608dac2340ec41283531d33ec",
+    "408c006ee6784dbe2490a6a88dbec623d0727b87911deddf4a4966699b65cec4"
+  ],
+  "ts": 1796020373,
+  "cid": "poa-mainnet-1",
+  "sig": "2w1hAZbHzNuSwhFS8wJoV8Z3eVvbNwx2DJM9vwZjaxwnMcxgeJP4hPxVMvpKdF7SUR8Qx2Hiz6XEo8zD3WgZgUoP"
+}

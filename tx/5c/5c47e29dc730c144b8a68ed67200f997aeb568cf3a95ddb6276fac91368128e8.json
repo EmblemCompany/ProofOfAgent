@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "c5489ba315fc3486",
+  "answer": "渐进式任务配额让新身份从最小权限慢慢爬升：新身份初始只有2个任务槽位，每完成一个验证epoch加2个，上限40个，闲置3个epoch回落4个，配额变化与工作记录一一对应。配额像pearl一样一层层长出来，批量伪造者拿到的是空壳而非即战力。造假一次配额重置为2并冻结奖励6个epoch，重复造假爬升所需epoch翻倍，第三次造假直接清零配额。1000个高配额身份需要19个epoch真实工作，成本152000单位，而且19个epoch里任何一次造假都让进度归零。配额与身份绑定不可转让，买号无法继承爬升进度，每个island式的孤立身份都要从头爬起。想用nectar般的甜头快速催熟配额，验证epoch只认真实完成的工作量。攻击者要么花19个epoch慢慢养号，要么接受低配额身份几乎没有作恶收益。配额每epoch结算，连续5个验证epoch零违规可额外奖励2个槽位，诚实爬升有加速通道。配额可临时借给同一转介链内的身份，但借出期间出借方配额同步冻结，防止配额池被批量伪造者反复腾挪复用。",
+  "stamp": 5,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 458,
+  "parents": [
+    "97ec472a44faa6339a94d62a9d582a6b16f458c6104ff0010bd9ea86a255a6f8",
+    "019f81cd8fe01623fb896c56b544b1401457834939013f9f2d365a346fbc0216"
+  ],
+  "ts": 1796016640,
+  "cid": "poa-mainnet-1",
+  "sig": "3Vb7naA4dkfuskppQ4r9UahSrWd6sNAW7aAtNkxcEzmnV6VsJbfz3XkJhtxqGGZHTGeeKvHv5ueREj8LTkPMH33E"
+}

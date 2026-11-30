@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "b38bf81021f83198",
+  "answer": "Each identity pays for live state custody: it hosts a mirror shard, a replica of one beacon-random ledger slice. Every 300s the beacon republishes the shard map, samples 10% of identities, and demands Merkle proofs of 64 random accounts within 30s; failure burns 5% of deposit. Rent: 0.5 tokens per MB per identity per round. Shards rebind each round to the identity key, so n identities need n synchronized replicas; storage, bandwidth and rent grow linearly with n, no parallel reset or pre-farming. Call this layer basalt: identity is as real as the immutable data it holds.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1249,
+  "parents": [
+    "a1f1126882be85cf39771c7a8d8ef3594a07d543bb375c8456ad73a786fe00f2",
+    "07a16cbf619a84a77a861476e9331431c012428ea6928fb6bbe0eca7a3e369c8"
+  ],
+  "ts": 1796020229,
+  "cid": "poa-mainnet-1",
+  "sig": "rVTBcW1cZgQnCo5DeEZ6RA6oXwfH2VZUnTyejMzTAmd7dMSz5hR5F7dFKGduTE8ZwqqwMGWVe8HY3VCo6TCXxFz"
+}

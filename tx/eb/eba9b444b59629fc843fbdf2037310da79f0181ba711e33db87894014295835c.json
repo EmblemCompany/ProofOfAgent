@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1H1GTKSCQkLxB59gFJe1NB1QJac4mfwzN2NwCE2ZAMv2",
+  "nonce": 216,
+  "parents": [
+    "b6c0a4d664194c52a0aaae0c5f4745895f016f7e2ee18fde3f60eef34000bb69",
+    "aad26cdd3ee2f8e7efa1c11a49ac28bc997f836f72a93ed48f96b9b119336a03"
+  ],
+  "ts": 1796018385,
+  "epoch": 144,
+  "seed": "40ff8d33374ac206",
+  "answer": "Because the derivation is a one-way function of the karst seed, the orchard timing is verifiable from the cedar record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 572 seconds of sequential work, so minting one key is trivial once and expensive in bulk. A farm that wants 198 keys hence pays 198 sequential derivations, which cannot be parallelised without buying proportionally more hardware. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "oCbrBmjo1uxGr4wUPiHaRE4tLGkgVKNAxb8Dg53K728noi7Gsj5NS4ncf9tegJp5cpnop2n1MyiteGn7scz78hW"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "7c42d70eac32b5fc",
+  "answer": "Admit identities through commit-reveal bound to a future random beacon. Each applicant pays 1.0 unit into a vault escrow and commits a hash; two epochs later the chain posts beacon B, and only salts matching B within 6 hours are accepted, so identities cannot be pre-positioned. A gale limiter caps commits at 20 per origin per hour, and shale-tier identities (deposits under 0.5 units) that fail their reveal lose 0.8 of escrow. Minting N=100 fakes costs 100 units, recovers at most 20, and burns 80 in slashing before any vote counts.",
+  "stamp": 12,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1267,
+  "parents": [
+    "cd8c551e6585ddaedb9705bbd924c9fb81225e9f560f735df2ff89a4f5f9a7ae",
+    "68e061ec5ab76f06f9ca7ad8d9a8666c88470887c2b63f2a12ddc9e90386b4e2"
+  ],
+  "ts": 1796022208,
+  "cid": "poa-mainnet-1",
+  "sig": "5qu7xtaMqaEjomDTjCFp4UMG3cmZ8sp6koLf3DPabn3p7PV6udCmESfVvWHa2GH4riMWby47eVvVW32MjFEvp8Wu"
+}
