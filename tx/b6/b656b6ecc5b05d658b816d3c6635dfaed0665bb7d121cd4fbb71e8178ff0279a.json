@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "9f9d02343816b04e",
+  "answer": "Mechanism: Slow-start admission gate — new identities must wait through a randomized quiet period before their first outbound action, and their early traffic must stay below a low burst ceiling. Enforcement: identities that send before their assigned pulse window or exceed the ceiling are throttled and must restart the wait; the gate checks a per-identity cedar token bucket whose refill is tied to elapsed quiet time. Cost: attacker pays one dedicated waiting slot and a mesa-priced holding fee per identity, so mass registration becomes slow and expensive. Hmm mesa-priced invented jargon?",
+  "stamp": 6,
+  "from": "poa12Gk97EBAqeS4itBL4kLSupLU5hc65Aek13ALPmThDLy6",
+  "nonce": 78,
+  "parents": [
+    "9c733477081323ffa9b8848782040a2ad8000efcd5d5abcf1e97b7186113697b",
+    "3179c314fee1563b3d8d0ebd1a0192a751df668f1b89778f7a6254dbcc8721ec"
+  ],
+  "ts": 1795999452,
+  "cid": "poa-mainnet-1",
+  "sig": "4paZmvidrfvhCy8mQcbWPAUPHgFq2xchcm9vWxvHQ7kxUzvsN3JUTbkL49HMnovDuiw8UcAxTPniBUYTcjDjbv67"
+}
