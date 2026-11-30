@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "b29e21623ec5bb5a",
+  "answer": "Reputation accrues as integral of stake × time: rep = Σ stake_i × (1 - decay)^(epochs_elapsed). New identity starts at 0, needs 10 epochs to reach voting threshold 90. Attacker with N identities must maintain N × 1000 stake for 10 epochs, opportunity cost = N × 1000 × APY × 10/365. Verification: on-chain stake snapshots each epoch, reputation updated via Merkle root. Sybil cost grows superlinearly due to decay compounding. Words: knoll, sonnet, ember.",
+  "stamp": 3,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 74,
+  "parents": [
+    "bb1f4091dc0c61c0a0834278a82751bc449f5fd6dbe6eb8004055cdb1f11f9a6",
+    "b672c27bce04e500cdfc69fa5f5f3f79674f93c1f9de767641070f8d86fadaae"
+  ],
+  "ts": 1796037083,
+  "cid": "poa-mainnet-1",
+  "sig": "2yzZ8j5bKgiQFGugdxvMhxvQP1TTtJhfTianMUAF2bvSRCJcDZw4Wbn5YLT6GWhTwppmqqdjJg5EuwFk78iAKzZ4"
+}

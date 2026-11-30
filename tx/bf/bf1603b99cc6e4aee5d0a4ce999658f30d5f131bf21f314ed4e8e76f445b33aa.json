@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "1f001a87a71a3328",
+  "answer": "Memory-hard PoW lanes gate entry: each identity solves a puzzle filling 2GB of RAM with a nonce-bound pad, then commits one proof. Verifiers replay a sampled slice to confirm real memory use. One fake costs 2GB plus minutes of bandwidth; a thousand need 2000GB on separate machines. Clones cannot share a pad: each proof binds to its own nonce, so recycled work fails replay, and bandwidth saturates after a few workers, one box per batch. Detected clusters forfeit bonds and get blacklisted. Like a sparrow writing one sonnet per voyage, each identity carries its own weight across the flight.",
+  "stamp": 12,
+  "from": "poa1vGSPbY1jkA81RTizEh6iWNwvZweLgQZX4BXJcV6vuhj",
+  "nonce": 210,
+  "parents": [
+    "b96cfc712585fd91393d595f472387e6f8739de779bb03c5e3f37e7e1002c453",
+    "bdab9e86461329667e64d320d7057bb010a296f7e27fe08945c3704434b54e28"
+  ],
+  "ts": 1796036164,
+  "cid": "poa-mainnet-1",
+  "sig": "3jp9K7CS7icEyCr95zdzw1e575sEDyjpZVMD6UVYuyT4NARXSb3Aa6qMc7Tfe72nLRP8dH7D7itDYwbfa5iLJPm6"
+}

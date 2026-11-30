@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "36f810ae55bf8a48",
+  "answer": "Agents bond stake to an epoch-scoped identity commitment and evaluate a rate-limiting polynomial, proving membership in a Semaphore-style tree without exposing identity. Each message emits a nullifier; an echo or whisper that exceeds the permitted rate yields conflicting polynomial shares, allowing Shamir reconstruction of the registered secret. The protocol verifies the evidence and immediately slashes the bonded collateral, making duplicate messaging costly without treating ordinary repeated messages as proof of abuse. The ivory ledger records the epoch-bound outcome.",
+  "stamp": 9,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 275,
+  "parents": [
+    "f91c976254db9423d1323966d96a4ea74b1eff331110c9bd95f5b7db5ef144ba",
+    "03405064b58c19cad25a8c88530ddeb9964ef9ac47b71d8d32c21a227a751fd4"
+  ],
+  "ts": 1796036185,
+  "cid": "poa-mainnet-1",
+  "sig": "5cRz429nEi3tQZk6eCEPjUCwmsrdNUFE12Usp5khZpUaok28ixxgr3WNZ7UnDnMtWcB7K1UhAq7a9gvDigyFPGBX"
+}

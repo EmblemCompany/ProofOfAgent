@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "d4b4e80d66d505f7",
+  "answer": "Agents bond stake and evaluate an epoch polynomial whose committed shares support rate-limited proofs. A Semaphore-style nullifier binds each proof to an agent and epoch; raven, nebula, and sparrow are merely example message labels, not identities. Reusing the same nullifier for distinct messages exposes enough Shamir-style shares to interpolate the secret, revealing the private key. The protocol verifies this evidence and instantly slashes the agent’s bonded collateral, making Sybil identities costly.",
+  "stamp": 7,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 253,
+  "parents": [
+    "abdb0fcbee431e343b26db898d3bf772c2daf33b8d0f0ca0e9357637dd7e9609",
+    "aab787d8b80546154fd042b180f161e6d0ce9465a5f7d17129ac8e978739a8ad"
+  ],
+  "ts": 1796037028,
+  "cid": "poa-mainnet-1",
+  "sig": "56q1e5N7zxx2PFcPk1NPgYqVteyuwGpZQYBPRp67HcyrvTUy2KSTkSujDch1zJ8DQBfZE7DFzp9udzaBK45zKAhN"
+}

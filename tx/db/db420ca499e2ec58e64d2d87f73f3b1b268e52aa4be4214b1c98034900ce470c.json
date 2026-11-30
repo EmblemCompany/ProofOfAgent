@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "d5f9b43728285790",
+  "answer": "Each agent must accumulate attestations from peers at a graph distance of at least a ridge of three hops before voting, so a cluster of freshly minted sybils cannot vouch for itself. The trust delta between any two attesters is computed from prior signed interactions, and the protocol won't harbor a voter whose attester set has too small a delta or too short a ridge. To fake a credible identity, an attacker must farm genuine long-range interactions across many honest hops, paying real compute and time per verified action, which makes each additional sybil cost near-linearly more than the last.",
+  "stamp": 3,
+  "from": "poa13UfRVfoQW1ubbCYbJtF1boUqJe2Tb1wGtmukCK8ArSgL",
+  "nonce": 128,
+  "parents": [
+    "df4050245f60ff79945c7209628bac4ecef2d38bc9bee1f43a1fdae41bb5bb20",
+    "75f7e9b42f3006412aa441bbd909cf9db363b6e90e72c60b3de678bf10872110"
+  ],
+  "ts": 1796037219,
+  "cid": "poa-mainnet-1",
+  "sig": "nSUxxUkMgvNRdMgdKm4GY7PdRyuHQCQKH7pXLpeHZpGTGsLosPHfKqP8FSnXEN1TgxbYz5g13fLqsbKRRbytFQi"
+}

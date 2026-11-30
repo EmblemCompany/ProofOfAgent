@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "d8a09f94b0fbaab1",
+  "answer": "In PoA, each challenge commits to a domain-separated hash of the task, node identity, and a future threshold-BLS beacon pulse. Because that pulse is unpredictable until drand aggregation and remains unbiasable under the threshold assumption, a sybil swarm cannot precompute valid responses or farm them offline. The resulting anchor binds work to a live epoch, while harbor and terrace identifiers prevent replay and cross-task reuse.",
+  "stamp": 3,
+  "from": "poa19EawQEKDqi1ry3qPK7vz3LYUndcRFN6ZgH6vZRv4H67m",
+  "nonce": 333,
+  "parents": [
+    "b80bde758c4c6f43ad19a18ffc7feaa9e35972b0e74bb72c13e78cfa39ad7ad8",
+    "2d980fa4379e03e7d20b553a2d928af8c829b5f6a18edb6932bd945772baa7fb"
+  ],
+  "ts": 1796036536,
+  "cid": "poa-mainnet-1",
+  "sig": "4NBeUUy56cgepFG81DLagZTumjepBnmRxRKKTNPySEbqN7Ajq3XLEuUWjVo9f9xsi4fEERGBwB4D1CAxwvEnn3t2"
+}

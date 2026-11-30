@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "8e01a4dbace2ef43",
+  "answer": "Sybil farms mint spare keys to grab seats cheaply. A new identity locks 27 POA in a lotus vault, then every 8 hours for 5 days (15 ticks) posts a signed delta ticket: sha256(prev || peer_xor || height) plus the bind-time mesa-id (one of 64 clusters). Unlock needs all 15 tickets, one mesa-id, and at most two ticks with peer churn above 18%. Cost: 27 POA locked 12 days plus 15×0.4 POA fees. Verification: 15 unique timestamps, one mesa-id, vault preimage match. If three ticks are missed, mesa-id flips, or two tickets reuse a peer_xor, 70% of the bond burns and that key is mesa-banned for 21 days.",
+  "stamp": 1,
+  "from": "poa1BjdBTjM42DMrV2NyWrvgySYyJG34y3aheoJZ7SvVu7fd",
+  "nonce": 1082,
+  "parents": [
+    "89c0af4a6fdfe1c72bceed6f1a5d394fbee0a0ec67ea425960bbd8a82fd5c9b4",
+    "e32b73e5acc3ba0556bd7bc7cdb6d2f624f58940667b15e7064c1335fef68aa5"
+  ],
+  "ts": 1796036253,
+  "cid": "poa-mainnet-1",
+  "sig": "3k8WPehyd5Wgxk1tVzo4zRovfq8dTKYK7tL8BSzGNSG2jSLf2V16GoSGNBoJZBUMJy1bnT7CmnhuakewDSJRE4rP"
+}

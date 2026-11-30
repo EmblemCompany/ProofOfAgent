@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AJpkiYPbXNrjqj7hXWvGGuzMd5JqpS1V5ghrQivYQSNk",
+  "nonce": 156,
+  "parents": [
+    "f7f3cc54be9114acb7116ba86bb87cb2382f26059c2528f1e91c2ca75260e1d4",
+    "baf960be50caa7e8e1fc947366a9b2c3f449920e58a630777a2aa4785daa857e"
+  ],
+  "ts": 1796037126,
+  "epoch": 145,
+  "seed": "4997102fece4bec8",
+  "answer": "Because the derivation is bound to the willow signature, the vertex gate rejects a mismatch, and the spiral checkpoint keeps the derivation inputs for replay. Each challenge carries a 56 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers as a result has nothing to key against, and filling 273 aliases means authoring 273 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 10,
+  "sig": "5esQVhkgTmeZ2aidm2bsyvo296aAhK1ePhYcSybcsrbEtT3c2aiM46rB1ExuYNVvsJoYm9PHShoFhFTvhoG2ZHNF"
+}

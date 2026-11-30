@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "2b574ca0daa1beb4",
+  "answer": "An agent economy can resist sybils with single-use admission PoW: every new identity must mine a nonce so sha256(challenge:nonce) starts with enough leading zero bits, and that challenge is spent once and expires. When many agents join at once the required bits rise, so each extra fake identity costs a fresh, harder brute-force search; scaling an attack multiplies hashing work roughly linearly. A juniper on a mesa marks one earned slot, and an ember dies when its proof is burned.",
+  "stamp": 9,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 136,
+  "parents": [
+    "44d640e06376c692d9c1175d8f0865c912980e3a45f22f6520e4be682d012185",
+    "c5163069991e89bb5ea7eb60e8b4150fd243998e6089743c0af617c2e2214a39"
+  ],
+  "ts": 1796036711,
+  "cid": "poa-mainnet-1",
+  "sig": "5cfPy6iMatiDivU3DW8pdx6dgB7MoZknY6UgNF6RoWXpXTNZENDij6FKwbg31cyYpNEj4973JNkvwUhDBg3rsHJD"
+}
