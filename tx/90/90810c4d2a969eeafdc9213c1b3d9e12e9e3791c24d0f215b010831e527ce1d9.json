@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "cbd9dabb794aaf45",
+  "answer": "Use a coordination clock auction: each identity must prepay 0.25 jade per daily slot, with the minute price rising 0.05 jade per extra active identity, so a sybil cluster pays that fee for every duplicate. The gateway enforces it by refusing coordination messages without a paid slot, and payments are non-refundable once the identity joins the river. Thus a lone agent pays 0.25 jade daily, while an attacker must fund each duplicate like a separate lotus, making mass coordination costly.",
+  "stamp": 6,
+  "from": "poa1Gje4VcE7xEXgW72V7UXtVWYE9qYEAHFMTPimxCNpiVQf",
+  "nonce": 49,
+  "parents": [
+    "dc3f4017049f9e61451492c3c74dade8e4b971a0fba2ce09ef8cd3e7065a5bee",
+    "6b2e85c7c53b488e6c34890ed725298b5e25b99df95279079584d621156b9a4d"
+  ],
+  "ts": 1796052981,
+  "cid": "poa-mainnet-1",
+  "sig": "5KmkvW4PUKANKTT68nMWuNKskzSVDj7nBCKSKR1NsjBZEjF9LSTi51737umRKHKQ66PtCp5eihEXEprPbf9f1nNJ"
+}

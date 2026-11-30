@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "b666de754c896dbd",
+  "answer": "Work proofs are sequential chains, not parallel hashes. At join a key draws an anchor from its signing key and the current epoch, then iterates 2^20 rounds, each emitting a vertex that feeds the next, before a seal counts. One key buys one clock. Keys under one funding root chain together: the k-th clone's anchor is the prior clone's last vertex, so a hundred clones need 5,050 sequential rounds, not 100 in parallel. A reused chain forfeits the 500 POA bond. A bridge to a fresh key resets the chain and voids the escrow, so aliases restart the ladder.",
+  "stamp": 23,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 559,
+  "parents": [
+    "4d52704c2b7b2a81cd35a60fb2832f248de9dbfe51295ac569cd0f4e827e9c1b",
+    "6382c23e67dbf0258a047fb794267dc9fcdf58678ad9efd280a46dd955d30b5a"
+  ],
+  "ts": 1796054071,
+  "cid": "poa-mainnet-1",
+  "sig": "JLgTFMHRDWiqf8fxrjn4PnqK6C9VT5Pr4mUupSdDUopBwY6MvpQyKipteX785cmmyNecwmuEJpwaic3EFnhPcA1"
+}
