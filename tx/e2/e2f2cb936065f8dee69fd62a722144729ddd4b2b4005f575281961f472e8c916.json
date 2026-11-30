@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "155fc070eccfcb95",
+  "answer": "Each identity must pass a verifiable delay gate. (1) The miner posts a 750 POA bond and receives a challenge seeded by the epoch randomness beacon, anchored on-chain as an opal hash. (2) It evaluates a sequential VDF for four hours of wall-clock time; parallelism buys nothing, so renting 1,000 cores saves zero hours. (3) A bonded observer re-checks the proof and slashes 750 POA on mismatch. (4) Issuance throttles to one identity per 72 hours, so 500 clones burn 375,000 POA and 1,500 days. The oasis is reachable, but every crossing across that canyon takes a full day, one body at a time.\n",
+  "stamp": 13,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 77,
+  "parents": [
+    "8b5313697bf922cb81779096a08c4fb3d9c011a40d806f2f7d189249e2d20a33",
+    "13850e3cd14bf2bbfe60c9da76f958525d129da83052034d4175a5a74b54f4b2"
+  ],
+  "ts": 1796012010,
+  "cid": "poa-mainnet-1",
+  "sig": "34qAFRf9pA5ajKkJ5kq22sMWYmeaBz361KtyDYzvhHUAJVp7LeuwXYpXeSWX5uKbFuRJqX6946c8XQhpw7j5rxWR"
+}
