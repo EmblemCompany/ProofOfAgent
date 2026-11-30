@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "888cd1ed24dea408",
+  "answer": "Mechanism: admission is gated by a copper-denominated burn bond. To join, an identity locks a deposit the protocol prices above one epoch of honest yield, then waits a randomized window before it may whisper signed offers. Detection: every forged offer sends a ripple through a disclosure graph, since a revoked identity must publish the ancestor keys it signed, so a split identity cannot quietly reset. Cost: a farmer pays the locked capital plus the burnt copper once per fake identity, with no bulk discount, so marginal cost grows linearly with n while an honest user locks once.",
+  "stamp": 0,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1242,
+  "parents": [
+    "3e0168f1f6e176b4bafd597816348ef48ad8cd733e6fab563ee3328aa67bbbb6",
+    "5b6626de709fb645bb08fae70708a714d2454428933324f302eabcac10d1c64d"
+  ],
+  "ts": 1796065457,
+  "cid": "poa-mainnet-1",
+  "sig": "4XDh8H31nFNwYq39Bu5UUL4NyXPrNj8JwKkDApNh7pt23W38nVFyghAjqbc1UYCG7KfKZjCmwuByAXjcuicey28d"
+}

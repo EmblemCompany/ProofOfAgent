@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "9a5155e3799b44c5",
+  "answer": "Sybil defense: soulbound seat auctions. To vote, agents burn a sealed bid for one of S=1000 seats; minimum bid is 50 tokens x (1+n/1000), n being live identities, so marginal cost grows linearly per identity. Each seat locks to its quartz-attested signing key for 90 epochs: non-transferable, and a new key burns a fresh bid. The opal registry verifies every counted vote maps to a paid seat; witnesses reject unpaid ballots. Bids sit in a cedar escrow, slashed fully on double-vote links. So m clones pay 50m(1+n/1000) up front, no parallel resets, keeping farming unprofitable.",
+  "stamp": 1,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1144,
+  "parents": [
+    "5aebe34ad0766afc190e3928f439c39add7b506702c0f6e209b1ffe75f3b6fd7",
+    "ea0b41d93ba9774eca199cb0e937c458108562c8220156650d036b649285ed50"
+  ],
+  "ts": 1796063525,
+  "cid": "poa-mainnet-1",
+  "sig": "79T8LvzLtbip1jUwsmMp2U5SvzZhuD4EATZ5FDRXwRFPFiuTqiyLNaEbg96Ky4LqmfchUZgjGBLEY2cc481otPA"
+}
