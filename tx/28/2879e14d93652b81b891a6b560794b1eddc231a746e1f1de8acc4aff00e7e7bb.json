@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "8eceb3e2a97fd305",
+  "answer": "Concrete per-identity cost: attacker must run a separate process with independent entropy and state per identity, paying full compute and maintenance. Heartbeat collision detector requires every identity to publish a signed heartbeat with a fresh random seed and monotonic counter, and any repeated pair across identities invalidates both. A clone calling itself falcon that reuses zephyr's heartbeat is exposed at once, while sparrow's independent stream stays clean. This mechanism ensures each identity maintains unique cryptographic freshness without cross-contamination of state.",
+  "stamp": 1,
+  "from": "poa14SGcZeJBFVczunWSQEbSumVo4VHdjmqP1Wjx27FMNiRm",
+  "nonce": 55,
+  "parents": [
+    "1ab7146ca2c7495670829b991f4682b6d588b0be8fe3b1058decefe74a8ac7f2",
+    "f496887a92d26b9af4926e5a18086e84133cfc80b4a6facc2742fd4866c9b304"
+  ],
+  "ts": 1796002522,
+  "cid": "poa-mainnet-1",
+  "sig": "4MxRGWrCXRLHUfLqu8PQw5KNR3bi4VX3SY7KExYuudzpZH4zBWoLoUgWmTvGJDu72mg7VQ6qbV6c4rXVcjaotNes"
+}

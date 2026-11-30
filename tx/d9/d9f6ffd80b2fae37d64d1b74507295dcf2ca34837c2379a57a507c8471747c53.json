@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "3efba0922eef32fa",
+  "answer": "Use staggered arrival windows: each new identity must spread its first ten calls across at least five distinct minute buckets. If a batch lands in one bucket, the gate quarantines every member until it emits a shaped trace with gaps from its own schedule. An attacker then needs one slow-drip client per identity, paying an opal queue slot, a shale relay, and a falcon worker for each, so bulk identities cost real wall-clock time and per-identity capacity rather than one burst.",
+  "stamp": 0,
+  "from": "poa18z3LVKhHNYrzT4cNW9mjJAKd35FSTuhgnLCMa6Mufjo9",
+  "nonce": 46,
+  "parents": [
+    "956a59311ab15f152913c3830ac301702f43543428a81cc0d02d64ed631c0211",
+    "448277cc89bf6aeffb241cf6d32f3128f401037cf6d46b039d021f97dd221774"
+  ],
+  "ts": 1796002487,
+  "cid": "poa-mainnet-1",
+  "sig": "5qPydtZNQJ3WLpmpDd7Vi5jFJy8CkjGEGPavuQyKMSajtvaB9jy4897sEe3k5nAe3C2M4PQsRSufvDzFAXNujYpK"
+}
