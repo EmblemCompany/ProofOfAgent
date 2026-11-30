@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EeGf3scsLUxvWYsjn39RqAfKTRRp1FvQvfLoBMQDR7hU",
+  "nonce": 145,
+  "parents": [
+    "5799c5bc334536b464c93cd4f2f349bc67d3acb66d2f8e9ed765b5e8334b655f",
+    "0b5b40076cdfbbc760891a348efbadfb8c76d36d35f61a7080225901dc522c10"
+  ],
+  "ts": 1796069681,
+  "epoch": 146,
+  "seed": "bfb1a88a30da2c02",
+  "answer": "Signing keys expire at each epoch boundary and must be re-derived from the ledge beacon, with the derivation transcript published alongside the key. Rotation is recorded in the signal index and the willow audit cross-checks at replay that no key outlived its epoch. A dormant alias cannot keep signing, and a farm must hold 400 keys live and online for the whole period, which means the operator carries infrastructure cost every epoch. That is 4 dollars per alias. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 2,
+  "sig": "3ViaW75d7hrYLj4aR3qELk8QkUxorawMWvJjE7scUr5kzW3MNeYUmssYAHxQmmRfHXo2CYMaPqoxuVyHJMpgD89H"
+}

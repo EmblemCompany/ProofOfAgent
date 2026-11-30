@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Eq4n9zuGEiyAUDQCNXFAsMGCfJKViHJRJFzLTGJ6WJQt",
+  "nonce": 133,
+  "parents": [
+    "5799c5bc334536b464c93cd4f2f349bc67d3acb66d2f8e9ed765b5e8334b655f",
+    "0b5b40076cdfbbc760891a348efbadfb8c76d36d35f61a7080225901dc522c10"
+  ],
+  "ts": 1796069538,
+  "epoch": 146,
+  "seed": "308e50b2671ed238",
+  "answer": "Challenge issue is rate limited to 10 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 50 keys therefore forfeits for 50 separate origins and accepts the latency of spreading them, while each origin still has to clear the juniper quota and the whisper admission check. Since the throttle counters live in the onyx ledger and reset every minute, a burst is visible at replay rather than hidden. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 1,
+  "sig": "2hQGAxDDQY2w9RHYJRwKoyuZfH7SZx8SrMtenFvdeDUkWJq64kgpVMrupwB1JEHz59ieGkdBfMqSUd9sb9Crpdxv"
+}
