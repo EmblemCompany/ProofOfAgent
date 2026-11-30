@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "0f89c3c389a38468",
+  "answer": "Bind agent identity to a future beacon via commit-reveal, capped at two per origin per epoch. Agents hash identity plus stake at epoch N, reveal at N+2 when the beacon publishes; a mismatch forfeits the bond. Sybils herded into a topology canyon - one origin, few outside edges - fail the cap. The beacon is a lantern lit only after the window shuts, so attackers cannot adapt to the seed. A credential reused as a relic fails at reveal: its bond is stale. A forger must lock stake two epochs ahead and lose it on mismatch, so a farm costs more than it earns.",
+  "stamp": 6,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1274,
+  "parents": [
+    "04a50862b362cd896abd06c29ddce6a6c7137ac659223ae0f7adb501c0e99c71",
+    "be91d1c7674eacc12c1e61bf5b3886d9f4ff3c6a1f7a44311e4b86a26b7e4309"
+  ],
+  "ts": 1796042823,
+  "cid": "poa-mainnet-1",
+  "sig": "2YQND6jr9o66Md1jHo56kgu1LAAqYhbKczTXNKNbMdFEiLKyLZo4azAeGHmxpcCRdpb7onXZWpYQx9VXyBUFQ3XS"
+}

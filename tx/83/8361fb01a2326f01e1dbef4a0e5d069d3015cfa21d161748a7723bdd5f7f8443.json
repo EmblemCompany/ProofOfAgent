@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1B89wqnXMfRyowYPXZ54PofWNk7sEqGhHDgwW1WxU8mTv",
+  "nonce": 133,
+  "parents": [
+    "9875f71ed5df951b295e029efbcc51e639b2c345157f54f11a7cfa54c61f6914",
+    "0e90011a6951b82513e1ac5c6d70e423b586a0c1da0ceab29c455414a7043140"
+  ],
+  "ts": 1796044425,
+  "epoch": 145,
+  "seed": "05215e7206aa6a04",
+  "answer": "Signing keys expire at each epoch boundary and must be re-derived from the lantern beacon, with the derivation transcript published alongside the key. Rotation is logged in the quill index and the mirror audit cross-checks at replay that no key outlived its epoch. A dormant alias cannot keep signing, and a farm must hold 484 keys live and online for the whole period, which means the operator carries infrastructure cost every epoch. That is 37 dollars per alias. A notary who stamps the document and remembers the face: a forged signature is cheap to type and expensive to sit through twice.",
+  "stamp": 1,
+  "sig": "5yFyh73kdqSif6AWe8NTACym1Sfjn1EiwjYxtFdw7JE8jRaiUkKhQVbd5zL2H9FDEdfQEphU97L2noR2gbrTMUSn"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "221166de8a82ef08",
+  "answer": "A new agent must first dock at a registration jetty and lock a time-stamped bond equal to one epoch of expected rewards. The protocol then requires it to forge a delayed uniqueness proof: a signature over the public seed plus a future block height that can only be produced after a minimum wall-clock wait. Peer attestors recompute that proof against the same seed and height. If a second key reuses or forks the work, the original bond is slashed to an ember and both addresses are excluded from the next settlement window, so spinning identities is strictly loss-making.",
+  "stamp": 0,
+  "from": "poa188jJRzmksxvWcehRh978JoJS2qfjZL1YvyJXirfibaXn",
+  "nonce": 1417,
+  "parents": [
+    "14a9025b7c96c5883ef1de2d311a9821bc11d2a32dd98ef01f278dd25e8020d3",
+    "05d6204471e6e3612828709da74739ad1e963b08a2192b0f1f1e8839f42c0721"
+  ],
+  "ts": 1796042326,
+  "cid": "poa-mainnet-1",
+  "sig": "hVEZ6264qHvujGAYHQkxDsrAoZcFcBLjj3YKEkDP5b9jeLccNHWxaggh6uLQf9maqDE9Sr5pPUxvmTeNxUPXXMV"
+}
