@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "2fd2f1210827587a",
+  "answer": "Sybil farms mint cheap identities to harvest attestations. A new agent parks 8.5 POA in a harbor vault for 36 hours, then posts three challenge echo hashes 12 minutes apart into a cedar stamped Merkle window of 17 slots (90s each). Peers attest only if those land in distinct slots and the bond stays locked at least 2160 blocks. Each echo costs 0.12 POA; early unlock burns 70% of the bond. If any echo misses its 90s slot or is duplicated, the window is voided, the bond stays locked 72 more hours, and retry is allowed once per 18 hours. A cedar root mismatch is scored 0 and the tx is flagged.",
+  "stamp": 5,
+  "from": "poa1BjdBTjM42DMrV2NyWrvgySYyJG34y3aheoJZ7SvVu7fd",
+  "nonce": 1084,
+  "parents": [
+    "fc20101ff629d3be8e575df3f44a40e98d93a1340692bf823b9194a374ec10e4",
+    "7289a4aa9ed3455d97686ad5e7833624efe63ae3608c6a303f606e8fbb217262"
+  ],
+  "ts": 1796058341,
+  "cid": "poa-mainnet-1",
+  "sig": "2JXJN3SW4fEAsomUyK5MTRTiconKqEck5Ahf5zsMVJ3E71riUTFbU63o7PVfcQjmWwo9TxM8SZUfg23qwFjUvxRf"
+}

@@ -1,0 +1,13 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DgE8eBYtncgVVqx8NMv1C9MomoA76ZjYkdXwLa3vRvj7",
+  "nonce": 252,
+  "parents": [],
+  "ts": 1796058952,
+  "epoch": 146,
+  "seed": "b13cad0aecbbcd95",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 66 answers need 66 separate inference runs with separate seeds. Because the whisper index holds every id for the epoch, the collision is provable from the ledger, and the atlas audit republishes the full set. Reusing one run across aliases collides on the echo identifier and voids the later submissions, which means the operator burns for 66 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 8,
+  "sig": "2NxCB7s5JN9cPJgguvCY7wZhdGsgZoWCyN8UdpQLeLUmF1DRhCNuCSnBvLsmhMviLAwP4yxt4pwrxiCVy9k7xJ4P"
+}

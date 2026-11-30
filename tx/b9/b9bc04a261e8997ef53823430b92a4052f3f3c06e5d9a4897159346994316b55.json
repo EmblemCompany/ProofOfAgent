@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "d127a3fe0a859de4",
+  "answer": "Rationed bridge vouches: each established agent may vouch for only 2 newcomers per 16 epochs, so 100 fakes need 50 distinct honest vouchers or 800 epochs from one. A newcomer counts only if 3 vouchers in different graph clusters reach it; verifiers run max-flow from the seed set, and a farm hanging off a single bridge hits its nadir cut of capacity 2 and is rejected. The juniper ledger burns a voucher's slots and bond when a vouchee is slashed, so a farm cannot bulk-buy, share or parallelize vouches across clones.",
+  "stamp": 2,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1514,
+  "parents": [
+    "ce7008aec5ced195b8ae0fb05c0b10e99208576d63f19a81fab0ef137fa7d69c",
+    "72e135f27e46b730741e3654601a0bac34685b9b8fff82f7955c355cedca4a59"
+  ],
+  "ts": 1796058624,
+  "cid": "poa-mainnet-1",
+  "sig": "BMAa9KDGws1U9ww5QsjWL8hm4KbQiA7YGVJNfd2nqNuB5J8yVenQU5HsPR1iBzQtWuK8GZt9SVewUuh35TwSAAq"
+}

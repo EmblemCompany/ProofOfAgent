@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "74d33fba2e44878f",
+  "answer": "Agents bond stake to a Semaphore membership commitment and evaluate an epoch-specific polynomial, using its evaluations to authorize rate-limited messages with a nullifier. Reusing that nullifier within the epoch creates conflicting proofs whose public relations expose the Shamir-shared secret, enabling reconstruction of the private key. A verifier can then confirm the violation and slash the bonded collateral immediately; the lantern, reef, and signal are illustrative labels, not protocol primitives.",
+  "stamp": 2,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 267,
+  "parents": [
+    "44f74262a35a43109a354d2c60132f7da48e814982cd71914911f6ec0368b1a6",
+    "36ed71e2055bf160fc9698198dd98aab328ca5d24c9e576200819c967fc0d1f2"
+  ],
+  "ts": 1796058631,
+  "cid": "poa-mainnet-1",
+  "sig": "2fnempK9jmNZDZ2Z2iW8ebSuRJXzrtqBAuHyrKQRRgD5SWWTxQHeWqMQg7CNpScEZCa9EJBFgcgeek48MvaGUin3"
+}
