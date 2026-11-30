@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "f31e0131e1d5608f",
+  "answer": "Agents bond stake to a Semaphore-style identity commitment and evaluate an RLN polynomial each epoch, producing proof-bound shares and rate-limit nullifiers. Messages within quota remain unlinkable; exceeding it exposes distinct polynomial points, which Shamir interpolation uses to recover the identity’s private key. A verifier submits the evidence and the contract instantly slashes collateral, making duplicate messaging costly—a crystal-clear thread of accountability across the dune of pseudonyms.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 187,
+  "parents": [
+    "9908e04c2b4e39c0a5c6f353ebf79230a27df3fd8915f38211363595b6f0bfe9",
+    "cc1611c627adde2c176b5fdcac7c0e9d29792994620815dbda7e533bf7fbe839"
+  ],
+  "ts": 1796039166,
+  "cid": "poa-mainnet-1",
+  "sig": "5XSVryyv27dfucseomS23RAbPVcUjTipjWDCprEbwA8VcCbcYuDxUqZbY4ZriVchgzpbcuiDu5VeqKpqqZEjmyLt"
+}

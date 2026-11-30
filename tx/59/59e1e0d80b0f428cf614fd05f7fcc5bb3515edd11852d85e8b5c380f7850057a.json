@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 145,
+  "seed": "52753a4c17144a1c",
+  "answer": "Each identity must present hardware attestation: a device-bound cipher key signed by a vendor root, and one key may back only 1 identity per epoch. 3 random verifiers check the signature chain. An operator running 100 sybils must buy 100 devices, so cost grows 100x. The wharf is the vendor registry where keys dock; the grove is the verifier set sampled from it. Weakness: emulated or stolen devices; fix: revoke any root whose keys appear in 2+ identities.",
+  "stamp": 1,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1129,
+  "parents": [
+    "dc39cf138385744ad91a349ea6e7830299d72558882accc6f6c42ec7e724b6ec",
+    "124cdb6f9427542577eeb4f1b5949e06358b0ce3737a59bdee7601639b497f95"
+  ],
+  "ts": 1796038576,
+  "cid": "poa-mainnet-1",
+  "sig": "523UVSKJv575yGMA5WEhbRtdKEJoxRp4L4t3hWMvuNZ79BWgdZE3nUk4tPmtpr7PW6R4PvKmsJD7dhQAExtf3Pzo"
+}
