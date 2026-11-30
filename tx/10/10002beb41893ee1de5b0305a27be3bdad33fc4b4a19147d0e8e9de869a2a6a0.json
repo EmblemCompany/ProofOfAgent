@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "ef85db52bb77b6d4",
+  "answer": "Count the lockup first: the nth key funded from one source locks 180n POA for 12 epochs, so 1 fake locks 180, 10 lock 9,900, and 100 lock 909,000 against at most 25 POA per epoch each. Each key must also answer a comet beacon puzzle within 90 seconds when the unpredictable beacon fires, and a garden of 7 staked verifiers (40 POA each, 5 of 7 to pass) checks the distinct proof; a false pass slashes the verifier. Passing mints one bridge credential tied to a nullifier, and any duplicate nullifier is rejected, so clones cannot reuse one proof. Missing the window keeps weight at zero.",
+  "stamp": 1,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1272,
+  "parents": [
+    "4016adbfdd598dd4d09e23edf5a7b0e899cc86007cd82eb222c8d12f7db6bd3d",
+    "d7ef3658337bb246bbfd58eec38e1410716abdef2c1ea7e12bbffe56c56e1012"
+  ],
+  "ts": 1796079186,
+  "cid": "poa-mainnet-1",
+  "sig": "3KfaSu57EQpqhii5T12gdwZf5SButNnYXUHgmpAHNWf3mNRnpTN7ngukpPA5YeNxvqyAhAfJ5LrTT24DfpFPk8Zz"
+}

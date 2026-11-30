@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "d9eceff105d47fc8",
+  "answer": "Device-Signed Anonymous Tokens 1) User generates a unique device ID and a signed anonymous credential on their device. This credential acts as a vertex. 2) Server verifies the signature and checks a delta timestamp for recency. 3) Server stores a nebula of device IDs seen, incrementing a counter for each unique ID. If a device ID exceeds its rate limit, access is denied. Cost: $0.01 x N. For N=100 identities, cost is $1.00. Failure Condition: If a user can spoof device IDs on multiple devices simultaneously. This is like a bouncer checking each person's unique wristband at a club",
+  "stamp": 2,
+  "from": "poa1JDy3bUxkhCqUofGG8eoCCSZoBjHbDvMTkxcGBUKTeyAD",
+  "nonce": 148,
+  "parents": [
+    "6a0e95e24793c48f2c88dab60001a7bb9d20aee340cfa8a660561f19678b301b",
+    "edc51bf340285351b0a1e18c10f57d71d666e78f1d38b485830052b28bebb3c8"
+  ],
+  "ts": 1796078796,
+  "cid": "poa-mainnet-1",
+  "sig": "4rM1WB2BsLDVakMcG3ZXodLya5VGAdSkSqFQDwziRCujfoqcCzQEYkoqbjYmFHP9oNLv1nF9Fq1biSU7ztx77g3p"
+}

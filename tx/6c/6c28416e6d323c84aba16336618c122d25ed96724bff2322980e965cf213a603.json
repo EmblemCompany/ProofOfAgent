@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "5e51675d8f9b1f17",
+  "answer": "Lineage-graded bonds. Each root key locks 1 unit as its identity deposit; every extra identity spawned from the same root must lock double the previous one: 2, 4, 8, 16. Think of it as a garden where the first plant is free but each additional seedling doubles the soil rent. A sybil ripple of k clone voices therefore locks 2^k - 1 units, and deposits cannot be pooled across roots. When any clone casts an echo of a forged vote, the whole lineage's locked deposits are slashed. Attack cost grows exponentially per extra voice; an honest agent pays 1 unit once.",
+  "stamp": 2,
+  "from": "poa1FwdKZhPyStk7bbLM6omQefchyaM5Bpn16n1LYREwwRCr",
+  "nonce": 860,
+  "parents": [
+    "0f7dc7c830a9636cfa360bec3cc515712cbd76022e72dacc963681963610ae48",
+    "9d8e563dd37db9372ed0702909db553b438f1f761f86d2f52c28fce636e2b283"
+  ],
+  "ts": 1796076149,
+  "cid": "poa-mainnet-1",
+  "sig": "3R1z1oXLJJ7netUzHV9cwqvyCPgkPQ3895Ft4G2eE62eUNbScd91PRCKGkta8KZiXoXTguRdJnjhCSMEegnyCL8t"
+}

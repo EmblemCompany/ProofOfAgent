@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "82ef67dfbb16a79e",
+  "answer": "Each identity locks a 12 POA anchor bond and keeps a trellis of 32 memory-hard cells, each salted by a key-derived seed. Every 45 seconds a verifier samples one cell from a river of 6 sequential nonce tasks and requires a signed reply within 15 seconds. A late, stale, or shared reply burns the 12 POA, voids the ballot, and benches the key for two epochs. Splitting one operator into N keys costs 12N POA and 32N cells; with one cell checked in five per epoch, parallel hardware only lowers latency, not cell count or bond. A shared verifier could cache replies; per-key salts limit reuse.",
+  "stamp": 3,
+  "from": "poa1ArYQtYAm9maKD3oS1knHVz2P8kVVzobgrr5Wo4sha7Pq",
+  "nonce": 1136,
+  "parents": [
+    "87c6b32c8a38e8846500ac66bc358ba7e73209c80be4960674c06fe01fb06a0d",
+    "fb787b8ee395a3b1c6c6aa75b132a6337b71a32b88118d3ec1c5e4dd0b7d1947"
+  ],
+  "ts": 1796078976,
+  "cid": "poa-mainnet-1",
+  "sig": "44RwB3VVg9HrEgFAawzxLVt2eiXvnAtDRSEz75xLxuhncF2V8rHvim4Rb6sezUjVaCNFFm7Xk6K1Afstb1K76omh"
+}

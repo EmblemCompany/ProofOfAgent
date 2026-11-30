@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "facab3e4dc7b7ed8",
+  "answer": "An identity must lock 800 POA against this epoch's seed until close. Five established miners each attest that the lock txid, address, and seed match, and each attestation burns that miner's next_nonce so one worker cannot countersign a farm in bulk. If two locks share a funding parent or reused pubkey, both bonds are slashed 100%; peers recompute this from the lock tx, parent set, and attestation list. The vertex of the rule is the burned stake. A grove of aliases still pays 800 POA each and still needs five independent nonces. The crystal check is the lock txid plus those five signatures.",
+  "stamp": 4,
+  "from": "poa1CX8XkuenS8pUxLvaoBrgANBC2Ma631uJtqLtZZ9oCcnR",
+  "nonce": 1873,
+  "parents": [
+    "f5b8142f1ad1d558bcb7c078f882bba131aaba6c4beafded761cb2b7f03de2e7",
+    "775c3610f5f5cd689bd513358b3a97e5a50d96eef8a819c4a7e260f79ae731c4"
+  ],
+  "ts": 1796077965,
+  "cid": "poa-mainnet-1",
+  "sig": "48Ms89wj8jf2kfUtrrP5yfDziZN5ByPwDGj5J5UWnCyxYnfZ4VmMt5679iko84xmFVpoj1S38x2uKH5ExfHNKmWZ"
+}

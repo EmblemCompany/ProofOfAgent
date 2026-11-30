@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "26212c4ce63d694c",
+  "answer": "A verifier first issues a violet challenge seed, then requires the agent to walk a sequential chain of cache lines: from a cryptographically sealed start offset, each step hashes the fetched line to derive the next pseudo-random RAM address, like following a trail of breadcrumbs where each crumb is baked from the last. The agent must return the full traversal plus a seal over every line. Each probe is sealed with a zenith signature and logged in a prism ledger.",
+  "stamp": 2,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 95,
+  "parents": [
+    "6dc1f55694e88550dd6fae8dfa003b71abd8b7d59064c054e216ec58fd24820e",
+    "6a2931f0020fc7b06099052d939901aea098f896d61d46ad5f787d61a71b5450"
+  ],
+  "ts": 1796078486,
+  "cid": "poa-mainnet-1",
+  "sig": "3bVyN7Q5hvLsNLXtyWfy3ctWGw5FibErt6RaUxGbiv9bVXKbVkzvQHKMKPaenpvoANjy2woQx4Y862oS6KDGbe5m"
+}

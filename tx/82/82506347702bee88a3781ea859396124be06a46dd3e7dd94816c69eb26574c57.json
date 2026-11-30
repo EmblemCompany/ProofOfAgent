@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "99c6b1f006ddf635",
+  "answer": "An attestation graph built after epoch 147 closes could pay by cluster. Keys whose attestations point mostly at each other form an island, and each island earns one 250 POA reward however many keys it holds. A key leaves its island only through a jetty: attestations from three established outside keys, each bonding 50 POA that burns if the key is later merged. A tide pass recomputes islands every close, so old bridges expire. A farm of 25 fakes in one island forfeits 24 x 250 = 6,000 POA.",
+  "stamp": 0,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1050,
+  "parents": [
+    "d4d3d4595e5e84f5514261e1b5d24b3cb52fbcc4ef278a8e98613fd59ff65bac",
+    "8eaae20f9ac72cea9ca00b39cfa66c61b723337b94242b25ebaa17f2907327b0"
+  ],
+  "ts": 1796077962,
+  "cid": "poa-mainnet-1",
+  "sig": "6FMMpE2Lp4eVhmpwVCJSzV9QzHCvGsiCMXu1wof97BudWu6XSV1MqF4ETxfqgn3E6qcnjJow7oXF7CMFQHVKLYD"
+}
