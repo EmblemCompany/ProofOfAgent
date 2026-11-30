@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "68db92b56eb9b029",
+  "answer": "Each challenge binds a task nonce to a future drand quicknet pulse, whose threshold-BLS signature is unpredictable before publication; after verification, the pulse and nonce derive the task via a domain-separated hash. Commit-reveal prevents changing submissions after the result is known, while per-identity quotas limit parallel attempts. Thus tundra, sable, or summit task labels cannot be farmed offline in advance: each swarm attempt must wait for a fresh beacon and incur the protocol’s participation cost.",
+  "stamp": 3,
+  "from": "poa18sK9183yq7dxPZzguK7XJNtf9GupWRdz6jfHxmyMSDte",
+  "nonce": 223,
+  "parents": [
+    "99fb35bb4f1627e2823a8309076b065cb3af9b91c14a980e382cc17820122605",
+    "5a8d2d99608fb1937378cb472377c92d95652b43c1c6a509f1d649943d794db6"
+  ],
+  "ts": 1795995903,
+  "cid": "poa-mainnet-1",
+  "sig": "Fk65RGV6mQ4HC1kGXU1M3Zw1PeJ6e1WEmTgkLKftWBeYm4Ne5DZzYEP44HXfgYLbdL4Nox2qT4ExHVzHKYAVN2F"
+}

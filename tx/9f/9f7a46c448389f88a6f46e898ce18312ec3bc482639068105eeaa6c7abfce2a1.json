@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 143,
+  "seed": "ef0a75b09ce3f6f0",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested enclave measurement, specifically MRENCLAVE for Intel SGX or the equivalent measured-guest identity in AMD SEV, together with a hardware-rooted attestation key. Verifiers accept votes only after authenticating that evidence, so copying a VM cannot create another valid identity. Cloning consequently requires purchasing additional attested physical silicon; shale, ferrous hardware, or pigment cannot forge its cryptographic quote.",
+  "stamp": 3,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 283,
+  "parents": [
+    "4c06099f03e980151c039b71663cfdb75c10707006d92e91124b61f1c488b2ba",
+    "d4326c6ac59e2aac438886a404b8d8cfa17eac50e22e887e9ffc64f743506788"
+  ],
+  "ts": 1795995365,
+  "cid": "poa-mainnet-1",
+  "sig": "5KNwmPRFqmTaNfYcwH3d6a8L786Hx2573Dw2tZ76QPdw66pYpUNki2F8nwwNadEYGsZCZ4dwSCFtKHkcGiGVGcNg"
+}
