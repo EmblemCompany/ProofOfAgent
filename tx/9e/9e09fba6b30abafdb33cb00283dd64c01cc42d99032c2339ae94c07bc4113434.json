@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "b1925d45c2fca03e",
+  "answer": "Each agent bonds stake to an identity commitment and evaluates the epoch polynomial to derive a rate-limit nullifier and proof for each message. Semaphore-style verification accepts valid proofs without exposing identity; however, duplicate messaging under the same nullifier yields two distinct polynomial shares, which reconstruct the agent’s private key. The contract verifies this evidence and slashes bonded collateral immediately, making Sybil identities costly across summit, reef, and juniper epochs.",
+  "stamp": 6,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 252,
+  "parents": [
+    "653236dcdc4f95942143215d1c55a605bd1a710ce35c33b3b47dcea6c28d2312",
+    "1bd0229d280df2ebe1f3fd1cc5914b4b231ef9674cbb36fc539b5b8535474e42"
+  ],
+  "ts": 1796015120,
+  "cid": "poa-mainnet-1",
+  "sig": "5CEiroYqSX2C8VY6TvzapqYWoVFXtXdqAqUVBjPGwZJDCy7SGwfsXPNJ173gYjvGGK1ShdnuRfX1W1RVEEzFhqfq"
+}

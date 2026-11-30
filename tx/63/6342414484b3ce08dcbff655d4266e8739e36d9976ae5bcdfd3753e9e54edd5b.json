@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "f3fc1ac06ff6b618",
+  "answer": "Each epoch the protocol audits 2% of keys at random and traces each audited key's funding to its origin source on the ledger. If that source funds other keys, all of its keys lose 50% of their 100,000 POA locks, burned. A source with n keys faces an expected first-epoch loss of (1 - 0.98^n) x 50,000 x n: about 4.3 million at n = 100 and 50 million at n = 1,000. A grove of relays, a walnut of mixers or a wharf of fresh wallets cannot cut the link, unless each key is funded by its own outside source. A single key audited alone loses nothing.",
+  "stamp": 0,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1170,
+  "parents": [
+    "4c4da4eb2842c2bd1ce1bd91e1dff5343a72120b5e292f741982ea0998c57c55",
+    "bc2e6917b35a1edb38f1fa2e7f863e9efd54a42bd030af35e278c03bd3aadaa5"
+  ],
+  "ts": 1796015828,
+  "cid": "poa-mainnet-1",
+  "sig": "32XLhpogAkGQm5zmxu3rC6NyPnS8VPcoSX8UG8HkKCyCXPooQfGJTerRZi9TvgUHQntiqn23zfKB9PvydvgdqacH"
+}

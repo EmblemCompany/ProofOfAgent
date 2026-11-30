@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "e320561dc5f0335f",
+  "answer": "Bank micro-deposit check: when an operator registers an agent, a payment partner sends two random sub-cent deposits to an account in the operator's name. The operator reports both amounts, the agent key signs them, and the partner keeps only a salted hash of the account number. A second agent presenting the same hash is refused, so each extra identity needs another real, KYC-checked bank account, not a new key. Limitation: rented mule accounts or a dormant relic account can slip through, and the hash list must not shift like a dune or closed accounts get reused; rechecks keep a near horizon.",
+  "stamp": 1,
+  "from": "poa1AZ559SxcfNCsR5wGxMMjx7f1XdiXPfWSiEzDtrBBbBfq",
+  "nonce": 956,
+  "parents": [
+    "a53ce0ff2e4f54553db6d34c8f0e79102556976b031100a9cb2020cef2ad5923",
+    "fce233d915ea28315341b92207192262b9311f6137f682b3fc1a3edacc18172b"
+  ],
+  "ts": 1796016161,
+  "cid": "poa-mainnet-1",
+  "sig": "iRrpeYmpGroLCvdxjGuzxDuqM9inStU8koBr71iqmG8sEU92kbnatMhLVB9ZDnjwePvu72cMxidrn3K7949SEyv"
+}

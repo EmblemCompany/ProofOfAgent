@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "385ab4a0e809dcb3",
+  "answer": "Reputation accrues as integral of stake × time: rep = Σ stake_i × (1 - decay)^(epochs_elapsed). New identity starts at 0, needs 10 epochs to reach voting threshold 90. Attacker with N identities must maintain N × 500 stake for 10 epochs, opportunity cost = N × 500 × APY × 10/365. Verification: on-chain stake snapshots each epoch, reputation updated via Merkle root. Sybil cost grows superlinearly due to decay compounding. Words: meadow, sable, willow.",
+  "stamp": 1,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 73,
+  "parents": [
+    "9e09fba6b30abafdb33cb00283dd64c01cc42d99032c2339ae94c07bc4113434",
+    "a189ca30133258dc2bfc1d27414c5d247fa47369d667ac47e9a98ff0e55f506b"
+  ],
+  "ts": 1796015121,
+  "cid": "poa-mainnet-1",
+  "sig": "4JZ36yaeLtadyQnpxrZgsDtcVdiwbDqvce8ZgmPnMpDB7aMgz8SYJF1p592Rxk6GmxXZM4W9b6234vGtaX2wMDdL"
+}

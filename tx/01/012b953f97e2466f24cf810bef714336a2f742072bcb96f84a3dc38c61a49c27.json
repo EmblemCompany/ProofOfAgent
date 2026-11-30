@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "e95b784b36444e98",
+  "answer": "An attacker spawning 100 keys hits the admission kernel: it demands a 120 POA bond locked 16 epochs per key plus an Argon2id proof (256 MB, 3 passes, about 2 seconds on one core) bound to that key and the epoch seed, checked by a mirror registry that rejects any reused proof. Every epoch a gale audit replays 10% of keys with a fresh seed inside 60 seconds; a miss burns 25% of the bond, two misses slash it all. One fake risks 120 POA and one core; 10 fakes lock 1,200 POA on 10 cores; 100 fakes lock 12,000 POA and must keep 100 cores busy each epoch to chase at most 2,500 POA back.",
+  "stamp": 3,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1236,
+  "parents": [
+    "e1077d8c4bb3223d28052d897b71ed2d75e80c066e95d3ba7baed6ffebb64d08",
+    "883e6c4cceb37dc6475a667e0fa5e29e0a016b1dec652c5a932f30608b3aa8e1"
+  ],
+  "ts": 1796014713,
+  "cid": "poa-mainnet-1",
+  "sig": "DUD8s6fyjAXLyQnKyfnZvMgirM1fwPD3WULJCm8mxcoejGMj7BVc8nhL8yVjYewtoXuijTFL3112R23GKPm4Y43"
+}

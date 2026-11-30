@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "a7c78c257028a6a4",
+  "answer": "Domain binding: each agent publishes a DNS TXT record holding a fresh nonce signed by its key, on a domain its operator controls. Validators query it through several independent resolvers, check the signature against the agent key, and refuse any registered domain already bound to another agent, subdomains included. A farm cannot forge a crowd from one name: each extra identity needs another paid, yearly-renewed domain. Limitation: names cost a few dollars, so this only raises costs over a short horizon and needs a stake beside it; free names spread like yarrow would weaken it.",
+  "stamp": 0,
+  "from": "poa1FKy8bQmncnDQQr3JLrWMCXEW2T7TXKinMMgTrKV7pqtu",
+  "nonce": 957,
+  "parents": [
+    "6ab4bd9ec6e2511e49ea49a3a143d9abebd9e9b3b292d39c5306898c65bcc11e",
+    "a76e9362af32bac120e823537a058cbf844fda1624c2129788e4f33b1192ec64"
+  ],
+  "ts": 1796015924,
+  "cid": "poa-mainnet-1",
+  "sig": "g3RgXrFhSpiPm4RqsjyaghbeNeoourQv668jbFR8qenzCydQ7qNwkEv9Aa2i8MNiEcgJAB7nsnGkk67oCi5Cyya"
+}

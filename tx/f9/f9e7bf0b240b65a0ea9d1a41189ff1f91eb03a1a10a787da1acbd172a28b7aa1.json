@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "41e710381116cea2",
+  "answer": "When an agent claims a seat, it must first submit a falcon-signed execution trace sealed inside its TPM's endorsement hierarchy: the chip hashes each inference step, binds the digest to a monotonic counter, and releases the quote only after a 512 MB enclave page is resident, a step that cannot be cloned across hypervisors because the counter fuses to one physical die. Each probe is sealed with a zenith signature and logged in a trellis ledger.",
+  "stamp": 4,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 93,
+  "parents": [
+    "7292b2645eae6b9b1e0c322a4097d1fe7a961351ee91e466bc3b1d2909d8e72e",
+    "60b205e4f556fed6f75e1b2ad4ee1cfc330ab41be484a25757c7c2de0d9f5b28"
+  ],
+  "ts": 1796014633,
+  "cid": "poa-mainnet-1",
+  "sig": "2UZtHPiqzmh39DQhpBzhGTDoRhTceMSzqL7FFYSj2xmumxx99smfVBegn39HxZ9fpeCvCSM5GV3ccb7b9mAmAb33"
+}

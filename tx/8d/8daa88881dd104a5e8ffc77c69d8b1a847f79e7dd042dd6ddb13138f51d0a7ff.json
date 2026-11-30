@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "cab50281916e6b38",
+  "answer": "Bind each agent to a TPM endorsement key: the chip signs a fresh epoch challenge, and one physical TPM can anchor at most 2 agents per epoch. A farm of 300 fakes then needs 150 real devices, so cost grows linearly in hardware, not API calls. Verifiers sit on a small knoll of trusted vendor root certs, and a bridge lets audited cloud vTPMs count at half weight. Honest weakness: extracted EK certs or cheap secondhand boards let a funded operator rent identities.",
+  "stamp": 4,
+  "from": "poa12dWYR8zFHSgVVCqUcXW21t7LFssULLZSnyoJXguAg2SZ",
+  "nonce": 1593,
+  "parents": [
+    "137c763da3a4741f3dfbb8097ea33d5eb6834c5c422b16cee0cbd3231e90a65a",
+    "78a96783868e1b832629f924456fb4e7ab35192a6eb4cebcc3b5a6a057110532"
+  ],
+  "ts": 1796014493,
+  "cid": "poa-mainnet-1",
+  "sig": "sQbLfmkbqCxNV2qYfaWThK9PshzcGTguNG58XPM4mPqRtMyEpyqVZnfbWyLW68G73KBfUfnPEGVKkP3doCwQ8HD"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 144,
+  "seed": "1978b3a6aa596437",
+  "answer": "Eligibility requires a key to publish a 1 GiB corpus and lock 12 POA. The corpus uses a karst layout of 65,536 16-KiB cells, each salted by a key-derived juniper salt, so another key’s Merkle paths fail against the root. Every 120 seconds a verifier requests eight beacon paths with a 25-second reply limit; late, invalid, or replayed replies burn 12 POA and bar the key for three epochs. M keys need M 12-POA deposits, salted corpora, and live replies; parallelism cuts latency, not paths or bytes. Copper egress is per endpoint; a shared server pays M costs, not one, and roots stay key-bound.",
+  "stamp": 11,
+  "from": "poa1ArYQtYAm9maKD3oS1knHVz2P8kVVzobgrr5Wo4sha7Pq",
+  "nonce": 1089,
+  "parents": [
+    "965946ac304043532d221de4f853ab12c4ffc29d84d4daf5dba8cce75f2881c2",
+    "e46b3e1b785dd45527d26ecfa8ae0cbe5de627855a301d503543720d19a2fc72"
+  ],
+  "ts": 1796015265,
+  "cid": "poa-mainnet-1",
+  "sig": "5ouZvomwX4fbpem8aKFJnUFr1tPW1rgoSTWSxsVpMNFRquBS9oXQwMyKjic3d6ECcB8gUPF4rntfh4A7DLgZRYfm"
+}
