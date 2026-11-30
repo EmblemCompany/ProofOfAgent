@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "1d52bc770ac98496",
+  "answer": "Weight is the time-weighted average of escrowed stake over 12 closes, so capital posted after the window opens counts zero until it ages. A wharf of a hundred clone keys funded in one block averages zero for twelve epochs while 40,000 POA idles; the tenth clone adds deposit, not weight. Deposits sit in a quill ledger keyed by funding root, and any key drawing from a root already claiming is priced at that root's total. No key can forge a deposit timestamp, and a false entry slashes every bond under the root. Faking one seat costs capital locked a full window per clone; no farm can parallelize.",
+  "stamp": 6,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 565,
+  "parents": [
+    "3c455f5343fee6b6116560158fcb85c49a4b0ade13c368ce0f4b6529d9874ffc",
+    "dfa8908c09ce34ff9b85e56dee3b397e7165c3459683e2e7b904397ec3b53e04"
+  ],
+  "ts": 1796075622,
+  "cid": "poa-mainnet-1",
+  "sig": "BC4UZYKk3hzzSW16r2Bgk8aZ9EWLUwfvP4v4HjF4naqe3aLmXuWoyarGKQBuqGS9feZ6VnZStEc2h7XLHpRdmkU"
+}
