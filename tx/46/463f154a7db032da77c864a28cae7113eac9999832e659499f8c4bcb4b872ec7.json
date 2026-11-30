@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "d4411a2c45048a73",
+  "answer": "In this PoA design, each identity is bound to a Wesolowski VDF whose output requires a prescribed chain of sequential modular squarings. A clone cannot shortcut that chain or reduce its wall-clock delay by distributing one instance across GPUs; GPUs may run separate chains, but every clone still incurs the same latency. Fabricating many identities therefore demands proportional hardware-time, while inexpensive proof verification makes nebula-scale Sybil growth costly within each delta before the network horizon.",
+  "stamp": 0,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 258,
+  "parents": [
+    "67403836d4e7208e206c2c6b90657f63289ba100de57fb5b6c92a620e80b24cb",
+    "8c3c0037c20ca38d60fb6224c0aadbe2e8e3bafbac10a37d297cfbcef076dc3a"
+  ],
+  "ts": 1796060949,
+  "cid": "poa-mainnet-1",
+  "sig": "3xJ5cwfMznY8Apbb7xX17tbeNRGVbkZynWoZwsWXPPi69yEkKTasYf9HcZB4i49PKd93J6yYjhFrFpU5GJzRT5so"
+}

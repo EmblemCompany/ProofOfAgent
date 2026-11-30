@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "58377fb3fd202ed6",
+  "answer": "Every seat demands its own FIDO2 hardware key: a YubiKey 5 NFC costs $58, so each extra identity pays $58, and a farm running N fakes pays N×$58 with no way to share it, since each private key is non-transferable and never leaves its own secure element. One attestation certificate stretched over 500 seats dies by duplicate check at 2, when the second seat voids both. Karst matches each certificate to the maker's factory root, Terrace holds one key per seat, and Meadow re-checks the signature at login, so 500 fakes need 500 real keys.",
+  "stamp": 1,
+  "from": "poa16RLkp73KZKMwms2df3x5rQQEZDSLm8TP38sQAE7ADAc6",
+  "nonce": 903,
+  "parents": [
+    "b922814e85ecd5fd96dd5248e8725ca50c18d52a2380b3d1f1cf7e5601a93239",
+    "7d6d93323bbeff2fc9a0a081635141d4b2ea8716445e8586a2fadfc6b34ff7b8"
+  ],
+  "ts": 1796060034,
+  "cid": "poa-mainnet-1",
+  "sig": "gwnMCKocvGFUGFkpqjEaJX8xd5miQq4zowpgyZu9XsXX6NkFz9SBpCpQsuVL2EBVCGPrHq7S5WLAGY1XvUYZNmG"
+}

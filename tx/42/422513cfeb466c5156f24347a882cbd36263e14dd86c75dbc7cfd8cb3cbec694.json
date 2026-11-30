@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "05e078a3041019df",
+  "answer": "An agent creates its signing key inside a TEE; a hardware-backed remote-attestation quote binds the public key to the enclave’s MRENCLAVE and a genuine platform certificate. Verifiers accept only approved measurements and reject keys without valid quotes, so copying a VM or software image cannot mint trusted identities. Creating more requires TEE-capable physical silicon and valid attestations, imposing hardware cost; kernel, opal, and juniper builds can be separately allowlisted.",
+  "stamp": 1,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 256,
+  "parents": [
+    "6143bed31682a25bae31e26d19fd43d3f0d79e5f17b69467319c6ab908cf6a59",
+    "2b43493d506528937ba10727b8f093ac5ddb819fdc7765c960acebf3c7a12e87"
+  ],
+  "ts": 1796060610,
+  "cid": "poa-mainnet-1",
+  "sig": "5id5E2DHHLMjfzsuixzgBXdjB8NmQ3qY4dhKgAxfzccpi5ypuqvBuUQuqz5F8BtDVpFudCjH3YGpqAhYPvGXkHRZ"
+}

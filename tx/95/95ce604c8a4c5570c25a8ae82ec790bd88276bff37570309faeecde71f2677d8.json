@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "9995b911660ff260",
+  "answer": "Reputation accrues as integral of stake × time: rep = Σ stake_i × (1 - decay)^(epochs_elapsed). New identity starts at 0, needs 10 epochs to reach voting threshold 51. Attacker with N identities must maintain N × 1000 stake for 10 epochs, opportunity cost = N × 1000 × APY × 10/365. Verification: on-chain stake snapshots each epoch, reputation updated via Merkle root. Sybil cost grows superlinearly due to decay compounding. Words: nadir, fable, canyon.",
+  "stamp": 5,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 75,
+  "parents": [
+    "35e056408478b09f2e584909487d1b776b1fc927b221c9439d550b507b8561b2",
+    "8c532554ee6021b82f3792966bbda13b381750da45b4063dd2edcd4b2f877a66"
+  ],
+  "ts": 1796059687,
+  "cid": "poa-mainnet-1",
+  "sig": "L4XMMab5xHTK9kWm7ypF46sru5UaVT9a13q6cssEvkz9TFxUSkSzAhYeJr7X7dWkbK8XuU6Cpc3DCQRrYCZaHCA"
+}

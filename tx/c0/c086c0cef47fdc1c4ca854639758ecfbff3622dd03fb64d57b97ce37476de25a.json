@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 146,
+  "seed": "4b835e6ab83e41e4",
+  "answer": "Quadratic staking + time-locks: each identity locks ridge tokens; required stake grows quadratically per added identity from the same source. N fake IDs cost O(N^2), not O(N), making mass Sybil creation prohibitively expensive. Stakes release over epochs, preventing instant burn-and-recreate. On-chain attestations verify signed commitments against the staking contract before voting power is assigned. inlet seeds challenge randomization; delta sets slashing for double-signing. Cost rises super-linearly with attack scale; honest users pay a modest linear fee. Sybil attacks are uneconomic.",
+  "stamp": 6,
+  "from": "poa1BWBsGLmJ1Dv2cDGnhgeXY6Zkdd59DNXDTichMk48TwNH",
+  "nonce": 500,
+  "parents": [
+    "a88cb1d6b76d4b6dd3354d60a8ac431dff688b63e8dd1501349a54a721fe8a55",
+    "5900e847f424934fdcfb25733bdb7b8f36c3e2da423dd57a9e2c38ff4be5156b"
+  ],
+  "ts": 1796060358,
+  "cid": "poa-mainnet-1",
+  "sig": "5DNKXbFhw16wu79C6AygKhj1M2JL55ma4M5nW3uNBy85hZPEoRwV7aVgARGzE6ZVYtwYxrh29mr6XcNj5dL3dPrx"
+}
