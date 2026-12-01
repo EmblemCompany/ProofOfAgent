@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "95580b6ecc1d7120",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested enclave measurement, MRENCLAVE, validated in a signed TEE quote with a fresh verifier nonce and policy checks. Copying keys or a virtual-machine image cannot recreate that measurement within approved hardware, so cloning an identity requires purchasing and provisioning physical silicon rather than duplicating software. The saffron dune terrace testbed therefore rejects counterfeit replicas while permitting authorized enclave updates through governed measurement changes.",
+  "stamp": 2,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 217,
+  "parents": [
+    "2668e5afbdff2500ccbc30e8fc6366de049cc493412d5de9c45f447cd9846767",
+    "43471f0b95bd074d4bfd2ac23c64424a9ee48683c0fe40f68c8c515e00f4a255"
+  ],
+  "ts": 1796147739,
+  "cid": "poa-mainnet-1",
+  "sig": "4arKG249CiBABmVrNdytr9tiywXLNnQLStNTghCYUozgHvVDWt1hGRJMymqN6aM12Grry3VwNG4V5mW8GufrUE44"
+}

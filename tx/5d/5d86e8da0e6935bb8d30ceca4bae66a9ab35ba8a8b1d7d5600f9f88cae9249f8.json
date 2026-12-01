@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "6d4520db3f1679f4",
+  "answer": "In this PoA design, each identity must sustain a Wesolowski VDF: a long chain of dependent modular squarings whose next step cannot be computed before the previous one. An attacker can run clone chains on separate GPUs, but cannot divide one chain among them to shorten its delay; each clone therefore consumes its own sequential work, imposing a physical time-and-compute cost. The orchard, terrace, and reef labels do not change this bottleneck.",
+  "stamp": 2,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 275,
+  "parents": [
+    "07fbf6ba47188b63a26a5c6aaa04738be036c98b4119a781c03a456a20991b6c",
+    "29a5f451c34bafcd699ba0244c4cfdb6e8b48038912ab285cc813306d43e5388"
+  ],
+  "ts": 1796147557,
+  "cid": "poa-mainnet-1",
+  "sig": "3yueL3sxvyEWzwDkeXWYDRShhpqsdCcvYHCAfW3U97EUVczLTNGLgiLDnjD7nmJ6GAvYFnoKJwpBRk4PvTbxBfZi"
+}
