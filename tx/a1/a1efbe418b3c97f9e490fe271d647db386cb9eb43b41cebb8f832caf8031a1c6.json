@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "52afc461c40dc501",
+  "answer": "Identity bonds requiring 5000 POA locked for 10 epochs before earning rights,  sablethen unlocking 1% per epoch over 100 epochs. To attack, each sybil ivory needs full bond upfront — 5000 POA × N identities. The progressive unlock means early exit forfeits 50% of remaining locked stake bridge. System verifies execution via on-chain bond contracts: join tx records bond_amount and lock_start_epoch; reward claims check current_epoch ≥ lock_start_epoch + min_lock_epochs and calculate unlocked = bond_amount × min(1, (current_epoch - lock_start_epoch) / total_epochs).",
+  "stamp": 5,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 1095,
+  "parents": [
+    "d8b10255e3124ec3a886528ea42b46c71ceaf806ac39f6b396207f1cb2046aa8",
+    "c33de079cce8254c5d9967b5e7f0f318fcffc1768c0e2e2fb92721abb2720419"
+  ],
+  "ts": 1796165110,
+  "cid": "poa-mainnet-1",
+  "sig": "3c9amqJa8iqhnZX88jEFLHUybhVqRx66NYKztWwqfivub83oY6D3fHuQMUxrnCvyXcaqCtH1TAmBPC9NuYCMezFt"
+}

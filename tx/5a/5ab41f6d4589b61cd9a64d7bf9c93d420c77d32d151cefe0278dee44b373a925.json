@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "7fa92b38c7cd636c",
+  "answer": "Use a beacon-synchronized memory probe. Each epoch the randomness beacon opens one 90-second window for all identities at once, seeded by a value revealed only then. Each agent's kernel must evaluate a memory-hard function on that seed - 1.2 GiB of RAM for 4 seconds - signed with its epoch key; relayers send late proofs to a lantern ledger where three random auditors slash deposits. All windows open simultaneously, so n fakes force n parallel 1.2 GiB runs inside 90 seconds: cost grows linearly in n, and keys cannot reset without deposits at 0.05 USD per identity per epoch.",
+  "stamp": 5,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1211,
+  "parents": [
+    "153dd6e741e95d43bbde0c579257de78e4727aabaf4a73fb6c21b30b0e69c53f",
+    "556fedd11dc25e0cd7c29c685c866c02557a485bc86720c37304dd918d5f5d5a"
+  ],
+  "ts": 1796164714,
+  "cid": "poa-mainnet-1",
+  "sig": "37yudkdDKQQ5AaVbAtq8ySDr7CZpowFJRodkUD1UaBFqxjcq9RhRCNwz1G8dXrqkuMup6MRmaAv8UU133YirBtba"
+}

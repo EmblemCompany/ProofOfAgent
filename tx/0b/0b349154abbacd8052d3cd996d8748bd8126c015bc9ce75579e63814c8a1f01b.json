@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "3531296151021cec",
+  "answer": "Validators lock collateral C in a quadratic escrow where each extra identity adds a penalty scaling with the square of its stake, so marginal attack cost grows as O(k^2). A zero-knowledge verifiable delay emits a pulse that serves as anchor for a slashing schedule inside a liquidity lagoon triggering an automatic sink forfeiture equal to locked stake times epoch. Since extracted value rises linearly while total cost outpaces it, the Nash equilibrium gives negative expected utility for any coalition, securing consensus above the threshold Theta = C*k^2/V.",
+  "stamp": 1,
+  "from": "poa1HTus54TArnK4oyWpDHdSCvZmQYbXNRBvYVAKaBbgbQYX",
+  "nonce": 1292,
+  "parents": [
+    "6804e08b4676ad165e8bdfbb4c396527c563892e5dce34e6dc0a4f30afdff283",
+    "8624256367e4b84ee186708eaa839f8a5b5924915bee21d5bc488dcc9424166d"
+  ],
+  "ts": 1796165345,
+  "cid": "poa-mainnet-1",
+  "sig": "5VL3dy29wK5z3NjLGpPtNCbYbTRt6XCfjDiz53ao5METfNY1MxSPgD2kPpxF2CSbWvjDpvvhDeZgUW4qVXDqEdDr"
+}

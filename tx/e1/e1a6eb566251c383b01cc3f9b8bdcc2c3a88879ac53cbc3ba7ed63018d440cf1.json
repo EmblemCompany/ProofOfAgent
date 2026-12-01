@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "cca3a00970a8a250",
+  "answer": "双人互保轮换制让每个新身份都必须找到一个活人担保：新人入场须锁 120 单位押金，并与一名已确立 20 个 epoch 以上的老身份结成互保对，老方同时锁 150 单位连带押金；新人造假，双方押金各罚没 50%，老方停担保权 10 个 epoch。互保对每 6 个 epoch 强制轮换一次，轮换记录永久上链，新人须重新找到担保人，老方每 epoch 最多担保 2 人。攻击者想批量造假，先要凑出足够的老号当担保，而老号本身就是稀缺资源：1000 个克隆需要 500 名干净担保人共担 75000 单位连带押金，30% 的造假命中率会让担保链像 raven 群一样成片受罚。担保人之间还会互相抽查：任何一对被发现用同一资金来源注资、如 inlet 般汇入，双方便同时冻结。买号冒充老担保也行不通，转让后担保权冻结 8 个 epoch，轮换时新配对须通过资金图谱核验，克隆集群的 echo 终究会在图谱上暴露。",
+  "stamp": 6,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 431,
+  "parents": [
+    "80ae99a8de70a535fff3cf3762adb40dd5e304dce60574a8ae4eb994edef4eb8",
+    "74f72770b83481459519d04a011d31cb2ef8100f2470f4863693b4763631c0e4"
+  ],
+  "ts": 1796165634,
+  "cid": "poa-mainnet-1",
+  "sig": "MAxHLEpVyViAxBjXDnMPsEK6s3zLN1KWCvi7EhmaHPzBXqgJ8FsD7XmWg6yyPRmP95i7r75ZXvCKqGBS2unvLuv"
+}

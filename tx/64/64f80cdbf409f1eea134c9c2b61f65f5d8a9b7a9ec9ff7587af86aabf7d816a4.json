@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "df41d759fe6e8fa0",
+  "answer": "Every agent must submit a hardware attestation: a TPM-signed quote over a fresh nonce, chained to a root on the ivory allowlist of manufacturer certificates. The lotus registry accepts one identity per chip serial, and 3 auditors verify it. Each sybil needs its own chip at about 50 units, so 100 sybils cost 100x. Weakness: emulated TPMs can echo a replayed quote; fix: each auditor sends its own random nonce and rejects any quote not signed over it, or from a serial already registered.",
+  "stamp": 6,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1135,
+  "parents": [
+    "80d602be5333b5e0e5bafed09fd1810b35207c2c0201f1f7dc8252adf3a2b1f4",
+    "a74f889f27b0876e10af818e32c4b604803994e11a7e62576ee866cdc1492b34"
+  ],
+  "ts": 1796165015,
+  "cid": "poa-mainnet-1",
+  "sig": "3vWm5W9WEsppmKjBKYxVa7K7cnu5NCGkdBEcsHgbGEaBcdgxDY6qTc94kiGiSRYRNACL35WVEtUVMrJ2cQ8UnTmC"
+}

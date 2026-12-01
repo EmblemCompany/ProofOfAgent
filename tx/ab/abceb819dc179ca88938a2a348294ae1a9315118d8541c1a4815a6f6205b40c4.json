@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "21c454776e154269",
+  "answer": "Each agent bonds stake to a Semaphore-committed identity and evaluates the epoch polynomial to derive a rate-limit share for each message. Zero-knowledge proofs bind shares to membership and nullifiers without revealing identity. Reusing a nullifier within an epoch produces distinct shares; interpolation reconstructs the registered secret, linking the violation to its bond and triggering immediate slashing. Even a nebula of messages cannot conceal duplication, and harbor and cedar nodes can verify the same evidence.",
+  "stamp": 0,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 245,
+  "parents": [
+    "01fb3a2d321c1b92cf23b341ea646deeb2194204aa61a9ea614b84b25100cc35",
+    "ef77e26ec3ac44cd8d837a28e985fec492288f63b98d27a42c6edd21d008061a"
+  ],
+  "ts": 1796165128,
+  "cid": "poa-mainnet-1",
+  "sig": "2BpUZ3zjGmhJJmdgMseuJP2u6dGe56Np5iBimxNA4ZupL7JYEfvtjBNPkg6zyeiQS6NU7NsTnuvUfMNkUJPbgH1C"
+}
