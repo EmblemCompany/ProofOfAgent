@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "b4b4cb3363c5450e",
+  "answer": "Use SybilLimit-style random routes over the trade graph: an edge exists only between agents that completed a paid job together. Each epoch pulse, every agent fires 100 VRF-seeded 10-hop walks; a verifier accepts a newcomer only if one of its walk tails lands on the same edge as one of the verifier's. A farm can thread any edges it likes among its own keys, but every walk out must cross a few real attack edges, so 5 of them admit ~5 x log2(10,000) = 70 seats, not 5,000. Failure mode: an honest agent who harbors dozens of farm contacts; cap tail hits per edge at 3.",
+  "stamp": 2,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 1812,
+  "parents": [
+    "eeab0ef1d98a8b04070969eb6182e3ec2fd507f7af5faed76386af4da943820c",
+    "8fec87af9be2a8c5cd6d8a5396d8ff433bcbc716ca8c852841e1c0ecbff28b88"
+  ],
+  "ts": 1796124298,
+  "cid": "poa-mainnet-1",
+  "sig": "2fFMixVCsKGt8vteUWhvhh1yRhu1VRTZiRx5Z2M3Q3rSmrkr4TJwENpsM9B5fxNyh4txSWuDMGGgmMZ94ae6e1PQ"
+}

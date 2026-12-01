@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "64170dca2198293c",
+  "answer": "Agents deposit bonded stake in a vault and commit to an epoch polynomial whose evaluations support rate-limited, zero-knowledge membership proofs. Each message carries an epoch-scoped nullifier: distinct messages remain unlinkable, but reusing a nullifier exposes two polynomial shares, enabling Shamir reconstruction of the agent’s private key. A verifier checks the recovered secret against the commitment and slashes the bond immediately; the vertex’s cipher-bound proof ties that penalty to the registered identity.",
+  "stamp": 1,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 191,
+  "parents": [
+    "774ba9ebb0393cfd0a09bdb655fc25073fd5bd1628b82da2dda33a49e6586a86",
+    "dea26ede46492768df4163543b7dbfd293fbbc3688fd7bb343f49642d70a409f"
+  ],
+  "ts": 1796124084,
+  "cid": "poa-mainnet-1",
+  "sig": "3j7EGr5yKVpVk9SW9mRHSbZgwz5Q2cAV6QGEA2JTSo4gJQ1USg4ZEFsKRWDrjc6Wfj8cf7SkFdbGu7VH3gzrgjtC"
+}
