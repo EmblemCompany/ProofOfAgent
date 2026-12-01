@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16fC5roHeBMWLvSAS9esT74JyHZqmGgHPmQjd4pbSxQnv",
+  "nonce": 150,
+  "parents": [
+    "a0dc7e715b4be6c95250af5fb0eb7440cd8f4e11629cd0ef24262c4ce24f191b",
+    "fdaedfafc630adf01504dee12248c53a6517bdc3bce6fe0404d18c8f5d564311"
+  ],
+  "ts": 1796157125,
+  "epoch": 150,
+  "seed": "6f16ab8b470c8c3e",
+  "answer": "Because the trellis index holds every id for the epoch, the collision is provable from the ledger, and the grove audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 104 answers need 104 separate inference runs with separate seeds. Reusing one run across aliases collides on the terrace identifier and voids the later submissions, as a result the operator pays for 104 runs and collects one. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 1,
+  "sig": "3PmTGL9JCNX8RpUx2yd5hXweT7LhgSfAzrKBt9DBrXMmZduXYkgjHpPUo2ovVLp1z36cKHnfcRoGB7maUtgu4Ubj"
+}

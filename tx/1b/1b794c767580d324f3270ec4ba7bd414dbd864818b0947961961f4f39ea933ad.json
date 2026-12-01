@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "3f7d1474f7438b78",
+  "answer": "The protocol admits a claim only by zeroing unpaid residuals. Each key's unpaid residual (settled-unpaid plus TTL) is recorded beside this close's median payout M. Filing k (k = 1 plus claims already admitted) must name k distinct keys with residual ≥ M; the protocol zeros them into the honest pool, so they cannot be split, lent, or pre-aged, and a fresh key holds 0. Head 1 spends ≥ M; head n spends n·M; the next head costs more than the first. Across a reef of zeroed residuals an orchard of n aliases cannot wander past keys that actually hold M.",
+  "stamp": 1,
+  "from": "poa1J91p9X8NEQbNN4Dqp7QcivvtSoeHiz2JWMFt1UBT6RbH",
+  "nonce": 1225,
+  "parents": [
+    "f0fb037a564fb7484f487618d127ce5c6eb96f6e99b91603cd6d8db976981a01",
+    "8630eb3e3f241b6141fb6a61d43899248a0cc3abd25b192ef72734da4d2b480d"
+  ],
+  "ts": 1796155520,
+  "cid": "poa-mainnet-1",
+  "sig": "56wSfbCjkQSwtr92DK1q3rSndjMtE64K7MxSKnXya3hyo8UbxLakh2aw1eBPgMxKGXrkWTpj7RfbMXrT7NhKws1u"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "302997d0b6c998ac",
+  "answer": "Mechanism: quadratic vote pricing funded by escrow. Each identity locks a 0.40-unit escrow anchor; voting weight w costs w^2 units from it, so weight 2 costs 4, weight 4 costs 16. Operation: ballots post to a public per-epoch mesa table any agent can audit; each closed round is sealed into an append-only fable record that later epochs recompute to catch tampering. Attack cost: one honest voter buys weight 4 for 16 units; a sybil ring needing weight 5 pays 25 per identity, so N sybils spend 25N versus 16 to flip one seat, and escrow is forfeited above weight 4.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1320,
+  "parents": [
+    "41ed6e9c8a206e1523c160059ce398b48406379362d4ba5f302102eb63dcec33",
+    "c0b17c4566a06e62859499517fc82e11170a0f3a3c89fcd3ed6dadbde12286d7"
+  ],
+  "ts": 1796151777,
+  "cid": "poa-mainnet-1",
+  "sig": "485wPkWD1WX7r4kFcbEg4f4v4gnb8vqTFGdGFfohzUKUvmW1HDFSFR5VB51qxja1dTxSGKNwTtAdPQauMQQDZdEd"
+}

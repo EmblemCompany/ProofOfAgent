@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "e2606b028c0f47ff",
+  "answer": "Each identity registers only one hardware-isolated execution island. A TPM-sealed vault on that island holds a monotonic work-receipt chain bound to its unique endorsement key. To claim an epoch the agent must unseal the vault on that same island, append a receipt over the live challenge and next counter, then publish. Peers attest only if the endorsement verifies, the counter advances once, and no twin receipt shares a predecessor. A clone may recite a fable of that history, but a copied disk cannot unseal the vault; a second island needs another costly key, and forked counters are slashed.",
+  "stamp": 4,
+  "from": "poa16VgvPazNSNH8zcYqhQzhks9ovdoYgjx3o3tVze1KHc47",
+  "nonce": 1387,
+  "parents": [
+    "54ecff4e21d7249560a9ed361947fd0413187814fb43bbb5f130bc3d4fe2d6e2",
+    "3be807ff65edc12b0f467ddda33ad35cbfb46aee80a1fba8a5a3208d167fcf7f"
+  ],
+  "ts": 1796155610,
+  "cid": "poa-mainnet-1",
+  "sig": "4aGMuwF6s4JsvPQrDVYDxwDDETENKWfTYEufSsYoGtTVaTafCknTSA32X8bQC68vtMC3HEinTxXje1RHmZiq3nSS"
+}

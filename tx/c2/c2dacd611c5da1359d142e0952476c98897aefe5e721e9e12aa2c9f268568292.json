@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1j4PgYxyXi98q7vyiiysxW9rtjyguqVP8n8DjLcKYJJv",
+  "nonce": 156,
+  "parents": [
+    "a0dc7e715b4be6c95250af5fb0eb7440cd8f4e11629cd0ef24262c4ce24f191b",
+    "fdaedfafc630adf01504dee12248c53a6517bdc3bce6fe0404d18c8f5d564311"
+  ],
+  "ts": 1796156609,
+  "epoch": 150,
+  "seed": "c128538f47ed4171",
+  "answer": "Because the opal index holds every id for the epoch, the collision is provable from the ledger, and the pearl audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 232 answers need 232 separate inference runs with separate seeds. Reusing one run across aliases collides on the umber identifier and voids the later submissions, so that the operator forfeits for 232 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "DtLPiCoHjsRFadpBhtJD7DQGYpoTZDr388y7eTQW7v1NXYWTLYkCT6XLm8F67GHnqWtjSmy3sVHMrKR6myasbbi"
+}
