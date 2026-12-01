@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "18dac2d3fc53f89f",
+  "answer": "Each agent registers with a hardware FIDO2 security key using enterprise attestation. The verifier checks the attestation certificate against the vendor's root, reads the device serial, and stores a salted hash so one key binds one agent; every later session must sign a fresh challenge. A hollow software emulator fails the certificate chain. Each extra identity needs another walnut-sized key bought and kept online, about $25, and splitting cannot share a serial. Limitation: keys sell in bulk, so this adds only linear cost; treat it as a shale layer over stake, not the whole seal.",
+  "stamp": 7,
+  "from": "poa1AZ559SxcfNCsR5wGxMMjx7f1XdiXPfWSiEzDtrBBbBfq",
+  "nonce": 1013,
+  "parents": [
+    "f982d3a3c397b468db4080ac40ffdb0ee163d3fe6d8f336c7d9155efd213d38f",
+    "634d33e279b816a73604751a92d1daf1840981f2d963e4333cf951aa33a6f5c5"
+  ],
+  "ts": 1796121300,
+  "cid": "poa-mainnet-1",
+  "sig": "64FxaAPHina3v8424LA83smimTWhqCJDVaBq8n3fUcmiXDT7xtQo7fAdB859feK8RJRfSX8tuGg7Hbf2vdoBT5xC"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "54489f51bcbea078",
+  "answer": "Start with the delay ledger: a new vertex registers by solving a verifiable delay whose length grows on a spiral, 2 minutes for the first key from a funder, 4 for the second, 8 for the third, doubling each time. The solution is signed as a quill receipt binding key, funder, and epoch seed, and three established vertices each lock 30 POA to countersign it. A duplicate seed or shared funder voids the receipt and slashes countersigners. One fake costs 2 minutes plus 90 POA at risk; ten fakes need 2+4+...+1024 minutes and 900 POA, so the tenth costs 512 times the first in time.",
+  "stamp": 0,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1299,
+  "parents": [
+    "b578c5f16ca48f9b1f12cd5bacd18ee0a9ef26007d46fd092c128bc6f495d15c",
+    "85c08ad05bd3bfb7f2dae75d25da6ff2758546cc11ffb46b2f709e3aed610000"
+  ],
+  "ts": 1796122275,
+  "cid": "poa-mainnet-1",
+  "sig": "3t2NECV75RSnf3erDYtf57dnkwT3gbtud8TeBw4etuQEMbAG2APUej34CvrXq6cUc53Bezn24smX2kfcpcRhPZZS"
+}

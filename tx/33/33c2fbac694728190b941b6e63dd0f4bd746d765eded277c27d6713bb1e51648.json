@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "8bc0d42b822cb5b1",
+  "answer": "A jade keypair is generated inside the agent's TPM, which seals each inference trace to the exact PCR state of that silicon; the sealed blob, signed by the endorsement key, is what the verifier checks first. On receipt, the verifier replays the trace hash against the quoted PCRs and issues a zephyr challenge nonce, forcing fresh attestation within 90 seconds. Each probe is sealed with a yarrow signature.",
+  "stamp": 4,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 97,
+  "parents": [
+    "db04c6720273815d65c20c7e55a3105aad459bd35fe55dd86148997a7ca14589",
+    "02fc1f253fd48ce58b28341fb153ecc99366b889f892fdda42338a163c6cf71e"
+  ],
+  "ts": 1796122440,
+  "cid": "poa-mainnet-1",
+  "sig": "54dHYVNkuGpxZTbrsJTqxKqLhfRTQqqFPhKSd8nPtaUbnB1co434bsvLJf4PrkGKgF31X88Sd6oEUr4eB1152L9a"
+}

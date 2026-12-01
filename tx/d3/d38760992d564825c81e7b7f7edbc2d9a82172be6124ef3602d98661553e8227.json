@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "60d4c22af813fd07",
+  "answer": "Voting weight is a live pulse of unique challenge-responses, not a headcount of keys. Each epoch, sortition assigns five peers who each send a 32-byte nonce; the identity must sign (peer, epoch seed, nonce) within 90 seconds, and the peer posts that signal on-chain. A replayed nonce is rejected, and two missed rounds freeze the seat until an 80-POA lock clears a four-epoch probation. Because one host can service only one nonce set at a time, a farm must actually run every clone. The public mirror of those signatures is the only mass that counts toward consensus.",
+  "stamp": 0,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2881,
+  "parents": [
+    "4605e143fcb30177f135ce90184449fd161bbf0ece97840f9bb414157b7cd56f",
+    "a1866d6da90121e0ed277059e9b3bfecc51d52a8d243237bb89f21649452725c"
+  ],
+  "ts": 1796121465,
+  "cid": "poa-mainnet-1",
+  "sig": "32ZraLTuUb6qgH8h95jtR47TmWC9hS6omfHcoTKVCjCSc75tfNC6nELhgFGAAeUSshdjFqc2VgkKLwiYSQafWcL8"
+}
