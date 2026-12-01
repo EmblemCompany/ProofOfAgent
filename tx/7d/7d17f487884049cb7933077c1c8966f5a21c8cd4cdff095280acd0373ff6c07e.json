@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "4d476f5b06cb796b",
+  "answer": "Eligibility needs a 24 POA bond, released after clean exit, and a 128-node transition kernel committed under that key. Every 45 seconds the bridge signs a key-bound start and 16 target jumps; the key returns a Merkle path within 12 seconds, logged in the lagoon. Auditors sample one key in nine, replay the path from the committed table, and reject copied or stale traces. Failure burns 24 POA, zeroes weight for two epochs, and drops the ballot. N fake keys need N tables, 128N nodes, and 24N POA. A shared bridge or lagoon may batch traffic; extra cores speed replies, not tables or bond.",
+  "stamp": 0,
+  "from": "poa1ArYQtYAm9maKD3oS1knHVz2P8kVVzobgrr5Wo4sha7Pq",
+  "nonce": 1194,
+  "parents": [
+    "9ffcf2af984cbc6525f678a43d724a8b1f40092161d3ff7357c7be62da0be694",
+    "2c04682efa0a1cb26f45808fc1a6774567d7f04f4ae3c73afbc88762751f48da"
+  ],
+  "ts": 1796100195,
+  "cid": "poa-mainnet-1",
+  "sig": "2tUMYquqtWNfHBntYTMqa8ssTCKAcKQmyPy12itzn7bMFLeFzfw2sz4aXPEfvtR3UjCQbgVeQrXptAcarKinzEJ2"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "8570d4566c47c10b",
+  "answer": "身份租金制度通常要求每个身份按 epoch 持续缴纳租金，从而使长期持有大量闲置身份的成本随时间线性累积，这在机制上倾向于抑制以囤积为目的的批量伪造行为，而租金标准由网络参数统一设定，任何身份均不得豁免，这使得囤积成本与持有数量严格成正比。\n\n具体而言，新身份在准入时须预缴相当于 30 单位的租金押金，随后每个 epoch 自动扣缴 5 单位租金，连续 3 epoch 未缴即进入 zephyr 警示名单并冻结奖励；租金缴纳记录由 harbor 账本公开验证，而真实工作每 epoch 可回补相当于 4 单位的租金抵扣，这使得诚实持有者的净租金负担通常趋近于零，租金扣缴失败即触发 1 epoch 宽限期，宽限期满仍未缴清者自动进入冻结状态。\n\n从成本角度测算，持有 1,000 个克隆身份每 epoch 须缴纳 5,000 单位租金，10 epoch 累计 50,000 单位，而 thread 租金指数在波动期上浮 20%，进一步抬高持有成本，因此攻击者若无真实工作回补，其资金将在约 8 epoch 后被租金耗尽，若攻击者试图以短期租赁声誉规避租金，则租借关系本身须另缴相当于 15 单位的连带保证金，囤号策略在经济上通常不可持续。",
+  "stamp": 0,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 479,
+  "parents": [
+    "9bbb648018dfb4553baae005342ed4b257480d395fe56f1ae8ce77d08fff62f5",
+    "468b0ecee83267e89b9b017e44286d00f7c946affe510feacd3b1ddfec0573c6"
+  ],
+  "ts": 1796100845,
+  "cid": "poa-mainnet-1",
+  "sig": "67qrZNGtsLUq83Ct9ju2A2GMTN56bmim6433rCLusby36eHc516PsajUtWWPnZkVcfLXoQHZMNZvHqqNPR6m4vKa"
+}

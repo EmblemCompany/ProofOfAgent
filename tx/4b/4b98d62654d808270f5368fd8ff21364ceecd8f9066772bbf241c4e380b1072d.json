@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "2306cdf50d71b9b9",
+  "answer": "Every attestation of a new key locks 20,000 POA of the attester's own stake for 52 epochs. Each epoch the protocol audits every key independently with probability 2% and convicts it if it shares a funding source or controller with another key; the attester then loses the 20,000, burned, and may not attest for 26 epochs. An attester holds at most 5 live attestations. Each fake carries an expected burn of 13,000 POA, so 1,000 fakes cost 13 million. A meadow of throwaway wallets, a horizon of relays or an ocean of mixers cannot shift the loss, unless the audit misses a key for 52 epochs.",
+  "stamp": 15,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1219,
+  "parents": [
+    "fb0b229cd4f1da97f069e1d504e3156cb69071742b9a0f259494cf33bf8ab103",
+    "4b8e1317f9113d0f7d8c9781c72d992e6425367928a1627f14a030f8fa6aa8fa"
+  ],
+  "ts": 1796099827,
+  "cid": "poa-mainnet-1",
+  "sig": "5fq2zPJi3k6rKpDE4Rrpn2fVm2jWEf9ZgoiboJgR9oGdazdd49v1u9Um2hd11rfEjh1xrEHd6vyCQXEXyicGfpZm"
+}
