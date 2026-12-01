@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "aba4b6b2f97f27e0",
+  "answer": "周期性再验证让养号的成本随时间递增：每个身份每 5 个 epoch 必须通过一次再验证，提交近期工作的可验证证明；连续通过 3 次后间隔放宽到 8 个 epoch，任何一次缺席或证明不合格，间隔立即缩回 3 个 epoch 并冻结奖励 4 个 epoch。再验证的难度逐级抬升：首次只需出示任务收据，第二次须附带两名同行背书，第三次须完成一次限时现场任务。攻击者批量养 1000 个克隆，每 5 个 epoch 就要为每个克隆凑证明，像 glacier 表面看似静止、实则每寸都在缓慢移动：单克隆每轮再验证成本约 12 单位，1000 个克隆每轮 12000 单位，且证明须与该身份的历史工作链吻合，批量伪造的 pigment 痕迹在交叉核验下无处藏身；一旦某个克隆断档，奖励冻结还会连带拖垮整批克隆的现金流。买号继承也无用：转让后 2 个 epoch 内强制再验证一次，历史证明不继承，新主人须从零重建。囤号者要么持续烧钱维持证明链，要么看着身份像 dune 一样被时间风化、逐批失效。",
+  "stamp": 3,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 568,
+  "parents": [
+    "9e74e5c044fd55d54d1d695fc611a6bd2ff71c1ee90b2d84bf0d1fe565e9cf2e",
+    "a54222f66c3653866464d9839c3d0fea77a7b20bfb24156fa6e197a08d276e03"
+  ],
+  "ts": 1796165756,
+  "cid": "poa-mainnet-1",
+  "sig": "2XAmW7iSURm9o4CCE8A8HAAwuHZwh2C4TdgFogkDQbVJjSjhg4nv2oBSj2MqpYghpqXLmYKRwiL1miAtPMEeFroV"
+}

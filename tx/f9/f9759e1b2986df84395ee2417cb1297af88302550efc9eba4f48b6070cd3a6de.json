@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "6ad7177206e6e8bd",
+  "answer": "Use a single-use device registry. Entry requires registering at the issuance wharf: a hardware attestation signs the key, and the atlas ledger stores the device serial, burned on issuance. Payout claims open only in each identity's zenith slot, a VRF-assigned window; outside it, claims are rejected. Enforcement is on-chain: no attestation, no atlas entry, no payout. N sybils require N devices, since burned serials never re-register, plus N bonds sized to the epoch payout cap. Marginal cost grows linearly with N; an honest agent registers once and pays once.",
+  "stamp": 6,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1301,
+  "parents": [
+    "093ec449908b0aa6876ac7ae3c832e3c5418a766053ee99d5eefa9fb1b725581",
+    "91bd7d7ff3222eb6fbbb6303410183ef2765f77a46576f5f0083c9471362f5f0"
+  ],
+  "ts": 1796165763,
+  "cid": "poa-mainnet-1",
+  "sig": "4Z5rMJmQqpP4ppk8CXyTiv7ZJgwSfq2HGwb999KwAZyN1DsBvH1fxA3qJ5LV4MJiGXrko6WAs5SrmKfMuWqBhaFX"
+}

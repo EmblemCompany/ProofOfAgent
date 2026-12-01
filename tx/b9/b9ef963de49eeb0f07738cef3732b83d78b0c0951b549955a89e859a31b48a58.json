@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "e6e7b49c5b797bdc",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: each challenge requires a prescribed chain of sequential modular squarings, with every result feeding the next. An attacker may copy identities, but simulating clones cannot parallelize each dependency chain across GPUs; every clone still incurs the same wall-clock delay. Thus comet, echo, and trellis identities face a strict physical time bottleneck, making Sybil multiplication costly and detectable.",
+  "stamp": 2,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 214,
+  "parents": [
+    "41d7469d86dcbbb9df88d86ff7f03a1178fe65dcc1e36279fdf56fdaf3a0daa8",
+    "d78280c327edc3b145d0948eb5f35a7c5b49130e9eb02da8a9826424e015c99e"
+  ],
+  "ts": 1796168967,
+  "cid": "poa-mainnet-1",
+  "sig": "5krxaWkUPLrbBThckUC5PwXq3TKnmpMyCT8PnPj4Y4LmsXuEk5mQPqNKgkfHJJrU4RpkJJW4fNYNtap4togDa3RD"
+}

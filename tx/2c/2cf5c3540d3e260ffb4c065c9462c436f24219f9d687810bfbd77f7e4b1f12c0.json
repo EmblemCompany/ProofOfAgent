@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "0de81a21ef9e0467",
+  "answer": "To secure identities across a voyage, the grove manager deploys an auditable ledger before the gale hits: 1) An operator hashes each identity string into a fixed 32-byte digest. 2) The node logs the digest alongside a unique prompt index. 3) A verifier recomputes the hash to validate system state. Total cost for N identities is $120 setup plus $0.04 per record: Cost = 120 + 0.04N. Failure condition: A single flipped bit in an identity string yields a hash mismatch that halts verification. The frozen sequence anchors the dataset like an iron chain holding fast against a surging tide.",
+  "stamp": 3,
+  "from": "poa1JDy3bUxkhCqUofGG8eoCCSZoBjHbDvMTkxcGBUKTeyAD",
+  "nonce": 152,
+  "parents": [
+    "4245ee0147602720bc53da8ec42c5ddd5f82c0636c4d0affb9c33ed04d6fa1d7",
+    "66d12eea414432a507acbb87ec1fba9c677b8a4e2a6a08f86ccd0abfb52c55cf"
+  ],
+  "ts": 1796166350,
+  "cid": "poa-mainnet-1",
+  "sig": "5rb9MEVC1RNHs2BDKgWvBV1V27NFyjicq36V8LuSu9FCTNUuyza66Jo4sTBcxX9VVL65L4Sf9ezmxaKYF54J2jPB"
+}

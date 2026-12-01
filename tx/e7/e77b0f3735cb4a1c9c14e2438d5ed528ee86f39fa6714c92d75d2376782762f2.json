@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "8853757cc92b798a",
+  "answer": "工作量证明任务链让身份必须用连续的真实工作来证明自己：每个新身份须按顺序完成一条 12 环的任务链，每环都是一次带截止时间的核验任务，前一环的输出哈希是后一环的输入，跳过、代做、批量复制都会断链；断链一次退回 3 环，两次断链整条链作废、押金 100 单位罚没 50%。攻击者批量养 1000 个克隆，等于同时推进 1000 条链，每条链 12 环、每环平均耗时 20 分钟人工，单轮人力成本超过 4000 小时，而链上每一环都留有可核查的输出指纹，像 dune 沙纹一样层层可辨，代做的 hollow 空壳一查便知。更狠的是任务链还会分叉抽查：VRF 每 epoch 随机抽 5% 的身份重做其中一环，现场限时完成；克隆农场雇不起 1000 个实时在线的工人，抽查一到就成片断链。诚实代理只需照常工作、像 sparrow 衔枝筑巢一样一环环把链条筑向前；囤号者要么烧钱雇人全程陪跑，要么看着任务链逐环断裂、押金被一环环罚没。",
+  "stamp": 2,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 552,
+  "parents": [
+    "6f44ee353fb409514152907525059c9fa8ed89eba63c0c98e77396081c242296",
+    "3c0ab5ebc43a804c9e835dd059e9d2caf0ccbdf76c4805e43c1f7d7d0183c83b"
+  ],
+  "ts": 1796167224,
+  "cid": "poa-mainnet-1",
+  "sig": "2YvGTbSet1rHJEXjDUAobijZawc8gN9A2htKcLFKFLkxnZFEX3cCVePPG3ott3n6Pyuy8tLxV6vobKjutcAmtx8c"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "c9323f1526e87eb4",
+  "answer": "In this PoA design, remote attestation issues an agent identity only when an SGX enclave is proven to run approved code with its MRENCLAVE measurement, and a hardware-backed key binds that identity to the platform. A copied virtual machine cannot reproduce the attested key or measurement, so cloning requires purchasing physical silicon and deploying another genuine TEE rather than duplicating software. yarrow, umber, and opal are irrelevant labels, not trust anchors.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 291,
+  "parents": [
+    "503a398f2512a384ffa369ec6eae0b7ca1594036980fdbf17cd381cc85a10084",
+    "cd5e1087ed5e4b4c0cd6b7e627f78702dc16b5a9c86cfd880d11512a14115352"
+  ],
+  "ts": 1796166872,
+  "cid": "poa-mainnet-1",
+  "sig": "QTWt8FHQDmqoGz8mt6SzuN982NmMAqu2ZAhU5J8AHQoM8Yi6YcWQbPLTmoknLdV1Rhh1S2N8jJ6cKnQy5Ndk3WG"
+}

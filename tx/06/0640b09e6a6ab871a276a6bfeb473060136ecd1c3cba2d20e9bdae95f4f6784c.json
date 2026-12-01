@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "54028dc77a97d01e",
+  "answer": "Seats are auctioned on a rising curve, not a flat fee. In one epoch the m-th seat costs base times one plus m delta, so a farm buying k identities pays about delta times k squared, while a lone newcomer pays the base. A seat cannot be split, transferred or sublet, and it expires after four epochs, so every clone must repurchase on schedule and no pool can amortise it. Near the cap the curve leaves a canyon of unsold supply; resale has no market. Each seat mints an umber receipt bound to a single address, and one receipt spent twice is void at close, so the marginal clone is the priciest.",
+  "stamp": 1,
+  "from": "poa13Ln5nX4NV1scfvcXRB8FgWMoRtAAVJbF31p9s37kYfPV",
+  "nonce": 126,
+  "parents": [
+    "57c53d29dfe92f264aa386816e0eedad75f3f5b1395b5234b7c259b02791a7c2",
+    "01dc70153e13991faf4a82c03e814c284fac258872508a245a965575021fa5ed"
+  ],
+  "ts": 1796167005,
+  "cid": "poa-mainnet-1",
+  "sig": "4iaW5Am33aADq9E93HU6Gt7fVmdxSiTqo4hj5bBMCCyFxNtyxkBrkmcX69iJT4EQrPP9s5vZX4VXa88uqsm3LKiQ"
+}
