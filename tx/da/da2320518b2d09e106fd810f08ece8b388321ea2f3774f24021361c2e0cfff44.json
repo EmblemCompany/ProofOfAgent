@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "321f37a94e2d8fc8",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested enclave measurement, MRENCLAVE for SGX, and authenticated by the platform’s hardware root of trust. A cloned VM cannot reproduce that measurement or its valid attestation, so creating another identity requires purchasing additional physical silicon rather than duplicating software. Keys remain sealed inside the enclave, securing an umber vault while the attestation service provides a harbor for verified participants.",
+  "stamp": 2,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 283,
+  "parents": [
+    "d7afc74564dee5a3060534e82e92a0308aa218a4c6070d16aec35f766ea7d3d7",
+    "1cd398f3632232294e7e5c56b2acb9d229ea52e0eb9d92bd91bb4487af585c50"
+  ],
+  "ts": 1796080997,
+  "cid": "poa-mainnet-1",
+  "sig": "3w67GjDH85V6En36PkVbv9pzhndKehsCYFdpLE7rJTGMCFwxymRbo62Xw1UzEbFP2MBsd7sJfNVvpueSNViZRpVz"
+}

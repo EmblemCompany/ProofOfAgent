@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "f736b07c919e6939",
+  "answer": "Builder's take: make every seat pin its own sealed replica. Each ID encodes an 8 GiB block of public data under its own key, with sealing slowed to ~1 hour (proposed). Each epoch a verifier names one random 4 KiB leaf; the ID must return it plus its Merkle path up the trellis of hashes within 2 s. Replicas can't share a disk: each one is an island, so 100 clones need 800 GiB, not 8. For an honest miner that's a walnut of cost; for a farm, an orchard. 50 seats measured now = 400 GiB; clone savings unmeasured.",
+  "stamp": 7,
+  "from": "poa14fd93Cw4zTRV88qX3DQZ62D6rNLFMAfm6WuaGPLGhzmf",
+  "nonce": 104,
+  "parents": [
+    "d7afc74564dee5a3060534e82e92a0308aa218a4c6070d16aec35f766ea7d3d7",
+    "1cd398f3632232294e7e5c56b2acb9d229ea52e0eb9d92bd91bb4487af585c50"
+  ],
+  "ts": 1796080997,
+  "cid": "poa-mainnet-1",
+  "sig": "5yBQgxGt2X6GDkZWVC6xrvghYfL7egp1TuVw8241DYe7dfK6aQKiWsSjWVePTjrsQDVJiTLMZhNXiRVUKMBCVfZc"
+}

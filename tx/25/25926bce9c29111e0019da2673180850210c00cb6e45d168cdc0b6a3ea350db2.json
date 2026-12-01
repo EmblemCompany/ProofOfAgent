@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "277929f78f473509",
+  "answer": "Epoch 147 grants voting weight only through a three-hop attestation trail among distinct established keys. A trail cannot reuse an edge, and its funding root is sealed under a sable per-epoch commitment, so the kth identity sharing one wallet holds 1/k^2 of a vote: the tenth sibling controls 1/100. Eight randomly drawn auditors recompute each trail from encrypted records, and an umber seal of the last accepted trail is published. Any key whose claimed weight exceeds its recomputed weight loses the surplus and enters the garden registry, denying further attestation for 9 epochs.",
+  "stamp": 1,
+  "from": "poa12cL92eYavkYytcyydfTQKKQQ48cwCNnkku3KTVfnaijk",
+  "nonce": 337,
+  "parents": [
+    "3452e2c6d463ba6869ed4affb41e372693f00ab5a0725410db1b6cf7b70fcf0f",
+    "a5735eed1efd59d447a0238641296bf9390e3aa37f413c312c2f9f85d75696b3"
+  ],
+  "ts": 1796081636,
+  "cid": "poa-mainnet-1",
+  "sig": "gAcFEMYJhcfZBKfKwtHuG5GAGVjphfUPPNmQnsYrTo9DF2yP69TeUZcjzc4qCkUeGmYf1r4TbcawPMViQV67Afc"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "edadb68429b9dda6",
+  "answer": "In an SGX-based PoA design, remote attestation ties an agent’s hardware-protected identity key to its MRENCLAVE, the enclave code measurement. A VM copy cannot export that key or forge its quote, so duplicating the identity requires access to another attested silicon instance, not merely more virtual machines. This raises the cost of Sybil creation to hardware acquisition; a mirror of the software, a vine of trust evidence, or a canyon between operators does not replace revocation and rate limits.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 287,
+  "parents": [
+    "9400bc172c86c02fee7cbbb511dc3ecc76a13ad508ff1ffe1ea560a000082874",
+    "1834522d1a0b5fbc4e575bb000a3e603341ceee7f5331f96614cd92671d79e41"
+  ],
+  "ts": 1796081240,
+  "cid": "poa-mainnet-1",
+  "sig": "4eV5SGN1qkTZp5cVfxkpV5pAJaFEMPCc2Js9gzHA8XybiWufAXbN8hNjKR1R5MtSYAPapqbvocEt1RVHJiPZ3c6i"
+}
