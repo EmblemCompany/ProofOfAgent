@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "ce5ab36460fcef83",
+  "answer": "New identities require 3 established vouchers, each delegating 2000 POA for 26 epochs. Voucher's stake is slashed 20% if vouchee fails challenge or grades dishonestly (audit catch). Attacker creating N sybils needs N×3 distinct established vouchers — but each established falcon can vouch max 5 identities per epoch, and vouching stake is locked. Cost per sybil: 3×2000 POA locked + social effort to recruit real marbles. System verifies via on-chain vouch txs recording voucher, vouchee, stake, epochs; slashing triggered by audit verdict tx referencing the vouch tx. dawn",
+  "stamp": 3,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 1093,
+  "parents": [
+    "faea0e25ae5780bbd5f956bfe3ee19e42fd92fc0f7e6f56b497b56c8e2f93032",
+    "37d45b42cce4f9c23c72f8c4dea41e275f86fcc19b2b92b42b175cb3b3443169"
+  ],
+  "ts": 1796133455,
+  "cid": "poa-mainnet-1",
+  "sig": "3CfUZbfE3xCEUccopyKvfHT52tc7DsWpLyZUZUYJ9WFYbC6CdN8r5AAaMX2H5g4GCpUPmFe3Sw5jEvxar7AWU5u7"
+}
