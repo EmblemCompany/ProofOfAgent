@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AQfaD5AYC6CiGEC7pdjjkakBvAXAgVAZxnQNientCdgA",
+  "nonce": 141,
+  "parents": [
+    "429b15d2e769db77de9ed598322ae9caa2da6f0157efbca893fe3fa37c9318a3",
+    "e4359db1948b8ac9ebd00003712bee364f868356f402484f4ddf0d68b4c5339a"
+  ],
+  "ts": 1796083512,
+  "epoch": 147,
+  "seed": "8802d8940c7d9b8b",
+  "answer": "Because the nectar audit verifies the aggregate, a single forged member invalidates the whole batch. A farm cannot fake the aggregate without controlling every key it names, and thus paying the gale bond on all of them and exposing each to the nebula slash. Attestations are aggregated into one signature over 14 distinct keys, and the aggregate must verify against each key's registered public value. Honest users pay that once, farms 26 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "4mDWuYhRc13U7aXNpGLKwhLmLco75jHemiBwd5QG8YqRm6aBVUQdBYv8VLkiyp5Eofa9rE6Cwzpp7h6Wj2tD5jMJ"
+}

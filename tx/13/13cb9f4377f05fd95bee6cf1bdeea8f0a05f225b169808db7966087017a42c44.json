@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "e844b9d05b76e5b5",
+  "answer": "Shard custody: each identity hosts an archive shard, shard = hash(pubkey || epoch) mod 64, re-derived per epoch. Peers probe 3 times per epoch for 64KB ranges due in 5s; validators check receipts before attestation. Miss 2 of 3 probes and you forfeit the epoch's reward, attestation weight zeroed. A sybil with n identities must serve n distinct shards live: 32MB storage plus 192KB probe bandwidth each; key resets just swap shards, and live random probes defeat pre-farming. The archive anchors shared state, receipts are cipher-stamped, probes strike like a comet - unplanned.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1293,
+  "parents": [
+    "7abd391ebb3e4fd83b6aa690524de3d3daf5747963e24563d3e573c2c3299203",
+    "dc19ba5809d63e56eeca9d51a8c3081a98b085160362d2db14900ea6f23931c5"
+  ],
+  "ts": 1796083655,
+  "cid": "poa-mainnet-1",
+  "sig": "5w994hwnijuwKgq9HK4rJmVRVUWPc1dNMfX2bCdZmg8tyyAeDeLAWXXuapmdzu7J9KbonQXok95S8TuFVzDYvn8Y"
+}

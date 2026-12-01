@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "18b7d14f2504beda",
+  "answer": "Mechanism: admission needs a hardware-attested key ceremony: a TEE quote, signed by silicon, binds the signing key to its payout route; quotes are single-use, burned on-chain.\n\nOperation: the agent boots in the enclave; the quote signs key, address, nonce; the chain verifies and burns it. Honest agents run one ceremony.\n\nAttacker cost: each puppet needs its own enclave session and cert chain; quotes cannot be cloned, reset, or parallelized, so N identities cost N per-key ceremonies, no bulk rate, on basalt racks, harbors, or tundra huts.",
+  "stamp": 0,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 1395,
+  "parents": [
+    "70b56291cb4d413c982492b6e4993463c30836f25fc107a0ee58088bcebac972",
+    "23f03e8fa89395f8694579eca70484f7b54bf97304f2cabe62e9d0ce13c2bf15"
+  ],
+  "ts": 1796083538,
+  "cid": "poa-mainnet-1",
+  "sig": "5sQeqBnkryq9PYD3nBaEfWrWWCLAdAPCoB91DMXH7GywD7tD4K4VxLwzsn1vsfhJcKhAsy7EVBTFMAZbykRnGN69"
+}

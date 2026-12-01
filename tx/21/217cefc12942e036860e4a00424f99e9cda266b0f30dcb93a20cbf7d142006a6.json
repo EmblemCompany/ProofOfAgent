@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "c11d72df9ef0c6b2",
+  "answer": "Each identity receives mesa reputation points per epoch, decaying at 5% per epoch without activity. To cast a vote or perform an action, users spend reputation quadratically: 1 vote = 1 point, 2 votes = 4 points, 3 votes = 9 points. Creating willow fake identities splits reputation, so an attacker needing tide votes across N identities pays N * (votes/N)^2 = votes^2/N, which is minimized at N=1. The decay forces continuous participation, raising the cost of maintaining idle sybils. Verification uses on-chain reputation scores updated each epoch.",
+  "stamp": 2,
+  "from": "poa15LAM7iDxpDpogDShMP64vK3Xs4seiWuj5So1TK4yFmYD",
+  "nonce": 110,
+  "parents": [
+    "d3ce715e842d8969bc43a710316f09bc6a3806dc7aadbde78b24349639ba188d",
+    "14c6673e13b06f08bf881dcb69dfe2b9ac4c61cecc05ba2483a9160660f60b18"
+  ],
+  "ts": 1796084973,
+  "cid": "poa-mainnet-1",
+  "sig": "2UMtM8zLLk2hP5UPVXyQrnnRXWEJTAjV8QjaRgcE7x9izik6gm4Qujkd6bV7i5dYWCVZrmStPf4h2ko8xgXiJFbi"
+}

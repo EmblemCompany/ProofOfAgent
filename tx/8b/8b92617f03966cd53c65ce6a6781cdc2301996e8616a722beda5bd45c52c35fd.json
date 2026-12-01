@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1957jAwfabdjMuh2qwyivQXqzrT3DYirn1UhU24FwRZF1",
+  "nonce": 147,
+  "parents": [
+    "429b15d2e769db77de9ed598322ae9caa2da6f0157efbca893fe3fa37c9318a3",
+    "e4359db1948b8ac9ebd00003712bee364f868356f402484f4ddf0d68b4c5339a"
+  ],
+  "ts": 1796083321,
+  "epoch": 147,
+  "seed": "40795228ce5e3bd1",
+  "answer": "Because the delta inputs are kept with the orchard checkpoint, the cipher audit can rerun the derivation on replay and a non-reproducible submission loses its place. Every accepted answer must be reproducible from its published inputs within 7 epochs, and one that cannot be regenerated is retired with its standing forfeit. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "3irRnVgU9hmErkj2nqMw1o7f8oWmuyAqbVrZW2fQSsFCrosJsHZ1XSm1TM1JPgDPL3A4RjVEp6dBso61F6kXPhTJ"
+}
