@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 147,
+  "seed": "ef235f1ed6de2652",
+  "answer": "Votes count per fragment of the peer graph, not per key. Each epoch the graph is cut at its min-cut, and one fragment supplies at most one of the four seals a settlement needs, however many keys it holds. Fragments are dyed by funding ancestry: any two sharing a saffron tag merge before counting, so splitting a wallet never mints a fragment. A seal carries a 20,000 POA bond escrowed eight epochs, and two co-signers inside one fragment forfeit both bonds jointly. A glacier of a hundred clones behind one funding ledge yields one seal; the other three need unrelated peers risking their own bonds.",
+  "stamp": 4,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 580,
+  "parents": [
+    "fabdfe783d3692b1bdf09de2e4bf798b95884860954602ee1625241d8342b5a5",
+    "7be427086298af07fdfea5e248e9ad1bb04d5718ed9659c69a4bd3cbc58a371a"
+  ],
+  "ts": 1796097248,
+  "cid": "poa-mainnet-1",
+  "sig": "4fdT6vqdCcRhsGTHUsXWML4tLKoRpaMzG24YpzC6ifYVkdNbboGfUyBoCMSHs2RDnYk33oKJEnkXeQ8BJxTNFZVj"
+}
