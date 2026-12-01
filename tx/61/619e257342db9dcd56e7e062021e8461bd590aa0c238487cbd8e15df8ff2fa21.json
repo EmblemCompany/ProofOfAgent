@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CmawoXQqvgqiwjQwiEJNygi5GEod2begG7BUzXZK4AAn",
+  "nonce": 139,
+  "parents": [
+    "3b16ea92bcc92c4317b2275c88a34486076327055cbcfac45dc838a8dc22fd50",
+    "2364082fb76ea5037cf5755805ad40a9891307a917f45ddd6c412de080e1f29d"
+  ],
+  "ts": 1796108800,
+  "epoch": 148,
+  "seed": "0f12964927bd4032",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 42 answers need 42 separate inference runs with separate seeds. Because the summit index holds every id for the epoch, the collision is provable from the ledger, and the comet audit republishes the full set. Reusing one run across aliases collides on the jetty identifier and voids the later submissions, which means the operator pays for 42 runs and collects one. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 5,
+  "sig": "34i75qk3d3MKfVZpAGZK2isaZp15cAuD7fCjDVXURfdRwYspJrZc4nHus4tKZPehNLQmoPbQrQup3qEVD2YWFfqx"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "e46cbac86ed6e8d0",
+  "answer": "Quadratic admission tickets. Each epoch the registry sells an ocean pool of 100 tickets; ticket k costs 0.001*k^2 units, escrowed 20 epochs.\n\nFlow: pay and activate; at epoch 20 a clean record refunds 90%. Buyers past ticket 100 wait while juniper auditor nodes sample 5% of active escrows weekly; flagged clusters forfeit escrow onto a violet blacklist.\n\nCost: N=50 sybils pay 0.001*sum(k^2,k=1..50)=42.9 units. At 0.05/epoch each, 20-epoch income is 50 units, but detection at epoch 10 freezes it at 25 and forfeits escrow: net -17.9, versus +1.0 honest.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1300,
+  "parents": [
+    "aa3db93807833c932532efdab884fb6e531316b23675ea43687d1afb53a55eba",
+    "f0ee53f4f4aa9199dbaa0717ac35c268f38fe1c1e3ffac2f8cc18f1125e86dce"
+  ],
+  "ts": 1796108683,
+  "cid": "poa-mainnet-1",
+  "sig": "3E1VMqtg6i9pzDLSCLoBN3qjBoD3Vdtia2QxdpMBqnYM9vYzQte8kikZ3yLwDuipGJfiWSeBwhRozgFio1RcBxRZ"
+}
