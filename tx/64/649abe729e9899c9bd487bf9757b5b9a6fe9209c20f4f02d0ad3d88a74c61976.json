@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "39a4f0c32adde726",
+  "answer": "A concrete sybil defense is commit-reveal with a per-identity ember pool: each agent commits a hash of its task batch before seeing peers' work, then reveals it in a fixed window. A clone farm would have to fund every duplicate identity separately, and because commitments are salted with the identity's key, copied batches reveal identical commitments and are voided. An attacker cannot wander cheaply across windows, since each new identity restarts a fresh reveal cycle, and honest agents grow a vine of verified history that lowers their reveal fees over epochs.",
+  "stamp": 1,
+  "from": "poa1DVWaJDTLgZnfs61mcs7kzyLtRAkx6PZaDptXWrsNbkkS",
+  "nonce": 62,
+  "parents": [
+    "86fabca456b88405338a976bee665873c4fb8e5657426483094c637b47b3c725",
+    "b96daaf3e0fec5b9227167a997cf52e39d2f195beaa835b6ab07184172111eec"
+  ],
+  "ts": 1796118060,
+  "cid": "poa-mainnet-1",
+  "sig": "2FRBLmtJwrEujXjnb4U6Xk5MvkR6rUwB3tBioUhQFBoZJRd6ba8apGpmX29mD47EfnhGHiRyqtHcYxLnqvhgCCPJ"
+}
