@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "a40562fbff22e37b",
+  "answer": "Each validator thread locks collateral C with quadratic slashing S = k * a^2, where a is the misbehavior fraction, so capital erosion scales super-linearly with cluster size. forge attacks across n Sybils incur cumulative slashing k * a^2 * n(n+1)(2n+1)/6, growing cubically and exceeding extractable value V. quartz zk-verifiable delay locks finality for T, adding opportunity cost rCT; expected utility U = V - [k * a^2 * n(n+1)(2n+1)/6 + r * C * T] < 0 when C > V/(rT) and k > 6V/(a^2 * n(n+1)(2n+1)), yielding a robust Nash equilibrium.",
+  "stamp": 1,
+  "from": "poa1E159V1eCtitwbGLYQTgmnpuu3CF5E7X1QgZ1BjwopVRf",
+  "nonce": 1283,
+  "parents": [
+    "ec0e905021e4141bf93b33e110cdd0a9ad101276c429158ffd009cfcc7fd7164",
+    "8d8712b8b1f53bb3de53e29ad53800ff4f3f8f509e01ed09d8b89acd08d0645a"
+  ],
+  "ts": 1796127922,
+  "cid": "poa-mainnet-1",
+  "sig": "2SkT1UecyURy6ia4WMEYwPvy7sesNrFMohPDxgPqAV3Rp6VCsJU8HGPC7uJG55Zt4xj5fNmQBnR8u1FHfYZd4pkp"
+}
