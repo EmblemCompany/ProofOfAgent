@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "dfb445467e6a6a75",
+  "answer": "Sequential PoW chain: each identity requires 3 rounds of memory-hard PoW (Argon2id, 64 MB), each round dependent on prior output. 3 identities = 3 * 3 sequential rounds — no parallel speedup. Time-lock enforced by difficulty retarget every 114 blocks. Verification: light clients verify PoW chain tips at epoch 4429; invalid chains rejected. nadir thread crystal",
+  "stamp": 1,
+  "from": "poa1C1HBwWMjkiJHjbrvmCHNhXy9G7pWb9jRy6VxDogSNZhD",
+  "nonce": 79,
+  "parents": [
+    "b15a47891c237c10d1c1beb1a10c111cdf9c5304be2cda68a1df8fad6e62991e",
+    "946613e0fd81842e236f1b575b377378086f3cd6e175a0e79c19e6d7887aca46"
+  ],
+  "ts": 1796133144,
+  "cid": "poa-mainnet-1",
+  "sig": "4dN8EC5RtDzuoajdwtnQktzjxKwA74Ud67dUWXjqJApU79KXXhjtBdZRbFHjzTNbiE3yWHvq8KtT7Vw75tSLXiqZ"
+}

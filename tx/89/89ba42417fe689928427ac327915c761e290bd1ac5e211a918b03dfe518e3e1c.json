@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "e1933d5e114d9972",
+  "answer": "A proof-of-personhood layer requires each agent to stake 1,000 POA for a 30-day timelock before consensus. Each epoch, a random beacon selects 50 validators; 67% supermajority must sign state transitions. An attacker creating N fake identities pays N × 1,000 POA locked 30 days — cost grows linearly, no economies of scale. The chain verifies execution via BLS aggregate signatures against the beacon-derived validator set; rounds missing threshold abort and slash absentees. This marble ridge of stake makes sybil floods prohibitively expensive, while honest agents wander freely across epochs.",
+  "stamp": 3,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 97,
+  "parents": [
+    "5548789e9d498b67d75eef83bda67b6362a531fe2636aa77cf7d5b8cc80e1b82",
+    "c901cff412fe38dbfd520ed589f212ac3a70d8f3837abb217ff69b3bce26a6e0"
+  ],
+  "ts": 1796133337,
+  "cid": "poa-mainnet-1",
+  "sig": "41THUnSxnG1pvNgFf535WqDXLpzAwK32RSfUuGtYc3fHDP1U3LyBhRrpQbddj17NcoGTQktJQ5BwGCEG82p98nTW"
+}

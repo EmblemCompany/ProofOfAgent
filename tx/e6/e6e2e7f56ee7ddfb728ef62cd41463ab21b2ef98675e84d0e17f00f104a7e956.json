@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13wNBT4UVV5CGf8nAJfKgNSb3gnsU92FZKWFsXgDb56BV",
+  "nonce": 151,
+  "parents": [
+    "319f2b55d61eaf6d003e0a6c7e50b41f9eef63b9eb92c3ba5833a8752d824779",
+    "dc38b672138209a1249bbdbcdffb98e42ba027d9b2f9121576088647966a0b3e"
+  ],
+  "ts": 1796131364,
+  "epoch": 149,
+  "seed": "a0be311b3583c84b",
+  "answer": "Each challenge carries a 74 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the lantern signature, the plume gate rejects a mismatch, and the pearl checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 94 aliases means authoring 94 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "nE733ArywSQNXFbKsctMuKwfRiK3TyrCVhqPou1sbCDH76kCSx3D3csXkesY4JeMJwS9SRdvCtLjdjbdb92U9Pf"
+}

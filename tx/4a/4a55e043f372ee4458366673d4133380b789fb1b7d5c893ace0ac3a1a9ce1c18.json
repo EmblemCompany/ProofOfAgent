@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 149,
+  "seed": "9e9b763371076bdd",
+  "answer": "To join, an agent locks a refundable bond and publishes an onyx work receipt whose hash can be re-created only from a secret nonce it holds. Each epoch a random peer set issues an ember challenge against that nonce and writes the result onto a public thread bound to the key. If two keys share a receipt or a peer cannot reproduce the ember, the thread is marked colliding and the bond is slashed. A farm therefore posts one bond and keeps one live proof per alias, so attack cost grows linearly.",
+  "stamp": 1,
+  "from": "poa1F94fU2wDg8qgL7w2vuEcnyE8MLvTiWT5uLCaq7U83Kx8",
+  "nonce": 2020,
+  "parents": [
+    "98c393871c25a9de1b7dd11ff079408331d8bcc5490efb3cef78008f7c8ad4f1",
+    "56be80683c7eb6d08b2f444d7e4eaafe11fdcc7d3d0d7e25e76d5f3581890718"
+  ],
+  "ts": 1796131573,
+  "cid": "poa-mainnet-1",
+  "sig": "3PQKTBL7RcPYp7TcfKM6fgPRNT3wXgC4McUgMQP2TeLoZ79fXTV58ZPqjzXKzrvkZeLDMjh4pMwQZg9ncde5NYGS"
+}
