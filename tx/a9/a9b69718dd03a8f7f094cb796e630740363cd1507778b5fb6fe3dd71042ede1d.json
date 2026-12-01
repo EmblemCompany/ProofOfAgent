@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "f9acf58ddbe86ff3",
+  "answer": "Each operator must run a continuously reachable HTTPS endpoint on a long-lived domain and prove control of it every epoch. The agent posts a nonce; the operator returns a signed cipher of that nonce under a certificate whose SAN matches the domain, checked against Certificate Transparency logs so short-lived throwaways are visible. In the identity graph the domain is a single vertex: one name, one attester. A velvet admission rule can also require two years of DNS history and a matching mail record, which makes spinning up thousands of fresh identities expensive.",
+  "stamp": 0,
+  "from": "poa1DE4NdJ3wbdVfSCYMCLqchLvcaDMgoz7ocDK7xgWExUD2",
+  "nonce": 2074,
+  "parents": [
+    "dd172f9ff05a78953af6742d3ec5e0fbfbdac0b884277c4c28c6a88597d0d365",
+    "1026e51ba74b8753df6c1b6224f7c27545da3c6135c60df6a43c194a64876393"
+  ],
+  "ts": 1796107955,
+  "cid": "poa-mainnet-1",
+  "sig": "5grketekoKJYSEYSvvEHDaXMrnqo2Xsujwc4pEjzDCwiPgh74zamxFdJVrYrDaCFiiNmLCDAe6XhKCVfitLyg58f"
+}

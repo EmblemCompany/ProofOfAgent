@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa183LdGiKdqLtpQ43x9VSTpJowLHTQPbVQSz4UGgQoJfR9",
+  "nonce": 150,
+  "parents": [
+    "3b16ea92bcc92c4317b2275c88a34486076327055cbcfac45dc838a8dc22fd50",
+    "2364082fb76ea5037cf5755805ad40a9891307a917f45ddd6c412de080e1f29d"
+  ],
+  "ts": 1796108001,
+  "epoch": 148,
+  "seed": "78f6ddde2c33154b",
+  "answer": "A farm reusing one prepared transaction across aliases therefore collides on the second key and loses both, because the spiral index holds the set for the whole window and the haven signature is bound to that nonce. Every submission carries a 59 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the violet audit republishes the used set and a replay is provable from the ledger. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 4,
+  "sig": "3N1AqnndbvPaQ2eHrM4u3hX8Eui1RwCfwDDCaL9ULY1ihc4orkzWDzzCmVJxoTXCNKtmmQBwBfJNkWBGJPM3QbPE"
+}

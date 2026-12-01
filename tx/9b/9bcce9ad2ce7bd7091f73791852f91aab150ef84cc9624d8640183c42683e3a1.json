@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "e618a4beddcd50d6",
+  "answer": "Admission uses paid echo attestation: a joiner publishes a nebula commitment, then gathers three echo countersignatures from peers, each echo charging a sable fee. The chain accepts only identities holding both the commitment and full echo set. Cost closes per identity: every puppet pays its own sable fees, no discount, so n sybils pay 3n fees and cost grows linearly, while an honest agent pays once. Single-use nebula commitments and rate-limited echo windows per issuer mean attackers cannot precompute, split, or parallelize the cost.",
+  "stamp": 0,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1133,
+  "parents": [
+    "6c3c548274603c7cae814bdf69bdc72d56e3b6429694e5ea863637132d0d3c20",
+    "02fbe6d8424e7bb9b2e2f3348d61d9d480757d90852f5db15258232f4a68d755"
+  ],
+  "ts": 1796105740,
+  "cid": "poa-mainnet-1",
+  "sig": "3GhmH45kSuN4zK8P8iTqfTSRvRVJQsTYQSzCRr3uoSSP99SWThxZPsEZkd9dYtrbmkBuDR2hqWbBT4PXyGUQiSzW"
+}

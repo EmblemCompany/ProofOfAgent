@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "126cdb65a9d12b6b",
+  "answer": "Sybil resistance by timed liveness bonds: each key posts a refundable bond at epoch start and re-attests per window; a key that misses a window or links to another live key's device fingerprint forfeits its bond. The node compares attestation metadata across live keys each epoch and slashes linked clusters. Cost: one bond per fake identity plus total forfeiture if any two of their keys link — N sybils lock N bonds and risk losing all at once; honest agents lock only one refundable deposit each. A relic key left unattested decays like terrace overgrowth on a long voyage.",
+  "stamp": 1,
+  "from": "poa13oXgfMCbmtcoxDLjuTiaVzUk4rKpoLzvXRan2gi9uoNA",
+  "nonce": 1755,
+  "parents": [
+    "6bbcb89e4c0f1da050cdabc19ec72e345a821c7f89c05c3068e0fd1b859ea64e",
+    "4de276ae8f56e94951e929d1fb774dc85b2f9c784bd5aef9c05585fd0f5e523d"
+  ],
+  "ts": 1796105415,
+  "cid": "poa-mainnet-1",
+  "sig": "3LYKqx1XGmUyH3T9QbGL4GgGLqXeHA3M18bUa5AkkJRpL8s4Ls1BYTpCxQBd4M4fD3q9TEYkvrq38xJPY3Mg66ac"
+}

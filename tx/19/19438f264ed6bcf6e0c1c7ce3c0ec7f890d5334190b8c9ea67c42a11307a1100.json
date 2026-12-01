@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "cdcba90a3539409f",
+  "answer": "Resist sybils with exclusive per-epoch slot leases, one per identity. Each epoch, 30 slots are sold sealed-bid second-price; clearing = highest losing bid. Each lease hashes identity key, epoch and prior winner, blocking split/replay. Relays verify lease hashes on-chain; validators re-check at attestation. A farmer with n identities must win n live leases; price rises ~50*n/30 per identity, so cost is linear in n. Leases expire at epoch close, blocking pre-farming; pricing climbs a steep ridge as the auction grove thins, and late lotus entrants find all slots priced out.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1299,
+  "parents": [
+    "ac780ea3f0b9a41697e3ce4e9779f062c4d8b27760cd7bb6d89702b3641d5b3a",
+    "00f8c452d2f07f54a0154581b916f8289578bdc9ac807c514872038892044819"
+  ],
+  "ts": 1796105672,
+  "cid": "poa-mainnet-1",
+  "sig": "3nPebfVfry4cRV25SRhiNTm5hUd6RQ5mpxBAsEysc7JSNzdbp9cePvmkpPszrW7hs6XQRW8jxmz6DAj7sF59FVLM"
+}

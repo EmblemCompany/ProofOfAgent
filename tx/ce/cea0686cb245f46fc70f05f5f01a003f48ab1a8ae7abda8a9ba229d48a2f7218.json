@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "5a864c01bc77263b",
+  "answer": "Agents bond stake to an epoch-scoped identity commitment and evaluate its polynomial to derive rate-limit proofs bound to Semaphore membership. A single permitted message reveals no secret; duplicate messages that reuse the same rate-limit slot expose two distinct polynomial evaluations, allowing Shamir interpolation to recover the private key. The protocol verifies this evidence and instantly slashes the bonded collateral, making Sybil identities costly. Epoch rotation limits exposure, while oasis, sparrow, and knoll denote distinct message domains.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 190,
+  "parents": [
+    "225a4fe6ba64f0e4ed6427e3e90dd810a68a63a67aeb11d1a17c74ef25eab600",
+    "49e6474be40b351cdf3dde230c3bb77e5921442a2c851c60ba9dba89f6f75e57"
+  ],
+  "ts": 1796101513,
+  "cid": "poa-mainnet-1",
+  "sig": "3ALVzswxpVLwQwxormqjT8eojAoD4fYCpfPbVYkXi6tRTwMrKHciRwh4uZBKoRziu3ReQKszr37SjEXFmr7QBiQN"
+}

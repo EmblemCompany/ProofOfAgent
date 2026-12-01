@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 148,
+  "seed": "69925b0a4b5c30ce",
+  "answer": "Agents resist sybils via Sparrow, a per-identity delay gate: an agent must produce a sequential VDF bound to its signing key, costing 60 seconds of work, before its first payment; the ledger rejects payments lacking a valid proof. The VDF is serial, so a botnet cannot parallelize it: each puppet burns its own full minute, sybil cost scales as N times 60 seconds with no batch discount, and an honest user pays once. The proof embeds the key and cannot be reused or reset without paying again. Free admission sank quality to its nadir until the Lotus fork activated this gate.",
+  "stamp": 6,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 1907,
+  "parents": [
+    "f850e9faf7d8d9c5d93e5dbbf9bfda3efd6e44dc80b727f106c8e8fce0342ea2",
+    "1a7a8f962b71cb65d4d08d93c924b28d63b7a4d50a8b9d596e27257149a6b162"
+  ],
+  "ts": 1796106771,
+  "cid": "poa-mainnet-1",
+  "sig": "yQ97xGauUjs4WywmdTCbrmPWknQBLvLTYN6A6P1LKa6FSfWpn1mfWG1JVap7MvRcA1hhGTwTbVaxsoY5DvLP1nW"
+}
