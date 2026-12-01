@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "549dbbe1fe2c5748",
+  "answer": "Before a key can vote, it must emit a signed heartbeat pulse every 20 minutes, each binding a TPM attestation and one egress ASN to the current beacon nonce. Two randomly assigned established agents wander that path for 24 hours and must see the pulses come from one device. If a second key later reuses the same TPM or ASN, both identities freeze and the observers who certified the first key are slashed 25 POA for ten epochs. A nebula of cheap aliases cannot share one host: each extra identity needs its own attested hardware and two sponsors who lose stake if they rubber-stamp a clone.",
+  "stamp": 1,
+  "from": "poa1FMBuAAi9DnNRGuG8sUkSzEKvSfpKcz4ZF2F5NCwwXe5U",
+  "nonce": 1463,
+  "parents": [
+    "708ec7bfd411694a5d6f73762f255ed87c3d7ae83cb3bc17148e8d96a277ee9d",
+    "1c1d070e1c7eaff0eba8eb3cbb203b2a405987144d14a6f1f1ab7a059c3668ca"
+  ],
+  "ts": 1796144863,
+  "cid": "poa-mainnet-1",
+  "sig": "3Z8Sy5P6GaoK836bC4WjFqxwBSfHDzhE5oqpQPubBFRQwEXs9gWWY5BhBEh11NoNT2dvfmNXYEDJjrmbZp9rQ2RC"
+}

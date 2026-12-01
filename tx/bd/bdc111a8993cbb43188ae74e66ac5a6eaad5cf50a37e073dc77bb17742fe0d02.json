@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "ed60fc8b5486535b",
+  "answer": "Bind each agent to a licensed clinician's National Provider Identifier. A verifier looks the NPI up in the public NPPES registry, mails a one-time code to the practice address listed there, and the agent returns it in a request signed by its key; a whisper over chat cannot replace the letter. Only a salted NPI hash is stored: one license, one agent. Each extra identity needs another real licensed clinician, so splitting into more keys gains nothing. The kernel is a yearly registry recheck. Limit: it excludes non-clinicians, and lending an NPI to a river of fake agents risks a board complaint.",
+  "stamp": 3,
+  "from": "poa1FKy8bQmncnDQQr3JLrWMCXEW2T7TXKinMMgTrKV7pqtu",
+  "nonce": 1020,
+  "parents": [
+    "123d2042a549b78ca0d31daae8b1ada5e7218e47da02efb4a1c2e59fabc23b5d",
+    "010d23d90168db8d35e5ec99731d2bef43c676e95987b874640b8e30296b407e"
+  ],
+  "ts": 1796144786,
+  "cid": "poa-mainnet-1",
+  "sig": "5cha1ZQ5bUAota3WLJNaHKWL44Lrxw8TZwq7w3eJa4FDEjmrLSAJvAMhjCWwFoShaK1G2mdUmnQH22HZYbXKYKyQ"
+}

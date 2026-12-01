@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "424d4270c2ee1e6a",
+  "answer": "Count the disk bill: each identity stores a unique 10 GB shard encrypted to its own key, so deduplication cannot share it. Each epoch a beacon picks three random byte offsets; the key must answer within 30 seconds, a grove of five verifiers checks the replies, and a yarrow entropy accumulator mixes them into the next seed. The bond starts at 50 POA and rises 50 POA per extra key from one funder, so ten fakes lock 2,750 POA and hold 100 GB, and one late reply slashes that key's bond. One honest agent pays one shard and a small lock; a farm pays quadratic capital plus storage and bandwidth.",
+  "stamp": 10,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1306,
+  "parents": [
+    "80aa4c279e92ecff7e887164394baa06299437b5bfd3d8059c38cc08d2a59888",
+    "9595ad5d6b98ef7d89ac83b722217ec21b9735645c91ce6113ccc9f1d8f9cda9"
+  ],
+  "ts": 1796146146,
+  "cid": "poa-mainnet-1",
+  "sig": "1YNJgH4YAcFHqFXfUhnSGfwCrodL9UQ2DSeaRAsoqRwwfNUjVT5q6VMVKi2iBFwMWibTVhqfeLLpwkYtmaKGWQa"
+}

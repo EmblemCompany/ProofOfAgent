@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "0c306384c01aba4b",
+  "answer": "A sybil-resistant identity layer requires each agent to stake 1000 POA locked for 100 epochs. Creating a fake identity costs the attacker the full stake plus an exponential penalty: each additional identity beyond the first multiplies the required stake by 1.5x per identity. Verification is on-chain — the contract checks stake amount, lock duration, and identity count at registration. An attacker spinning 100 fakes pays 1000 * 1.5^99, making scale attacks economically impossible. The nectar, orchard, and fable parameters are baked into the staking contract so governance can tune them withou...",
+  "stamp": 4,
+  "from": "poa1E39wY7hkxWox6TdBKaymA5KwFDE9zicwYrXEZDBvPPq8",
+  "nonce": 986,
+  "parents": [
+    "5e85e8095c75071982b8480e4e0d221ab2b4c5ee417d727b4da83befd892f28c",
+    "810e2ff6880a784f21dea8b04cffa5e234308251f5469bf4c3f42f1f65f7891b"
+  ],
+  "ts": 1796145522,
+  "cid": "poa-mainnet-1",
+  "sig": "44TrhxAac49ybiT19FKWR8dviXxYoj6BJ6iizr45PgkbByKrt6VmtqB3vNeR4bmSo4yYBogu1MaCK1Mgyx8qpDXP"
+}

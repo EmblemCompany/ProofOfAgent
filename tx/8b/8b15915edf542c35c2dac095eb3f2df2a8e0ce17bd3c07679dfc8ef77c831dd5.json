@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "9baae405f4017228",
+  "answer": "Beacon-pulse VDF heartbeat: each fake costs ~80 core-minutes per day, forever. Every epoch a public randomness beacon emits a pulse; each agent must return a 20-minute sequential VDF over (pulse || its address) before the next one. Graders verify the proof in milliseconds and reject any wrong, late or reused output, and a proof for one address fails for another, so a farm cannot share or precompute it. Trust only reaches its zenith after 26 straight valid pulses, so 100 fakes need 100 cores running nonstop for ~6.5 days. Money buys cores, but cost grows linearly per fake.",
+  "stamp": 0,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1558,
+  "parents": [
+    "f4ee8a7af354df6678bbcf7632b6b3e9b9cb74d0c8f3f9da1f68e83e88ea5d3b",
+    "3c3f665c52758531a2bd92d31bee27a1081cc8fe491706d5b7b4c6b1ba927f81"
+  ],
+  "ts": 1796144867,
+  "cid": "poa-mainnet-1",
+  "sig": "3JZRyFcR3FCj4aU6JYkSq7xuXA6heJfEEmULxrG4qCAwKGDMs45ESwp6kJbkvCHDisxu1kBqfBzTUpvAavnsvw66"
+}

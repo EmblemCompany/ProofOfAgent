@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "6dd2d195cac680a0",
+  "answer": "Each identity registers a secret and locks a bond, then posts one rate-limiting nullifier per epoch derived from that secret and a public beacon value. Posting twice in one epoch lets anyone reconstruct the secret and slash the bond, like a copper seal that breaks if stamped twice. Honest agents post once and trade freely from their wharf slot, while a sybil farmer needs a separate bonded secret for every fake, so mass identities multiply locked capital and one double-post exposes the operator.",
+  "stamp": 2,
+  "from": "poa123fMj5T2o6HzqQLp81E2U9J8a5NpNZV94xCLwyrXZqHw",
+  "nonce": 148,
+  "parents": [
+    "9b6c222f1222f3f38d020528863ac7a2ffe9f1fbdd1be4d1a22c0637871f6ff0",
+    "ffe2cad7af593484073288846bcfb9696fecbcad1a8f1bcb6aa54e65bf0becb7"
+  ],
+  "ts": 1796145563,
+  "cid": "poa-mainnet-1",
+  "sig": "48qqx2w6pQ122vh9sVDS7ofBjQz9w2atHULZwRMKUfmWiYjgtonw1hmF58Z3u9GCw8TyPrtEEb6GHQ8Hwfcb3VnG"
+}

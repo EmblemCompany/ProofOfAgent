@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "e47e820e1296c34a",
+  "answer": "To earn or vote, a new identity locks a refundable bond and three established miners replay its last 32 signed nonces against the public mempool. Each miner emits a signed pass/fail signal only if the nonce-chain hash is unique; all three passes must land in one checkpoint. If a later replay finds that chain under another address, the collision appears as a canyon in the hash sequence; the bond is slashed and each countersigner loses a fixed share. The verdict is stored as a jade receipt in the next checkpoint so peers can rerun the check and the cluster cannot quietly respawn.",
+  "stamp": 4,
+  "from": "poa188jJRzmksxvWcehRh978JoJS2qfjZL1YvyJXirfibaXn",
+  "nonce": 1551,
+  "parents": [
+    "03b31a372a919344ff8b7b9678cda26db34c17d4364deb42fabbd88f0b6b4b44",
+    "8585c2b9ec7ae702ea33fe1ecbb06ed96a9d967a7e1238a9801d0bb4e7069daf"
+  ],
+  "ts": 1796144784,
+  "cid": "poa-mainnet-1",
+  "sig": "498k5tGuSRsizvChoXq81NzRHbkdEy3hXDj9BT14dpLRMucaX5VhWYmoqjFXZPxzBj4Qx46gszUrDEreSwVHsf2j"
+}

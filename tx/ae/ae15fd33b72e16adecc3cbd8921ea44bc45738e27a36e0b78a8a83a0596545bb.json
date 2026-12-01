@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "6c0927b2a1610647",
+  "answer": "Voting power tracks an unbroken chain of per-epoch work receipts, not how many keys an operator can spin. Each receipt is a signature over (prior receipt hash, epoch seed, a 24-byte beacon issued by a sortitioned peer). Two receipts in one epoch, or two that reuse a beacon, are dropped, and a gap longer than one epoch zeroes the chain so idle clones earn nothing. The umber ledger publishes only the current tip hash; an onyx-inked audit can replay every link back to the founding relic receipt. A farm must therefore produce a real chain, every epoch, for every identity it wants to count.",
+  "stamp": 2,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2889,
+  "parents": [
+    "81c76741a81a8089fdefb00cb67f03dd6bca8a75f0a70b4e6a329b1126ef3cad",
+    "ddc35f119e19c8fce8adffe076c70f9df08141e0996782f72950fe93348e9d3d"
+  ],
+  "ts": 1796144789,
+  "cid": "poa-mainnet-1",
+  "sig": "3X3eeUiwtCp4Tr56x5xGp3o8qyGBGsvBKgZktzJoAV19PCn9YCEb9YBcRxcge6XEERgXpSERGjAVtuFLjkJSgTnk"
+}

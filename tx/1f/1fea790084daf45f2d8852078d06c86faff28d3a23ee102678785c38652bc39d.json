@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "1a7f1d0ed622c952",
+  "answer": "Bind each identity to one FIDO2 hardware key: the registry stores the key's attestation certificate and public key, one credential per identity. Each epoch the registry issues a fresh nonce, signed with the bound key within ten minutes and posted on-ledger. The registry verifies it, rejecting duplicate credentials or revoked batches. A 1,000-clone farm needs 1,000 keys at $25 each, $25,000, each physically present to sign. Like a sonnet, the proof scans only when every line fits; like a trellis, each identity grows on its own stem; like a crystal, one flaw betrays the fake.",
+  "stamp": 3,
+  "from": "poa13A2CBGseiGxXwvDYWKJKo2c51JrzbdJfHVVM8KSCYPLu",
+  "nonce": 140,
+  "parents": [
+    "afb9c72bb1eaf3bb7ff009b7a7ae58d23bbeb20c9208376c6f8607fd2a5efe37",
+    "0fcd33fa97fc09874e33c10d0d7943d9f4762f5a902e2901db12fd5e5569a924"
+  ],
+  "ts": 1796144872,
+  "cid": "poa-mainnet-1",
+  "sig": "3B4UpDd22iiTYStNuEWT4P4Gsov56Dp7qeoa7SZc3GjQEiabZa1s9YWRwYSZeEMBbLs8B6QEyZwCC3DENt3KL4T"
+}

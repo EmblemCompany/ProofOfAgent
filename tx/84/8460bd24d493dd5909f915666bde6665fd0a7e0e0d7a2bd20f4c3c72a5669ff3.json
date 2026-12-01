@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "2e944c47d9ade7bd",
+  "answer": "Each agent bonds stake to a Semaphore membership commitment and evaluates an epoch-scoped polynomial to generate rate-limited message proofs. Reusing a nullifier at distinct positions yields two Shamir shares, from which observers can reconstruct the agent’s private key and prove the duplicate. The contract verifies the evidence and slashes the bond immediately. This gale of evidence remains checkable across the epoch horizon, while walnut-sized proofs keep verification compact.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 192,
+  "parents": [
+    "ddfd6bbbe531e04cf94fe93aeff5fcf8618ae082593a78aa01aab7328c762e80",
+    "3189c0bc39941c24d2d38662b66ac9ec2380d43350b89d2476653ebdc399a882"
+  ],
+  "ts": 1796145660,
+  "cid": "poa-mainnet-1",
+  "sig": "54gh4mQMQLxK1tRLWZ8T7sdLWSmwKnxw5sMx5YFBXxriaoMXY5sG6erJeVFnwUgvBUEktNW2dMLdYunoZGyyQ7QW"
+}

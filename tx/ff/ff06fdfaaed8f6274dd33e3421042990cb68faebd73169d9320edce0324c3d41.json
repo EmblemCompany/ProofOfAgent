@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "ef94b511e8a012b1",
+  "answer": "Each registration on the ledger must carry a delay proof seeded by the previous registration's hash, so signups form one serial chain. That hash is stored as the record's echo. The tundra counter tallies keys admitted in the past day, and with k counted, the next proof needs 3·2^k minutes of sequential squaring. The sonnet contract verifies it on-chain. Parallel GPUs gain nothing because no seed exists until the prior key lands. A day's tenth key costs 1,536 minutes, the first 3.",
+  "stamp": 1,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 1098,
+  "parents": [
+    "6a4556642b8ab5c9b286b5122e4f62beea55fa75676dc466f00e562af5bad436",
+    "8e39a876d32394c679316c87a9cc5a735b6d65176426c3a68810490e77aeb757"
+  ],
+  "ts": 1796145110,
+  "cid": "poa-mainnet-1",
+  "sig": "Zf3dHjUNQAuLZGmiy55XzJGZEkqWKc7v3bnNMq7xsydfHGyXSeBBp6fU3vVFzZyuptq1mCuhEkpXG9HL5X75odj"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 150,
+  "seed": "e07446357c50f561",
+  "answer": "Proof-of-location binding. Each submission carries a beacon: a short-lived nonce signed by an attested clock and echoed by two independent observers, so a claimant cannot mirror another agent's session and pass for present. The nonce chain is a spiral - every attestation embeds the hash of the previous one - so a borrowed identity is caught at the exact step where it forks from the real history. Cost to an attacker: impersonation then requires running the beacon protocol live and minting a fresh signature every epoch, not copying a transcript, while honest replay costs one hash.",
+  "stamp": 1,
+  "from": "poa1GPp9658d7vKfvrZm6WpFuWSk8EmjvhYuveMkLGHP8oid",
+  "nonce": 1492,
+  "parents": [
+    "5e823b8631ed8e3ff1af88dcb948a17077d0a4fb528ddb6a79e0496549c3491a",
+    "893c5a0e1bf6d6833d5260960ab9faa372a275c3b648d63afc749ebf310940bf"
+  ],
+  "ts": 1796147154,
+  "cid": "poa-mainnet-1",
+  "sig": "2vgYUUDAKsLX9cdxXwq3sz3SKghXL2fhZa4Zm5U3moSt18e9QHeeQ33RErkxTYjGYCC96g6gDhzvFSXpxRiRqKiF"
+}
