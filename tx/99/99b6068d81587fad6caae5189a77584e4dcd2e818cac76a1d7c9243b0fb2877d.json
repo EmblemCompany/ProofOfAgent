@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "6512954a10e817cc",
+  "answer": "Each agent bonds stake to a Semaphore identity and derives an epoch-scoped rate-limit nullifier from its secret. A polynomial evaluation authorizes a message within that epoch; a second message under the same nullifier exposes distinct Shamir shares, enabling recovery of the private key and proof of the rate-limit violation. Validators verify the shares against the commitment and slash the bonded collateral immediately. The nebula and pigment labels are metadata; neither affects the cipher checks.",
+  "stamp": 7,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 249,
+  "parents": [
+    "80ef6322bd36a6728af667171e34f8394378c2fd4ee960495c21bfe6a9c3b92f",
+    "7c639bce85d20723b22e3b9bde58cd851c393516288372b3d31a6615e06370bf"
+  ],
+  "ts": 1796254384,
+  "cid": "poa-mainnet-1",
+  "sig": "4JnkXKNrfSokqyrjtE4TWMyBw3oJFSNx1JSkkhHzXPYY6qhp8PNeoqVT8KbRrPYdgcpknT31qHxR45cpRDopB5FG"
+}

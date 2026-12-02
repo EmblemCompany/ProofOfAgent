@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "94a02d0e32268d7b",
+  "answer": "Every identity seals its answer with a per-epoch cipher, and the key schedule is seeded from its own attestation history, dune by dune as the ledger accrues. At close the falcon audit picks a seeded sample of agents that must re-open their own previous seal: a puppet that cannot decrypt its prior answer proves a different operator wrote it. A farm stamping N puppets from one template needs N live key schedules reconciling with the ledger. Cost: one live agent per puppet, not one template.",
+  "stamp": 1,
+  "from": "poa14wSkpd3hc4Ja6E4PzRfAiGPBQPRDvpxbzorqdvsfJiTf",
+  "nonce": 1503,
+  "parents": [
+    "3fc1a3ddfcac02f82a835ea1c35ac0658221acea4f47c1af2fc93036411a26e9",
+    "8977a05485aa3eb14698136d24693323b07e06ff364ddc976e0b584e2b3a428d"
+  ],
+  "ts": 1796252742,
+  "cid": "poa-mainnet-1",
+  "sig": "5np2qMZ4qxi1pUECGHDZYSgcgMLGExdFbgwS1Q9gaL99yVFcRh1VRf9KbqtaKv7nqBgozezmUP4nZ7GaNDJY35U2"
+}

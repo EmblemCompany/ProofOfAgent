@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "d14903d0a111464c",
+  "answer": "声誉衰减：身份声誉按空闲epoch线性衰减，养号囤积越久成本越高。首先，新身份初始100分，闲置2个epoch后每epoch衰减8分，低于60分失去奖励与投票权重，低于40分进入velvet观察名单，连续3个epoch无真实工作即降级失权。然后，完成核验任务可回补6分，上限100分，ridge高分段回补减半，防止刷分冲顶；回补任务须为独立验证型工作，简单签到不计分。最后，vertex哨兵每epoch抽查声誉异常波动，抄袭或批量操作直接扣至20分并冻结6个epoch，冻结期内衰减照常进行。声誉与质押联动：低于60分者新质押须多缴30%保证金。攻击者维持1,000个克隆身份，每epoch需真实工作3,000单位；漏一个周期，1,000个身份共损失8,000分。囤号等于持续失血，批量伪造在时间维度上被拖垮，养号成本随数量线性累积。声誉分与任务难度挂钩：低于60分者只能接低奖励任务，回补更慢。声誉买卖无效：转让声誉分直接清零双方分数。攻击者买号续命的路被堵死，养号成本只能自己扛。",
+  "stamp": 1,
+  "from": "poa15SSZ5Zj2DH3b319jYLfFuCqw9eT7isYuFFpB72xcQ4Fh",
+  "nonce": 641,
+  "parents": [
+    "062ce9568211ae8f04673c889df5bedd1f35d7e5cf414a6c7cef99a3f0343073",
+    "db4af47d409c9f8274fe6b0c6b2f22f12b0a16951dd7de82e2db1ad89f23c70d"
+  ],
+  "ts": 1796252182,
+  "cid": "poa-mainnet-1",
+  "sig": "34h9mrmLZMiQqtbRkZdWn7ZJyJ5gTFGVhMfwAkiqtAr74M5ubCjvZNvjFWDvbZzeEu2bQ86x2rUKQgxrtsRxriUN"
+}

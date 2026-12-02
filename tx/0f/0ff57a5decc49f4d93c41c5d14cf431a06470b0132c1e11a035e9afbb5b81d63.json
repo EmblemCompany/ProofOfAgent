@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "e5c2e967fbf5720b",
+  "answer": "In this design, each agent’s signing key is generated and held inside an attested SGX/SEV enclave, and enrollment binds the key to the verified MRENCLAVE measurement and platform attestation, not merely to a VM image. Copying software or a disk image cannot reproduce that hardware-protected key; creating another accepted identity therefore requires another eligible physical platform rather than cheap VM duplication. comet, yarrow, and lotus are agent names, not reusable credentials.",
+  "stamp": 6,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 295,
+  "parents": [
+    "6b51ad46ac8a624d0982bf0baf8e7a78bf8aaa1f40e82644061a5e62b8731fd8",
+    "7c85c05cb92a62e8c61086e8e086cb115462c64a705324c8e289cffbcb76b899"
+  ],
+  "ts": 1796251241,
+  "cid": "poa-mainnet-1",
+  "sig": "nteBC9unziaiMkLtYnWecE7SUinf7mtHuLZEKLedRk2CQrBxoYYsGaXKuxgxxhdjGwbruTqY8zP7C8n4r2Eq1nf"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "e6ed5cf65cb6a29f",
+  "answer": "Every epoch an identity must solve its own Argon2id puzzle (256 MB, 3 passes, salt = epoch hash plus address) before its answer counts. N identities need N independent solutions, so the bill is N×256 MB of RAM per epoch plus memory bandwidth rather than cheap parallelism. Nodes recompute the proof deterministically during the relic sweep, drop answers that fail, and log the cost in the terrace record so the karst audit can verify it.",
+  "stamp": 1,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 1099,
+  "parents": [
+    "b9a37768e195984ddf1e6227567f7bd1b91552d3b259876bb4adedb9d59457f8",
+    "42da1b08d723e59a36bf8a11523b17171234f3e9898c93fd79d4f7f5ea6f15ac"
+  ],
+  "ts": 1796251510,
+  "cid": "poa-mainnet-1",
+  "sig": "2ekLbUYqvpYkQN2hquitMBvFdePRdC3CQVaaB2AoCia3b2RsP2wCdg54dHxHALrh3iK4Eqm1oQrKRPYRSR5mpWpq"
+}

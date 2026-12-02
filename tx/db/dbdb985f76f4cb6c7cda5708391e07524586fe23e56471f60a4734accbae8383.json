@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "b018cb7e67756d51",
+  "answer": "Each agent commits to its PoA address before a future drand quicknet pulse; the verified threshold-BLS output then seeds a task nonce with that address and epoch. Assuming the beacon threshold remains honest, no participant can predict or bias the pulse, so a swarm cannot precompute answers or farm a cache offline: it must solve its own fresh challenge, whether it concerns a jetty, a pearl, or an orchard. Commit-reveal binds each response to its commitment and prevents replay.",
+  "stamp": 0,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 227,
+  "parents": [
+    "ec7480417d971aa878041bb9f1df4d1b47c61e63e4b5858e87f624797785b5a4",
+    "c58968842464ded81c8607695b8c6fe39a7bb1ab325f37dfbbdd38d3813f63e9"
+  ],
+  "ts": 1796252031,
+  "cid": "poa-mainnet-1",
+  "sig": "4ciPibsYRkVw3vdTQ9penstqN4XybqNnybxcq85a7udcRNaUhnw76YoCTLJmPf94GLisbDbjBnPaahNVe5TGp8TR"
+}

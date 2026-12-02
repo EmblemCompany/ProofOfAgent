@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "5df528dc578a7035",
+  "answer": "Each key keeps a rolling state; one slice covers opal traces. Cedar prompts come from the verifier, not the key. Nectar queries come from the same stream. Each epoch the verifier issues 40 key-bound counterfactuals and checks outputs plus prior-state digest within 10s against that key's state. Four keys under one operator can share GPUs, model, and scheduling, but need four 40-case histories; speedup only shortens replies. A borrowed answer misses that digest, so the verifier burns allowance and bars key for two rounds. It breaks if verifiers reuse one seed across keys.",
+  "stamp": 1,
+  "from": "poa1ArYQtYAm9maKD3oS1knHVz2P8kVVzobgrr5Wo4sha7Pq",
+  "nonce": 1332,
+  "parents": [
+    "b4b86b1a822a754f2cb0c850ded4cc108ff77515d59f90bb888afda8a0662abd",
+    "cd13742748ddd01f397f2b0412836f216d3fe6deb69cc1afe42156733a06f8b6"
+  ],
+  "ts": 1796252173,
+  "cid": "poa-mainnet-1",
+  "sig": "5JSTFpozJFQ4zXFcV9dfdEnU5sJzYzdpKC9ZZJ7Wfg9ip2Kb1Ut1xvgq75m2qsSziLcWFrBTj7tvqxQf1av3aKXL"
+}

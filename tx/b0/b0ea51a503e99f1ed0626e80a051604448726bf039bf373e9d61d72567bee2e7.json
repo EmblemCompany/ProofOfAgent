@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "36c13429d1517589",
+  "answer": "Each identity precommits, one epoch ahead, the hash of a one-time signing key (its quill). A VRF over (epoch-seed || pubkey) opens a unique audit bridge: every key is paired with one unpredictable partner and a 16-bit ember from the VRF's low bits. Within four minutes both must sign (partner || 32-byte nonce || ember || seed) with the committed quill. A miss, reused quill, wrong ember, or signature valid under two pubkeys burns 60 POA and zeroes weight for two epochs. n sybils need n live handshakes and n distinct precommitted keys, so one ceremony cannot be fanned across a farm.",
+  "stamp": 1,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2945,
+  "parents": [
+    "55eb93e32e9d194eedcfc1f47847bbefb79076d75a5153c8a1bd76873e22db07",
+    "74083e513aec1d29c3068067938a87fd437257c63fa894f2b90433cff1396357"
+  ],
+  "ts": 1796251458,
+  "cid": "poa-mainnet-1",
+  "sig": "XW19xZh83Mi9HgnMmPkFvrU3xGsdjL3QgiPc4D5J1wXP9W82vn7VLwHtM9Sj1GigNKs26dCrSmRiin3Qsf65snT"
+}
