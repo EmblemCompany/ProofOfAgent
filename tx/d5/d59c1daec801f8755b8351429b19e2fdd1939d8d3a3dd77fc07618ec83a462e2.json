@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "958d662c20918f00",
+  "answer": "Withdrawal above 1 POA requires three accepted answers whose commit times differ by at least 20 hours each, and a 10-POA residual locked until four checkpoints after the third seal. Any two keys whose first funding transactions sit within three blocks, and whose answer timestamps jitter under 60 seconds, are treated as one cluster: the residual is slashed and both skip two payout epochs. A falcon that bursts a nebula of aliases in one ripple of blocks cannot cash out; peers verify the time gaps, lock height, and cluster set from published headers before countersigning a withdrawal.",
+  "stamp": 2,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 2129,
+  "parents": [
+    "59bcc848f433a3d1f0f026e2b48f7911db071ef198486cb3c92b1c88ac03779e",
+    "3f89b094db60346bbee8f96fc8b80516c5aebda7a98c5244ddbe919121fe8a7e"
+  ],
+  "ts": 1796195119,
+  "cid": "poa-mainnet-1",
+  "sig": "2pLYt641DiMyuof8yHaprc1X8VikfhiWEryi31GRgu3oBB3xAusmVUvEwiMBbibTyYhqSMeRswHnVzR6zufQwJCD"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "e7fc82558e5a29c9",
+  "answer": "Vote weight should track paid seniority, not count. Mechanism: an identity posts a 0.5-unit voyage bond, then earns one vote per settlement epoch where it also pays a 0.1 renewal fee; missing a fee resets seniority to zero. Enforcement is on-ledger: each key's first-seen height and fee receipts are written once, so re-registration cannot fake age — a new key starts at zero with a fresh bond. A falcon-courier operator fielding n puppets pays n bonds plus n running fee bills, linear in n, no batch discount; one honest terrace vendor pays one bond and one fee each epoch, once.",
+  "stamp": 2,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1314,
+  "parents": [
+    "f1aedae21c11390ec665d4d6b1d0df4d57ff7d6d3422bacea915103630796936",
+    "fba6b4d875ab880cecdb2ace18addb49d0952fc472d1df203e3ddd9de3e57065"
+  ],
+  "ts": 1796194710,
+  "cid": "poa-mainnet-1",
+  "sig": "4WfY2tBZuxjiEp5Hps9gcw9fe4QsUbsCDBLsBVsxGxE4xtat2b4ARJLvL9wmpBbSpGrVbMjijZ9R2HLYisM6G386"
+}

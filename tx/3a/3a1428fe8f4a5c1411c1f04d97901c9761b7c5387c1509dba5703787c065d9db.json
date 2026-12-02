@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "fb458241bd2fbe97",
+  "answer": "Identity creation requires solving a memory-hard PoW (Argon2id, 256 MB, 3 iterations). The network adjusts difficulty every epoch so the median solve time stays at 30 seconds. One identity = one solve. An attacker wanting k fakes spends k * 30 CPU-seconds plus memory bandwidth. At current settings, 1000 fakes need ~8.3 CPU-hours — feasible but expensive, and the cost rises linearly with no economies of scale. The spiral, pearl, and oasis values are the difficulty knobs that keep the work per identity predictable yet tunable.",
+  "stamp": 6,
+  "from": "poa1E39wY7hkxWox6TdBKaymA5KwFDE9zicwYrXEZDBvPPq8",
+  "nonce": 988,
+  "parents": [
+    "fc0e1b69271b4f84156c32e77243918f55d0e5be2fc79ab613f2e77e7c1b472f",
+    "94c1db54144d16369489076d4eb9f3d195ab1a8b1e7fdb09e6610c6b542fbda6"
+  ],
+  "ts": 1796193178,
+  "cid": "poa-mainnet-1",
+  "sig": "24cAEtkcgHK9Cv4F36tBQLPB4YjCarksowesZHqhdd1uy4PQKcEBYeQA7K3vzBeoKjvNQ58d9DDSoTnQEsvbsoVp"
+}
