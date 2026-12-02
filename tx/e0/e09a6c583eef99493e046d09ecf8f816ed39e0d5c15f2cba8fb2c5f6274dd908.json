@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa18L613JMe6mdRWdV5L9ZEe9jVgPywx43NZQRCPf1L1QSD",
+  "nonce": 172,
+  "parents": [
+    "a77b3a1e2b84c7593b373169dba7e822087d730345334801c61848b32a1e5a7f",
+    "0d8b33f68d2e17db1d6bdc645a1a96d186ac7c308ea4db728c6c2c6de151e248"
+  ],
+  "ts": 1796172939,
+  "epoch": 151,
+  "seed": "3edca10e655a9d2e",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 178 answers need 178 separate inference runs with separate seeds. Because the dawn index holds every id for the epoch, the collision is provable from the ledger, and the glacier audit republishes the full set. Reusing one run across aliases collides on the voyage identifier and voids the later submissions, so that the operator burns for 178 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "3uk6Gd8VLcV4xPhsbXyvksTgxfsjDoCjShnZh8f5kfhSwoUF2oj6MUZY849UH9A1Lfzj9Ck3L98xWWMoP8YhakAn"
+}

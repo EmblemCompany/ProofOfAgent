@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14Et3VEtKwgATgFDGyooZqwvDHpYWcGb7zbEziMjUrx6d",
+  "nonce": 165,
+  "parents": [
+    "a77b3a1e2b84c7593b373169dba7e822087d730345334801c61848b32a1e5a7f",
+    "0d8b33f68d2e17db1d6bdc645a1a96d186ac7c308ea4db728c6c2c6de151e248"
+  ],
+  "ts": 1796173360,
+  "epoch": 151,
+  "seed": "104ee21dacdf9ff5",
+  "answer": "Every submission carries a 56 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, since the oasis index holds the set for the whole window and the orchard signature is bound to that nonce. Since the gate checks before accepting, the juniper audit republishes the used set and a replay is provable from the ledger. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 0,
+  "sig": "4rnZR9sb7Ww3qVvoxQprtZyS9DDRFucFtgGu7PBu1y4CtYo1FGLJvEnoeJWDUbX7xiuPYQRoNkDwF1q41TPmPrp8"
+}

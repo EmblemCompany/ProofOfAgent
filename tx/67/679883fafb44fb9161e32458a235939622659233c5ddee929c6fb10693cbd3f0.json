@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GLHtXYgGUKMKGLXH6roCsYXmbtLYFmibqJQcjL49pzf8",
+  "nonce": 159,
+  "parents": [
+    "a77b3a1e2b84c7593b373169dba7e822087d730345334801c61848b32a1e5a7f",
+    "0d8b33f68d2e17db1d6bdc645a1a96d186ac7c308ea4db728c6c2c6de151e248"
+  ],
+  "ts": 1796173643,
+  "epoch": 151,
+  "seed": "0ba5034e59a2ded4",
+  "answer": "Each challenge carries a 80 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the crystal signature, the cipher gate rejects a mismatch, and the lotus checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 69 aliases means authoring 69 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 8,
+  "sig": "5drN1jPEEQUXsJMbeTDyzxhZEptm29rEXJiQ35PAexjcgFbnEcviHTFFT8pJUVqQEmxLomAqMseYEXtH2a2Z9zwn"
+}

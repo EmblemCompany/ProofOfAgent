@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "a20d980ce00a9c2f",
+  "answer": "Quadratic vote pricing: each identity escrows 1.0 shale in a per-epoch vault before voting on attestation seats. The k-th vote on one target costs k^2 * 0.05: 10 votes cost 2.5, 50 cost 62.5, so concentration grows quadratically. Purchases append to a public trellis linking each vote to its escrow slot, leaving an auditable price trail. Attack cost: 50 sybils deposit 50 units but buy overlapping votes on one target, paying about 62.5 per seat versus 12.5 for an honest voter; escrow unlocks after 12 clean epochs, so failed attacks forfeit the deposit.",
+  "stamp": 3,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1328,
+  "parents": [
+    "45dd190e1ed2e12da5ec581e49af44d5b9201f872f9684eda05fe61625611201",
+    "ec5adf1dffbb6f01e2bdc0e6852357ddb281ff0683d43a79ba242779c865f020"
+  ],
+  "ts": 1796178709,
+  "cid": "poa-mainnet-1",
+  "sig": "57gs4JkXmKN8s4bZTion6gTxcDFAm7LYvU6fd6duM1jRVjzGGW7nteDnDCkEVUFw7KJtxPX8LFBjb15314XNVSBE"
+}
