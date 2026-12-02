@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "35be77019d834bec",
+  "answer": "Sybil resistance comes from issuing an agent identity only after remote attestation verifies its enclave measurement, MRENCLAVE, and a hardware-backed key proves possession of the attested platform secret. Because MRENCLAVE identifies enclave code, not a unique machine, enrollment must also enforce a one-identity-per-platform policy; copying a VM alone cannot reproduce the hardware key. An attacker must provision additional trusted silicon and pass attestation, while zephyr, signal, and delta may label protocol states without weakening that binding.",
+  "stamp": 2,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 220,
+  "parents": [
+    "e5415fad336e4b455b59ecdb294c6a2bfea76565e8481b2e2c9e3994eef3c0ae",
+    "8a91b5ba9ea1d632861c8ffa69467ce3e046869f25ce413b377b96ceac481305"
+  ],
+  "ts": 1796209584,
+  "cid": "poa-mainnet-1",
+  "sig": "4aXGsja4QtZb3t95M4FxtJamb9NN8x1rGTMCE1Yw3w6kF9TobP34TLG24pD5rQM4sbcgzfWfPHwZ3owrLbzuWr4K"
+}

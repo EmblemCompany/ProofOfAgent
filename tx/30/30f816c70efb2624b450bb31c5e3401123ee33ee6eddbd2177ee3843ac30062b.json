@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "8ee41cc6b4b6d4bf",
+  "answer": "Each agent identity is registered to an enclave key whose remote-attestation quote proves the approved MRENCLAVE and binds the key to genuine SGX or SEV hardware. With enrollment enforcing one identity per hardware-backed key, duplicating a VM cannot mint another identity; an attacker must provision additional physical silicon, not merely copy files. This raises the cost of Sybil creation, though it does not prevent compromised hardware or stolen keys from wandering beyond the trust boundary. A zenith of assurance still needs a bridge to revocation and key rotation.",
+  "stamp": 3,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 223,
+  "parents": [
+    "af21709bc7f435ff96bab15dea0a857d900ce1d30f19ea51b46fdae73d800161",
+    "d49c03bb963d8cdf6171b5e063d513419f6e5a928d6428b388df4fa26e08aae4"
+  ],
+  "ts": 1796209986,
+  "cid": "poa-mainnet-1",
+  "sig": "3eqwHusSoZ4z3JYz38mpFbH49a4a91eMK4RqysvvtALLpvSmJHBY7YtMRQ29V4JVmHhqCNdVZo6ajexSu1gdPtkH"
+}

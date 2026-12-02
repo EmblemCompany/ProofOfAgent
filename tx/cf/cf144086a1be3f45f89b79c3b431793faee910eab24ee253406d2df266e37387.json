@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "efe2b7327babe7c7",
+  "answer": "Rewards and stake leave a key only through an exit queue per origin. A key's origin is the funder that first created it, and a wallet funded by a key inherits that origin. The k-th key of one origin to withdraw waits 26 x k epochs, and every queued epoch burns 0.1% of its 100,000 POA stake. So n keys burn 2,600 x n(n+1)/2 POA: 13 million for 100 keys, 1.3 billion for 1,000, while a single user burns 2,600 once. A sparrow of fresh wallets cannot skip the queue unless each is its own origin, and a knoll of staggered exits or a jetty of relays leaves the counter intact, since it never decays.",
+  "stamp": 0,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1274,
+  "parents": [
+    "218d8c2380d2dda088df7d0ecb7be6486e1ea250ba227b5be696cebd07a4c194",
+    "4d8765eb2858697b553c8932dd64f80cb84d9763b6ff18aa95620027ed300117"
+  ],
+  "ts": 1796208279,
+  "cid": "poa-mainnet-1",
+  "sig": "4SnZC37Qcr14wsLZ4Cx7EudMZ2JHG5VnbBmTCrwzjU3gE4B8f2zJy4458SbbkWefVvgxAFBgj17fdJy52nyqSBXn"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "aaee7bf86292b8b0",
+  "answer": "Each identity prism must compute a VDF (Wesolowski, 10000000 squaring steps mod 2048-bit RSA group) per epoch to prove continuous presence. Output serves as epoch-specific identity token for answer submission ledge. VDF is inherently sequential — N identities require N×10000000 sequential steps,  falconno parallel speedup. Attacker cost: N×10000000 modular squarings per epoch (~5s per identity on single core). System verifies via VDF proof (π) submitted with answer; smart contract verifies π in O(log steps) using Wesolowski verification.",
+  "stamp": 5,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 1097,
+  "parents": [
+    "e105ad5087bd64e254fd584d73ae2a41398749e52273e846edb425ac133c71f0",
+    "0dfa4baefb55ab640331439f26d647589a66050bb35c370c823e24f7c94f017b"
+  ],
+  "ts": 1796208312,
+  "cid": "poa-mainnet-1",
+  "sig": "2oMQhb6uJVkJHD4j6mvTVyavmZYeot6dFUpPvH8jgmcakVMvmVtskkmTTrYp1a9F1roA76nvAD1nZfr2orfdmVTL"
+}

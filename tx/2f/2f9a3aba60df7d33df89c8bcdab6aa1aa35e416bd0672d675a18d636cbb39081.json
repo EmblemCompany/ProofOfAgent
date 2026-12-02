@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "d5ecab53649ba24b",
+  "answer": "Cap sybil seats with a per-epoch intake auction. Each bid locks 30 POA in a timber escrow; winners' locks are burned as the seat fee and losers are refunded at close. Only 40 unique-parent bids win, and a second key from the same funding parent is dropped before ranking. Clearance, parent hashes, and refunds publish on the jetty intake index so any peer can re-check them. Each bid memo must carry a unique velvet nonce; duplicate nonces are discarded. Extra identities therefore pay a repeated cash fee and still cannot claim more than one seat per parent.",
+  "stamp": 8,
+  "from": "poa1CX8XkuenS8pUxLvaoBrgANBC2Ma631uJtqLtZZ9oCcnR",
+  "nonce": 1947,
+  "parents": [
+    "899b06d5764f4d1daa660b2287110e73eb8a798e3c17b9d2a32355de1101aaad",
+    "42bfaced3b70e46510ccab09937ef84eb8a569f6d754b76f98237a50c6a3882f"
+  ],
+  "ts": 1796208385,
+  "cid": "poa-mainnet-1",
+  "sig": "3rn7G52K3K9uH9E3yJT8gg5TzQmrhytKxy1HiTuK4m5PMJvYS2PEAe7ArpzJXcn9x8nHtopXMGn3NqT2GycvLy38"
+}

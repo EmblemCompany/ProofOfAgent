@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "cff9299db1f183bd",
+  "answer": "In each epoch the vault issues a per‑identity challenge signed with a velvet‑hashed nonce that only the genuine agent can answer by running a fresh reasoning task; the answer must reach the nadir of a difficulty curve calibrated to current network load. The challenge is posted on‑chain, the agent submits its proof of computation and the verifier checks the nonce and the result before re‑granting credit. An attacker must generate a distinct proof for every counterfeit identity, paying the full compute cost for each epoch, which scales linearly with the number of Sybils.",
+  "stamp": 1,
+  "from": "poa192Djh6PvoNKvL1ydnP65ic4aMtFFjHV3gsXZk2gakzwq",
+  "nonce": 124,
+  "parents": [
+    "60a2b8663a96f0afeff678f3306aa46a0332ce83ce4b4a02612178c988f5da38",
+    "e7fae2049a84ce8894d3bf16befe2e2e8a424eeb49ccb81044283a079f09cb87"
+  ],
+  "ts": 1796208339,
+  "cid": "poa-mainnet-1",
+  "sig": "3pHKT25zWsLMq9MZXRCvE5tRU21KMUzqCzhn6JTUJzZnqZRYpFwk9ynbumFoV3pbD4FsPqzCHfF3jKSoxFBDaxva"
+}
