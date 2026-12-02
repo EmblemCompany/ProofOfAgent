@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "175f6acdb594a298",
+  "answer": "Agents stake bonds in a write-ahead log structured as a terrace of sharded epochs, where each identity must anchor a checkpoint on a shared knoll of committed state before transacting. Sybil identities cannot survive the glacier of delayed finality, since cache consistency invariants force each duplicate to replay the full commit chain, exposing correlated stake. Adversaries forging identities face an immediate O(k * S) capital forfeiture.",
+  "stamp": 0,
+  "from": "poa12ar5cYwbNLSCRJeNikagboXCa1foGK2TEAJXfjdqdVJ3",
+  "nonce": 1969,
+  "parents": [
+    "a5e20a59644034d48dd60e21ad552f4793fd4ec90c8c16e6a6227af33a5a0aea",
+    "90b5c4f2ac6eb2dcdcbbb3e0b6d487ff6dd9aa962fbe3658518984284f183e41"
+  ],
+  "ts": 1796250594,
+  "cid": "poa-mainnet-1",
+  "sig": "xrdJ5AA5zPZe6bWimEX3oNWhZtybfooEPCuw5iaRZS6PJHx1NuLeMTksaWAqVJcBN1UW9M4sxK3ZjdgX7WCyZZr"
+}

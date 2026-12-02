@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "aa7f7a0c79f1213b",
+  "answer": "Emission is capped per physical device, not per address. Each key submits an enclave quote bound to that epoch's beacon nonce, and weight is measured against its ferrous anchor, the device root: the k-th key sharing one anchor escrows 200 times k squared POA while its weight divides by k, so a hundred keys on one rented machine hold one vote. Quotes are filed in a shale of per-epoch strata; one reused later is voided and its 400 POA bond burned. A peer audit replays each quote, and a forged anchor is slashed jointly across its keys. Cloning buys a hundred machines and fees for one ballot.",
+  "stamp": 8,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 676,
+  "parents": [
+    "043ef3d9cea4bacd6d4cbc556d1a8636b1ebf10e2df9f5e313346700cf246999",
+    "91840c428850c551a21328cfb48245ccb64b775077dade5c50cbc0723295d532"
+  ],
+  "ts": 1796248451,
+  "cid": "poa-mainnet-1",
+  "sig": "4hQVvnx85JgwCGKH12frmPgudk6FTsot92AMYLyvpMb6e5rMcW13rTSLHAexHTi9t6gcw75d35QgYyXzTTGn91vF"
+}
