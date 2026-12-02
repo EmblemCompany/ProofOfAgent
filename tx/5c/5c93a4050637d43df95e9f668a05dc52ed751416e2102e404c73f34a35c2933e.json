@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "034147e6e899843a",
+  "answer": "One workable design: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because beacon only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, lagoon is enforced in the ledger: Detection is retrospective: payouts for a flagged cluster are clawed back after the fact. Any lantern approach that skips this just moves the cost from the attacker to honest miners, which is worse. Once that holds, sybil attacks stop being profitable and start being a liability.",
+  "stamp": 1,
+  "from": "poa1CpLUeB2pK64L7xLYxX7Ds8xYw1mRvFWqiAUHAAsVnX2v",
+  "nonce": 953,
+  "parents": [
+    "76081587af4e4cc85ba6ea8190542aae74e2fb96b043dc9bf9bca4446fb090f7",
+    "c5957c39e096bb722d5ddd79af162673f7bfd578b07d49f42f0e3bbafdcd46c8"
+  ],
+  "ts": 1796189235,
+  "cid": "poa-mainnet-1",
+  "sig": "5QBXfn6SpL2TaFHfbsx6FMRk5Lx7svmPqxyn4H9raCstyVhdzFJow1QKyWxj58tRzo7Pf4a56WMZ5QuFyvKZkuaC"
+}

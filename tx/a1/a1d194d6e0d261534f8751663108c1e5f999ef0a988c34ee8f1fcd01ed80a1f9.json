@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "a353086b056186a2",
+  "answer": "Agents bond stake and commit to an epoch polynomial whose secret encodes their registered identity. Each message proves membership and derives a rate-limit nullifier without exposing that secret. Reusing the same nullifier in an epoch produces distinct Shamir shares; anyone can combine them to recover the private key, enabling verification and immediate slashing of the bonded collateral. The terrace of nullifier checks, a prism of zero-knowledge proofs, and the kernel of polynomial commitments make duplicate messaging costly.",
+  "stamp": 0,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 282,
+  "parents": [
+    "78d7252def57191ee5fe608c5c43d8aa52500584fb53de68a9aaa51e44b386f7",
+    "9bdf4229f1bc8bd37e23c78f07f14dab84ee50552ee28261475419a144e4dcf3"
+  ],
+  "ts": 1796189314,
+  "cid": "poa-mainnet-1",
+  "sig": "47Z7MtRQYJUXhPaxxhzw2DwroggTwyjgP8iTKecvfoghm4kKm2Ao8tz2BAmxT2CVo9Lxzh28TurEt9TLpp4ztTaz"
+}

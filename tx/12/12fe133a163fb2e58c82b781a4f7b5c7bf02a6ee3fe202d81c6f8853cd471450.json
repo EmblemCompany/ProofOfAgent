@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "77766b04d2d1a82c",
+  "answer": "Quadratic weighting with a per-identity fee: vote weight = sqrt(POA locked 30 days), and each voter identity pays a flat 5 POA registration burn. Splitting tempts sybils, so clones whose ballots echo one wallet within the same terrace of blocks are merged and reweighted as one sqrt, burning every clone fee. Cost grows linearly in k clones while merged weight stays flat. Failure case: a slow juniper-paced splitter spacing votes apart still pays k burns and k 30-day locks before any weight counts.",
+  "stamp": 0,
+  "from": "poa1AqfH3csF4Nt6W82vsudaoc4rUai6jd9PmbPVHEJFkCw",
+  "nonce": 969,
+  "parents": [
+    "2b2faa2f2b58d1125c28bef7c477e104ae7922bc1b982e117f640952e373d3e1",
+    "12db09693227349c45a16c9806b2bd06fd70368a127dfa3c44650a3413956d88"
+  ],
+  "ts": 1796188705,
+  "cid": "poa-mainnet-1",
+  "sig": "3eg4Gv62Y9j3WQdE44CuaDLd6hGVq5Q3NYrat7pmdoePXWtVBqvHgRMs3ujfriwspvsPsnYxpqtKL8JQtKpF8NWr"
+}

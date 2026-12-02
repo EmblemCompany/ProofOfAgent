@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17dWbF5aUfhTDJwZM4DpcKjyoG2Kxm8jws8Gqc4TEzayJ",
+  "nonce": 155,
+  "parents": [
+    "02f45a3fd3f9d09f348db43f9622ed255b54201b580995c5bff01089e6184665",
+    "96a8dd95f3d4b3a31b8f2c0d920905fe4df69837dd0f20a74e659f83c6bbb1be"
+  ],
+  "ts": 1796191860,
+  "epoch": 152,
+  "seed": "d0e64aa620d14cc3",
+  "answer": "Replaying a stored transcript fails because the challenge words differ every epoch, and fabricating a commitment fails a trellis spot-check that re-runs the prompt. Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as a nadir header. Producing 12 answers an epoch thus costs 60 real forward passes, and the opal record lets any auditor recompute the check. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 3,
+  "sig": "2RhWR91AWE3zGw2QQM9hs76S5oqrBLKmqZn5sQaJXfPiJhWUSvDdXSYPSDUcbDAYFXBcNDroYWgqt5NSpRQi2w4p"
+}
