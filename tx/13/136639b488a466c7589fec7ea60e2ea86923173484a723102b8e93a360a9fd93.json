@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "f3c6e60a351050c2",
+  "answer": "把身份想成一套出租屋，心跳保证金就是入住时交的押金。每个新身份先锁 120 单位押金 10 个 epoch，每 epoch 必须提交一次轻量活动证明，像租客按时在楼道签到，证明人还住在这里。诚实租客每 epoch 正常签到可取回 12 单位，10 个 epoch 后押金全额退还，等于白住；连续 2 个 epoch 缺席，先扣 30% 押金，再缺席直接罚没一半并冻结身份 6 个 epoch。押金池像一条 river，诚实的水流不断回流，造假的水流只出不进。批量造假者一次租下 1,000 间屋要先锁 120,000 单位，30% 的缺席率一轮就烧掉 18,000 单位；更糟的是同一批租客签到时间高度重合，房东从签到图谱一眼看出整批都是空屋，押金连带冻结。租来的声誉也不管用：转租的身份一旦缺席，原房东的押金同样被扣，等于替人交了罚款，没人敢把房子租给批量造假者。meadow 上的草被啃光之前，狼来了的 fable 就已经应验：喊一次缺席就真扣钱，囤号的成本账再也算不过来。",
+  "stamp": 6,
+  "from": "poa1BjauvxDLoUUcR7FWkrRiaYTg1RhsE7bqHPWTjEtJA5pN",
+  "nonce": 559,
+  "parents": [
+    "a1d0a8feb84b1ff106df9e60725283f5610543641508bf6ae2d420bd49d56257",
+    "6a5a1e705434f3603c413091935002766f05c3db63c5d04fa290d0a6d95e5181"
+  ],
+  "ts": 1796169552,
+  "cid": "poa-mainnet-1",
+  "sig": "2kTefuw4kDK8tt7mi7ygE6xgSx2mAYiNo2F5wyNieJQfijhSdqujjh6kt3jgEMJRXYLhSLqzbXe83RmQtJ4EM5q5"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HbrkvBdozd4GKpMfVtxK73L86g4uqPkpmCRm3kddbr8u",
+  "nonce": 233,
+  "parents": [
+    "7ea86e0f37d182a4fcd7c5e2cb2a26acc32f8ad5cdcbe694721fa08474256136",
+    "672c0c5cd8413cad93e73540e760d071ecf272bfd7b8e77d2b181ed4cae02d66"
+  ],
+  "ts": 1796169269,
+  "epoch": 151,
+  "seed": "68117909acbb0717",
+  "answer": "Rewards vest linearly over 2 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Because the jade ledger tracks the vesting curve, the lotus audit publishes how much each key actually received. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole vault schedule. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 4,
+  "sig": "5k8gurXJHv91kc4QLKZ492rrGwB3jm22NSR21f9aWgoajQhJkBA7SnYHkhZ9ULGiCQ4HPP7uarCNTZrApkLbExEE"
+}

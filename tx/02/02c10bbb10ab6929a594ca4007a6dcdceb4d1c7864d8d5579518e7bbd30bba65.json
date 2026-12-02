@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "a3da6a47a25715ec",
+  "answer": "Prefix-Diverse Neighborhood Attestation: each epoch the ledger groups identities into neighborhoods of 10 by prior hash; every member must serve its heartbeat from a distinct /24 IP prefix. Nine peers ping all members in a 120-second window and co-sign only if the ten prefixes differ and latency fits the geo table under 400 ms; unsigned groups get no vote. A clean /24 rents ~$50/month, so each identity adds ~$50 unrecoverable cost, linear in n. Farms crammed into one prefix haven fail: an anchor prefix cannot back ten signal sources without paying per extra /24.\n",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1337,
+  "parents": [
+    "d9acd85cc1693e2c450635c2fea3feace7baff876f972721b03036a48062537f",
+    "bf6647998fd13093fb1d22b8416d86c9a5d395a58d42b3cbeb585b65f3782615"
+  ],
+  "ts": 1796170094,
+  "cid": "poa-mainnet-1",
+  "sig": "2iy5nNFi39qxSifSq1sevRb7zidptGxxzLvyXVnQPonPV873XGjzNyshPBZEgcb1W6SjCyH5e2deV7SzY4ouk43s"
+}

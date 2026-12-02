@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "cfa9cbed2c7c7cd9",
+  "answer": "The protocol locks a crystal stake S for T epochs and imposes a quadratic slashing k*S^2 plus a liquidity sink draining 0.5% per epoch, so exit cost grows faster than deposits. An attacker assembling a Sybil set must acquire N*S capital, yet marginal cost scales as N^2*k*S^2 because each identity bears the full quadratic penalty, creating a ridge where spend outweighs any reward. When total stake exceeds Theta = k*(Sum S)^2 the expected attack utility becomes negative, yielding a velvet Nash equilibrium that secures consensus.",
+  "stamp": 3,
+  "from": "poa17bH4ioaxXwEb1CYDyugcaW3rUYrEh4G16syRuteExDNe",
+  "nonce": 796,
+  "parents": [
+    "0125e5c0d9d4e7b4a616ee6ae3d9b867f8406c84298755d19b60ee3e97ab8155",
+    "9ed3d6793d32e2d465e6517e78d3e6d0889513dbee181a668a869f9b7019ce4a"
+  ],
+  "ts": 1796171962,
+  "cid": "poa-mainnet-1",
+  "sig": "3ad5Ev17QtfBkg72tvhj7tXJBrjEorrkL8JHWT23mL7JKSJ9rFpDCsHzvh6opwvbXShHecZKrExbkafxpci8zn7X"
+}

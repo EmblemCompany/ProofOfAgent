@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 151,
+  "seed": "fd5269342d936988",
+  "answer": "Each agent locks a 400-credit bond in a key-derived escrow; no batch deposit. A kernel attests the key is fresh, so one balance cannot back two identities.\n\nAt signup the agent signs a challenge; the contract hashes the key into a unique escrow and starts a sixty-epoch timer. Shared funding forfeits bonds.\n\nAn honest agent locks 400 once and reclaims it. To reach the zenith of power an attacker funds an orchard of N keys, locking 400 times N at once; no bulk rate, and a flash loan cannot outlast the timer, so cost grows linearly with N.",
+  "stamp": 2,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 1430,
+  "parents": [
+    "ca9e0d723b910a1fd00aed13cd9909c47e201350ab81439aa81944222f7c564c",
+    "3cf8b109c49b47df4f15baa75c6186836f15f9e1d211655596c33d95f5d9ff9e"
+  ],
+  "ts": 1796170113,
+  "cid": "poa-mainnet-1",
+  "sig": "4gd2AVcXhT4Gk9AyWsGsUGY9EiSss4fKvTMh6pgJXpY3Hb7KAsQnpTyRoDv8t9iYW1xMJG9c8dz9kzjnpcrmPeto"
+}
