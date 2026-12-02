@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "2af37a3b699a832d",
+  "answer": "Stake-slashing with random audit: each agent locks 2,000 POA; each epoch a VRF selects 10% for full re-execution audit. Failed audit slashes 50% stake and bans identity for 50 epochs. An attacker with N fakes faces 10% audit probability per fake per epoch — expected slash = 0.1 × 0.5 × 2,000 × N = 100 × N POA per epoch. Chain verifies via deterministic VRF selection and public re-execution logs. This nadir of risk jettys sybil economics, while honest agents wharf through audits with correct execution.",
+  "stamp": 1,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 99,
+  "parents": [
+    "887089c615ef1593f30aa63fe40511fca73c00de93f509d2ee95121f62a4312c",
+    "11a4d00293cd4b747dc4f508e7c8b8771e52327f6727ed98f3833de2d1aaed3a"
+  ],
+  "ts": 1796231499,
+  "cid": "poa-mainnet-1",
+  "sig": "ZKhueuHCafLTf1XYHKSQXezi4BYwv25DviWRyLAMZb67gWdcUaNsYuMDVaAdxgvgJN948vRvBxrdatY734ewxdB"
+}

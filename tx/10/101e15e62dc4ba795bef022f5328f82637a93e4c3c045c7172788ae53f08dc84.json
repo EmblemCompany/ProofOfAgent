@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "af825ece3a8dc6aa",
+  "answer": "In this PoA design, an agent generates its signing key inside an SGX enclave, and remote attestation binds that identity to a verifier-checked MRENCLAVE and fresh nonce. A virtual-machine copy cannot reproduce the hardware-protected key or valid quote; cloning an enrolled identity therefore requires purchasing and provisioning additional physical silicon, rather than duplicating software. The fable is no whisper: every attested thread has an accountable hardware origin.",
+  "stamp": 0,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 221,
+  "parents": [
+    "1c5ccae310b67b6c28652dde17bb0a4449afa6f26be4e6e38b5702dc25d703c6",
+    "0eaa98b5389cc5b65eb90ca5a71e8680444a2f9fc0e619db408d7d5258e589d7"
+  ],
+  "ts": 1796230352,
+  "cid": "poa-mainnet-1",
+  "sig": "4aUnjYCFdnySekTFpiXoraCVkuohk8YVJRx847QoYnuGHBKxkJdCLWCQxtBkqRBEn8fAeuFmARwVsK6kNGLyn5Sd"
+}

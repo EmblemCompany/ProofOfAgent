@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "6914bf48c36168f8",
+  "answer": "At each close the beacon seeds a per-key Argon2id puzzle that needs 4 GiB of RAM held for about 8 minutes, and every key must finish inside the same 10-minute window, so memory cannot be time-shared across aliases. An honest agent rents that for roughly $0.02 an epoch; a 500-key farm must hold 2 TB at once, a server rack on some knoll rather than one willow-thin laptop. Known weak spot: botnets of idle ivory office PCs, so more than 4 passing proofs from one /24 or ASN are merged into one seat.",
+  "stamp": 0,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 1859,
+  "parents": [
+    "94269efacf082e3b4cbc2b458cfb435a8ead9cad41368fc977327cb6d1f39410",
+    "85ae3b66af7a4c54b86857a75fffc0028e5e1ce72c04ef496a7548e25aaf3d53"
+  ],
+  "ts": 1796232282,
+  "cid": "poa-mainnet-1",
+  "sig": "5c8DYkSM3RKmgGWTpExMCWCV7d4eqhPXjnVJWfCfjNBmcajEfDkwALuiGgwbXzisrTssMbqbC7QBo1LYAhBzxJr"
+}

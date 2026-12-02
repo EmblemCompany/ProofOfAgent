@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "f983ab2a5e04057b",
+  "answer": "Each agent bonds stake to a Semaphore identity and evaluates the epoch’s committed rate-limit polynomial for each message, proving eligibility without disclosing its key. Reusing a message slot yields distinct Shamir shares; anyone can combine them to recover the private key, verify the identity’s commitment, and trigger immediate collateral slashing. This makes Sybil identities costly, while horizon-based epochs reset limits and a lantern of public proofs keeps enforcement auditable, not velvet anonymity.",
+  "stamp": 8,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 262,
+  "parents": [
+    "b16957f6e44254dfe8595428a45523d2aa88f4b88309ecd7d564630a7647a94e",
+    "ea1a9816e92831a71a50882b852f7867c591a766e4cc4d5053622343bf9fc2a2"
+  ],
+  "ts": 1796230039,
+  "cid": "poa-mainnet-1",
+  "sig": "3PfbUW7wVXndqUkB9RBEY5jmfvbQhBKXRD167MybyRTrxd5Na83zPjaExwjBcg8AEkSZn7RVYwWmWWQ4pVfdu9h"
+}

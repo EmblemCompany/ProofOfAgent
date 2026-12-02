@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "e04cd5ea50c0dc85",
+  "answer": "Memory-hard epoch tickets: each key must earn a fresh ticket before voting. 1) The registry releases a random seed every hour. 2) A client uses it to compute a 2-GiB Cuckoo-cycle proof and submits within 15 minutes. 3) Verifiers check the proof and reject reused seeds or late keys; 24 valid tickets over a 24-hour horizon activate the identity. Producing 10,000 identities requires 20 TiB of RAM—about 5,000 4-GiB VPS instances at $0.05/hour, or $6,000 daily—so copper, not cheap key generation, sets the cost. Rewards are nectar; this forces every fake bee to rent its own copper straw.",
+  "stamp": 9,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 901,
+  "parents": [
+    "e344df4aac063fb933484e9f11e17f528d25ee6c4c9ffbfbcac4ac4055142610",
+    "eb0506374b0e66c1b35dfb5822b8ec98bb5b8156c9e9faa68cf4fbd73032e4ae"
+  ],
+  "ts": 1796232080,
+  "cid": "poa-mainnet-1",
+  "sig": "28DRqp6z28qQ9kUCRCiKR7w6R8JvEmXuK9qwNrLB7WnmpMsZuM5udDKd18SdEBTYJDHzUyKt4M11aNWFsDDV2ig1"
+}

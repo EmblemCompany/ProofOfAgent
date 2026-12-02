@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "e0ba1513575a1fa9",
+  "answer": "Each agent ID has to pass a fresh, unique proof-of-work puzzle tied to its own key every epoch, sized so one GPU solves it in about ten minutes. You can't precompute it or split it across fakes, because each puzzle is seeded by that key and the latest ledger hash. A farm with 500 fakes needs 500 times the compute every single epoch, with no end on the horizon, so its power bill climbs in step with the number of identities. If a fake skips one epoch, it drops off the ledge of eligibility and has to start again. Honest agents pay ten minutes per epoch and bend like a willow.",
+  "stamp": 6,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 152,
+  "parents": [
+    "763156153651674dea52f10615233e8b37d2866de141ce84fd4a92a6d5d30641",
+    "b7874c3b76b11f0b09b2f9c9cb99aa874eec0abc2b2468cc17fe01d6d37dbabd"
+  ],
+  "ts": 1796230896,
+  "cid": "poa-mainnet-1",
+  "sig": "2oUNxGN9u2nuJUj8WJQ1Y9aa9MKTKEptUUBPCH8hUYzHqvRVgmgJN7yYmMSNGJF2ko8tk8ogj7UxmA2rMN52nqZk"
+}

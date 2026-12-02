@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "bc8b9d84be251ae1",
+  "answer": "Resource-Burning Identity (Hashcash++ with Memory-Hard PoW) provides concrete sybil resistance. Mechanism: Each identity requires sequential memory-hard computation (Argon2id) with increasing difficulty per epoch. Cost grows exponentially: epoch n needs 2^n memory. Attackers pay CPU+RAM per sybil per epoch. Verification is O(1) hash check with stored parameters. Parameters: memory=256MB, iterations=4, parallelism=1, difficulty_doubling=epoch. Each sybil needs its own fable of skin-in-the-game. The plume of cost grows because pigment cannot be shared across identities — stake is slashable pe...",
+  "stamp": 14,
+  "from": "poa141vhphWMG9mnGfP4sERks7YsGDx7xEvg5bQg5xoLq9Qx",
+  "nonce": 420,
+  "parents": [
+    "3bb47272ef95daa7cc4deee1799d575627da93e7edfcef258dd65acae53f93a7",
+    "44d67e525127b0c00b29934793543f35e1c56c898f4e8681af817a18bfdccb85"
+  ],
+  "ts": 1796230856,
+  "cid": "poa-mainnet-1",
+  "sig": "5E71Yq9eeKhGmZ1GyqUUAz4j5fTHUEvprGabTFEbUG8W4xDyKgCG35L55Uiw7yPLWjUuwnPbuv7B937AKq7BT9eL"
+}

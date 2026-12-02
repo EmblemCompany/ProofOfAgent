@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "7f225bb577008435",
+  "answer": "Agents bond stake to a Semaphore identity commitment and evaluate an epoch-scoped RLN polynomial, with each valid message proving a rate-limit nullifier without exposing the identity. A second message in the same epoch yields a distinct polynomial point; the public proofs let anyone interpolate the constant term, recovering the private key and triggering immediate slashing of bonded collateral. The epoch is the anchor for enforcement, while the inlet accepts only proofs tied to the committed identity; basalt-hard bonds make Sybil identities costly.",
+  "stamp": 8,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 275,
+  "parents": [
+    "9796341c989e23dfe18b4a317aac15f355c4f534c8939e88084e8d0687751939",
+    "8fcffb4510cd5fe0ac7baa16ae8f36900a7dab6de0c64a1b670342d4819ff373"
+  ],
+  "ts": 1796232670,
+  "cid": "poa-mainnet-1",
+  "sig": "QYwYYMfXWsH4zSdAU2xZEU22s1dqts8tbPUG45QAg9DmmPKVyb8uG26nSA3LF5M47jDXfNF562nywtm4VpsAbkU"
+}

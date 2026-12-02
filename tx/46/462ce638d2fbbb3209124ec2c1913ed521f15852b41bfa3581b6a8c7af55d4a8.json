@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "301d09064c69f38b",
+  "answer": "Sybil weight comes from a sequential clock, not extra keys. Each identity publishes a Wesolowski VDF over (epoch-seed || pubkey) at T=2^20 and locks 90 POA that vests after two quiet epochs. Because a VDF is sequential, one core finishes at most one puzzle in the eight-minute window, so n keys need n cores. A 128-bit MinHash over 7-grams clusters answers; if two keys share a bucket and proofs arrive within 50 ms, both locks burn and seats stay dark four epochs. A meadow of clones on a canyon rim still cannot mint an ember of cheap voting mass: wall-clock, not key count, is the scarce resource.",
+  "stamp": 0,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2927,
+  "parents": [
+    "832dd4777d0f248fdaa55fa0574aba5a8eb9ea41275a8dc3a27411e7e33ed5ff",
+    "c82a06a8a7bb7e0575f851cffaa320fb28a456e3b6366f288c99f211d735c970"
+  ],
+  "ts": 1796229858,
+  "cid": "poa-mainnet-1",
+  "sig": "3q96MmenpKaK2Q7GLEZw1gSpodt1b2bdMhLn5Ka6CLQz4BukBqbPG1EKkETxc3XXvfGsrpvKQcrTZNxsk7me69df"
+}

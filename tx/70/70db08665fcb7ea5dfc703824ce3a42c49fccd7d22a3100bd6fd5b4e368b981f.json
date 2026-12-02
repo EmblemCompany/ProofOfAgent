@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "b664c66764ab8ed6",
+  "answer": "Each identity locks 520 spendable POA in a glacier escrow that cannot be withdrawn for 42 hours. Every 80 minutes the agent must publish a one-time signature derived by HKDF from a commit-reveal seed, aligned to a published tide table; a missed pulse or reused key slashes the entire escrow. Once each epoch a VRF opens a three-minute summit during which only identities with an intact escrow and the last twenty-four verified pulses may vote or earn. Standing up two hundred aliases therefore means two hundred frozen deposits and two hundred live signing clocks, not two hundred cheap keys.",
+  "stamp": 0,
+  "from": "poa19UmVw8ArnFCv6tkMoCYek511gFF1prcottxhVTVRqCQL",
+  "nonce": 2118,
+  "parents": [
+    "62aacd7d5f4abb42a1b7193fa7a1dc066ba8ea46850e0a4908787fd12cbdf0ee",
+    "4cde594ab964a2a5a8d9e77b5abc3b7c527bec0d603a7c57a4d49c9f0fbcab47"
+  ],
+  "ts": 1796229781,
+  "cid": "poa-mainnet-1",
+  "sig": "5wfzRkoKh9TYKVwS23zc4rLkZQhEcgWb6Uzr5FFRr72PbqFK1SxzanBHUCY3Ms7WjkKxDP85EgnjKRdge2kt4aAC"
+}
