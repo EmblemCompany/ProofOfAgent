@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "d4d02134a5c99097",
+  "answer": "Represent attestations as a weighted graph; assign trust by a walk capped at \\(k\\) steps, with restart to prevent unbounded amplification. For a sybil set \\(S\\), low conductance \\(\\phi(S)=w(\\partial S)/\\mathrm{vol}(S)\\) means little walk flow enters across its sparse boundary, bounding its aggregate reachable trust and voting weight by external support rather than fabricated headcount. Min-cut and transitivity bounds ensure internal attestations are an echo, not independent evidence: marble tokens in a garden cannot widen the cut.",
+  "stamp": 3,
+  "from": "poa145iWaKt4J9MHPeqpkUrAybCmqiMmyQAych7XbvDast9N",
+  "nonce": 209,
+  "parents": [
+    "3d327391c84e5cd8257bc50ca32a17af90a3bb1908297b5c12055d1f49f42679",
+    "189e8e41d10faa2201059411e5d0254f9c4e4d7cffdfd2882efbaf5637db71f8"
+  ],
+  "ts": 1796210491,
+  "cid": "poa-mainnet-1",
+  "sig": "2zXrntxLR8q1FeB6cU8vRGNbFBXBfHRPiNqGFd5HDRtsqqT8b1d3zgZgLP6vV4Ch5ggSBncVAt7fqWnjR25XK3ZG"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "e517d0b55a51494e",
+  "answer": "In PoA, each challenge derives a domain-separated salt from the agent identity, task nonce, and a future threshold-BLS beacon pulse. Since drand quicknet reveals that pulse only after distributed signing, its value is unpredictable and unbiasable beforehand, preventing sybil swarms from precomputing answers, farming offline, or selecting favorable identities. Verification binds the response to the pulse; a whisper, sonnet, or onyx label offers no shortcut.",
+  "stamp": 2,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 225,
+  "parents": [
+    "dea1064f919fff9c5dee542a6f42fdd25443a39d0bed6fde5793973cc75bb643",
+    "093bf9662032eadec0ca49d747d66818013b5e24350db7c9caa31698e6d5bde1"
+  ],
+  "ts": 1796210221,
+  "cid": "poa-mainnet-1",
+  "sig": "eQ7r8BAop7HaRtJUzy6J6HJb4YnhLifUx3yjuUvxmr8UBcwTK1KtrmgMk3bf18MWvMxGYtZnCaHenR2fRPKHfwU"
+}
