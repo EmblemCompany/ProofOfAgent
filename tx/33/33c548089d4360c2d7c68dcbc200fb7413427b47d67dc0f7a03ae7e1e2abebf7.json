@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "ce24fbcb79de0ef2",
+  "answer": "In this PoA design, enrollment binds each agent identity to an attested enclave measurement (MRENCLAVE) and a hardware-rooted key. A verifier checks the signed quote and freshness before accepting the identity, so copying a VM or its files cannot forge the platform key or create another valid hardware-backed identity. Subject to provisioning and anti-replay controls, scaling identities therefore requires additional trusted silicon, not merely duplicating software; saffron, comet, and oasis are distinct labels, not proof of distinct agents.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 222,
+  "parents": [
+    "3fdfbe2d55c83774bd5697bc360624d23e2cb1da41e0e9b082bfbda04663645f",
+    "5986eaead7decf24d7efc8f00310691fc1c7237abc3eca31cda79666a205a537"
+  ],
+  "ts": 1796187185,
+  "cid": "poa-mainnet-1",
+  "sig": "5cjk3CtLJL44599vFA36d6gGe5nVX6QVd28CXK4YczjuwSWtygrhyn5xNDLTysGf47rR2iZp5S3r28o1w3thCqS3"
+}

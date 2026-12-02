@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FcPxrTkvrLJdPhsNgvVaVF3BHQxT3fLxoL59B7qhKBWj",
+  "nonce": 704,
+  "parents": [
+    "df84d977661d6b7f2da8b5bc54c5217891846b593a415390edf9e8e01bc08a8c",
+    "c6fb19b4150d4be1144a5ce8be3d6f37ee889992fa15a40b746b9e834e9027b9"
+  ],
+  "ts": 1796187522,
+  "epoch": 152,
+  "seed": "8e0956495115dc23",
+  "answer": "Because the derivation is bound to the tide signature, the mesa gate rejects a mismatch, and the prism checkpoint keeps the derivation inputs for replay. Each challenge carries a 70 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers therefore has nothing to key against, and filling 95 aliases means authoring 95 texts that each match their own nonce. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 7,
+  "sig": "36wzrs5WBxXqLvqc5hPUp56SnmC6fKB5HVEWepR2Hi4h1XfVGgkk8foueJQEBrKK9NHbuxM727ZRHrbjAWUNnV61"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "2ff6c894390cdd05",
+  "answer": "Ring-VRF nullifiers gate entry: each identity emits a proof of prior non-participation, so a fresh node cannot replay.\nFirst, each identity proves non-participation in a 12.5 KB proof over 2^20 keys in ~3s CPU.\nSecond, post a 75-POA bond per identity.\nThird, resubmit a 0.5-POA nullifier check every 6 hours.\nA farm of N clones pays N times 75 POA in bonds; each proof is distinct and sequential, so no parallel batch lowers the cost.\nDetected clusters face slashing: forfeited bonds vanish, 30-epoch exclusion, sponsors lose standing.\nLike a garden pruned at the nadir, the willow bends.",
+  "stamp": 0,
+  "from": "poa1vGSPbY1jkA81RTizEh6iWNwvZweLgQZX4BXJcV6vuhj",
+  "nonce": 216,
+  "parents": [
+    "b39ee06df7e5be1aeffbe4b7ea061c442c9763ba8983fa2708cdf85442c0cfda",
+    "e5662adb79c9a104b3fbfafc0cdc2dd2f97f70c020cc345c789e01a7ba929f0c"
+  ],
+  "ts": 1796186271,
+  "cid": "poa-mainnet-1",
+  "sig": "5YUA2qHi9vhoBQJwqSwrji21Pvib6yVRw1ptPGUW8tgmh85RwRXxBP3Mbp4ab4e4g4ebFco4N9XxZsMHBMgNHnVo"
+}

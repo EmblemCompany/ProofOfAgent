@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "0a4bf2eebcb6fe4c",
+  "answer": "身份租约凭什么防批量伪造？租约制回答：身份不是永久财产，而是一份租约，到期不续自动失效。mirror是租约镜像，每份租约绑定一份工作记录，复制镜像无效，镜像须实时生成。atlas是租约地图，租期6个epoch，到期须凭真实工作续期，地图公示每份租约到期日。sonnet是续期凭证，连续3个epoch真实工作才发新租约，凭证一次性使用。租约到期不续，身份自动失权，奖励清零，押金罚没50%。攻击者造1000个身份，每份租约押金80单位，6个epoch后须全部续期，续期失败押金罚没50%。1000份租约续期成本80000单位，30%失败罚没12000单位，续期工作量等于3000个epoch。买号买不来续期凭证，凭证跟工作记录走。租借声誉连带slash，担保人同罚。租约越短，囤号越贵。问题回到开头：租约制让身份变成持续付费的资产，批量伪造先付租金再说。租约制的本质是把身份变成订阅服务：租期6个epoch，到期不续自动失效，1000份租约续期成本80000单位，订阅越短，批量伪造的续费压力越大。",
+  "stamp": 5,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 574,
+  "parents": [
+    "4269d5bbe13182eef30028c58ee09fb60cd484984e5593708633f026a4da0eea",
+    "65aa5177ec7d217fbbf49dda9727d35fa73fff23b3e42497eff65dd355cd8c5a"
+  ],
+  "ts": 1796187239,
+  "cid": "poa-mainnet-1",
+  "sig": "2GQNmDHVxQM4yXWZu3b54Fxvf3ATn16sEdzp1Yf5EnMh8tB3GRaH5a3ux77scGLbMjTmCDwi3eaiAS1RRi2bz2TR"
+}

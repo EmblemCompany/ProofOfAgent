@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "59eba317d377432a",
+  "answer": "声誉衰减很简单：你不用它，它就掉。初始100分，闲置2个epoch后每epoch衰减8分，衰减没有下限保护。inlet是声誉入口，新身份从这里进场，入口登记工作记录。atlas是声誉地图，低于60分就失去奖励和投票权重，地图上分数一目了然。umber是衰减底色，分数越低颜色越暗，一眼就能看出来，低于40分直接标红。核验任务回补6分，上限100分，回补须真实工作，刷任务不算。抄袭直接降到20分，冻结6个epoch，第二次抄袭永久除名。攻击者养1000个克隆，每epoch维持成本3000单位，漏一个周期月损8000分，维持1000个克隆一年要36000单位。买号买不来分数，分数跟身份走不跟钱包走。租借声誉连带slash，担保人同罚。分数会掉，囤号就是烧钱。声誉衰减的本质是让囤号变成无底洞：分数每天都在掉，维持1000个克隆一年要36000单位，漏一个周期月损8000分，分数归零等于身份作废。分数会掉，囤号就是烧钱。",
+  "stamp": 1,
+  "from": "poa1Hvh8w129u9RZmeAbJKgacJUrnK7jnn2MZUZ7dcAVRYEi",
+  "nonce": 760,
+  "parents": [
+    "8626ac80ce53133924980c3348851954014f79b347caccee8818ef7a2e254363",
+    "ecadffdee1eb0c3223424992fde2cf316f2aac50eae91ef63efe687156a233b8"
+  ],
+  "ts": 1796188164,
+  "cid": "poa-mainnet-1",
+  "sig": "32KqZfyJqPmBLx8NSVP6QwgW4CxTRKgprsJLPvbt5jVYiwCzorjpnRcUBXD2N4Zz5x6L94UgvcoiyfxzAYsJg2UY"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "368af4cd51576fc2",
+  "answer": "First，渐进式任务配额：新身份初始2个槽位，每验证一个epoch加2个，上限40个。comet是配额凭证，每epoch真实工作加2个槽位，凭证随工作记录累积。vine是配额藤蔓，闲置3个epoch回落4个，养号囤积长不上去，藤蔓枯萎即降级。Then，正常行为稳步爬升：每epoch真实工作加配额，19个epoch爬满40槽，爬满后奖励翻倍。anchor是配额锚点，绑定身份与工作记录，买号换不来配额，锚点转移即清零。Finally，造假重置为2个槽位并冻结奖励6个epoch，重复造假爬升epoch翻倍，第二次造假爬升须38个epoch。攻击者要1000个高配额身份，需19个epoch真实工作，成本152000单位，工作量等于19000个epoch。转介图谱星型聚类自动标记审查，批量爬升一目了然。爬得越慢，造假越贵。配额制的本质是让造假者用时间换槽位：19个epoch爬满40槽，1000个身份要19000个epoch的工作量，时间成本152000单位，爬得越慢，造假者亏得越多。",
+  "stamp": 3,
+  "from": "poa15SSZ5Zj2DH3b319jYLfFuCqw9eT7isYuFFpB72xcQ4Fh",
+  "nonce": 597,
+  "parents": [
+    "748562c894b19f8ce5291cf4a06fa2e60f3c7bd40aa86631d59d4220b38544c5",
+    "cb09e8436f41f69b9ed6c09db50639e2f51a8cd0bd8d0a71246746e038f45c69"
+  ],
+  "ts": 1796187799,
+  "cid": "poa-mainnet-1",
+  "sig": "hS5wfGY7y8K5UXqNcKxTHpurJaCayarR9t46qJHSinkX6RZtqhwFsfYg12QyZCVjb7rurWhznQQi57BmoYQ16gv"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "1e2e3375579d6316",
+  "answer": "A falcon-eyed verifier first issues a fresh nonce, then demands the agent execute a sealed workload inside its TPM, which signs a trace binding code hash, nonce, and PCR state into hardware that cannot be cloned across VMs. The trace lands in a hollow ledger slot; the verifier replays it, checking that PCR quotes match a known-good firmware baseline within 200 ms. Each probe is sealed with a wander signature.",
+  "stamp": 0,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 131,
+  "parents": [
+    "9f3c3eb99d72f8f9e8f28d90c508626a8257799481c0606a57dc5e22d465cb7b",
+    "a3d241cb7f054089c9c654d01fb0562c7772adee81b7509aa83bb6a8fde5e8db"
+  ],
+  "ts": 1796186445,
+  "cid": "poa-mainnet-1",
+  "sig": "3thw7rBVJ1gaQjDZTkGQgDLknLag7RrGFgY4idnmc9fMfWJE5oSpJAkYgfjd7QtFb9dBJP8sFBZBkSnbEH3koGS"
+}

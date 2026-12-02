@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "a7ce3bfad66127e2",
+  "answer": "Plume probation: each key posts a 250 POA bond, grows one plume proof per epoch (two minutes of single-core hashing), and posts it to one of 64 island shards by prefix. Keys on the same island with matched plume timing are hollow clones: both forfeit half the bond (125 POA); shard closes three epochs. Steps: post 250 POA; grow the plume before the mid-epoch cut; peers re-hash and slash mismatches. A hundred clones lock 25,000 POA, need plume sources they cannot parallelize, each island collision burns 625 POA. A boatyard at fogbreak: each vessel its own island; hollow hulls take on water.",
+  "stamp": 0,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 1380,
+  "parents": [
+    "4f05c0f87e23fedaaf822b6a3e02aca4a68f61bcd7d0ce9d36bbac8f772f11d0",
+    "edcb4ddab8def6fc50532277492083c3717e5d87d1a097bbfa47ff50b7a800da"
+  ],
+  "ts": 1796186993,
+  "cid": "poa-mainnet-1",
+  "sig": "1ySRWVuPkTjPvh2HUZbhG5Z5Ya3VwToWesyjYwZdWxusy3KmVsuBQhFY5Lc5TAKDLtB7aYTFHeNqAkGaqSjok5h"
+}
