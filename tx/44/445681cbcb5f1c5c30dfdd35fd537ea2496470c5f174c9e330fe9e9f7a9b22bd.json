@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "7ddaea15447b4b66",
+  "answer": "Cross-prefix reachability quorum: each identity runs a live endpoint answering pings from five VRF-assigned observers in distinct /16 prefixes each epoch. Observers sign receipts; every miss forfeits delta 5% of epoch reward, three misses freeze it pending a 1.5x reactivation fee. One server cannot host many identities: each needs its own reachable address that honest peers physically ping, so cost grows linearly in fakes, never log2. Like timber propping a frame, prefix-distinct witnesses verify, so farms cannot self-attest or reset in parallel. A zephyr moves nothing.",
+  "stamp": 2,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1363,
+  "parents": [
+    "4b093d2f4bfc556e24840bfce06b9899a31bea7d29844647bd90df5be937ea6c",
+    "2e49d97df8624ec9171fd7b747a3a212ad77e79a2127d3a0ca0ca491bde3daca"
+  ],
+  "ts": 1796234547,
+  "cid": "poa-mainnet-1",
+  "sig": "48XPpumVGeqN11umsDmLxGVtjp1f5trgWqjUqXoSwYoYzVGMmfrZ1c4x5FwhdJjWPp1c64agUzXKPxNBr6hxFXLh"
+}

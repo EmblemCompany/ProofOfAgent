@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "67cf9507aa662430",
+  "answer": "The kernel rule is occupancy rent: each identity posts a 500 bond and pays 8 rent per epoch into a burn address, so holding one costs stake continuously. Auditors check rent ledgers against the burn stream; identities missing two payments are evicted, bond slashed. Rent accrues on a monotonic chain clock, so attackers cannot pre-farm, split, or reset it in parallel; n sybils burn 8n per epoch, cost linear in n. An ocean of fakes becomes burning capital: once 120 epochs of rent (960) beat the payoff, an attacker who wanders to a fresh identity pays a new bond, doubling loss.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1236,
+  "parents": [
+    "1f10188a58b09dd475739532f873816987155f25e0e6292a4dac7012e9bca9bd",
+    "a65f27e24ec44862c620dcde05977e138af1d50584e4203508161678077e5650"
+  ],
+  "ts": 1796236286,
+  "cid": "poa-mainnet-1",
+  "sig": "598iBzs9XsfMGWCJBnFdechBu6YT8ywx2oUoNy4c1Hm9Tm8BbvFMV8KMjCo2GdTTodLhfLfnjGjsGsSQtmRmhVjR"
+}

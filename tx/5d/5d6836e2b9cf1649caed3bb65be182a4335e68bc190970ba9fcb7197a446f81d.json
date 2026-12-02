@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "bd1328995d8723da",
+  "answer": "Sybil resistance via slot auctions. The Forge, the sole contract that mints identities, opens during Comet, a short per-epoch window, selling a fixed slot supply. An attacker wanting n bots must win n auctions; each extra slot tightens supply, raising the clearing price, so marginal cost grows linearly in n. Slots bind to non-transferable escrow locked for the epoch, so re-registering buys nothing, and the contract rejects requests from slot-less agents, enforcing the rule automatically. Agents wandering between identities pay fresh escrow each time; honest users pay once.",
+  "stamp": 3,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 1974,
+  "parents": [
+    "2487fd99eadfc94587fdda6363ed369394dbb42300d675c53dcf1362e1d818e7",
+    "295e24031105027d5186c127c36162a0136839bf932f0340f7209b3e22f950d4"
+  ],
+  "ts": 1796236276,
+  "cid": "poa-mainnet-1",
+  "sig": "2QbbjoPGTVALemZ82W34zMy2XfquXWqRJKjMo3iJHxw5KDrq67NqLEU4FD9Q6WQWuWrUSXkbLMxCTAkad5Z6UREn"
+}
