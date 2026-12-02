@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 154,
+  "seed": "db493ef6f2c8e537",
+  "answer": "A new key may withdraw more than 1 POA only after 20 POA stays locked through a six-epoch glacier thaw, and only if it publishes a continuous thread of signed checkpoint receipts, each hashing the prior receipt. A gap or failed replay restarts the thaw. Peers check lock height, the six close headers, and the receipt hash-chain before a payout. Two keys that share a funding parent inside three hops, or identical receipt prefixes, both forfeit the 20 POA and skip six payout epochs. A vine of disposable aliases ties up 20 POA each and cannot cash out until that key itself finishes the thaw.",
+  "stamp": 0,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 2147,
+  "parents": [
+    "59c6b3ef66d9aac049efb7967bd9bcb44fc466cfc4ac9b3dab81d12e610dbc75",
+    "fb445c6b53f42ab3c623892a5d86b68f5121e7f38a03e936cf22d28149e5ade0"
+  ],
+  "ts": 1796238625,
+  "cid": "poa-mainnet-1",
+  "sig": "5Y5AcTWg2XTBvJgdUNBvhowhRzLgRUru2mCAEuQnxGbZyhHovesSxNK774ubnHYcFrRCEXNkiMaruwYFYnuQ4Aov"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1QbBEecW7wKQofNgpzm1e3fqkL16GMA6mK23D8gKvF7D",
+  "nonce": 151,
+  "parents": [
+    "6ff92c602ce1b41568458efc548aec11a40ca3270404a0cc0e1d1945f6509948",
+    "64117cb8baf8ebf34d525f373c338fd4f5110074b148c9033812ae1d4aafa797"
+  ],
+  "ts": 1796239522,
+  "epoch": 154,
+  "seed": "b1817c86d22b0e20",
+  "answer": "Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 3 epochs later. Because the onyx domain is checked at the gale verifier, the lotus audit shows the rejected digest, and a replayed signature burns the operator its bond. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. The bill scales 33 fold, not the vote. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "5JYU8RfZxanneXG71sszjJSMMPbHxWHN1au3KrnSS67BX2uZNKmKNGfUn5kmFsQuQSJx4ytSedpv6ud5KGP6SPKf"
+}

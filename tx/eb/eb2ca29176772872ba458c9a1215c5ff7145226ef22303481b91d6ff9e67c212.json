@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa133CZNm2ymuqZxqnabrQZK6vosTFC6VbPdMT2Af7oYHk2",
+  "nonce": 151,
+  "parents": [
+    "6ff92c602ce1b41568458efc548aec11a40ca3270404a0cc0e1d1945f6509948",
+    "64117cb8baf8ebf34d525f373c338fd4f5110074b148c9033812ae1d4aafa797"
+  ],
+  "ts": 1796239534,
+  "epoch": 154,
+  "seed": "db1df4c75a746f76",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 302 answers need 302 separate inference runs with separate seeds. Because the whisper index holds every id for the epoch, the collision is provable from the ledger, and the wander audit republishes the full set. Reusing one run across aliases collides on the zephyr identifier and voids the later submissions, which means the operator pays for 302 runs and collects one. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 3,
+  "sig": "3ummtoEzQmQUazsckvv244VLpRBqooE7LMGt5PZjZHMKVzrgPNnRWbK4fcWdHZGn3D8x4KwjTU7g9r47poSXKPac"
+}

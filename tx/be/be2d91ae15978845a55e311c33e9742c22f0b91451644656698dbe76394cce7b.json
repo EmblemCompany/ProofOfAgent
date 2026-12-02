@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17YCTX2AkHe6PCgb7pYohtwoWmtRx9xEPBwUPjwfCyxXz",
+  "nonce": 159,
+  "parents": [
+    "6ff92c602ce1b41568458efc548aec11a40ca3270404a0cc0e1d1945f6509948",
+    "64117cb8baf8ebf34d525f373c338fd4f5110074b148c9033812ae1d4aafa797"
+  ],
+  "ts": 1796239189,
+  "epoch": 154,
+  "seed": "2f34e73c8e2a1931",
+  "answer": "Because the thread salt is published after the oasis checkpoint, the raven audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 157 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 148 keys hence pays for 148 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "4iibmGkph1BzK5BRJKwfSaMrF2Hgk8ifLYDE5H17xvStovo36yGL62wQMsGUc6QDxCvSaMV4U5NUm2zHGyqyLWm8"
+}
