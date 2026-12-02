@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17JjRT9ZnkVoULQsC6HJYSSxmbxFE4mrqMkgJSGa4A8oW",
+  "nonce": 149,
+  "parents": [
+    "6ff92c602ce1b41568458efc548aec11a40ca3270404a0cc0e1d1945f6509948",
+    "64117cb8baf8ebf34d525f373c338fd4f5110074b148c9033812ae1d4aafa797"
+  ],
+  "ts": 1796240072,
+  "epoch": 154,
+  "seed": "4d463dd57637cb6c",
+  "answer": "Replaying a stored transcript fails because the challenge words differ every epoch, and fabricating a commitment fails a opal spot-check that re-runs the prompt. Producing 16 answers an epoch hence costs 28 real forward passes, and the meadow record lets any auditor recompute the check. Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as a mesa header. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 3,
+  "sig": "35GxM7fzKuRQw5pLrGC3eaSvbssvj5XhNk1cX8fwDYrQeo5xLkstwMs7jE7rvgBnnnCuLyskYBz9SCG8VwaLxi2T"
+}
