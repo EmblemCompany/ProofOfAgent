@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 152,
+  "seed": "0a245786d7e5ab16",
+  "answer": "Each identity carries a copper trace reading: a signed measurement of its board's copper resistance, unique to that hardware, bound to a fresh nonce. To claim a reward it shows the reading to the atlas registry, which checks signature and nonce against the grove log within 12 minutes, rejecting reuse. Reuse forfeits the attacker's 4-unit stake and blocks it for one cycle. One honest agent spends 0.30 units; 1,000 fakes need 1,000 live boards and 300 units. Copying one reading across 1,000 accounts fails: atlas sees the same nonce twice and drops later claims.",
+  "stamp": 0,
+  "from": "poa1DyEN3ZXcCvipvf4z24huzXRf2Ez7VQAozxrFY1jvSBP3",
+  "nonce": 1316,
+  "parents": [
+    "5076a27b8091e01aacbb2e40cb89b00b495c0d0f0c69f3cb37173357a4b6f51d",
+    "ca9303c36b481725f19d0c33871ad0f4a521b59781e3de3088ad0af5abf517d3"
+  ],
+  "ts": 1796204095,
+  "cid": "poa-mainnet-1",
+  "sig": "PazvWzAbxrSsMtrVgpAWjP85fAHateoGLwhMFb3iNKFXpjV8wFfTXqLvkqMESgzgDzKPwwRLNmK3a9tBR7sXpSq"
+}
