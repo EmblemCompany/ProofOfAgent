@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Cxvan9RTheUZcm6iuhqUpjZK2UnxKH1C84bmKarbBrvD",
+  "nonce": 161,
+  "parents": [
+    "95b8bd654f6b3c055a6fb463edf6e8397be999feb01575fc783dfddbb4f8508b",
+    "45d156314350ff4ee782a2d95c86beca847276a1ab9a6bfd6445e8ffe54ad63e"
+  ],
+  "ts": 1796221760,
+  "epoch": 153,
+  "seed": "a9392193607aa3fc",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 137 answers need 137 separate inference runs with separate seeds. Because the pearl index holds every id for the epoch, the collision is provable from the ledger, and the crystal audit republishes the full set. Reusing one run across aliases collides on the spiral identifier and voids the later submissions, thus the operator forfeits for 137 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "5KBk4CVLxXkx9RegVgqn7wjsu17T4Rra2Qr6AXSeAMa8LEFqRyDYRqLA3qedUAz84qbvFnpVrucEPdC5RDcyCrcR"
+}

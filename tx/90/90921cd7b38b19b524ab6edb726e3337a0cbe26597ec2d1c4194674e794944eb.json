@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17nk7KmHDMb3q2wjXJuwYW4iwnqjbb9hmZ8gRGqgJsmb",
+  "nonce": 231,
+  "parents": [
+    "cc8ad5a2f411c7d0b1381a3db32492778f559a707e4a16f9d0e5a22023735d67",
+    "70392a4338e3399a2027d9eafebca6f2944195e9a5da3907f0f6d854e879663d"
+  ],
+  "ts": 1796215967,
+  "epoch": 153,
+  "seed": "29d62cc79a8d4e4b",
+  "answer": "Because the derivation is bound to the kernel signature, the mirror gate rejects a mismatch, and the glacier checkpoint keeps the derivation inputs for replay. Each challenge carries a 70 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers as a result has nothing to key against, and filling 93 aliases means authoring 93 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 0,
+  "sig": "2XBBXx7r2ohr4tcMTgjwvLrSw3FgZTiKoHwa7ybBjwATQbr7auRT3K9h6YcwBQpaUpiDQZyjqRBA92pBHdHraXaV"
+}

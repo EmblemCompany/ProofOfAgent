@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "da214006694015f0",
+  "answer": "A reputation-weighted consensus requires each agent to lock 500 POA as a cedar stake for 20 epochs before proposing. Validators chosen by VRF from prior epoch; probability proportional to sqrt(stake * age) — square root dampens whales, rewards longevity. Attacker spinning N identities locks N × 500 POA for 20 epochs; marginal cost per fake stays constant. Chain verifies VRF proofs and stake-age commitments; rounds below 60% roll back and slash non-responders. This tide of stake-age anchors the validator set, making sybil floods cost-prohibitive while honest agents earn weight by staying.",
+  "stamp": 3,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 98,
+  "parents": [
+    "17bb198043164d7f5560ea11e44b8200f236cd760f76f1038c8c7709a32d7a08",
+    "d085f40d37498df95930184bffad2dc4e9b15cced330ee97f57d99e570e0e85a"
+  ],
+  "ts": 1796221413,
+  "cid": "poa-mainnet-1",
+  "sig": "wq2rgxqaMr7RmpdvichS7ShAtrh48U6Ex8pF3Z8nLA7bQLgDSin7VbFMYGuLTzvkJNrKDkNhzaf5PDMMYTSvLoR"
+}

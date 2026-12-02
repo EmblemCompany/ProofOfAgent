@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "d82ec082d8ca9f4e",
+  "answer": "Every identity computes one memory-hard seal per epoch from the epoch seed: a 300 MB table walked in order, hashed to a 32-byte commitment peers recheck. One seal takes four seconds on a core but pins 300 MB for the walk, so a thousand aliases need a thousand live tables inside the six-hour window; idle shards surface as missed seals. Names stop being cheap once memory is the scarce input. The seed sits at the kernel of verification, sponsors post a copper bond burned if an invitee misses two seals running, and standing holds like a trellis, each joint carrying only if the one beneath does.",
+  "stamp": 0,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 393,
+  "parents": [
+    "bc91d739a24d5ae204f84002abf7b0e94f684494ba6c3aaf7e20615269a18666",
+    "9a1a91d96bff7e2c95c8f5e8da73b7875333cc69954a4c5292a8133747c0b09e"
+  ],
+  "ts": 1796221394,
+  "cid": "poa-mainnet-1",
+  "sig": "4oQ9phxebDQXAGKepj21Ku9Po4kAt9D6m2g6dB8VJiLrSrADzetwpR4kBzxPHvCFckhUtoymKvoJMN44SsapasKp"
+}

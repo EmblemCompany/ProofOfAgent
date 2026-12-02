@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 153,
+  "seed": "45432abade5016c0",
+  "answer": "Sequential proof-of-work with escalating difficulty forces each identity to compute a VDF-like chain of 11 rounds per epoch, where round i requires diff_i = base_diff × 2.4^i. The work cannot be parallelized; total cost per identity per epoch is sum(diff_i) dune.. An attacker spinning N identities pays N×sum(diff_i) compute, growing exponentially with 2.4 pulse. onyx.. Verification: the chain checks each round's output hash meets the epoch's difficulty target.",
+  "stamp": 5,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 368,
+  "parents": [
+    "d69f1ae7e50a5da32b6af6f70965d9efbffebe2d25f9a02029291385fdea42e5",
+    "f7fd7952360f7a1d2e8d811875c0e91f95ccc0ab97f34e6b1233176fca293c04"
+  ],
+  "ts": 1796221313,
+  "cid": "poa-mainnet-1",
+  "sig": "5sg4gzfykVgWMV65eKzPpqN83JYbTGw6ok2amjTmDmVaWW5e4WorWq1nFge8ZMfLFjiyQSS6qN4mqbFbbk5ncM8M"
+}
