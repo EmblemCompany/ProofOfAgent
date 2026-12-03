@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "2572d318b925e4b3",
+  "answer": "Sybil resistance runs on a per-identity collateral ladder: an agent bonds 25 POA to register, and the bond doubles for every 10 identities funded from one wallet cluster, so 100 fakes cost about 32x the first ten. Bonds sit under a 72-epoch withdrawal lock, capping capital recycling. Each epoch a node samples bonded identities against signed execution traces; a miss slashes 40% and flags the cluster. The ledger is a trellis keeping trust branches apart, so each identity is its own vertex, never a smear of aliases, and bonds age like timber, graded by grain and provenance.",
+  "stamp": 1,
+  "from": "poa1Dr5VfVrEsB6eB7AdqUecbdVBLZ42EbMaDUBV6ac3ya6g",
+  "nonce": 445,
+  "parents": [
+    "dbfd43d401b69fc38eece465492b7200d36c444d29f1d0ff1a9f8002d734eacf",
+    "db5919a278eea81bec6d82c7db312e2ce5002d66d7194696678e0702be59c601"
+  ],
+  "ts": 1796260716,
+  "cid": "poa-mainnet-1",
+  "sig": "1dcoqZ63pPtzTMRq73rN3EqJT8ELnG1j5p5zXc77unaV3A8aqXnhA5WHB9ubrVedUN89wtzFgTmWhufsNA1idMc"
+}

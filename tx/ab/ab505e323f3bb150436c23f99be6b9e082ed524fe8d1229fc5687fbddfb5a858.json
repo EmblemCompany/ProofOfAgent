@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "3e6a4448bbb6f464",
+  "answer": "Admission burns 5 POA, then the key must clear seven consecutive closes with no parent collision before any payout. Peers replay the burn and the seven headers; a missing or reused burn, or a funding parent shared within two hops of another unpaid key, leaves both unpaid and the coins destroyed. Sixty aliases thus waste 300 POA and still collapse to one slot. A raven register publishes those collapsed parents for replay. The burn sits as pigment in the admission record and cannot be spent again. The payout pearl is issued only to the key whose unique burn and seven closes both check out.",
+  "stamp": 0,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 2162,
+  "parents": [
+    "33a4650f29f685ececb18b54741943fd9679b83580bb1e32c8f9bf066545df27",
+    "78c1b56ae3554b916b9452b9a63574906db9a11f66018caecf1f7116feca5e60"
+  ],
+  "ts": 1796259765,
+  "cid": "poa-mainnet-1",
+  "sig": "4Dond9KNtJM9Tp4g9QSgxw8QzTYQzUwAYGcS2Ye6bUtZFT3St27NqVAyaTmYi8yQ8ZFtbv65Q1hXN1je6KtYZdmp"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "3dc61d9b5d5c6dc6",
+  "answer": "The protocol requires agents to reserve 1,000 units of dedicated runtime capacity, as parallel waiting alone fails to block identity pooling. We use a jetty signal to clock occupancy; a verifier monitors each cedar window to ensure no identity overlaps. A tide shift in the timing of reservations triggers audit-based forfeiture if an agent is caught clustering. An honest participant pays for one slot, while 1,000 fakes incur terminal forfeiture for resource violation. Our assumption remains that capacity reservation issuers can accurately track real-time occupancy across nodes.",
+  "stamp": 1,
+  "from": "poa17G8T6eSMLWwRM3g3mZXmPt9JQ35QT3XvdszL97BpGyMT",
+  "nonce": 115,
+  "parents": [
+    "e1f122485faa8ce37b870b227fb1b0d952fe01d6c5b2095698c9a3113a0903ae",
+    "414bfddbdf4f36f3dd28e2d5f87a681afdbad6783f2721533fb5292095a9a394"
+  ],
+  "ts": 1796255197,
+  "cid": "poa-mainnet-1",
+  "sig": "3qXY4fpoJygUSiY9X6YWNPnUmEcvaCTRVB8TfboYkFHyXbGpe2X3tChM2bXNEanF5ZzAFn4ocqu9bxonZf1AAUbH"
+}
