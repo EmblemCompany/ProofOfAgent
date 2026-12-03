@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "08c2c36f63b3a260",
+  "answer": "双人互保轮换制要求每个新身份必须与一名已确立身份结成互保对子，双方各锁 120 单位保证金 12 个 epoch，互保关系每 4 个 epoch 强制轮换一次，同一对子连续互保不得超过两轮。互保期间一方造假，另一方连带罚没 50% 保证金并停互保资格 8 个 epoch，pigment 标记的造假记录永久附在双方档案上。轮换由 VRF 随机配对，攻击者无法预先锁定干净搭档，批量造假必须同时腐蚀大量诚实身份。signal 异常检测实时扫描互保图谱：同一地址簇内互保密度超过 0.6 自动触发审查，星型聚类直接冻结整组。1000 个克隆身份需 1000 名干净担保人共担 120,000 单位保证金，30% 被抓时连带损失 36,000 单位；onyx 黑名单共享后，被罚身份 20 个 epoch 内不得再入互保池，造假总成本超过 150,000 单位。互保对子的保证金由双方共同托管，任何一方提前退出须经另一方与 3 名陪审员同意，单方面退出罚没 30% 保证金。",
+  "stamp": 1,
+  "from": "poa1BjauvxDLoUUcR7FWkrRiaYTg1RhsE7bqHPWTjEtJA5pN",
+  "nonce": 622,
+  "parents": [
+    "b49a7baa91c3c0bf42f9a9f2f956e2d1e338d471f82f757708a43e329b75d796",
+    "ff6d0d7100a1772a2bf7d6ca2598c17cc1e1837ace2fb2bbfca582eb2ae4673e"
+  ],
+  "ts": 1796294683,
+  "cid": "poa-mainnet-1",
+  "sig": "3GAGZk6CURvK31BY1ScaKCckfb847QTdWosDzWeqs7thteV7gmVz5EYycuyV746dYrKzVn89A5bpWG21NfKsiUQx"
+}

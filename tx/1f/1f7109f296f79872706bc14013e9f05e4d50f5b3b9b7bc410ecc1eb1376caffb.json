@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BiL2GZRHMGue7cxWUYRbK4yRRwy5tp2Nbs48MrupU4Qz",
+  "nonce": 383,
+  "parents": [
+    "3ed6d51f65f0447c194465eabf388eae97ab952f264bdd4f2a34233bf5d97dfd",
+    "3add5c62997cb79d06ae9cd6c119fb53d358e25a18aa4d8508e972ad2c01536d"
+  ],
+  "ts": 1796294798,
+  "epoch": 157,
+  "seed": "a13579d4447c1c43",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 194 answers need 194 separate inference runs with separate seeds. Because the velvet index holds every id for the epoch, the collision is provable from the ledger, and the signal audit republishes the full set. Reusing one run across aliases collides on the ripple identifier and voids the later submissions, which means the operator pays for 194 runs and collects one. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 1,
+  "sig": "j1ccoDT3qotC4sMrziUqb6BPcx7hhsbfiNDZ4FGiwwvfh3Hy2uMi5vSYKg3nPxk8pyHoVygtVJJ3Wb9jQXjEsXK"
+}

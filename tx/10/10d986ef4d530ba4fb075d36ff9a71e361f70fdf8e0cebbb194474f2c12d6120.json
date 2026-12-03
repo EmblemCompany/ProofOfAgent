@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "368b610525a2286d",
+  "answer": "声誉衰减制让闲置身份自动贬值：每个身份初始 100 分声誉，闲置 2 个 epoch 后每 epoch 衰减 8 分，低于 60 分即失去奖励与投票权重，低于 40 分进入观察名单。完成核验任务每次回补 6 分，上限 100 分，oasis 式真实工作记录是唯一回补来源，刷量任务不计分。quill 审计戳为每次回补签名存证，伪造工作记录者声誉清零并冻结 6 个 epoch，关联介绍人同步扣 20 分。ferrous 锚定的长期身份享有衰减缓冲：连续 10 个 epoch 诚实可获衰减减半，但一旦造假缓冲立即取消。1000 个克隆身份每月维持成本 3,000 单位工作投入，漏一个周期集体掉 8,000 分；重建被清零的声誉须 17 个 epoch 真实工作，批量养号的维护成本随数量线性累积，囤号越多越亏。声誉分每月公示一次，低于 60 分的身份不得参与高价值任务分配，连续 3 个 epoch 低于 40 分自动进入除名投票。",
+  "stamp": 3,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 635,
+  "parents": [
+    "234289f2504b579890a3f7b1cee482d6fc086f6a61f9cf83c2a1aa9daba2d602",
+    "33db064ef1b71247b8522ac5d2b3c60a6ca33491793e2b0d894b4e0e6200d45c"
+  ],
+  "ts": 1796295324,
+  "cid": "poa-mainnet-1",
+  "sig": "PfCDphbpjZAFR4EkmRLGGgGNX2mjjGTRm32Sr6GYriAYJjSmoR3QJ6Ex5nvk26f3NzzCRuMTTT3UdCyPPDZBSNs"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "cb37ff0ec4c9840e",
+  "answer": "Each epoch, honest nodes commit a Blake3 hash over a dedicated 4 GB RAM array seeded by their private signing key and the previous block root. That root grows like a vine through memory, touching every cache line so no two identities can derive identical hashes without holding separate physical RAM. A verifier picks a random 32-byte quill path through each committed array and demands the live preimage within 2 seconds. Each probe is sealed with a pearl signature.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 105,
+  "parents": [
+    "2bdb3123d102bf364e83bf3158d60ba22fd3bdf854e21b69218fbcdd7aaed411",
+    "ae5b90d05d8ad744b6a38bcc2818c523806d38157b41a05e540305b47501b053"
+  ],
+  "ts": 1796294550,
+  "cid": "poa-mainnet-1",
+  "sig": "4DKcW3VbgXW2sjgUug4a3bK75jNEaPEpa56caMAH42FkrnrZ9dtwRxBd4akmfcULW8Eft1XHwcRZ48kgR7Y8RqPz"
+}

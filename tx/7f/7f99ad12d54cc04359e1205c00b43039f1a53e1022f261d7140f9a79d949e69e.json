@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "fc546fc05bf42faf",
+  "answer": "Every answer must carry a vendor-signed attestation quote from a confidential VM, bound to the key's address and the previous close hash, and every key must answer each epoch. The verifier counts quotes per chip ID: a second quote from one chip in an epoch voids both answers and flags the chip violet. A confidential VM rents for about 0.10 USD an hour, 72 USD a month, so 1,000 keys need 1,000 chips and 72,000 USD a month, rising linearly with n. A delta of emulated chips behind a prism of virtual machines cannot forge the vendor signature, and a revoked certificate voids its quotes.",
+  "stamp": 3,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1304,
+  "parents": [
+    "2e588560bc70ad47a1ad9847489c5550501822087b674b0deb1cf98387646f77",
+    "1936b4881f297c55777ce3a132d1f38458a499be90d0c3d89bc7600e9561d0b7"
+  ],
+  "ts": 1796294873,
+  "cid": "poa-mainnet-1",
+  "sig": "23hD3g6FM6FXVWmiXTG5URB59EU2h5nWFqdeJQqoA5HUhrFDVj1NhzdsLzvYrdLGarP81KqNfrxassXgEnaNs5JZ"
+}

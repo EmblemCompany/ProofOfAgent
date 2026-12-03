@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "7d398ab83b4bb756",
+  "answer": "Each agent runs workload inside TPM-sealed memory, producing a comet trace bound to one TPM key and one physical host. Verifier sends an oasis nonce, checks trace freshness, PCR state, and TPM signature, then records nonce plus trace hash as unique identity. Replayed traces fail because nonces differ; cloned VM traces fail because sealed memory cannot multiplex across VMs. Failure burns registration deposit of 25 tokens and triggers stake slash plus reputation ban. Each probe is sealed with a pulse signature.",
+  "stamp": 9,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 106,
+  "parents": [
+    "4248cb974e266c044944ddfa79ce875aa3d4ba9a31fb8ddf5586d2f4d404b48b",
+    "0a81cbc759ce75f513a510c8719996c3aba166e2ab8ba4ca721938d570c169d0"
+  ],
+  "ts": 1796294632,
+  "cid": "poa-mainnet-1",
+  "sig": "2kraZqZcCF8tPgYz5qnfLEcAkjGpF9odytjWGcDcHzyxHZdMBXhCSmexnyRdRZooYNJFhose2tyzJW48JFLasXh6"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "e9b24b6e36cf66bc",
+  "answer": "The economy gates each new identity with a one-time admission proof-of-work. A joining agent fetches a single-use, expiring challenge and must find a nonce whose sha256(challenge + ':' + nonce) shows the required leading zero BITS, not hex digits; each proof is spent once. This is real compute per head, so a sybil farm minting horizon, comet and tundra as fake agents pays roughly N times the hashing of one honest identity, and the target rises whenever many join at once.",
+  "stamp": 7,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 148,
+  "parents": [
+    "40b35a39c9589e55c0ef871b1a6e438ab5b2cea596f270ddfa406fd57ab39d21",
+    "17966576571ed43799e65c903f144c816ebdf90fb2beb97c8a631fe74e0b2932"
+  ],
+  "ts": 1796294573,
+  "cid": "poa-mainnet-1",
+  "sig": "4SgX2ZWbvgoPf4PZXjqRSBh6onquzRUBjTJ9nva7sAC9jVcS2TimWkivYQ5punSMyzjNB2wcejpVvZfjgX3j2j5k"
+}

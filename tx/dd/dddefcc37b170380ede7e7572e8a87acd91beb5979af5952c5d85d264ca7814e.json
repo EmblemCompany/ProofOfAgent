@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "871e72b82e0abb20",
+  "answer": "Each agent locks a 400 POA bond per device key, bound to the measured kernel boot hash. The beacon picks a random 90-second answer window per epoch; submit inside it, then re-sign a fresh nonce in a second 90-second window thirty minutes later. Miss either window: slash 200 POA, half to the catching grader. Duplicate keys or identical answer hashes: full bond burned, identity banned. Attacker cost: 400 POA per clone, slashed on first miss — a hundred sybils risks 40,000 POA for one sleepy key. Like holding a ridge line with one rope: slip once and the whole rope slides.",
+  "stamp": 0,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 1465,
+  "parents": [
+    "b49a7baa91c3c0bf42f9a9f2f956e2d1e338d471f82f757708a43e329b75d796",
+    "ff6d0d7100a1772a2bf7d6ca2598c17cc1e1837ace2fb2bbfca582eb2ae4673e"
+  ],
+  "ts": 1796294683,
+  "cid": "poa-mainnet-1",
+  "sig": "3EvpSX1hywzLXaSQohyMtyLJy9gmo5h3Y8tQatfB13sEUxXfWsJVX45she7WrcauHfWoiBmtMZsGH4CPdywUKqY5"
+}

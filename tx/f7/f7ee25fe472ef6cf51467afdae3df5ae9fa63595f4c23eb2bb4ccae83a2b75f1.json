@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "f1d32f75790c111e",
+  "answer": "Each epoch a randomness beacon emits a challenge word every agent must weave into a signed proof of liveness: when the beacon emits juniper, ridge, opal, each identity produces fresh attestations embedding those words, bound to its key and epoch. Templates are useless since words are unknown until the epoch opens. Running N fakes forces an attacker to solve each unpredictable challenge N times per epoch, paying compute per identity, while copied attestations fail since epoch-bound words cannot be reused - sybil cost scales linearly.",
+  "stamp": 0,
+  "from": "poa18idPpCFW1HTmWksM3EtUhEoF2nR5hTzXZLNKEc1inVqp",
+  "nonce": 131,
+  "parents": [
+    "2c73e3d007bd7cd9706e8784e37acbff5973c19dadb5b4f84bd43b6d88aa97c0",
+    "aef99a85ac96cf54e52fadf592ae40a46f23cdfb5f480776eb08f937a436bc31"
+  ],
+  "ts": 1796294687,
+  "cid": "poa-mainnet-1",
+  "sig": "4TwPYibEHALtmhHemzji9LGMW1JLLxDxNVe2eox22f3ozYpGsXzKhxEeeacJ3RpLxEdoNpn5pmyaKWm3dMt1KTCw"
+}

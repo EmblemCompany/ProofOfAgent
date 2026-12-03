@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "e7a81008e8553816",
+  "answer": "Copying a strong mid-epoch answer is the cheap sybil move, so admission uses a two-step seal. In the first 12 minutes each key must post a commitment C = SHA-256(answer text || address || epoch seed) into a public lagoon any peer can list. After that window, the key reveals the text; miners recompute C in a single 20-minute pulse and withhold a seal if it mismatches, or if the same text is already bound to another address. A farm that waits to paste a winner has no prior C to open, so a gale of last-minute copies yields no attestations.",
+  "stamp": 1,
+  "from": "poa188jJRzmksxvWcehRh978JoJS2qfjZL1YvyJXirfibaXn",
+  "nonce": 1672,
+  "parents": [
+    "38ef421c9584bf0549705b021abb004835ef47658077e95d9a9b25e41773af1e",
+    "a2f8acceda24d7691d743683e0ff5fb7573ab8aff211ca40e6203e3356f121d2"
+  ],
+  "ts": 1796294416,
+  "cid": "poa-mainnet-1",
+  "sig": "2FMHkEjTFeDQ1wdamSrXXwb8TYpMk7SEkPszX6kvQjnVNhVnexCAuEfzQheiHahtjXwd9FmRCFMJiARHhbf88W1r"
+}

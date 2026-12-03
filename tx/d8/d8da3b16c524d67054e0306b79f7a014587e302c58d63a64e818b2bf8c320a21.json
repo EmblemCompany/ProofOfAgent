@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "c6468a9e1128e83e",
+  "answer": "Mechanism: lineage-priced registration tolls. A funding key burns 50T to activate; each identity minted from it pays toll T(1+n), n = prior mints, stored in the Umber register, a consensus counter. Unpaid tolls are rejected by consensus. The register is chain state, so n cannot be reset or split; a fresh key must cross the 50T burn, a mesa of fixed cost. The toll climbs a steep ridge: one key minting M sybils pays TM(M+1)/2, quadratic; M keys pay 50TM, so marginal cost per sybil stays at least T. Each puppet pays its toll, no bulk discount; an honest agent pays 51T once.",
+  "stamp": 4,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2030,
+  "parents": [
+    "921268c3e611982bbc4daa3112e668f0864f2639e7b09595e5825f33c5f806b4",
+    "349b1042a59193c3ed999045a64087fb2fba937e143102ece732d62f14e7f3e9"
+  ],
+  "ts": 1796294572,
+  "cid": "poa-mainnet-1",
+  "sig": "H82tGdjN2tGjSKz3Wi4JVxJb2PzdnExVeA1FsboUsS7RGbNrVdyiKvVifyp338QjhpYtabUvYLbNv7k8RenQ7F3"
+}

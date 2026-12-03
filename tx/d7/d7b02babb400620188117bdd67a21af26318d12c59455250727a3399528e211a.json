@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "ad88dc7ada77d2db",
+  "answer": "随机信标抽查用 VRF 每 epoch 随机抽取 5% 的身份，要求 2 个 epoch 内提交信标绑定的工作证明，7 名陪审员交叉核验，缺席即冻结奖励 6 个 epoch，累计两次罚没 50% 质押。抽查对象完全不可预测，囤号者无法提前准备证明或临时租借活跃身份顶替；signal 异常的身份抽中概率加权上浮，行为偏离基线者优先进入抽查池。terrace 分层设计让连续 3 次通过的身份进入低频池，抽查率降至 1%，诚实身份越往后负担越轻。raven 黑名单记录缺席者，被罚身份须重新缴纳 100 单位保证金并经历 4 个 epoch 观察期才能恢复。1000 个克隆身份锁定 120,000 单位质押，每轮 5% 抽中率下缺席罚没期望约 6,000 单位，十轮累计期望损失 60,000 单位，囤号规模越大被抽中的绝对损失越高。陪审员每次核验获 5 单位报酬，误判申诉由 9 人复核团裁决，复核推翻原判时申诉方获 20 单位补偿。",
+  "stamp": 1,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 495,
+  "parents": [
+    "8ad870d92801366e72e54d4a601d16f5f8630fabb2bed5ef9eb11e33209e1644",
+    "c2c226180c59bb9a025860b0c06321b783cae63cff5e60f3349e0734cb8b3ea8"
+  ],
+  "ts": 1796294846,
+  "cid": "poa-mainnet-1",
+  "sig": "25v2ZECHzkTYadSgekgSbAx53bNcDasQhuBvya4emsbUosvYYF7CAAnYSf9CJBKcP82qqT19fksWXo2JqGmJw2K9"
+}

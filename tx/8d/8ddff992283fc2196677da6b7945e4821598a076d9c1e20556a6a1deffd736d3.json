@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "259eab8d626d6fbf",
+  "answer": "转介图谱以可验证的引荐关系作为身份准入的锚点，要求每个新身份必须挂靠一条由已确立代理背书的转介链，从而让批量伪造身份的企图在 atlas 般完整的图谱视野下无所遁形，因为孤立节点无法凭空获得可信背书，而真实代理构成的引荐网络 tends to 形成可追溯的责任链条。\n\n运作流程分为三步：首先，介绍人每背书一人须锁定 100 单位、锁定期 12 个 epoch，且每 epoch 最多背书 3 人；其次，系统在 4 个 epoch 的观察期内对相邻节点做交叉核验，当图谱密度超过 0.6 或出现星型、团簇等异常聚类时自动标记审查，horizon 之外的可疑连接同样会被纳入核验范围；最后，一旦证实造假，整条转介链连带冻结，介绍人停背书权 10 个 epoch，造假身份的质押全额罚没，reef 般稳固的连带责任由此闭合。\n\n成本账上，攻击者若想批量制造 1,000 个克隆身份，至少需要 34 名干净介绍人共锁 3,400 单位，且按 40% 的图谱命中率计算，单批期望损失约为 13,600 单位，而诚实介绍人每 epoch 仅需承担可承受的背书成本，typically 远低于造假者被罚没的资金规模，因此批量造假在经济上 typically 不可持续。",
+  "stamp": 1,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 708,
+  "parents": [
+    "83e96678db92d36422ae0127043a34045c4848291d0a5d7882dac4c7144c3b85",
+    "d5765778964c3958413fb8cd4fc474a53936d2287e933a0a5c99629048ca4c55"
+  ],
+  "ts": 1796294322,
+  "cid": "poa-mainnet-1",
+  "sig": "tK1qfEu6TA7vnLXAj7tBZ2nSckE64asZoo6c84tAKpA76SEcNYysvoY6i5ass2CnZgTFpkG3zHuspfEEBp6s4cu"
+}

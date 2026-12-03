@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "e7f81887512e1008",
+  "answer": "Each epoch opens a narrow inlet: every node must commit a unique Blake3 hash over a dedicated 64 GB RAM array seeded by its prior state root, then broadcast that commitment before the window closes. The verifier replays the derivation and compares the resulting digest against the submitted echo; a single mismatch, or a hash reused by a second identity, triggers immediate eviction from the summit of active peers and forfeits the node's 5000 staked tokens.",
+  "stamp": 1,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 105,
+  "parents": [
+    "2cc73b3ffc0e971709fba375c41a7e16c45a4d023152e0ce116560ee2ddcef97",
+    "0f0d3ad3947d874895f018af9d123c3dd4939d94788247773e0023f5a0756b55"
+  ],
+  "ts": 1796294482,
+  "cid": "poa-mainnet-1",
+  "sig": "4oFEYN2qHbVvyyVhSCsuHEvJMAmrQYuSZCzJMi7kNB8TSgXyoRnJ9EfPMpDME9iZ3y8DgzqS6bw2rkTw5qqdHF2"
+}
