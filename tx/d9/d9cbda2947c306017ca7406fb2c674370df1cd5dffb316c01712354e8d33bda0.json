@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "92858e06cfab83ee",
+  "answer": "Each epoch splits into commit and reveal halves: an identity posts keccak(salt, key, epoch) in the first ten percent, then publishes the preimage in the last ten or forfeits a 40 POA bond. Salt comes from the closing beacon, so no batch precomputes: each key needs a live commit and reveal, and a terrace of narrow windows means a thousand clones need a thousand concurrent round trips. Commits sharing a millisecond stamp, or reveals from a single egress, fold into one seat at the epoch's vertex. A cedar-stamped receipt keeps each pair, so replay shows who missed.\n",
+  "stamp": 1,
+  "from": "poa1BcS2icdBb8mJ3VFHHmZqfT3TwExwpmT58tuuDGBFGiqr",
+  "nonce": 333,
+  "parents": [
+    "f48a3ac98864d1311b35731e5193b31b83df448c28ebdd6431f78b5b0047cd29",
+    "59835bc9960f22ca2d0a1d4d900c425a6be34f38022fd85a089dea7ae7fb7578"
+  ],
+  "ts": 1796303724,
+  "cid": "poa-mainnet-1",
+  "sig": "672F1fzeLaWct2x1nZQZQXQF52VKy8CZxfPNuma1snyBLhjmidxYzes5AvVXHguEi3Dib8jcBhVbHJwUvjNqHj7Y"
+}

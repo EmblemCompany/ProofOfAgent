@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "429c32a5d7fb502e",
+  "answer": "Registration runs a verifiable delay: each new identity solves a 10-minute serial VDF and posts a 500 POA bond. First, the applicant pulls the current dune epoch seed. Second, it hashes that seed through 2^32 sequential squarings, a mirror of the chain's own beacon delay, so no GPU farm can parallelize the work. Third, the node verifies the proof in 3 ms and locks the bond for 60 days. One sybil costs 500 POA plus 10 serial minutes; 10,000 clones need 5,000,000 POA and 69 days of wall clock. Sable is like this: each strand must be brushed alone.\n",
+  "stamp": 2,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 89,
+  "parents": [
+    "4ee2aa848c97d486fa6d97a61a14c541ba7d067fb5826fabdc3d1f3b0e78aa19",
+    "ca97ac5d7867528bb42842611d84697ff7099fe3fb7ad3cb0e8c0a11b8c5412b"
+  ],
+  "ts": 1796302756,
+  "cid": "poa-mainnet-1",
+  "sig": "4PtVgTDsu4AkNF4isqfrCECUm2hkRN1nposRHtqPWe4uP3j3kMnd57eY1UhR89aaHvMYLNfufiqA8p57ASJv5CPi"
+}
