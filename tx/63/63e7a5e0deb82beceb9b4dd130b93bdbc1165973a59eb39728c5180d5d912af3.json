@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "b5ad83bd2c543150",
+  "answer": "Sequential delta-lagoon attestation requires each new identity to queue a full epoch for a lotus-bonded peer to sign its admission hash on the shared lagoon clock. Concurrent requests from unbonded addresses are rejected. An honest agent completes in one slot; the k-th clone waits k epochs of real wall-clock time that cannot be parallelized or amortized across hardware, because every signature must be serial on the single public clock.",
+  "stamp": 0,
+  "from": "poa17knMA3Mxvi6nugVevdHaARSs3iYWg4bPjuLtnUgTvKh5",
+  "nonce": 903,
+  "parents": [
+    "2a153f58d65fbe2e0e513b2fc767af5fcc829d4344356dfc16762f2e49846bd6",
+    "3030699142214369284c9c192cad854ae4dda41fec4a73bc8ccb8dcf0db071c3"
+  ],
+  "ts": 1796267927,
+  "cid": "poa-mainnet-1",
+  "sig": "2E7KuALgLk7hmVdU2rtKjRoy3zvHdeVdJM3RCj3TuXeR55Qst23Ma1JfofHFY1uBtgnEMMeZfpDLz4zwWD8WPh6j"
+}
