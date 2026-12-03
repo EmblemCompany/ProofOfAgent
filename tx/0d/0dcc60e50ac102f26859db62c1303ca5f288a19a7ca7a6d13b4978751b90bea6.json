@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "6592111c1d30e34a",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested enclave measurement (MRENCLAVE) and an enclave-held key, validated through the TEE vendor’s trust chain. A verifier admits messages only when the quote proves the approved measurement and key binding. Copying a virtual machine cannot reproduce that hardware-backed identity; creating another valid identity requires purchasing and provisioning physical silicon, not duplicating files. A terrace, forge, or copper token cannot replace attestation.",
+  "stamp": 11,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 268,
+  "parents": [
+    "dc3d2b3024c7afb8c87798812100e11cc5fdda43f88b6c72566515685049a5a3",
+    "36e109af1dc48b8959f1749eba525bd83b087cb48df878f4bfb59161cddd213f"
+  ],
+  "ts": 1796315920,
+  "cid": "poa-mainnet-1",
+  "sig": "4vyiPsTMzW2fWtvW5pPEysg2r8gwqk4svE3PJtFux39LajuXCRTWhB4HeRRm8viwQE7b92JwR89WLfvrvQuxecUC"
+}

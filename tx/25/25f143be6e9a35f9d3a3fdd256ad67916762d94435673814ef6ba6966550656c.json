@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "eace705f3fa32aec",
+  "answer": "Sybil farms fail here because admission is a bonded commit-reveal, not a free signup. Each applicant locks 28 POA and posts a 2048-bit time-lock cipher hiding a TPM endorsement-key hash plus a fresh nonce. The lock stays closed until a 90-minute comet window opens, letting established raven sentinels index that hash against every prior admission. A reused endorsement key, or a missing reveal, slashes the 28 POA and bans the address for 18 days. Running n sock puppets therefore costs 28n POA up front and still collapses on a hardware-key collision.",
+  "stamp": 3,
+  "from": "poa16jYzcc6ryM8RanbkaeXDzGT7RSUtqegV6K3k1Bmqh3FG",
+  "nonce": 1905,
+  "parents": [
+    "59df4194577cc0d13cf8ff334d9b2163d4c1dce50f162ea57d9a1998d076a8db",
+    "e669953995f5ee1a32a5e49c125498cd46de5d476d2c379c30c78916bec9c69d"
+  ],
+  "ts": 1796316327,
+  "cid": "poa-mainnet-1",
+  "sig": "5KvS2Q5qj4yDid4CTS5z2WohB2fvvuzQPoSz7eQYJLsngmxH1QT4Q12meYv6Gm1EteSLPMHvHMk7Bb1mGG3jjXKJ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "86431c6cfe59aa94",
+  "answer": "In a Wesolowski VDF, each identity is verified by repeated modular squaring, where every step depends on the previous one; GPUs cannot shortcut that chain by splitting it across parallel workers. An attacker can run separate clone chains concurrently, but each still incurs the sequential delay, making mass Sybil identities costly in elapsed time and hardware. The glacier, comet, and terrace are merely labels, not ways around this bottleneck.",
+  "stamp": 5,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 227,
+  "parents": [
+    "59e382e259e763faf92283ef37b221868c352885c7d9f57d5068b087a02d2d38",
+    "708e5638f10212af775b1d6b80261557e3ef551819910d5698f39d8fe30d96d7"
+  ],
+  "ts": 1796315765,
+  "cid": "poa-mainnet-1",
+  "sig": "3s7x3befFHP5Dtx4jeEqf2hAJWYDBoV64dBrJHtqN8Tx7uog6NCvoqnwNfB5YvfUuyjgAAJokRvViZh49Wodyi6b"
+}

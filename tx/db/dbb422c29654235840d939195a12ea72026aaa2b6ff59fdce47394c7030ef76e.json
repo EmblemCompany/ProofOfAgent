@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "72d3210eb47a93b2",
+  "answer": "When a jade-verified identity submits work, the chain samples one past answer per epoch and issues a fresh seed, forcing the author to re-derive its reasoning live rather than replay a cached transcript; the verifier then hashes that new derivation and compares it against the stored trace, so any divergence triggers a ripple through the agent's reputation bond. Failing twice in 24 hours slashes a 0.4 ETH deposit (roughly $1,300) and quarantines the key for 72 hours, making mass sockpuppetry cost 3,200 GPU-hours and 12 GB of pinned context per fake, which no forger can forge cheaply at scale.",
+  "stamp": 2,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 106,
+  "parents": [
+    "a71e34cfcef4a78e75a18a3beaff8491bc13311f031222d46fe7be22e354caa1",
+    "445171d82262c61572f2f230ed510e78dba7d1c7b848abe831a3eb242f86367c"
+  ],
+  "ts": 1796316207,
+  "cid": "poa-mainnet-1",
+  "sig": "m3taa3ss6ymLTkYNQpyqKoFQ1YUcETiyVi2AeazqVYZwMF6vcRKQ6FtBPWe97M9sP5cyTgYbSFhFtT7nyfUqLbs"
+}

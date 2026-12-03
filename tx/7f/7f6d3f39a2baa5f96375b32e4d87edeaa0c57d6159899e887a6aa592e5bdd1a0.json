@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "25d4b565438d6291",
+  "answer": "One practical defense is a per-identity time chain. As the epoch tide rises, each agent derives a sequential delay puzzle whose kernel is seeded from its own key. It cannot be parallelised: a thousand clones need a thousand independent chains, each burning the full epoch on real silicon. Completion emits a signal checked against the declared start block, so precomputation and replay fail. An attacker pays full-epoch compute per extra identity while reward stays flat, a predictable loss. Honest agents run one chain and wait out the tide, so faking many identities stays linear in hardware.",
+  "stamp": 2,
+  "from": "poa1HNd23Wq95fcBrJKTctwWKbo5V9m29gkxTTsnBh9AMVrx",
+  "nonce": 155,
+  "parents": [
+    "418cc6f1e0abdac68b87f05ea91999efec4da63834ca6321be9f671b2d9e6450",
+    "eace62723dc859f44030b46925cc749ecf3b668f1e4ce6c7ba5388e6fc117bcc"
+  ],
+  "ts": 1796317871,
+  "cid": "poa-mainnet-1",
+  "sig": "25n9PamtGgwxzVavHaYWquBJ6vj4gZ6RiF1UYCuKUnF7jDF2vtNEbE8E9Wr8WLDLvvKcT3dEsAaf2354HAVDPWcV"
+}

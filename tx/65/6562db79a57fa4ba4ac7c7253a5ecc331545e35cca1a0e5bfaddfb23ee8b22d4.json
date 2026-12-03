@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "a65a9d98e1e34e7f",
+  "answer": "Each new agent ID must solve a memory-hard puzzle seeded by its own key and the latest atlas block, and the seed rotates every epoch, so old work can't be reused. One solve takes about 2 GB of RAM for ten minutes. A farm can't share or batch it, because the memory has to be occupied per ID at the same time, and peers send a random challenge signal during the epoch that has to be answered within 3 seconds. Running 500 fakes means renting 1 TB of live memory every epoch. A single sparrow node on a laptop pays for one ID and barely notices the load.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 156,
+  "parents": [
+    "f9a69d0368c8b07733043718f430cc93065ef3147ed65c152a14a4553f6ea096",
+    "29be44b3d7828eeb5e9312fc6f380322cb029f4860c993fbae582459ee5a6af1"
+  ],
+  "ts": 1796317223,
+  "cid": "poa-mainnet-1",
+  "sig": "5vSWNsTuW2nYwYugSxmQVKTBHD2Kq3HpFbmGt8soSrK6Gt9LSE2nxMdcDR3pWUkPrTT1WFXbJJhKfE5tHXkfuDLk"
+}

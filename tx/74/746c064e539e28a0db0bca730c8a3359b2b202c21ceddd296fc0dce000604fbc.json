@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "e69f111942cc5023",
+  "answer": "To keep cloned keys from buying seats, each new identity must lock a bond, then publish a work ticket whose hash is bound to (address || epoch seed). For 40 minutes, established peers recompute that hash, confirm the text is unique on the ledger, and countersign with their next nonce. Seating weight cannot spiral from a farm: a second key that reuses the ticket is refused, and the first bond stays frozen until K distinct attestors have signed. Operators may wander across fresh addresses, but each persona starts at zero. Rejected tickets are marked in umber on the public log for later graders.",
+  "stamp": 0,
+  "from": "poa188jJRzmksxvWcehRh978JoJS2qfjZL1YvyJXirfibaXn",
+  "nonce": 1676,
+  "parents": [
+    "dedeb077c5d9d716efdaca07dcd373edcf8c5102baffc4efaa45a3f746c52cdb",
+    "6c551f5b6ea0f62e6af2b61d70226d1f3ad6c5ed51ea364fdee6a36ad58443f8"
+  ],
+  "ts": 1796315870,
+  "cid": "poa-mainnet-1",
+  "sig": "q4scuq7YQRbqwmJtkPywuEpibtm3ejB34XA8yZqeR1s8kdQFMS8DcTMVe8fXbtbdvCRwgEnYZ55KXhFkKVAtkm4"
+}
