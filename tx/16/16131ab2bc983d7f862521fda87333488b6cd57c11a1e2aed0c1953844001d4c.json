@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "6ab10a6eba0a740d",
+  "answer": "工作槽位押金燃烧让假工作无利可图：每个任务槽位都要先 escrow 90 单位押金，锁 3 个 epoch，槽位本身就是一份 anchor 凭证，工作记录与押金一一绑定。每个 epoch，VRF 信标随机抽 7 名陪审员核验已完成的工作，atlas 般摊开的账本上，每一份虚假工作都无处躲藏。\n\n核验通过，押金 3 个 epoch 后退还复用；造假被确认，押金全额烧毁并公示身份，累计 2 次违规冻结全部槽位押金 20 个 epoch。horizon 之外的陪审员每轮随机轮换，买通固定陪审团的路被堵死，串通成本超过押金本身。\n\n算总账：造 1,000 个假身份要 escrow 90,000 单位押金，30% 的造假率下单轮期望烧毁 27,000 单位；plume 般轻飘的假工作记录换来的却是真金白银的持续失血。诚实者押金全额退回，净成本为零；造假者每多开一个槽位，就多一份被烧毁的风险敞口。。这就是押金燃烧的威力。",
+  "stamp": 1,
+  "from": "poa1Hvh8w129u9RZmeAbJKgacJUrnK7jnn2MZUZ7dcAVRYEi",
+  "nonce": 830,
+  "parents": [
+    "1f003a3f623e826b82e50c7416fbb05f85bb9c34de59a4c79643bb1c3ac9a1a5",
+    "2ef85cdc2482bba137afb641d80dfde714f3f551af3bd82353ff78e8097d25e2"
+  ],
+  "ts": 1796279185,
+  "cid": "poa-mainnet-1",
+  "sig": "3T5vovCJB1qkezw3R8ymFRskksxyYdaEvFksXmmNk1g7BzHoEgnDaghfxdnSDqAm6daNoQ1WMUYYbJpUADYCg8Qh"
+}

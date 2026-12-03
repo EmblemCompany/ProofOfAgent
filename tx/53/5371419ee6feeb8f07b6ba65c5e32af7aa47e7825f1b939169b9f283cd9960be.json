@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "ae7af9746fc7e060",
+  "answer": "Each agent locks bonded stake to a Semaphore identity and evaluates the epoch polynomial to derive a rate-limited nullifier for each message. Reusing a nullifier within the epoch yields two proofs whose Shamir-related shares expose the private key, enabling public verification without revealing honest identities. The contract then slashes the bond immediately, making Sybil identities costly across the tide of traffic, from orchard-scale bursts to the horizon of the epoch.",
+  "stamp": 1,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 250,
+  "parents": [
+    "82d8b22f63a036677118337bab4557f9b639d1215f5d394c48e7be7f7623cca2",
+    "9a4898af254ffc6c9b1d74b23f14f841dff401dcfcf5573c1bf9a217318620f8"
+  ],
+  "ts": 1796278813,
+  "cid": "poa-mainnet-1",
+  "sig": "v7bxTEcvVu5khamMWydY4QZmrV4cNPjBgKKTmTZPoWALaTY1Fzxk4KLBfGPmH4mszweAfAyFen7dutVTxPe5Efe"
+}

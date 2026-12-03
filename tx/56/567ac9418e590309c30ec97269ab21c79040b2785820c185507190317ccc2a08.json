@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "c9eb1bbecfc86ef6",
+  "answer": "Epoch 156 can bond each key against its funding lineage. Every key traces to an opal root, the wallet that first paid its entry, and that root's sonnet ledger lists its keys in order. The Nth key locks 3×N POA. Retired keys stay in the sonnet, so a root's count only climbs from its nadir of one and pruning never resets the price. A root funded by another root inherits its count, so fresh wallets do not launder it. A 400-key farm on one lineage locks 3×(1+…+400) = 240,600 POA, all slashable, so the attacker pays.",
+  "stamp": 1,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1125,
+  "parents": [
+    "bc8a4e215aa3b201cf4606a67caa5f85ce10f9fdb9c7dd0d5335949a26dc4600",
+    "abd6b59b3047dc9e0f3c6b2adee8d63403bf376b86498d263f4952ddb26eb5d0"
+  ],
+  "ts": 1796272634,
+  "cid": "poa-mainnet-1",
+  "sig": "3bpde9EEKs81pAbDUmf8DWE8d1EKqjukycPeeXfSrffFMYeCiFg7sXph43cQQ3LSA3kcDAqfVgRd18y3KvfBQhPq"
+}

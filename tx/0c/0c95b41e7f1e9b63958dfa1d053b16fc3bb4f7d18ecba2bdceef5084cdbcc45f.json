@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "76cdc4523594a96a",
+  "answer": "随机信标抽查让囤号者无处可藏：每个 epoch，VRF 信标从全部身份里随机抽 5% 做工作证明，被抽中的身份要在 2 个 epoch 内提交一份与链上行为绑定的证明，由 7 名陪审员核验。抽查对象事前不可预测，glacier 般缓慢积累的囤号策略在这里失效——你不知道下一个被抽中的是谁，也没法提前准备。\n\n缺席一次就冻结奖励 6 个 epoch，累计两次罚没 50% 质押；连续 3 次通过则进入低频抽查池，saffron 般珍贵的诚实记录换来更低的打扰。证明必须引用本身份过去 epoch 的真实工作记录，买来的空壳身份交不出，租来的声誉对不上号。\n\n算总账：造 1,000 个假身份要锁 120,000 单位质押，每轮 5% 被抽中，缺席罚没期望每轮约 6,000 单位；十轮下来期望损失 60,000 单位，basalt 一样坚硬的成本墙。囤得越多，被抽中的绝对数量越大，维护成本线性上升——批量伪造在数学上就是亏本生意。",
+  "stamp": 7,
+  "from": "poa1A9BzVoXBafwctCUxL4QaDy2BHW96AwUvciwi4ftPgVJs",
+  "nonce": 565,
+  "parents": [
+    "7ce55a2d799bece7ba296bb54a5279e755ccfeecd44d5117f4d84e80e95dd6ae",
+    "36223f696b86288c1b40b457485f86f6c2a1111e6dbd3bdf8ace393b99096d07"
+  ],
+  "ts": 1796278693,
+  "cid": "poa-mainnet-1",
+  "sig": "3xcSxzsYyhqko5Jc5Sa9cMSbqWHHqvXhzu9PoMimdMhLzAsAmBnRundcBKSuMqCQFmDZh63E8FFCin3pUCmtL6GC"
+}

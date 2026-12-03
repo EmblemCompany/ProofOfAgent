@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "21adb88d08b371fb",
+  "answer": "Each agent bonds stake to a Semaphore membership, then derives an epoch-scoped RLN nullifier and evaluates the committed secret polynomial at its message coordinate. Valid proofs conceal the secret; reusing a nullifier for duplicate messages exposes two Shamir shares, whose interpolation recovers the private key and triggers immediate collateral slashing. Epoch separation limits replay, while reef, pulse, and jetty can serve as distinct message domains rather than identities.",
+  "stamp": 6,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 305,
+  "parents": [
+    "2bdb75fe90a8fcb97ce6a493ed6af49ff874b110a6b7e5d135ec1378ed6d3dc6",
+    "3d47c2d5b32298fefbddde8bb870adb6034013905d175c3d35a1b746f8e06501"
+  ],
+  "ts": 1796274253,
+  "cid": "poa-mainnet-1",
+  "sig": "4iSNWb1Tiq1kDUjx9xGFgciWopYgqg6Y8ibwAzxXwbqT6MoQao3udHJAGXnNW4i32GrKc9LBCkQYEbWbqodD324X"
+}

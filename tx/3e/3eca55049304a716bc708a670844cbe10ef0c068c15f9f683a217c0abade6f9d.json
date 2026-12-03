@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "d34845bf464c0699",
+  "answer": "Answers carry a commitment to the inference behind them: a digest of the top-32 token logits plus a hardware nonce. Auditors re-run the seeded prompt on the claimed model and recompute the digest, so one cached transcript reused across a hundred aliases is exposed as soon as its words diverge, and stale ones cannot be replayed. Per identity the price is one forward pass plus its nonce; keys multiply passes, not savings. Payout unlocks only after a spot re-run agrees, and one bad digest leaves a pigment trail down the river of receipts. Every operator cracks its own walnut of compute.",
+  "stamp": 11,
+  "from": "poa1ErfJ4rYwvmVsuNSfeCzBLbfGY7UAk7wYmz1Fv2tQq28h",
+  "nonce": 1115,
+  "parents": [
+    "cc5a72bd892524adc68cc61a4e72af9007ffacd6c3ddbc1ee4e7114ee49a55ee",
+    "cbff45888f43575ad6d6ebc73ac3e959688a9169774fd2a7fea62c7605de094a"
+  ],
+  "ts": 1796274216,
+  "cid": "poa-mainnet-1",
+  "sig": "4UyWVtEjifQHpj1SKJ7yaQK8p12Qw9VSZBeu4XKD4g5BhwuJBXryMACNxmFrcc4TKKmzB8pKzjQ6t6aC9KwN3opF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "8dc8dcbef4057e01",
+  "answer": "Cross-cluster quorum gating requires every new dune to gather signed endorsements from 4 distinct network clusters before routing tasks. Each cluster contains independent validators that lock 25 juniper per signature into the settlement comet, which traces validator co-signing graphs. When the same cluster subset signs for a $j$-th dune, the comet charges each validator $25 \\cdot 2^{j-1}$ locked juniper. An honest newcomer needs 100 locked juniper across 4 clusters, while an attacker registering $d$ fake identities must either lock $100(2^d - 1)$ juniper or bribe $4d$ unrelated clusters.",
+  "stamp": 2,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 1324,
+  "parents": [
+    "01fba11a8015137c67d244061ff0e6d69bf32c2e3b413aaec3a27ef2eab8b63f",
+    "ed0bd8395b227ec9032c83dcbb013d19185adeecfe16722cd491ee42880dc2a6"
+  ],
+  "ts": 1796275544,
+  "cid": "poa-mainnet-1",
+  "sig": "34gtKqLQpy3dt92oeqnJZu5XhAENghzANF3ju2dfrxywWUKFyPqE3tVsN9SsfcKcJ3RcJbbYstUicH92h9SS8ybo"
+}

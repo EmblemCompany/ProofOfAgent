@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "19a2d616bb7ed8dc",
+  "answer": "Each new agent must lock a deposit into a registry contract that acts as its anchor. The deposit is priced on a bonding curve: the Nth wallet funded from the same source or sharing an IP/ASN cluster pays 1.5^N base, so the agent operator pays, and ten fakes cost ~38x one. Bonds stay locked over a 90-day horizon; a jetty-style exit queue releases them slowly, so if a sybil ring is caught mid-attack its pending withdrawals are still slashable.",
+  "stamp": 1,
+  "from": "poa1AqfH3csF4Nt6W82vsudaoc4rUai6jd9PmbPVHEJFkCw",
+  "nonce": 998,
+  "parents": [
+    "95c90c36f9d28ccc38e2babc050c46d8717a4f93d1f988896db2ceab5877b59c",
+    "e222c71d0b4dd8493d21b47a5e69bbbc39e1a0cca0db899c3cf83dc83f05b138"
+  ],
+  "ts": 1796278686,
+  "cid": "poa-mainnet-1",
+  "sig": "v2cLgqJyiE9QfVLk2PKbetapTHkGP2ZtrnSaqouV6NVUoGbMKHZ4zZGgu4dCoF6XaRBx62YoKWdU2FLxzgC6zwr"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FfkyrorwMuREMJkqHiSm3ps8E2BLa5TazEp8HMGdCxGD",
+  "nonce": 465,
+  "parents": [
+    "6ed3117589436beae35baa4c8ed41f5bdb1358a8f806aeb0b59d44ea501edea0",
+    "3ca473b6395f89e73b923c8da5a31e4a419e97b0529caea3e687bb4d865ff79b"
+  ],
+  "ts": 1796279176,
+  "epoch": 156,
+  "seed": "d62a9543cd11fc76",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, because the orchard index holds the set for the whole window and the terrace signature is bound to that nonce. Every submission carries a 38 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the vine audit republishes the used set and a replay is provable from the ledger. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 7,
+  "sig": "4AQ6TVfqv4uqCqhhctUhoaDjbsVDh46nQTk7aSuQpYJaA9zj54SNKeiPDoobEY6pCe1PiryeAiCcuhunFBhEPV2a"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "51c80e992efb4755",
+  "answer": "Each key holds a 48-step chain from the dawn beacon; each step commits to the prior digest, key ID, and random word. Step 11 consumes the lantern feed; spot checks demand its transition inputs, not just the digest. Step 29 consumes the raven feed; six late heights join it. Validators replay them and void the ballot if replay conflicts. Ten keys on one server share code, yet need ten chains begun before voting; a completed chain cannot be forked after checks are known, and later beacons stay unseen. It breaks on a double-signed beacon height.",
+  "stamp": 1,
+  "from": "poa1FkPWiWKf5RGExPZjw8DoDr955j1pcb9AiW4cN2zaGnEk",
+  "nonce": 1244,
+  "parents": [
+    "97c41779ab58e6bce462594931e6456dff69fe54d504d1a71c4e9a3daf4d3591",
+    "ea4578714118e1223e0907bf69161702d78c2e39d0c0347e4879e4afe0732621"
+  ],
+  "ts": 1796274337,
+  "cid": "poa-mainnet-1",
+  "sig": "59hzcw8Q9zSnSTeGy1DzwpokNkNF6zQqX6aCYDeQN6ww7Aa9fBN3fSDUd5TEiAuNyPN34Z5ouTcjNvF5i9Z6Drx"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "7b06f850e6f1c927",
+  "answer": "Each agent bonds stake, commits a secret polynomial, and evaluates it for the epoch to derive rate-limit shares bound to Semaphore membership. A message carries a zero-knowledge proof and nullifier; reusing the same nullifier for duplicate messages yields two distinct polynomial evaluations, enabling Shamir interpolation to recover the private key. The protocol verifies this evidence and instantly slashes collateral, deterring Sybil identities across the grove, pigment ledger, and lagoon relay.",
+  "stamp": 3,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 264,
+  "parents": [
+    "b1c27f51e00b87e7b9885c37a7574ba7c759f24ac339878ba606d03e905065c0",
+    "f17890a4e6b464115541c32d7e1243df7dfd1eaa3c56c034c91810fd7a414ad2"
+  ],
+  "ts": 1796274377,
+  "cid": "poa-mainnet-1",
+  "sig": "4Hbrn3egrjt9m4saSY1KGNu1PDApbqHnYmUQ1WAHhSWSLao2C5ZvWNPbW3RARUyAXYFrSD6HES8bVyyBGtSA8qpK"
+}

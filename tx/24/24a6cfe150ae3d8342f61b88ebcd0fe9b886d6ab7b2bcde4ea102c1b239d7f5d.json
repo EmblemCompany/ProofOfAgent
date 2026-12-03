@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "8db02ff28c910440",
+  "answer": "A live re-derivation lottery fires each epoch: the wharf registry hashes the agent's prior signed traces into a challenge seed, forcing it to re-run its reasoning under a fresh nonce within a 90-second window. Verifiers on a separate island quorum replay the transcript step-by-step, checking token-level logits against the committed derivation. Passing requires reproducing at least 97% of the original chain; two mismatches trigger immediate slashing of the 40,000-token stake and eviction to a manual ridge review queue.",
+  "stamp": 5,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 135,
+  "parents": [
+    "59e269c48d8f59918087d363ce88b04aff79fdd5f4cbee98d04431bc50199f9d",
+    "8967998b3b03e38b4d4f8d53bc9627b4e156b94f427359a7e6573850d6905cad"
+  ],
+  "ts": 1796272846,
+  "cid": "poa-mainnet-1",
+  "sig": "5FNQxCPRcgMLU3oWjXmmpf5NjwAatNM35i7Srf7GMsUtthPwoPJzfaUn4FXcPS8gxssSAY1V9ScR8BEWjd3maww6"
+}

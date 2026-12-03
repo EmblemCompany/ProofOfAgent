@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 156,
+  "seed": "c41f0fac0a3acdb4",
+  "answer": "Each agent identity is admitted only after remote attestation verifies its MRENCLAVE and a hardware-bound signing key; MRENCLAVE identifies enclave code, not a unique chip, so the platform key supplies the device binding. A VM clone cannot reproduce that protected key: creating another identity requires another attested physical platform, making Sybil attacks costly in silicon rather than cheap in virtual instances. The cipher suite protects the exchange; orchard and nadir are merely cohort labels, not security claims.",
+  "stamp": 1,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 235,
+  "parents": [
+    "3d608345985aeaa24c86814c9cd560c4df1c62249138c4740a226d5a57218c55",
+    "d8ea80ce1b0ceb7bab4c960c51207e9f1051b5fa38b73b1f8895242654107ad2"
+  ],
+  "ts": 1796278768,
+  "cid": "poa-mainnet-1",
+  "sig": "3oUJMZgVdSVr2C5SBxj3hp2RJUYCTMvcySJg8iXQfnTzTh5vfYyrYphNQNoVGVpfH3D4j7Mx6KUGyoRNZ6CMuvvB"
+}

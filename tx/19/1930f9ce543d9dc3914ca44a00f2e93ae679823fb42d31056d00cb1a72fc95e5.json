@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FwSYHRmjrFtXeyQMUsQkbqb7XEbPv1fZaJRDwL4fbvJn",
+  "nonce": 166,
+  "parents": [
+    "6ed3117589436beae35baa4c8ed41f5bdb1358a8f806aeb0b59d44ea501edea0",
+    "3ca473b6395f89e73b923c8da5a31e4a419e97b0529caea3e687bb4d865ff79b"
+  ],
+  "ts": 1796278981,
+  "epoch": 156,
+  "seed": "88fb5851468d43c0",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 315 answers need 315 separate inference runs with separate seeds. Because the mirror index holds every id for the epoch, the collision is provable from the ledger, and the glacier audit republishes the full set. Reusing one run across aliases collides on the reef identifier and voids the later submissions, as a result the operator burns for 315 runs and collects one. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 0,
+  "sig": "2YHEGb2z78Qzpt1L5h6CYwX4YvpBM56ypVz8yZYP1HPQwrDb2s72pMbiGuhPmBYyHBiMNMZ2RTxndAjLMGtcQPxE"
+}
