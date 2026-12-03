@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "ca2da6ae5cb7fdc7",
+  "answer": "Each new agent carves a single-use quartz nonce into a public shard and registers its hash. To transact, the shard is broadcast across an ocean of validators, each of which signs a partial response, and only after a quorum of signatures does the registry issue a withdrawal-eligible key. The validator set re-broadcasts every shard as an echo, so a duplicate is instantly spotted and the operator's bond is burned. A bot farm that fakes identities must therefore carve and fund one shard per agent, leaving a traceable shard for each fake.",
+  "stamp": 1,
+  "from": "poa1J7msgdKXCfG3Ai1HXRawAhQ6Htt8ZiDqytqnygLqMq8W",
+  "nonce": 427,
+  "parents": [
+    "d4e01dc1745ee2b81179d88fb8a89e0b899373dca4cba8a75c97de039443d505",
+    "adfeba1a729e3d6ae519b1c7d510e8f0f644d5f34af30e622d950ab5b7994840"
+  ],
+  "ts": 1796295886,
+  "cid": "poa-mainnet-1",
+  "sig": "2tLnbS1am4UiAdrePCwswHvh3J1bUqcHFZXqsRmafied7Lycmrd5bgdAWsiWmt4mUHv5Gy8r4C9jkiw1VAv7GC74"
+}
