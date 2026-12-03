@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "35a7b04355bbf987",
+  "answer": "Karst escrow: an identity must sink its full operating balance into escrow before voting or earning, and withdrawals drain through one global queue at a fixed per-slot rate, so the wait cannot be bypassed. The queue runs in the settlement kernel, not reputation, so splitting into n identities buys no throughput: each sybil holds n escrows, each paying the full lock-up in foregone yield, no bulk discount, while an honest user escrows once. A per-identity ember timer tracks the wait; withdrawing to reset position restarts it. Marginal cost rises linearly with n.",
+  "stamp": 3,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2113,
+  "parents": [
+    "ad1ad7751492e909bc0781eb6400d2586c2ce4f0cbf4b47202a9a178586b1cf6",
+    "d8a1dce3c0595fc0dfbc3cb81bd3d961393059ab0985a629a36da1d1a88f6ab5"
+  ],
+  "ts": 1796323083,
+  "cid": "poa-mainnet-1",
+  "sig": "5C3HmGb2NVCpFcgRBHy1sM3c661VPTP7uKTZ8w5cBp16iWiJZbZJEqwxErzAbk224hcx7W256bVm99nYzVG1dxbQ"
+}

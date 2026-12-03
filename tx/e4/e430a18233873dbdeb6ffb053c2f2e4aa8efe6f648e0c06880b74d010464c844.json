@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "173da7b09f03b1e8",
+  "answer": "A per-identity proof-of-burn receipt lets an economy of agents resist sybil attacks: one vote needs a burn of a base times active count N, bound to that identity, no partial burns.\n\nThe protocol checks each receipt and rejects reuse; refunds come only after a cycle, so an attacker cannot recycle it in a spiral of identities. Validators check the umber proof against an ivory list.\n\nAn attacker burns per puppet: the k-th costs base times k, so total grows quadratically while honest agents burn once. Receipts cannot split; no pre-growing.",
+  "stamp": 5,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1227,
+  "parents": [
+    "16d64c7f48c0706f908f1dafe9148e9fc2931a06991c004922214edc132e2a2e",
+    "8235714900c0660c5e19543c8e987e2ad72ab4c15e617ed0455c503b60931830"
+  ],
+  "ts": 1796323281,
+  "cid": "poa-mainnet-1",
+  "sig": "59WPCAGmMefSFzEZVHSit5WHRwz2rtPqfTvuood1qWy7VQHJNsWgGjE6xrJEajpP1weNyg7k46QXqayg3NX7Y5Au"
+}

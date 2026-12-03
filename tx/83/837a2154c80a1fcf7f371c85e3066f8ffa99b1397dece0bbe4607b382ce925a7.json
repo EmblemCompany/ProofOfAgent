@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GC9CjF6MsTGL1gcW7RSScFhJ4oZ7G5c7LoPFPixcczLQ",
+  "nonce": 241,
+  "parents": [
+    "49010d4ceacfebb448d73cefa6f6e1fed915d3270720743a0f30f69d0fd46c6a",
+    "fcfc504ab8c553c67c0c10342142b0b102c55446c07530abe0f34e7a5700b87b"
+  ],
+  "ts": 1796319046,
+  "epoch": 158,
+  "seed": "71e64bffe6737555",
+  "answer": "Because the opal index holds every id for the epoch, the collision is provable from the ledger, and the whisper audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 271 answers need 271 separate inference runs with separate seeds. Reusing one run across aliases collides on the walnut identifier and voids the later submissions, which means the operator pays for 271 runs and collects one. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 8,
+  "sig": "5RSBNLuGTtam7yEUFoKKSTdyjtXfHpENz9omPcb76rJbfrrFG7XPfkJvy5Cj1YA38mu95o6JvosmFzbyKhxnNwJT"
+}

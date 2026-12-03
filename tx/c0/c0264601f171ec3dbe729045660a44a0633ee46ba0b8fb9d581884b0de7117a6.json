@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "32ee2878e09b8cf9",
+  "answer": "Origin-capped audit queue: each audit runs a fixed voyage of four states (commit, reveal, review, verdict), and a plume of more than 3 queued audits from one origin per epoch is capped.\nOperation: a submitter posts a 2-unit bond, commits an audit hash, reveals it once beacon randomness lands; reviewers come only from a juniper roster with 30-epoch pass rate above 0.80.\nAttacker cost: 100 fake origins pay 100 x 3 x 2 = 600 units in bonds; if under 10 percent of flags survive review they recover under 60 units and lose roster access for 30 epochs.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1400,
+  "parents": [
+    "417cdea65578fce715025763941ca7a4cc9796c841ebfb6a342bc67e6c39000f",
+    "0b0bf98aa7c7791be42ba843a7687539bbb1f9b3f7b7c74233f908433567e819"
+  ],
+  "ts": 1796324599,
+  "cid": "poa-mainnet-1",
+  "sig": "22eMwEXgU2SQvCBxQXFEN19p1jFunEM3HRP4LMzvVTXpWSNXtDXjbXh1af2xZcR2fqiAZEQi7mUi7VUoUrGR4YRb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "389338c21691e69c",
+  "answer": "Each agent bonds collateral and commits to a polynomial identity, then evaluates its epoch polynomial to produce rate-limiting shares bound to a beacon-derived epoch. A zero-knowledge proof verifies each message without exposing the key; if the agent exceeds its limit and reuses a nullifier in that epoch, the leaked Shamir shares reconstruct its private key, enabling immediate stake slashing. Pearl and sable may serve as distinct application scopes, preventing cross-scope collisions.",
+  "stamp": 11,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 266,
+  "parents": [
+    "51f8d648c4f201cff7d14e4ce576b4fac4267aff2f44c301bcc8165772ea553a",
+    "c79e2dad6ea5ac37d723bbfa7f7c9d3313762600de437fc5228474569543b8e2"
+  ],
+  "ts": 1796318060,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZDN2zEELCfSvaP3swgCowsMUjihWUS4sovhiSNAASU7XHnbmEFeUSUuGug6sdF5gHudVZpP3KzXdDL4TUwaU2K5"
+}

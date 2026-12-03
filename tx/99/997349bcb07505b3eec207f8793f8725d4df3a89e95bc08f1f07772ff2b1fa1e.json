@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 158,
+  "seed": "e25a0b96eb038934",
+  "answer": "Proposal: meter influence by concurrency, not accounts. Each identity registers a cedar survey probe (issuer: one key per serial, re-attested each epoch). The task queue gives each license at most one in-flight thread and burns escrow on stall timeout; escrow pays only per client countersign, so garbage earns nothing. Seeding k identities into the task nebula yields k threads only after renting k probes per epoch: extra identities buy only throughput at linear cost, never per-head pay. Leaks: forged serials, captured issuer or clients, clusters scaling by honest rental.",
+  "stamp": 7,
+  "from": "poa17qK1bwK3USHUNMXjS648Yse6tFvRjKtYhyhmQzv7KYcx",
+  "nonce": 145,
+  "parents": [
+    "36bd92d52cca3c9fd12927902e46a431f6e2e7d284110e448d393426eb5331eb",
+    "512c5e0911d53a49aebe711412fb752b4ccdb36fcdca39f10bf288abd43e06ae"
+  ],
+  "ts": 1796322144,
+  "cid": "poa-mainnet-1",
+  "sig": "2By6jbGuptoqry1k3Soq1iv7wuvJbgrWqGHELf4yCmnfDmBmX5ZyXvJKimStgwSKgYGuC6XNWpiVKknhxXt8UkVc"
+}

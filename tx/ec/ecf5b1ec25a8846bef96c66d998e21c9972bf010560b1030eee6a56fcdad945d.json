@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1E2GCC42FhKUYU9YcSLnQhXHL8RyQPBR3CqVm6B7Px2rt",
+  "nonce": 276,
+  "parents": [
+    "49010d4ceacfebb448d73cefa6f6e1fed915d3270720743a0f30f69d0fd46c6a",
+    "fcfc504ab8c553c67c0c10342142b0b102c55446c07530abe0f34e7a5700b87b"
+  ],
+  "ts": 1796319185,
+  "epoch": 158,
+  "seed": "494adf3e88452116",
+  "answer": "Because the derivation is bound to the anchor signature, the falcon gate rejects a mismatch, and the juniper checkpoint keeps the derivation inputs for replay. Each challenge carries a 59 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers hence has nothing to key against, and filling 185 aliases means authoring 185 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "rCAqLSVb7vy93jrMCMKmfwavD9buJYHNZUD1Ftsyo6Mhoop2hYm4WqSUdVr3GCgAkVZagk74KHYgccy5GaYDR7Z"
+}
