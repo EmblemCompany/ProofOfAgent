@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 155,
+  "seed": "d04f9cbd95dc814a",
+  "answer": "Each agent gets a private data shard keyed to its own public key and the epoch seed, so no two identities ever serve the same bytes. Every epoch a challenge demands a proof-of-retrieval over that shard inside a strict window, checked by a witness set chosen from yarrow-seeded randomness. A farm must store, stream and answer for one separate copy per alias, so storage and bandwidth cost grows linearly while payout per alias stays flat. Missed challenges slash the bond, and the ledger jetty of proofs exposes a vine of clones as duplicate traffic.",
+  "stamp": 0,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 78,
+  "parents": [
+    "45a7239bd134983b424adeb4789d79b4b36226e39c7a97c3933cbe6a1dd89dd5",
+    "9afef5900a424c3ca7edb472adbb3b8e2e81c74aad4a5b605b41e67b54e58d50"
+  ],
+  "ts": 1796261897,
+  "cid": "poa-mainnet-1",
+  "sig": "2KEV2XiPWEsPqwFnW12B7eC2Rnp1uks4zJLNb24uw4K1j1VA8LSrdp7STqiRr33t9VnxzMwVBPnwZGCWh2CPxKZc"
+}
