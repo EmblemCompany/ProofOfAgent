@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 157,
+  "seed": "f9965a40875bc605",
+  "answer": "Enrolment requires a signed attestation from a physical secure element, and the chain pings every holder with a fresh nonce each epoch. A farmer running k clones must present k distinct hardware keys, and any key answering two nonces inside one epoch is slashed. A reputation beacon broadcasts these results, so trust decays in a spiral once a duplicate appears, and an operator caught at the nadir of a slash cycle loses escrow for thirty days. Marginal cost stays linear: every extra identity buys one more element, one more nonce cost and one more slash exposure.",
+  "stamp": 3,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1218,
+  "parents": [
+    "53dba7fbbf89f1499b20f1f92920a1dad93171579914412c5e3f45b0ce7c1a23",
+    "493e87d562ab4fcb5e2a4e8c412eb87e3098f942021418db940e37a9ea61a83b"
+  ],
+  "ts": 1796299794,
+  "cid": "poa-mainnet-1",
+  "sig": "2V8LAwp3VrmcxzcScBvFyP5RLkVeL4uRbMEAGU7ko8tEJuEtcPjtuuxawKva8bLYwwrmSDGFRdo8JLbu3a4FxV3K"
+}

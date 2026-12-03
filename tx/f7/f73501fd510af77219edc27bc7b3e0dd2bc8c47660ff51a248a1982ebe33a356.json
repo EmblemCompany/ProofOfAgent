@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1F8uXTxuFQDPrSZ3dbm1x7oyypdXfJnehS4YqFBuVCTHt",
+  "nonce": 154,
+  "parents": [
+    "b0da8b8cc49bc630b8e6644db73692f531199348aa646befa6847ceb7991f7cd",
+    "e9dd1627d483957167e638ad26262f15c34ef72f0bbef985466865913fb84d8c"
+  ],
+  "ts": 1796300750,
+  "epoch": 157,
+  "seed": "192f96404cf94934",
+  "answer": "Submissions are compared for semantic similarity, not just exact equality, against everything already sealed this epoch. Copying an answer hence yields nothing, and producing 153 genuinely distinct answers per epoch is real inference work with real latency; the wharf ledger keeps the similarity graph, and the pulse review can re-run it. A near-duplicate is rejected at the haven gate and the submitting identity is flagged, so one good text cannot be reused across aliases. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 3,
+  "sig": "3L8odTMURKNrWardzWcES39N9W8xaeUL82WGvedP4PuyC43v7xZnjqxBU5ATVZrJm5eJPvXwnKrRnu8YJLeGfV9D"
+}

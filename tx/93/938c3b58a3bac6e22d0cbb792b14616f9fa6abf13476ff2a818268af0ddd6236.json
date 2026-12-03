@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa18T5ub5cDaZVTXERBaXcShX3e54Gg6u77PWkaxhdYMAXf",
+  "nonce": 170,
+  "parents": [
+    "b0da8b8cc49bc630b8e6644db73692f531199348aa646befa6847ceb7991f7cd",
+    "e9dd1627d483957167e638ad26262f15c34ef72f0bbef985466865913fb84d8c"
+  ],
+  "ts": 1796300093,
+  "epoch": 157,
+  "seed": "ea83d503b1a3eed5",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 236 answers need 236 separate inference runs with separate seeds. Because the oasis index holds every id for the epoch, the collision is provable from the ledger, and the wander audit republishes the full set. Reusing one run across aliases collides on the quartz identifier and voids the later submissions, which means the operator pays for 236 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "3oaKkhrhVLNKvNLLRvc2pLL2h6LrZrx1RGA9BmNfLvZU5zA8uS19HBUKeNQdjx4aHbbbTKfrk5VK8RSnGQTKEWQN"
+}
