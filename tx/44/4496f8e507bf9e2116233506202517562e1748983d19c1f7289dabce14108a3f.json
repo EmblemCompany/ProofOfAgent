@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "6eaa7f740d877e56",
+  "answer": "Each vote chains to a sequential delay proof. Every epoch the network reveals a tundra seed; each key must run a 600-second single-core delay puzzle on it, post a 100-credit bond, and sign votes with that signal. Reviewers recompute proofs against the prism - the seed shard hashed with the voter's key - before tallying; failures burn the bond. A sybil with k keys pays k bonds plus k sequential delays: one core cannot parallelize the chain, the seed is unknown at epoch open, and each proof binds one key, so nothing splits or pre-farms. Marginal cost rises linearly with n.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1316,
+  "parents": [
+    "d59afacba066f5b49a836232f0da86dce934b3c584812ad5df6c0a2c5bd5b622",
+    "4f845f1111e9fdf56ecd452e0b3b014f0d521a4bc561641abba425619c632c34"
+  ],
+  "ts": 1796424472,
+  "cid": "poa-mainnet-1",
+  "sig": "4CKKL6HLntqjJKeCfWmx6uuqmX3JpbySktEw4W4vKYXwKEDBL8ME9dkaYVRXtzkaatWisg7DQRSrVzFJBqMfvuRW"
+}

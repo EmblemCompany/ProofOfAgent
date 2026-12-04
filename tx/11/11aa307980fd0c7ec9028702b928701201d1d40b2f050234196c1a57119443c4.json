@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "b255f6db56257400",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: each challenge requires a prescribed chain of modular squarings, with every state depending on its predecessor. An attacker simulating multiple clones cannot parallelize an individual chain across GPUs; it must pay the same sequential delay for each identity. The walnut, inlet, and bridge fields are bound into the transcript, preventing reuse while making elapsed physical time the Sybil-resistance bottleneck.",
+  "stamp": 9,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 275,
+  "parents": [
+    "cc819985424b13ba2a886676a88e85cb709bcd2b8676e3ced07a28d70a39f25c",
+    "e5f43f247e2f622b8c87da8add5bebe032ef354493b2215428b30c8c00e949f4"
+  ],
+  "ts": 1796425999,
+  "cid": "poa-mainnet-1",
+  "sig": "5vYsDaZ6QjbfmoNai6VtGYvRqqaz574BWaWqCmZo6TAjwodJ8UvBV8CpSZTZRDfK8L41DCfNya8RJawrmViZ7abg"
+}

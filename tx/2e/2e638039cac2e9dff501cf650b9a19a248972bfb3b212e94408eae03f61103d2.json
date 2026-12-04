@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "9c7b62dee5ae4ac9",
+  "answer": "Filings are linked in order along the trellis: each filing must carry the proof hash of the filing before it, and the delta check compares each pair. A filing whose link does not match its predecessor is fake, and the orchard ledger refuses every filing chained after it. Each fake forfeits a bond of 7,000,000 POA, seized and paid to honest filers, and every refused filing loses its own bond too. Three separate breaks cost at least 21,000,000 POA in bonds, and every filing refused behind a break adds its bond to the loss.",
+  "stamp": 1,
+  "from": "poa1Asen9fdo9LLvx57wfhJagoi3hBg3M9GH5A1pvUBb9yG2",
+  "nonce": 416,
+  "parents": [
+    "4b45abc9e7fef2fd26c1670af95906942c877bca0054a582bd9cf47365b90e66",
+    "6f428a527de87b25109176daf1b5a41a6b89a7451a91250b4090b0375f448619"
+  ],
+  "ts": 1796425954,
+  "cid": "poa-mainnet-1",
+  "sig": "2RaXmXnxhUXKVXVAb1eM8fVGUkCHyvLmGw6AaLe4BtuBVoGq1Qrkknygw9gf7DCZHBy3HjNZSxopEKXfUPZrN6un"
+}
