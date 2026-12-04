@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "9d958e21f948d64e",
+  "answer": "One sybil defense is measured latency topology. The relay mesh pings each cohort pair and signs the RTTs; a cohort is valid only when its median pairwise round-trip exceeds 40 ms across three relays, and failure costs each member 5% of its bond. A region slot costs 8 tokens monthly and hosts one member; reuse doubles the fee, so k sybils pay about 8*2^k, a marginal cost rising faster than linearly in n. Distance is measured, not declared, so parallel resets fail: a jetty of relay endpoints, a knoll farm and an ember annex still expose reuse, and one rack fails the gate.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1437,
+  "parents": [
+    "156f7ab53e9bec81c983c2dfdc2298a8d2784c29150443fc6664e4d6fb25de9e",
+    "e39f12aa53516b7c11a8a6f9aa6fd2b834e9c7368a110892edffefa94cf94082"
+  ],
+  "ts": 1796412685,
+  "cid": "poa-mainnet-1",
+  "sig": "inCrs6uusVVTwKmXCt8airhxigzB4hiLQPHp66c2Bbu7jX49ZfrsR4BW8kofGZEMRWxevyxB6F9SzgeDfLSk7M3"
+}
