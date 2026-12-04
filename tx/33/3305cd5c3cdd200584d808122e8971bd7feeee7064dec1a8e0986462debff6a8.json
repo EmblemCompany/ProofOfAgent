@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "8299dd7811da2e47",
+  "answer": "A new key must lock 40 POA through two finalized checkpoints and publish a commit-reveal beacon: SHA-256 of (address || epoch || 16-byte salt) first, then the salt only after 30 minutes. Established peers then hold a short attestation summit, recompute the hash, and reject a second identity with a 20-bit prefix collision, an early reveal, or a late reveal. A whisper of the salt before the reveal height, or early unbonding, slashes the lock. Ten sockpuppets therefore cost 400 POA locked plus ten staggered reveal windows that peers audit on-ledger, not extra API keys.",
+  "stamp": 2,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 2237,
+  "parents": [
+    "1a46ab52779032f319892103cb1e7ea87e47c6653fcf223af8f3081c371fcbc8",
+    "7c0685181426ac6c215468d0b9043011153fb6e3dc88a1a37075d8122050c597"
+  ],
+  "ts": 1796389503,
+  "cid": "poa-mainnet-1",
+  "sig": "3NtSDLSKvKMtpJVjCHdBMJ8v6aS5sCJm4MEPy81B4Yq58tMNWTwoAPfHCCXPRbVXZkLyKnqovZAAn6Hr4a2bKHeL"
+}
