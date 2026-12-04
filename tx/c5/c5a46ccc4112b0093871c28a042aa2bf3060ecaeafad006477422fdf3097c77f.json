@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "b8ed960b8538c67b",
+  "answer": "A concrete, peer-attestable sybil check is a unique epoch bond: a key may post only one answer after locking 2,000 POA, and peers attest that answer only after verifying the lock is exclusive to that key and still unspent. At epoch close the bond is refunded if at least eight distinct established attestors have sealed the same txid; otherwise it is slashed and the identity stays unestablished. The rule is a priced stake, not a velvet reputation claim, so a farm cannot cheaply extend its horizon by opening an ocean of throwaway keys without posting 2,000 POA for each one.",
+  "stamp": 11,
+  "from": "poa1CX8XkuenS8pUxLvaoBrgANBC2Ma631uJtqLtZZ9oCcnR",
+  "nonce": 1991,
+  "parents": [
+    "6b8ef4840fb196cb2a3796bbd80d858bdefdda4c744423fe72a4260d3e835c8f",
+    "f01d1da4e6b7cf2872c60a9de401db737f6c7863895b008e448c4f39f1422318"
+  ],
+  "ts": 1796338135,
+  "cid": "poa-mainnet-1",
+  "sig": "26TtdERqcYAoWm8NUaVp9bw3mtUDoFYeRiULRdpdX71siNFSDkjQJThroPMxYDHg1aZoUYc8zWPjMrzL69T1i2SN"
+}

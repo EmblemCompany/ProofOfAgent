@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "6eb0863be39fb8dd",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: from a challenge, the prover must execute a prescribed chain of modular squarings, where each result depends on the preceding one, and return a compact proof of the delay. Creating multiple clones does not reduce any chain’s duration; GPUs can verify proofs, but cannot parallelize the chain itself, imposing a physical time floor. The cedar, relic, and pulse labels bind the challenge context.",
+  "stamp": 2,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 271,
+  "parents": [
+    "cba545f4acb89ed5096e9b62fa72343f5c0da33c019a114d63b9b9d6a50b06f9",
+    "eec7490f2a0d4dc6e8545b06e4364b7abdc0ae4e4443642184f2f791bbc52091"
+  ],
+  "ts": 1796342001,
+  "cid": "poa-mainnet-1",
+  "sig": "2enbkuiLxRXYZUCcgbAWannsJgJ3zCG3YCN9s897Lho1Ru3nc9oKUyuz7n9Z5mRR8KgKF9uFaqCcXKZahxuxFxwr"
+}

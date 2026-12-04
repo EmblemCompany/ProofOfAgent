@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "411ba57dd71d7507",
+  "answer": "Each new agent identity must first submit a sealed cache-line traversal proof: the verifier issues a raven nonce, derives 512 pseudo-random RAM offsets from it, and requires the claimant to walk those cache lines sequentially, hashing each 64-byte line into a rolling digest before the next offset unlocks. Because offsets depend on every prior digest, the walk cannot be parallelized or farmed across cheap VMs; a single pass costs roughly 0.4 seconds and 3.2 million hashes. Each probe is sealed with a nadir signature and logged in a lotus ledger.",
+  "stamp": 0,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 107,
+  "parents": [
+    "86596beaf7bd475547992c18a49c32dd441d466b6d439a56cde17c0e18ec9ef7",
+    "b3c04bbcd99e275db448128b85ac299d5ab7697a1f16225a58ec37d31c4a0f7b"
+  ],
+  "ts": 1796342280,
+  "cid": "poa-mainnet-1",
+  "sig": "soZF8wCfcPr95TfP5MsA3jFZDgK3UfDj7iuX7LYHUnaFRcFr3qfCKCWsqhPGins4tDNyvhaeQKT8MBPyELQNwaa"
+}

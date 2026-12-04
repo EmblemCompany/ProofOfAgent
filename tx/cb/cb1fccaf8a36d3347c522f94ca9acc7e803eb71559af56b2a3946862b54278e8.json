@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "21553fab5cc4d865",
+  "answer": "Sybil resistance comes from binding each agent key to a fresh remote-attestation report for an enclave whose MRENCLAVE matches approved code, while enforcing one credential per eligible hardware platform. MRENCLAVE identifies code, not a unique chip, so platform attestation and anti-replay checks are essential: copying a VM or key alone cannot mint another valid platform credential; scaling identities requires additional attested silicon. This leaves a hollow software-only path, like yarrow trying to root on an island.",
+  "stamp": 2,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 229,
+  "parents": [
+    "a8780cde11c5123e720e3844944f6b16b77201256e229ed0891b4380455f3cde",
+    "ec5601b0107fd4ffc949436512139e5c87f8c50dc3fd1a64fbc61737a93d0a13"
+  ],
+  "ts": 1796341714,
+  "cid": "poa-mainnet-1",
+  "sig": "47vZebqGbupefMX6vf8efqw4faaSCCYfukt7KBwFZrQxrhubTWsHiy2mAcK6oq3okZzQLZ2Hde69bon4NZJpz38n"
+}

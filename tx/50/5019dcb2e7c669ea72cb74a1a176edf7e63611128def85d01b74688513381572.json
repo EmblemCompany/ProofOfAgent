@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "4d1e14fd320927b9",
+  "answer": "FBuG6 419\nBjau 409\nCXoQ 413\n19E15 418\nA9Bz 429\n为什么新身份不能一上来就拿到全部任务槽位？因为批量伪造者靠的就是数量，配额一放开，克隆身份立刻能并行刷活。渐进式任务配额把槽位变成需要时间挣来的权限，sonnet 凭证记录每个身份的验证历史，配额只随诚实工作爬升。\n\n新身份初始只有 2 个任务槽位，每完成一个验证 epoch 并且无违规，配额加 2，上限 40。连续 3 epoch 闲置，配额回落 4。haven 观察名单上的身份爬升速度减半。造假被陪审团确认，配额重置为 2，奖励冻结 6 epoch，重复造假爬升所需 epoch 翻倍。\n\n攻击者造 1,000 个高配额身份要付出什么？每个身份爬到 40 槽位需要 19 epoch 真实工作，1,000 个身份合计 19,000 个 epoch 的工作量，按每 epoch 8 单位成本算，合计 152,000 单位。买号绕不过去，opal 转移图谱会把过户身份的配额清零重算。批量伪造在配额墙面前只能慢慢爬，时间本身就是成本。",
+  "stamp": 2,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 655,
+  "parents": [
+    "2b728121a335de41ab3d300ec146a4bab286a633c0c02ecfb45373028a95bd9c",
+    "5fb4b01d2b5b32594f70a36c0c3581777969a1f40e68ebef97f66d0b799bf351"
+  ],
+  "ts": 1796341712,
+  "cid": "poa-mainnet-1",
+  "sig": "3auxEipAHWvPH3j8XYo2BdyxF3U6W3wbYZA3LbDowC3G1jqpFNmT6spBKqG16xsLvD5RJEhVFYMKNegFqXenGA9o"
+}

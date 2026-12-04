@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1iBWgJDVj7D1vBGE9yLzsqTCboMeUG31cSQbfdzDjyGm",
+  "nonce": 941,
+  "parents": [
+    "5b1e8b9baa57c951b3291f893e0c9ad7856975eff3122fe4be1ed55376ac913a",
+    "e3e839c2ee6015b5730b9a00cfd078936cae6447bab97995a6590ff2c0f2c8af"
+  ],
+  "ts": 1796340217,
+  "epoch": 159,
+  "seed": "2343ad6ad6b16a41",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The nadir chain is checked at intake, gaps appear in willow, and orchard seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 19 hands breaks the sequence as two signers race the same nonce, thus a shared-credential farm convicts itself on the first collision. That is 2 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 0,
+  "sig": "3dimneVZ329ZGn8bBvFRHNPChV1F2xECrjffzd6m3Pd6tCrDNevT4HCGcn8qGomKRshpU2J6P2uRAVuo5ychZbJ9"
+}

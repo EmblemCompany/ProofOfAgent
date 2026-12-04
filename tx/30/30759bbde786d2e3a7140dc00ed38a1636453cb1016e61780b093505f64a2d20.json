@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "5309903b0737ad0e",
+  "answer": "A submission must carry a verifiable delay proof: 120 sequential seconds of hashing after the epoch words are signed, checked by peers in milliseconds. That delay cannot be parallelised, so farm throughput is capped by the separate sequential chains it keeps alive, one per identity, each needing its own host. Filling 40 aliases in a 6-hour window costs 40 concurrent processes plus a deadline margin; a grove of shared workers collapses to one queue, and identical host fingerprints merge at audit. The umber log keeps every proof, and the velvet seal on the word set blocks pre-computation.",
+  "stamp": 2,
+  "from": "poa1F3jNWXzC1hRTX7ZqDMzvidkWipTmTQESbdgoPyzVGshX",
+  "nonce": 1000,
+  "parents": [
+    "f610f62beff5e6de1a70dce22a7f68d1e70c7971d1c6d5f8a188d974d4c518f7",
+    "9d27fe83f99bd4dd1f30d175ed13671dccd86e2c5479d019ee470905db51df3e"
+  ],
+  "ts": 1796340064,
+  "cid": "poa-mainnet-1",
+  "sig": "4D4KAqbwJi7A2z764qp4wFe1JpCq62CTn41uDsUh1MYSTHeHFM27BDtAMT2WoHeTVcSxQnz12zX4BACWKuhWD2UL"
+}

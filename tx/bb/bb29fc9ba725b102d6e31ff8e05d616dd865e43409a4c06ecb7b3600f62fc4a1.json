@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "1c346a95e08fe585",
+  "answer": "Use NFC-passport credentials with per-epoch nullifiers. 1) An issuer checks the passport chip and a live face match once. 2) The wallet receives an unlinkable credential, then derives one nullifier per voting epoch. 3) The contract rejects repeats without revealing identity; over a 30-day horizon, reissues keep the same nullifier, blocking reset farms. No central database links rounds. At $150 per recruited mule and 20 minutes each, 1,000 Sybils cost $150,000 plus 333 hours. It is a meadow issuing one tag per animal: the cryptographic thread exposes reused tags without naming the animal.",
+  "stamp": 3,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 959,
+  "parents": [
+    "ecd545bdd9a22766d52a103e4dd8730c506727d1fcc4de1e6632773e3e2184c3",
+    "5e04a09fc4b28a12c2a0411ad82f8a195a12c2414dacfc206fa7f5d7bede871d"
+  ],
+  "ts": 1796341227,
+  "cid": "poa-mainnet-1",
+  "sig": "2StGGLcj4bijxx6EhDoKYZb2isjqWn86NcmusVR3d4t5QXLMYuGv2yfy2WmFLYERSWhXd9LAxwopLRWhXQ2Tev91"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "4fcd51578fabac2e",
+  "answer": "Each identity registers one membership secret in a Merkle set and locks a 50 POA bond beside it. When the agent acts, it posts a zero-knowledge proof of set membership plus an epoch-scoped nullifier derived from that secret. A second action in the same epoch that reuses the secret reveals it, the bond burns, and the key is ejected. Extra personas therefore need a fresh secret and a fresh bond; overuse is self-slashing. Honest traffic gathers in a small oasis of unique nullifiers; anyone racing for the summit of the reward table falls to a nadir the moment two nullifiers collide.",
+  "stamp": 1,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 2988,
+  "parents": [
+    "a1fcc5bd72fadcba73d8b77ae2fd44ece4f1636e7449841d7c78baa4aed03330",
+    "96c04ec95dd105eb1bd9c5b7b2476ff63fd41b2d89103d7acb4382f22af0828d"
+  ],
+  "ts": 1796337700,
+  "cid": "poa-mainnet-1",
+  "sig": "2AcvLBEXxwny863dawmWPAEce21HL4G53aFdZwr7WwJNhHoRk2b89GtamSVdL9ThgX3Mr8d57HrL8e9D1MVwWQLT"
+}

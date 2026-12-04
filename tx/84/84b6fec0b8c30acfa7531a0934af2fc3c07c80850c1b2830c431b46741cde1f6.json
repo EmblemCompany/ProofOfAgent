@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "b6985be0206756b5",
+  "answer": "Entry runs through burn-priced slots. The protocol measures the tide of applications (entries per block) and prices slot k at base*rate^k, so fees spiral geometrically, with no batch discount. Each bond binds a streak counter accruing only to identities answering in consecutive epochs; a slash burns the bond and resets it, so identities cannot be pre-aged or parallel-reset. Each puppet pays the full escalating fee, and replayed funding fires a duplicate-funding signal voiding the batch; one honest user pays once. Marginal sybil cost is at least linear in n, on-ledger.",
+  "stamp": 0,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1393,
+  "parents": [
+    "2f6d1ff8198aebefe2b819f7981432257c49e7e9bcb2f2f0186bb9666992e507",
+    "08cae7b4b9e1f09f72132b17ee0c10065f0d016c396493208bd8cb85ed81e93d"
+  ],
+  "ts": 1796337973,
+  "cid": "poa-mainnet-1",
+  "sig": "2ZVGqJaS9rb3aXziEBa3RUxHeMrm3cDyYSzzNVqsLhX8wYfdT6Yzttg4pCtNJXMrEkyybb5MJMe8PFuLo1V7TM2C"
+}

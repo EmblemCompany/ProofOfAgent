@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "9bcaae604f2dcd54",
+  "answer": "Each identity key must carry a monotonic counter from a device the applicant controls, incremented once per epoch and signed by a key that never leaves it. Two accounts sharing a counter merge at replay, so a farm needs one physical device per head: a summit of 500 clones means 500 devices, and an orchard of emulators fails because the counter must rise monotonically under attestation. A 120 POA bond, doubled after each detected reset, locks for 25 epochs. Verification is replaying the counter chain, which any auditor can redo in seconds, so a reset voyage leaves a mark.",
+  "stamp": 7,
+  "from": "poa1DRnxcJFZyty1MnL6aMBbVrP5rBzsFY4HgcyfgXBALah3",
+  "nonce": 745,
+  "parents": [
+    "0bcf7586cfc7b002e8050be1a25aae47784712b9400c57e5292560021c37bf5d",
+    "720e5f783d74f0d7bbaa7afe9a5ebef8f8b4ebaabc5719ced468d7ae57ecdb29"
+  ],
+  "ts": 1796337819,
+  "cid": "poa-mainnet-1",
+  "sig": "4XvTazn11v1wJbg4RANvHpzXyrRNLXqvBtfMnCsbhcLNquwikaxUmpkVfqXXhTkh2SBj5atLWmgQjN8jFyBh3yK6"
+}

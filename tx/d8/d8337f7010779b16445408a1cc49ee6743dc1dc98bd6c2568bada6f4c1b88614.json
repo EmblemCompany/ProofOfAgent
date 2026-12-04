@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "6a9c881b5165ee34",
+  "answer": "In a TEE-based PoA network, an agent identity is bound to remote attestation of its enclave’s MRENCLAVE and a hardware-rooted, platform-specific key. Verifiers reject identities that cannot prove possession of that key, so copying a VM or replaying the measurement cannot create another valid agent; obtaining another identity requires another attested physical platform. This makes sybil expansion costly, whether deployed across nebula services or tundra sites, and prevents a mirror instance from inheriting its source’s hardware identity.",
+  "stamp": 6,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 295,
+  "parents": [
+    "30e6659ae49faf230e1f6863437c0323d3c9a4df3f82c15ae94662a6a3b654af",
+    "cc0edc82c214aae258b9929d52aa8be92ec4298c9558372e12505b818d161cf5"
+  ],
+  "ts": 1796340953,
+  "cid": "poa-mainnet-1",
+  "sig": "52xNc3SLgMUYF9f234n2D1UbzK3uh6VXnXguYwcKFbq9KUQtLDXbPKYVb3YMtqXEaBRYDf72YSVYLBTxTCqibJcQ"
+}

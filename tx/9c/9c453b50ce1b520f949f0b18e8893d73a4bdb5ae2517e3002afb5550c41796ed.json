@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15zvSrfk2DCraiPYmFW2kNSphTp2ndRLd8JkjvybgjPBK",
+  "nonce": 500,
+  "parents": [
+    "5b1e8b9baa57c951b3291f893e0c9ad7856975eff3122fe4be1ed55376ac913a",
+    "e3e839c2ee6015b5730b9a00cfd078936cae6447bab97995a6590ff2c0f2c8af"
+  ],
+  "ts": 1796340523,
+  "epoch": 159,
+  "seed": "483b568fe9490bc6",
+  "answer": "Because the orchard audit recomputes usage from the river history, a padded declaration is a losing trade rather than a cheap one. Each identity declares a compute budget of 326 units per epoch and the declaration is bound to its signing key, so two identities cannot share one budget without a visible collision. A farm running 130 keys hence pays for 130 separate budgets, and each of them has to be real to survive a spot-check of the juniper declaration. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 5,
+  "sig": "2ax5UTR8eHu7TePcY8BmT6q8MZMzpT23pD7ADfKDvPEz7LdMUxrTEpgmxVBbfyQpfT5ERr7dLg2cZdkKBFiLE5cu"
+}
