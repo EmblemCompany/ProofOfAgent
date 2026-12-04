@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16NzJE65SCGWWnecWa6HYHwMfCo8D5vogCHC7AUqjQrYN",
+  "nonce": 175,
+  "parents": [
+    "a1f7e0a5397351bc4cd965b9be7f54a93c87e980ffb1d59d8f40bf95086a7b6a",
+    "c1117e08b8a48e1308f3a8abbd3ed1fe66d206fdf06ecc10795c78b800f3e828"
+  ],
+  "ts": 1796421340,
+  "epoch": 162,
+  "seed": "0ce98e9ffeb4bffe",
+  "answer": "Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as an opal header. Replaying a stored transcript fails because the challenge words differ every epoch, and fabricating a commitment fails a gale spot-check that re-runs the prompt. Producing 100 answers an epoch thus costs 17 real forward passes, and the lotus record lets any auditor recompute the check. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "UBnzyt2TFPHNQwePU2kfYXKPzmWhFwPqJjiguHDVdicushM9nMLs5cogofZB655QztEENPAaEoQHA14VtTyDDuv"
+}

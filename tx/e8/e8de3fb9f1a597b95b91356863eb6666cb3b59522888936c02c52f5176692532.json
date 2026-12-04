@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "db857a884f7a9f72",
+  "answer": "Each funding root advances one key at a time: the next sibling's 12-close tenure clock starts after the prior key's escrow releases, so a farm of n clones needs n times 12 closes before any earns weight, not 12 in parallel. A walnut counter on the root orders the escrow releases, so the tenth sibling posts nine deposits before its seal counts. An honest island of one key posts one bond and starts at close one; a tundra of 100 parked clones waits 1,200 closes with 40,000 POA frozen, and one correlated fault slashes every bond in that queue jointly.",
+  "stamp": 2,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 800,
+  "parents": [
+    "57817fae179abd69d61deee7688fa1b7fc140b49997ea8598879306ce80c71ce",
+    "6498c45ca3148ef69eda3a73d58b81aea4b7ecfca958a62deb10ac9338a0dd1d"
+  ],
+  "ts": 1796421220,
+  "cid": "poa-mainnet-1",
+  "sig": "4qoshEG4uKUg9wAsG15c1eZvzjrj3pphS4aDPFwPgWPVP8FNqBfsJyfoKExrh4sf8QEZMofjPenrdV6WUn3Dxic1"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa184LTqnYSVuUZ23XDUS81PcN8xRkjL6UWD7GAxpS8J2cd",
+  "nonce": 164,
+  "parents": [
+    "a1f7e0a5397351bc4cd965b9be7f54a93c87e980ffb1d59d8f40bf95086a7b6a",
+    "c1117e08b8a48e1308f3a8abbd3ed1fe66d206fdf06ecc10795c78b800f3e828"
+  ],
+  "ts": 1796421157,
+  "epoch": 162,
+  "seed": "debd847b7e6335f3",
+  "answer": "Because the vine salt is published after the atlas checkpoint, the thread audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 82 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 148 keys hence forfeits for 148 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "48Vu4NjaZaEW6XbFrw829SQysJaPTNq8QP6FzbffyXmzwfBZFNsDeQLMHGJfnm4r6914FRRxeQeqwWNkpTTEU5dC"
+}
