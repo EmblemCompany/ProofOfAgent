@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15po7jUZXRmamYDtr6SBwsoZ471mJzqrntQCmbfKvkYEn",
+  "nonce": 159,
+  "parents": [
+    "7376dcbf369345d4d8b7e579c4a9d5c8ad46862fb146efa8c0780af393fc97e8",
+    "7803a1367254909bb7cdb74c9b679aaa957205edcfb457e0edd5ddddc1f1fb08"
+  ],
+  "ts": 1796348031,
+  "epoch": 159,
+  "seed": "a71c8935de4e2b91",
+  "answer": "Each challenge carries a 83 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the quartz signature, the atlas gate rejects a mismatch, and the river checkpoint keeps the derivation inputs for replay. A bank of pre-written answers thus has nothing to key against, and filling 250 aliases means authoring 250 texts that each match their own nonce. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 3,
+  "sig": "ch6TnWJVpSYsgcmRg3oQwCcC17pxVnU77zmmdf7MtkEKDA2pseEKxKBVDHgZ7bDvXpvnTnAnLHmSrRpiik82W8e"
+}

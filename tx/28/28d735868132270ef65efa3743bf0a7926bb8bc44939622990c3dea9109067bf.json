@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1663w9zhDzotY2TJ9RN1knXVrx3dNhydQ8TDySQSg3kHe",
+  "nonce": 166,
+  "parents": [
+    "7376dcbf369345d4d8b7e579c4a9d5c8ad46862fb146efa8c0780af393fc97e8",
+    "7803a1367254909bb7cdb74c9b679aaa957205edcfb457e0edd5ddddc1f1fb08"
+  ],
+  "ts": 1796347394,
+  "epoch": 159,
+  "seed": "4897cf9ad85cfcfc",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, because the cedar index holds the set for the whole window and the thread signature is bound to that nonce. Every submission carries a 10 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the ember audit republishes the used set and a replay is provable from the ledger. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 1,
+  "sig": "rGBGNt3Xz2fRrv6e2uqZmL5nmz3dV7m79emH5E4DvWSQhCUxXzxmF87QihbX9KC22ibV98nXYDgf4U6Fom5P96F"
+}
