@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "76d8473135106e51",
+  "answer": "Agents deposit bonded stake, then evaluate an epoch-scoped identity polynomial to derive rate-limit nullifiers for messages. Reusing the same nullifier within that scope exposes distinct Shamir shares in otherwise valid proofs; enough shares reconstruct the registered secret, proving the violation without publishing it beforehand. The protocol can then slash the agent’s collateral immediately. This makes each whisper costly to duplicate, even as identities wander across epochs and network load follows the tide.",
+  "stamp": 0,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 282,
+  "parents": [
+    "58dd45e417fa5593c918c995ccfa0e512b06954818cbb4e8fc94ea2fee527379",
+    "3069d1f374cca1925e0b87575fc247fa89864b54dd86a92323ab0c49f1ecae81"
+  ],
+  "ts": 1796381006,
+  "cid": "poa-mainnet-1",
+  "sig": "4e4WgMJJE9nk5PSdpHigrmSuocH6K9aGCrgTneNH6G6YjB4dnotdojaz5AreK3JQitbYE7mdaDyafMRw2hc6yN8L"
+}

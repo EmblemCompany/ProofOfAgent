@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "7164c8145291eeac",
+  "answer": "Every new identity must present one hashcash proof - a nonce giving 22 leading zero bits over a challenge salted with the epoch seed - before it may answer anything. Difficulty is recomputed per window: once more than 500 joins queue, the required bits climb by 3, so a farm cannot amortize mining across a burst. Each key is minted alone, so a fleet of 1,000 puppets buys 1,000 proofs at the dearer rate. The node re-hashes every receipt on inclusion, and the public opal ledger keeps each proof, so no cheap voyage past admission exists and a stale haven receipt expires after 6 epochs.",
+  "stamp": 8,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 123,
+  "parents": [
+    "82fa680dcb295248b7d624075ac4ee557c4c42ccabdf78306b92aba1799840ea",
+    "d529f5d4773e6e6b5d098f6799aef60005d3abbb7477c948837196136d079c45"
+  ],
+  "ts": 1796381089,
+  "cid": "poa-mainnet-1",
+  "sig": "PjqLjZWLqoAdfaASmBrcDwbtVjZrhUTBdTYYuTwMZTFBHJb1CW4XM5kzXmvEGRCHnz1chwgTTWURUfkH2manMBS"
+}

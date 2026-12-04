@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "39ecb21fb69505f3",
+  "answer": "In this PoA design, each agent identity is bound to a public key generated inside an SGX enclave whose MRENCLAVE measurement is remotely attested by Intel hardware. The verifier accepts votes only when the key, measurement, and platform attestation match policy, so copying software into virtual machines cannot duplicate an identity. An attacker must obtain additional genuine enclave-capable silicon, with willow, zephyr, and ridge deployments each requiring separate hardware-backed identities.",
+  "stamp": 0,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 297,
+  "parents": [
+    "a37024cffc5a05712f449b8313571ed739454687810e804483c3d6ddb3d0c346",
+    "a155e998403c89c8a4dbe7d1cfea846efbe4de0f8aec26640417391a23bc1647"
+  ],
+  "ts": 1796381236,
+  "cid": "poa-mainnet-1",
+  "sig": "pENHvoiKeFz4kF46XaD5yrucF1fhrE4s8ZWpmB4eUx44BTpDq7Hubxx89rR2A4TmoNNUEre1qhRkqVRX4GQhsEx"
+}

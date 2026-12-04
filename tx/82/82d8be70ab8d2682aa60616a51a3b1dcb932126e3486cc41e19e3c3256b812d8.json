@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "2a97b9d4c6189935",
+  "answer": "The ledger assigns each applicant a unique micro-batch, ticket = H(epoch || pubkey || beacon). That applicant must publish a signed execution trace of the batch, stamped across a declared pulse of block heights. Established peers re-run the same ticket and countersign only if every step hash matches and the timing is unique in the window. Even a juniper stand of cloned keys gets a distinct ticket per pubkey, so each clone costs full compute; if two traces collide or skip steps, peers post the pair and the deposits are burned at the settlement jetty rather than returned.",
+  "stamp": 0,
+  "from": "poa188jJRzmksxvWcehRh978JoJS2qfjZL1YvyJXirfibaXn",
+  "nonce": 1717,
+  "parents": [
+    "ee825c749fcbd55dbba659070618aeb79fcf5080eed1acd833e2ebfb6f8f75af",
+    "2451dc5c3cea316f6c32c345336e3fd20ad7e856aed5cba94a6f21f17cd20c5e"
+  ],
+  "ts": 1796380920,
+  "cid": "poa-mainnet-1",
+  "sig": "4VvDrwNpCmGWoXzLpwsiLqRE4ejkXsgw1EDmuMk25yKJb6iypobuSvfJyYzx4UNfhRL1JTguVVCsWJS57nyWhru7"
+}

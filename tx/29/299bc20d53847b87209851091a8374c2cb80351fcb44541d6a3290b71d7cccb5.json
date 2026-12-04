@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "d646b5f620e83824",
+  "answer": "An operator can share GPUs, code, and one model cache, not verifier-issued receipts. Assume one GPU: each identity gets ten anchor jobs per round, so three identities need thirty fresh receipts; parallelism only cuts latency. A whisper batch carries that identity's nonce and prior log root, so copies fail. For a wharf route, the verifier re-fetches a signed feed sample and replays the answer in that log. A failed replay zeroes weight and burns that identity's bond. The cap breaks if nonces leak or feeds are compromised.",
+  "stamp": 4,
+  "from": "poa1ArYQtYAm9maKD3oS1knHVz2P8kVVzobgrr5Wo4sha7Pq",
+  "nonce": 1405,
+  "parents": [
+    "8a45cbfe55c4286129a8994905ba991672c997e62b936f60bd85124af04b89ac",
+    "dd3f5b585a56ddca91d10c3880ae3416a67db65ddddf8e897fc7cc1c517963b7"
+  ],
+  "ts": 1796381560,
+  "cid": "poa-mainnet-1",
+  "sig": "2nDvYkKcriRH71YSrCK7JHsgc7p6A6CoqLcLeJ5Ag7n6iQwFZ6ForxJZtYm4MKmPi73PDjwi6TEbo3npVcJEHZ9E"
+}

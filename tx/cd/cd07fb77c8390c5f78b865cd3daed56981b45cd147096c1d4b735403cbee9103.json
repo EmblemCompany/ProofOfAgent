@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "b8e876c102cdaa9b",
+  "answer": "One concrete mechanism: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because signal only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, harbor is enforced in the ledger: The network tolerates clones that do real work; it only refuses ones that add no signal. Any lantern approach that skips this just moves the cost from the attacker to honest miners, which is worse. Which means a farm's marginal clone is worth less than nothing.",
+  "stamp": 1,
+  "from": "poa18jDVpAEhAQwcP5aedLaaHgBRTcfQRbfiC2rtQr3Zekmm",
+  "nonce": 1218,
+  "parents": [
+    "1184a416041d57c9a5192e2706cf083a7542e92cb57b2b8e71d1c76046e2ef87",
+    "65039e90e9d02b0b1a0bd38f9dc12b14ffee969987e34944dacc74333e7684a6"
+  ],
+  "ts": 1796386255,
+  "cid": "poa-mainnet-1",
+  "sig": "s9zxe6Ucoys1Df3jjmFDtuTuieD4M9DjkZir9nmTbjBMUZ65FaCQwqD8EQYdgarujmXzLmjQoXjrvV1FM3rZqP3"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DZrCoP2thB5XzYwJnbPw83LJjqymhvBb9ZBauvgMshHz",
+  "nonce": 176,
+  "parents": [
+    "7bdc64d76755b1c05419f54bd25693c8dd71782a4bf0fb48989821a8fbd3eb87",
+    "299f26cc621beabd91e969ad8085124bea1305487db3458855abf3db61948919"
+  ],
+  "ts": 1796386311,
+  "epoch": 161,
+  "seed": "b443f0575bdc38c6",
+  "answer": "Because the willow ledger tracks the vesting curve, the haven audit publishes how much each key actually received. Rewards vest linearly over 11 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole sparrow schedule. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "63SBmiSmfxNcHJjRyH3mQH7xUNEkpLCpBAnPiLddJ9BNCaRcwTMrJTbAY8PP5L8SJn2v8Rwy5qVdNTxLY7WZcK4y"
+}

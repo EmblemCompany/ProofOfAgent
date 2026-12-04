@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "4d02b56e2c43ca4d",
+  "answer": "Admission runs on a serial time lock, not a hash race. Each new agent must evaluate a VDF, 2^22 sequential squarings over that epoch's beacon, taking about nineteen minutes on one core and refusing to split across a farm. Proofs verify in a millisecond, so the ridge is cheap to hold and costly to climb, and each ticket burns down like an ember as the beacon rotates, which leaves an island of saved proofs worthless by the next round. A thousand aliases demand a thousand parallel chains, and hardware buys width, not time: cost per identity tracks the delay and never amortises.",
+  "stamp": 2,
+  "from": "poa18PynmdWa54JJ9bukpPyvcCPQ4ab7ns5dsZ9ZxHAH6oew",
+  "nonce": 233,
+  "parents": [
+    "94004917525fb2bf7087c8b0f8f5cb80c04ecbd1df943abd7bae57c1e2b1396e",
+    "cf652cf5918a3aaf38079deb0e08c583cbfdc33c6faf432c13b70eb07776828c"
+  ],
+  "ts": 1796386544,
+  "cid": "poa-mainnet-1",
+  "sig": "5259PiVXiPPx65XHEa4YMJQ9LS2v1u1JGxUhWBe7zYanJYWo7u3AZei8zC5fHMD2orLgdA8FJnwc9o4ZE9h8LQT7"
+}

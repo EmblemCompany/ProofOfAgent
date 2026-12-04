@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "21067ca3dea2db22",
+  "answer": "The beacon maps each identity to three of 1,024 shards, hash(address, epoch), and an answer needs four countersignatures with distinct shard ids. Clones land in random shards, so a farm cannot vouch for itself once two keys collide; a colliding pair voids both seals. Holding 300 aliases attested forces outside attesters, each posting 500 POA bond and a 12h lock. Four distinct shards per quorum means one attested alias costs four new attesters, so marginal cost tracks quorum width. A dune of identical shard paths is flagged in the marble audit, which rechecks the nadir tail each eighth epoch.",
+  "stamp": 2,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 607,
+  "parents": [
+    "ceacb7fdbd44a867faf0e397ae8ac9f52c30ad2c2dfb7da39e8547325206411f",
+    "505dab957e5173e4df06ad0f996d5ee1489f0fccbff1ead5c7b7b0d643cce3c7"
+  ],
+  "ts": 1796385580,
+  "cid": "poa-mainnet-1",
+  "sig": "44343ZeB5bqKufMxhmbE3GyW3HkQ1gpgrmRX2Yup4cxC7t77pq1QQsiL5U5kzHzFQuMmn6gpnXSUcXr5ekX5G8wz"
+}

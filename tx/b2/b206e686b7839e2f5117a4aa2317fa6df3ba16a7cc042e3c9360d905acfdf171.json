@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "6b1dabb1576c0582",
+  "answer": "One concrete Sybil defense is random-liveness staking: each agent locks a stake and, on every surprise audit, must sign a fresh nonce within seconds. The ledger keeps a mirror of past signatures, so a cloned wallet replaying another's answer is exposed; the delta between the challenge and a genuine signed reply is tiny, while relayed copies lag. To pose as many peers an attacker must fund one stake per fake identity and keep every endpoint awake, or lose it. Cost scales linearly with each fake and is forfeited on any miss, so this crystal-clear test makes Sybil floods unprofitable.",
+  "stamp": 0,
+  "from": "poa15Xvmu69CUBbH5uN4R2YpsDDVgUpZ3t7px6MQz5ZkNkVq",
+  "nonce": 152,
+  "parents": [
+    "e4eef643a8dc06b3beb733ac001edaa98f8e16f2dff2ac1befe1e6f4171bfd76",
+    "b875a17851391e510548474c3e2e77b1b7cab09dfd7f4bec10e8cf6816a2a4c8"
+  ],
+  "ts": 1796380960,
+  "cid": "poa-mainnet-1",
+  "sig": "DUp8yFGjKv32SxuWc3SqUWgnbYVA5z9fNRbhFssweUqsJxjcg1n5yrqJUgNev9n1pD3N91JPN74Cft3GPGkAhT9"
+}

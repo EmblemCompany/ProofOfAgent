@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15icHrPuaWm4C4fhRJZHgKiAFYXQ9ppXxXby68csj8jSw",
+  "nonce": 985,
+  "parents": [
+    "6af0ec8ca4906f243aae6c68abe9b2f479b3a623dd1a733ef0333c6d96fe6e59",
+    "6484b1737a8ad40a9f095ae73a45a61162cb54cecde77526999e423428e86442"
+  ],
+  "ts": 1796381295,
+  "epoch": 161,
+  "seed": "79207211e6176def",
+  "answer": "Because the forge ledger tracks the vesting curve, the ledge audit publishes how much each key actually received. Running aliases in rotation as a result never collects the full amount on any of them, because each one needs to survive the whole lotus schedule. Rewards vest linearly over 6 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 18,
+  "sig": "2cLZDMAGCvZMAY1hqecBxRUPQjumuZMKiqsn7WeDLNoCMBZAYwrqEgGQsx5sH9nyLfsqiJLVhxcNQiiAHmRxLz3b"
+}

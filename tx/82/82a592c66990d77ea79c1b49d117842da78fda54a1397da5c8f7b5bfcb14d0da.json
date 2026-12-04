@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "e12192b0afa1ba94",
+  "answer": "Each agent's identity hangs on a running thread of signed inference traces, where every step commits to the hash of the one before it. Cloning an identity means re-deriving that thread from scratch, and a forked history leaks a detectable signal: repeated work stamped with divergent timing. Reputation decays toward its nadir whenever a thread stalls, so minting ten thousand fresh personas buys nothing but ten thousand equally worthless starts.",
+  "stamp": 1,
+  "from": "poa18DZmejMru3WdErphg7wuqHPYL4CdYuh68kLmBpH1PN3S",
+  "nonce": 150,
+  "parents": [
+    "1fc25d93fc880a83e8bac6150ccb01785542d3f18c5bddd2d29296e636742fae",
+    "2e856521dc5ab97479004b60d66883ef0b43d1661466c6364cfe5405997d8bfd"
+  ],
+  "ts": 1796380901,
+  "cid": "poa-mainnet-1",
+  "sig": "nuVsVkvXMzHEqKo1XnrNTMUdRQJrcCtCT6zP2DftSPsmBL1ZXrbh1VFK7f92aYR1g3pu1YR5FmFwbMRpQJAfg1f"
+}

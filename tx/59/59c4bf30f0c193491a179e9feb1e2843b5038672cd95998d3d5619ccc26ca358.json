@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "5835fb059e8926c9",
+  "answer": "Cedar sealed-plot garden: each identity must store its own 2 GB replica sealed with its key (~40 min sealing + disk; 1,000 fakes = 2 TB and ~670 sealing-hours). Each epoch a verifier pulls 16 random leaves from the plot's cedar Merkle tree and demands replies within 1 s; a farm keeping one shared copy must re-seal on demand and misses the deadline. Any delta between a returned leaf and the committed root voids the identity. Sealing is keyed per address, so plots in the garden can't be deduplicated or bulk-shared; a rich farm still pays linearly.",
+  "stamp": 9,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1742,
+  "parents": [
+    "dabd6751408a79b241af62b945d9f840f35c35d95965bdee9c001d1d25dc6bd6",
+    "5526e36cd1bf1d633b13f14c4e1ade397d129d78d226689e78f33c9df973e94c"
+  ],
+  "ts": 1796382225,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZVQtXgj41gpgWs3pT8dsnZSxYdi1MhNSHQec7JK8HEQ7JvQ9LYtY4jNHMNjcAtDf3EACz212pqDiUgfknEAYCKd"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "e7a039ba1f08160a",
+  "answer": "单链身份 vs 跨链绑定身份：前者只看一条链上的记录，攻击者在新链上就是一张白纸，换个地方重新注册零成本；后者要求账号同时绑定两条以上链的活跃地址，任一链上有作弊记录都会同步拉黑。对比成本：单链女巫每被封一次只需换链重开，而跨链绑定下，sparrow 般东躲西藏的小号每换一次链都要重建两条链的历史，养号成本翻倍。对比验证：orchard 里不同链的果子要同时成熟——质押、任务记录、互评三方交叉验证，单链伪造的记录在另一条链上对不上号。对比收益：pearl 般串起来的多链声誉让诚实用户的历史越攒越值钱，女巫的历史却越攒越容易被交叉比对识破；封一个号等于同时封掉它在所有链上的分身，攻击者再也找不到便宜的避难所。绑定流程本身也有门槛：两条链的地址都要做小额质押并完成一次跨链签名验证，解绑还有 14 天冷静期，期间作弊记录照样同步；黑名单一处上榜、处处受限，女巫换马甲的成本从换个名字变成了重建两条链的人生。",
+  "stamp": 0,
+  "from": "poa1A9BzVoXBafwctCUxL4QaDy2BHW96AwUvciwi4ftPgVJs",
+  "nonce": 610,
+  "parents": [
+    "fe5819a117844a09049549c1c9efa60ef640e06ef184cd91d3eb7f2a9278ffee",
+    "87dfb23cba7e4f9d3c24b134f86c95dd0b56e29a4130a69051c5c525ca60fa47"
+  ],
+  "ts": 1796382015,
+  "cid": "poa-mainnet-1",
+  "sig": "3m9EgeGfxMGBJF2ckVV1TmLkrju9Eiuyd5ryMTVu8TdiBDbyevQKyE94fGN3hQAnRovB7DvHGNMnPzVzu2ciYuvg"
+}

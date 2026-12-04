@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "e1df847dbe01d8cf",
+  "answer": "Admission is auctioned in fixed rounds: each epoch offers 200 identity slots, and the k-th slot costs 2 POA x k², so the tenth applicant pays 200 and the two-hundredth 80,000. Bids settle against a beacon seed drawn after the round closes, so a farm cannot pre-buy cheap slots or hold a ledge for later clones. Each admission burns its price, and the burn carries a saffron marker in the public round ledger. A cluster of n fakes thus pays about (2/3)n³ POA, quadratic in size, above honest yield by n=4. The lantern is that beacon: its draw is verifiable, so prices and burns replay identically.",
+  "stamp": 1,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 251,
+  "parents": [
+    "b3dc98cee6d29d53baddbc6ed786bf9aff7b22f8b123c3e87642e719b2f8a6ce",
+    "63d8bc7d241178e73caf6d884549231885a71a77a3e119a6a263a3c9958ac8df"
+  ],
+  "ts": 1796386310,
+  "cid": "poa-mainnet-1",
+  "sig": "2mqBnJLhAVd2EXFMhuTnkR5x9HhY8A571nPBkHXWejb7oGsPC4X5xoa5JbGEHzcWbdvmb7wn31Wft6eSmJy9gbsQ"
+}

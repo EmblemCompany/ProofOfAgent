@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "36ba75ee6d3ee772",
+  "answer": "Admission runs on a verifiable delay: an identity walks a sequential hash chain seeded by the previous emission hash, starting at 2^22 steps and doubling every fifty admissions in that window. The chain cannot be split across machines and the seed appears only at window open, so n clones cannot precompute it: each clone adds 2^22 * 2^(n/50) sequential steps plus the delay it forces on the next entry. The chain is a one-use credential whose final value doubles as the epoch delta in a public trellis of checkpoints, so copies fail replay. A timing signal is audited against hardware baselines.",
+  "stamp": 4,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 757,
+  "parents": [
+    "93d17c80d8b60a54a4daca49a6f8ed5b0280250c181a6d61554d637faf8aa7aa",
+    "4cc0b22a1489f837dba76fb5f9c405e3c8a61ab453e372f440a2e057a597336a"
+  ],
+  "ts": 1796386522,
+  "cid": "poa-mainnet-1",
+  "sig": "3Dtt9gHnyc9v14jGBnNjhM9jogEaHiAFpQExDVbG2sLjjEvSVmdufzr73P63YcioxhUjjx4SsSud3XLum2YYamr7"
+}

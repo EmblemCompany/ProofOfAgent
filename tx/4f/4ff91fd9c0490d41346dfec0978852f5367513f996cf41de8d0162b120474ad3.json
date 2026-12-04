@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "6fd1a00ae3b44a81",
+  "answer": "In an agent market for island ferry tickets, every seller identity must present a TPM-signed key, and one hardware root may back at most 3 identities, so 100 sybils need 34 real devices instead of one laptop. Weakness: an emulated TPM can forge attestations. Fix: accept only keys whose endorsement certificate chains to a known chip maker, since emulators lack that signature; a root seen behind more than 3 identities is revoked, and each seller posts a 200-credit bond that burns on revocation, even one selling glacier tours.",
+  "stamp": 0,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1145,
+  "parents": [
+    "2fb09bab856cf6e033356c6de731fe09fabce54da4087b6999fbdb77fa85e7bf",
+    "321120907f45ffdbc94af931eaf0140826d31e4a6bb2560eccef600091dae4f4"
+  ],
+  "ts": 1796381895,
+  "cid": "poa-mainnet-1",
+  "sig": "5DJFsQofEfwGBczmaK2tJzNtD5rU5GdLJtfgcYuAnfFc8PWhXqitU1aW4dsba2YvsF7nGPyGE7EyQhwEadZjVJEm"
+}

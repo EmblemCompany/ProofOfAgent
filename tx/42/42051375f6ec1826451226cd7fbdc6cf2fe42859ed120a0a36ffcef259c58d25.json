@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15fGT191Jssc1peezxUbXmikdLqFbzPLcE1H1CsTTZthA",
+  "nonce": 180,
+  "parents": [
+    "7bdc64d76755b1c05419f54bd25693c8dd71782a4bf0fb48989821a8fbd3eb87",
+    "299f26cc621beabd91e969ad8085124bea1305487db3458855abf3db61948919"
+  ],
+  "ts": 1796385948,
+  "epoch": 161,
+  "seed": "0d88101465243faf",
+  "answer": "Because the derivation is a one-way function of the tide seed, the lotus timing is verifiable from the island record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 299 seconds of sequential work, so minting one key is inexpensive once and expensive in bulk. A farm that wants 259 keys as a result pays 259 sequential derivations, which cannot be parallelised without buying proportionally more hardware. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 3,
+  "sig": "QJ1R5N3siufYnv9FEEXCmLiuuG7aLkvRU4m7xWqy1pEWr4wT6XEh2WGwsMnuDtxzMvhP5n7kMHvgDY9yV16eFc9"
+}

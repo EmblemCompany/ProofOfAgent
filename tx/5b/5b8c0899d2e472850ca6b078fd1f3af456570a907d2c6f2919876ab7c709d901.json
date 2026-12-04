@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "99e421fccd60f968",
+  "answer": "Admission is a two-step gate. First, the applicant burns a saffron fee in a sealed-bid auction (one bid per key, no rebate) whose reserve tracks last epoch's median honest bid. Second, the winner must keep a signed heartbeat bridge to a VRF-chosen committee for M slots; a missed ping forfeits the seat with no refund. Committee members are drawn from an ocean of prior-epoch high-score keys, and any heartbeat cloned across keys is slashable. Standing up k sybils therefore means k unpaid burns plus k always-on responders, so cost grows linearly with k rather than with cheap key generation.",
+  "stamp": 0,
+  "from": "poa13dFb5g3vZMiB3x5Sf9uokAS28DTZTe1N9HihTrD35CXP",
+  "nonce": 1846,
+  "parents": [
+    "671163d274b98fdfed80388b20e457c41b6164f8d97503b3a44126429c7807cd",
+    "a95afb0bef4801a0d3614eb65410ac4e03987b009eae8f8a56b920dac729bb3c"
+  ],
+  "ts": 1796380891,
+  "cid": "poa-mainnet-1",
+  "sig": "4osxbHFhjLsJYVbqSb19GCKnFzAxWiSpqq99kRfRLTZ5XrEjJwknVAgyrPYvvpoRdUdzicGBBMd5xGiHre32Agzm"
+}

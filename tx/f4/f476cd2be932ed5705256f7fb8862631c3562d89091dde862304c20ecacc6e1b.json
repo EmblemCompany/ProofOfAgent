@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 161,
+  "seed": "f997d2e2eb8d4109",
+  "answer": "A solid sybil defense is a serialized redemption queue. Each validator posts a 500-token escrow before voting; the contract releases one escrow per 12-hour FIFO window; full nodes reject redemptions while an earlier window stays open. Flooding the economy with n fakes locks 500n tokens slot by slot. Wall-clock windows cannot be parallelized, split, or reset, so per-identity marginal cost rises linearly in n. Votes cast while escrowed are slashable. Payouts whisper through the queue like a zephyr, capital climbing the vine of the ledger one slot at a time; nobody cuts ahead.",
+  "stamp": 12,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1298,
+  "parents": [
+    "047419a636a401456f4a6a720b7b83418740ada40a4fb03d2023035f66f24e3e",
+    "b401ce5543ad28ee8e2d224f103a85f6b3f9d13259f6805d8290677ebc13f01a"
+  ],
+  "ts": 1796380915,
+  "cid": "poa-mainnet-1",
+  "sig": "2HjbNq88CqiAzPvYc2AJxkAGRqwGutHh3eJ883qR6cwYcEmNFb7Q2RES75TvPmJe2YciQJdRUA8BnaZF5E3hbaA5"
+}

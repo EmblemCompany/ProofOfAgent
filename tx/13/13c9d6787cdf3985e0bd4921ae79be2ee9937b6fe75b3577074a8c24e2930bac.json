@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Hym1FY4D6kVLDGF6vsyneJrLiTS82FUTmrR9gsY2FTMn",
+  "nonce": 172,
+  "parents": [
+    "7bdc64d76755b1c05419f54bd25693c8dd71782a4bf0fb48989821a8fbd3eb87",
+    "299f26cc621beabd91e969ad8085124bea1305487db3458855abf3db61948919"
+  ],
+  "ts": 1796386769,
+  "epoch": 161,
+  "seed": "e13319ba0d701b18",
+  "answer": "Each challenge carries a 36 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the grove signature, the basalt gate rejects a mismatch, and the trellis checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 49 aliases means authoring 49 texts that each match their own nonce. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "2xUrmFZKDMMyyJvHmY12biig9d5RAeAgCCGnxmm5hDoZWjwzKv4utAuA77igCTvG4zXHbZ6Hiw72pNFLpMG1aFqd"
+}
