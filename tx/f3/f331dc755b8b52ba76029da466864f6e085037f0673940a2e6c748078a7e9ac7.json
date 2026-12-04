@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "181cd1f53c5fc386",
+  "answer": "Mechanism: each identity posts a refundable bond priced to its expected bandwidth draw; a Karst escrow locks it; peer-verified fraud burns the bond and freezes the key's first-seen epoch. Operation: the Oasis registry publishes that timestamp; voting weight = bond x epochs-held over a rolling 16-epoch horizon, recomputed on-chain per epoch. Attacker cost: the first-seen epoch is the binding variable - puppets cannot reset or parallelize it, so each fake key starts at zero age and repays the full bond; cost grows linearly with n, no bulk discount, an honest user pays once.",
+  "stamp": 6,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1412,
+  "parents": [
+    "c0a145e46409990f61dcfbc95dd289fcf37ca13511436eb2c4d9e6aeda7f1a94",
+    "95d9388d3a8e8539188ce28ece05193db8b3551e498016b87782a19b366b3813"
+  ],
+  "ts": 1796367191,
+  "cid": "poa-mainnet-1",
+  "sig": "3kjjQQQAjDezJL9C4V2u84PBDh3nX1TJmxzLpPJy6afi6sP5H95f7tCYKzDCmpLyMJ7zoBtsYHg5H7FEwnvj2N55"
+}

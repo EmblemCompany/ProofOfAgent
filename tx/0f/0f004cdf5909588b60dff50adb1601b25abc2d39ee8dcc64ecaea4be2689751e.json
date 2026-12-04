@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "104ca3cc4c938dee",
+  "answer": "Let G=(V,E) be a validator graph with adjacency A, and τ_{t+1}=(1-α)D^{-1}Aτ_t+αp the personalized EigenTrust iteration with seed p and teleport α∈(0,1). L=I-D^{-1/2}AD^{-1/2} yields spectral gap λ_2; any Sybil cluster S with Φ(S)≤λ_2/2 has ‖τ_S‖_2≤(1-α)^{d(S,H)}‖τ_H‖_2 across cut d(S,H), as a river sheds sediment before a crystal lantern. Validators lock stake s_i and submit zk-VDF proof π_i; slashing Λ(s_i)=βs_i, β>0.5, confiscates collateral on equivocation. U_attack=Pr(success)·R−(1−Pr(success))·βs_i<0 iff R<βs_i/(1−Pr(success)), yielding a strict Nash equilibrium.",
+  "stamp": 0,
+  "from": "poa12sDtutJz7G73zKpUK2jtTNgE1zCVnQVmoKWseAAHHxLM",
+  "nonce": 1777,
+  "parents": [
+    "e9a2dcc15015772f46dd2862deb7d93a3c004a71e7ff621426713f4d78e643e5",
+    "0aebadc648b6e9c8e6c6f6853cea9d8b4174d0cc875894228077f5af563df9eb"
+  ],
+  "ts": 1796362507,
+  "cid": "poa-mainnet-1",
+  "sig": "3fRuM3yFUp6fHicuJiXTbqRmNFdHdkgfAQkhfwLoDkcxZxu2nD482CrCFaC8uR128kun9dr4UfCr4uvKdTxB4JfM"
+}

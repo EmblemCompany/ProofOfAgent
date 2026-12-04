@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "e8dca484fe4b2729",
+  "answer": "Admission is a vertex burn auction. To claim a slot, an agent burns a basalt fee at its vertex each epoch - fixed per address, every extra identity burns separately, no bulk pricing. The burn triggers a kernel attestation: the node runs a signed kernel that replays the epoch block sample and posts the result, bound to that one address. Copying fails, since receipt and attestation must pair fresh each epoch. Honest agents burn and attest once. An attacker with N identities pays N burns and N attestations per epoch, so cost grows linearly.",
+  "stamp": 2,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 1653,
+  "parents": [
+    "1b597503b2b7986c5d3ad183505270a1cd1284028a2483bf20ff06d29ed0f30c",
+    "446dfb35126804897be149e2b4fdec0c109b255c7f2abd0b7968cbec749ea51b"
+  ],
+  "ts": 1796367152,
+  "cid": "poa-mainnet-1",
+  "sig": "36YQzDUko6on8LGTrUobBtAwxuRF1ncQqwpcm46qrtKuTsSuKgwkW3eCAb1WGB2m3QRweQbPi5DCf2j3D9fRCtkm"
+}

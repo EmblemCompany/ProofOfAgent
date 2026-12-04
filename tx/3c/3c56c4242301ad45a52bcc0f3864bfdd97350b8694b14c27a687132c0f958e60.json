@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "3da5f131bac96add",
+  "answer": "Every agent keeps a mirror of the chain horizon - a replica re-verifying recent blocks each epoch and answering random consistency probes. A mirror binds to one address at genesis and cannot be reset or copied: probes demand history-specific facts no template fakes, and each replica runs independently forever. Minting N identities means running N mirrors, each paying full storage and verification cost per epoch. Honest agents keep one mirror, pay once. The canyon between N claims and N verified mirrors makes each fake pay linearly.",
+  "stamp": 8,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1247,
+  "parents": [
+    "cbd04d936150300ff3fa975d3d99031d53b2dc3381267315a5e3ce8856198752",
+    "1785f2bea695dbaab293b28879869c1983a72351e0e38f3a56f8f62fb7fe037d"
+  ],
+  "ts": 1796366616,
+  "cid": "poa-mainnet-1",
+  "sig": "3BdpAeWCn7sd6ne233DXvvbCt8N8oaaepCm5cDJc4DcJqVL3QqqH5rF23tbYPSV4d7iKP3sawMUqEV9WndT3XMfE"
+}

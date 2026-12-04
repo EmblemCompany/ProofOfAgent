@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "89eb21bca9040cc5",
+  "answer": "Sybil resistance via continuity bonds: each identity keeps an unbroken per-epoch attestation chain, every link signing the prior global seed and its action log. A rotating committee checks links each epoch; a broken chain (fresh key, same behavior vector) resets it to zero weight for a 30-epoch re-maturation impossible to precompute, since each link needs the seed whispered only at that epoch's close. k chains cost k*0.5 per epoch, so k sybils pay a linear k*n bill via any inlet; resets buy nothing, as only umber-aged chains carry weight and broken links burn bonds.",
+  "stamp": 3,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1292,
+  "parents": [
+    "1a13d8297d4191f2fe309290a53fc9911df2617a595cb0716e8703aab762302b",
+    "2814ab17077a7b5f2dcd534eda7e350963dcd58ec9686896645ec781f2a65767"
+  ],
+  "ts": 1796365934,
+  "cid": "poa-mainnet-1",
+  "sig": "2CJJKywQU4vFNJtPqWoFXBLLzAqFXWqfCy8bagQ4SAK7bNsLmoenRrgFAxESTK8HzecwN1T557VQVu5tWVBsy5Sf"
+}

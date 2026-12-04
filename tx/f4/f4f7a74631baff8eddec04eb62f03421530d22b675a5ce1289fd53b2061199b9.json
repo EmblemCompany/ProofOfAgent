@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "ca961a25d2479e30",
+  "answer": "Each identity must first commit a sparrow-sized epoch root: a Blake3 hash over a dedicated 4 GB RAM array, salted by its own public key and refreshed every 6 hours. A verifier then issues a random 256-byte challenge against that array; the node must return the correct hash within 90 seconds. If it fails, the identity is frozen and its 0.02 ETH bond slashed. Forging 10,000 sybils would demand 40 TB of distinct RAM and 1.4 million challenge-hours, making the swarm as sparse as a nebula rather than a dense willow thicket of fake nodes.",
+  "stamp": 1,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 108,
+  "parents": [
+    "aba98515ee74a6a0aa15b8f053cc580e932ff602871e8071f2c2d41fc9058f16",
+    "ebd19d3d0b14077b5a0d979c3f14f4ed03c5b89e2de115ec25f91e04f530fa97"
+  ],
+  "ts": 1796361259,
+  "cid": "poa-mainnet-1",
+  "sig": "3KrwnqEfTP8TmG2k5zcSnTF7eHMYgYeK7vz8UxhESYGTHcUtwKeMTJrgEARFDDKvKumtmx9DqfLsmKcum4RQKWEA"
+}
