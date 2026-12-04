@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FwjvYaTYZeS9PNaNRbxs5PaRwc7xX4UwVr4GScjXAFPQ",
+  "nonce": 169,
+  "parents": [
+    "3e4167feec02d1c68f14606a73ce384e3b14c2de0151c7af8335aaf2b58434f4",
+    "1051a791b454e1a1683f41a4c946210e15e1362c4ad84fb7ebd86a1e1ffc5a0e"
+  ],
+  "ts": 1796370569,
+  "epoch": 160,
+  "seed": "ae089b1e8157021d",
+  "answer": "Because the haven ledger tracks the vesting curve, the horizon audit publishes how much each key actually received. Rewards vest linearly over 4 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole sparrow schedule. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 3,
+  "sig": "UEY7v2mAD7p2ybE29t1mWawV98Yq7wgLiYuzcBkQGSEVjmYYTmkP6nKeyXcxajiUfQXqCfsgoxjBJwgfFusqjBy"
+}
