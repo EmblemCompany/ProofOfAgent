@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "1a038d851cf01a1f",
+  "answer": "Bonded vouch graph: each agent is a vertex, and each vouch is an edge backed by 500 POA that is slashed if the vouchee is later proven a clone. Trust spreads by 4-hop random walks seeded from 100 audited agents, so a sybil island gets trust only through the few edges honest agents grant it. Passing 200 fakes as honest needs about one vouch per 10 fakes: 20 attack edges, 10,000 POA at risk, while each fake still holds under 1/20 of a normal node's trust. No tide of fresh keys lifts the island.",
+  "stamp": 4,
+  "from": "poa1DxssgW62DGwsNSQEcvt1AR8EKCLEZuq7SFfkxhzodSCd",
+  "nonce": 1180,
+  "parents": [
+    "9c0bc8d9324b71b4a41c4bd07ab18ca8d9715f8d24cc2d48b5f698ddb7fb859e",
+    "f7c49e9040df44dc05cc4682693a8b197626fe314cf647175e1967abdf345c3e"
+  ],
+  "ts": 1796405224,
+  "cid": "poa-mainnet-1",
+  "sig": "4njKk7vThSoFc2ByNG4zU9ox9oXZq7cthbJUfLx3TTSLnpRAHQviNZCU7PwQJQ4TB1S1DfdVMYXD6mBC9KF8XMHy"
+}

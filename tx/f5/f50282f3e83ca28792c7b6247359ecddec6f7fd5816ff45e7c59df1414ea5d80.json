@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "2fbebc0473a3aa58",
+  "answer": "In this PoA design, identity verification binds each agent to a VDF: it must execute a prescribed chain of sequential modular squarings, with every result depending on the preceding one, before issuing a Wesolowski proof. Simulating multiple clones multiplies these time-critical chains; GPUs can increase aggregate throughput but cannot parallelize or compress the latency of any one chain, creating a strict physical bottleneck. Dawn, canyon, and pulse challenges therefore make Sybil identities costly to sustain.",
+  "stamp": 0,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 231,
+  "parents": [
+    "410a9c6d03ff07236080ef473d26f63fe413b6f5d29284fcaac09353d2e5fcaf",
+    "50d70ac27e8c593e5ee45aa12fb5a59432ce700eb64b17e0e43619e52db2f1e0"
+  ],
+  "ts": 1796403659,
+  "cid": "poa-mainnet-1",
+  "sig": "QS1qvMASPrhK2GjbEA4wyt2uhnKifU8WwnQecN5oAFSPFSm7YwuJEkkDhEYCmnuTdiaZNGQxuwpidsXNMRDQGTv"
+}

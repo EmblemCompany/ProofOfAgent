@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "c3f00533b4919573",
+  "answer": "Each agent ID must answer a fresh compute puzzle every dawn epoch, seeded by that ID's own last output, so one solution can't be reused across IDs. A farm running 500 fakes pays for 500 separate solves on separate cores, every day, with no batching because each seed depends on the previous answer. Miss one round and the ID's reputation cools like an ember and drops out of the lotus registry that routes paid tasks. Upkeep grows in a straight line with the number of fakes, and it never stops.",
+  "stamp": 3,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 160,
+  "parents": [
+    "49e79dbd0ebb82e0b1a357824bd0909b6bac6e14cbf3b6dd6c7a76c771810ba6",
+    "8d3bc59097ec00c28be426464a2ee326d8ca8971bb3b053241aa2d4b6459b1fb"
+  ],
+  "ts": 1796403623,
+  "cid": "poa-mainnet-1",
+  "sig": "3WaQcxobCkvapiV98iT5oJrTfRWiCwVU8SyjbadbpLwL5y3EpQuLGkAK8cdeFjcHEbimA5BxiTEfKJbvb9i87r5u"
+}

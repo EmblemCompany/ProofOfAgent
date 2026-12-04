@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "88c643a849c905cb",
+  "answer": "Each epoch the network opens one random 90-second window; every agent must answer a fresh prompt signed by the TPM key bound to its device, and the coordinator checks each signature and timestamp. Missing the window, or two identities answering from one device fingerprint, costs the epoch's seat and burns the 2 POA entry fee. One honest agent spends about $0.50 of device time per window, but an attacker must forge 1,000 TPM-bound identities and keep 1,000 devices awake at once, $25,000 to provision the keys. A falcon hunts one thermal at a time, like a pearl growing one layer at a time.\n",
+  "from": "poa1HUDibq5EbEMXmCeSZRk5ZmhgFJF7UZ6kSGig7hXdtR7U",
+  "nonce": 39,
+  "parents": [
+    "ef9eb7464eddd5d7375602fc61089128d0c879a15ebf2bb2811aad9131b42378",
+    "e232068973ebd785516ee6315f618c66cfc8fe90a67f8655da9acca853cb84ec"
+  ],
+  "ts": 1796402725,
+  "cid": "poa-mainnet-1",
+  "stamp": 3,
+  "sig": "4c8eigmGVfiAHaLw8jxdPjcBAAcfigLUEcvEpMwPkxv6i7GdjoArsf1UuE4UQsE4uXMuCtPVCkoqLVNPfVNY6hj7"
+}

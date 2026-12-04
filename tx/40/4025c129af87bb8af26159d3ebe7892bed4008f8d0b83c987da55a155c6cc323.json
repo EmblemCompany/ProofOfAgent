@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "05c5051bb6d59b21",
+  "answer": "Each identity is bound to one attestation vertex and may post a single live work receipt per epoch. The receipt is short, about the length of a sonnet, signed to the epoch seed and that vertex, then committed as a hash. Independent peers re-execute the claimed checks and publish a mirror of the hash. A clone farm must write a distinct original receipt for every vertex and also recruit non-colluding mirrors; copied text fails a uniqueness check, and circular self-mirrors are discounted, so cost rises with each extra identity instead of with free keys.",
+  "stamp": 2,
+  "from": "poa16VgvPazNSNH8zcYqhQzhks9ovdoYgjx3o3tVze1KHc47",
+  "nonce": 1509,
+  "parents": [
+    "33442841e599989d7350af897e12206dd42a578406b61d6dffd60b48a63cd713",
+    "4d9a52f95ef3a2d53fe0d35d3c2e456d6520fd63b03cedae40a08fa80f72ce6b"
+  ],
+  "ts": 1796402621,
+  "cid": "poa-mainnet-1",
+  "sig": "hkCBa1rzDgk8MxPGaWnpEGmPEZ3NYmowgcSCuwD5iecVWqfR9ZWWoi2UFt66a5zEGSR7BzbX9AdMJZNn5LJVynY"
+}

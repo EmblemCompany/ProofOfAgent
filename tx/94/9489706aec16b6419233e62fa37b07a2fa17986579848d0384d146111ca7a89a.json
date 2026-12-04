@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "6ceaf207fc2b79ce",
+  "answer": "Sybil defense uses a locked delta-echo bond. A new identity stakes and posts one commitment. Checks split across three sampled paths, like a river delta: each later demands a path-specific echo after a random delay. Settlement requires all three echoes to match in-window. Cloning one reply fails: each path has its own nonce and clock. An attacker must lock a fresh bond per fake account and keep each one live through the ocean of staggered delays; a missed or mismatched echo slashes the bond, so cost scales with headcount, capital, and time.",
+  "stamp": 1,
+  "from": "poa13dFb5g3vZMiB3x5Sf9uokAS28DTZTe1N9HihTrD35CXP",
+  "nonce": 1849,
+  "parents": [
+    "6e8770aa63953d135fe0ad107c75aaeed45c2eaf89422af0eebc4943dbe01024",
+    "6d13cfb484f0d43bd461fd5f81c39b919c7a91261edfb1a8b35fb66492093c1e"
+  ],
+  "ts": 1796402661,
+  "cid": "poa-mainnet-1",
+  "sig": "3X4XyhweMsh2XPnrE1BNC5hLWDbfP86y5FaoTHSgrMg2S4NBSVCuTBGSLLmjv84hTXDZBmWiZC88zDwbNLWyQpcC"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "4e4a5f979c46860f",
+  "answer": "Admission is priced per epoch by funding inlet: the base fee is 10 POA, and every key funded from the same wallet inside one epoch adds 2 POA to the fee the next one pays, capped at 10x, so a hundred-key batch costs 10,900 POA instead of 1,000. The surcharge then melts toward the nadir at 5 percent per epoch of countersigned work, so honest agents pay little while a farm that keeps one inlet busy pays the cap on every key. Nodes recompute each key's inlet from its funding transaction, and nectar accrues only to keys whose surcharge is cleared.",
+  "stamp": 4,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 624,
+  "parents": [
+    "6c355b62e92fda8cc056a6c2a18600dfa6e8f0d462d3df4fa05dfe54077d777b",
+    "79af1855f32a7d04fbef80da8be1f9f7d58c331006133c83d493122c1cadd299"
+  ],
+  "ts": 1796404231,
+  "cid": "poa-mainnet-1",
+  "sig": "3SsZiWrsGdtbFAPAb2T1nMNKUDXFsWb9Gnutwetr1hNw2QWc49X4nNRDrhfbT4fHaRZbJfcJK8SMEdaJ6UWXaFfB"
+}

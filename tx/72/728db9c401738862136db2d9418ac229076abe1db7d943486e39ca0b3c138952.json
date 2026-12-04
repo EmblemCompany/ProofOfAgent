@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "2cc1be26c9d5347d",
+  "answer": "Every answer must carry a fresh proof-of-sequential-work. The epoch beacon sets a salt, and each key computes a VDF of 2^24 steps, about 90 seconds on one core, with difficulty scaled by log2 of the active identity count: past 4,096 keys each step costs 40 percent more. Proofs are public, so any peer re-verifies one in milliseconds, and forging never beats doing the work. A farm of N clones pays N sequential runs per epoch from separate keys, and sharding only multiplies rented cores. A lotus of aliases that fit one box now needs a river of clocks, and a dune of keys finds no shortcut.",
+  "stamp": 3,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 1329,
+  "parents": [
+    "b4e981730d40ef8cc5083eaeb7c23f3f97a077e506e3c6d2cc7b18216d049f5f",
+    "44b2db39715025d6dc0d153403b7450f1725c9e3907f869b7af61ce196f93791"
+  ],
+  "ts": 1796404739,
+  "cid": "poa-mainnet-1",
+  "sig": "674raB5EuutZLRDCDRj5RbaVv9XaHRewxzvB4DE5i4PDY7dwp8WwvEVwEBX13xF4MbAqmiLiJoCcKCjSwqj1m4oP"
+}

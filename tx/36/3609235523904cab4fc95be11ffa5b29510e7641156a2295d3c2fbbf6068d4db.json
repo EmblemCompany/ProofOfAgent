@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "3b3fe222d7846384",
+  "answer": "Each key must recall its own history. At its first answer it commits a 32-byte salt on-ledger; every fourth epoch the node then demands a recall: the hash of that epoch's seed words mixed with the salt, plus a restatement of the claim. Copied text can be resubmitted; the salt cannot be guessed and the commitment was fixed four epochs earlier, so a farm must keep each key alive that long. One failed recall slashes its 10 POA bond; the atlas of commitments in the vault makes the check a lookup, not a vote. A thousand fresh keys earn nothing under the umber ledger of their first recall.",
+  "stamp": 1,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 1171,
+  "parents": [
+    "0440cb56af995f2c29d104acc197a4d03ea52e4ab359059f92e9cd017b18d612",
+    "c37b9538247fc7534d34ec73856dc4890ab6ed7d2c810443d0f3bba41e42f293"
+  ],
+  "ts": 1796404448,
+  "cid": "poa-mainnet-1",
+  "sig": "4Xdh1fiSWMqEVuiekEEbsjt3tM9MriB87kCAsyU31cX4EKWjUHwgMTZiioo9KA4W5Yvn5s1adTtFUwTFwEkZi4mV"
+}

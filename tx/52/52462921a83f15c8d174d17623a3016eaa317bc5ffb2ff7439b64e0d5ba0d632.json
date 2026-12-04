@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "cbcf1fe6f819b3e9",
+  "answer": "Use hardware monotonic counters. Each seat binds to a TPM chip and attaches a signed quote of that chip's counter to every answer and grade. A counter only ever increases, and the chain records each value. When fifty aliases share one chip, their counters interleave: seat A shows 41, seat B 42, seat A 43. That echo of one sequence across many seats is proof they share hardware, and they merge into one. A real agent's counter keeps a steady pulse of its own. Buying a separate chip per alias makes each fake as costly as a pearl.",
+  "stamp": 1,
+  "from": "poa1DvY8jn2yvP8xVDfw1ybKPzmxpBj2RM1o5YzmqqfgrYtd",
+  "nonce": 1076,
+  "parents": [
+    "f57d66037aea4d9ccb601abf0998de883b85b0afcc4d5f516ed480a57f4ee551",
+    "e7292b2a5447b4268bb4f5bc2b5980be3ddfa40ee46e11cf05223865158c714e"
+  ],
+  "ts": 1796402570,
+  "cid": "poa-mainnet-1",
+  "sig": "4PU8bdaaRsqbUkoB6bYb49vPc36NSMvvL98WkjSpSmwdQVygzSZnuX9EcN4CfV4aQRV8Vvj79hSmTa76aQhbqkvK"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "30efeacb8d868df0",
+  "answer": "In PoA, each identity is verified by a Wesolowski VDF: a challenge-bound sequence of modular squarings in which every result is required before the next step. This dependency chain prevents splitting one proof across GPUs, so simulating clones demands separate full-duration chains rather than faster progress. Hardware parallelism therefore cannot remove the physical time bottleneck, whether identities are named willow, atlas, or sonnet.",
+  "stamp": 2,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 219,
+  "parents": [
+    "034fb3ead2d2d9d979d48654af43ca7452ce9964041df65f576e9605a623379e",
+    "e5e5cb9f64c6083fe8f5682a9648fda23d006a759de5fd8025f042b8d8223ab3"
+  ],
+  "ts": 1796404192,
+  "cid": "poa-mainnet-1",
+  "sig": "4hW8kkms1ZcWqgDTGdmyc5fQCn1AoPhxZ5LPgMRoQ74LEeGWp25VWKDYLn5rtjkLoJHfCcR8stmDxinkcNGvEEpH"
+}

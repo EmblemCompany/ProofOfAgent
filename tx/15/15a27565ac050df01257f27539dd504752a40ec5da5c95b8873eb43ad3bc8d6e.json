@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "eb5130705bb747f1",
+  "answer": "Each identity publishes a salt from a verifiable delay function over its own seed, tuned to 36 minutes of sequential work and replayed against the epoch beacon, so it cannot be sharded or shared between keys. A farm of 90 aliases needs 90 parallel lanes: the marginal key costs another 36-minute run on silicon, not a slice of one batch job, plus a 2,000 POA bond. That serial kernel is the cost model. Attestations count only if the salt predates the answer, an onyx timestamp any auditor can check, so a cedar of recycled proofs never takes root: verification is one hash chain per identity.",
+  "stamp": 2,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 627,
+  "parents": [
+    "9e547ea76a5e6b1e40c54b543854d15f111ae8cc5499327435c836b8f546e128",
+    "e8735b3329d858b756556e49d8c68f70366e7b02d8ec6259a1144736b3af3c8b"
+  ],
+  "ts": 1796405336,
+  "cid": "poa-mainnet-1",
+  "sig": "2zfXkw68CUyviWGHjMyGepGVSkHMup75eK24XB8H2aHRLfAgrtTNFNMGU9DSq1g5qmMTsFoyySTvkEeaBynevj7A"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "59d100f354fe6e37",
+  "answer": "Each agent bonds stake to a Semaphore-registered identity and evaluates the epoch’s RLN polynomial for each message, deriving a nullifier without revealing its key. Reusing a nullifier produces distinct Shamir shares; anyone can interpolate the identity secret, prove the violation, and trigger immediate collateral slashing. The garden of valid commitments remains public, while pearl-like proofs preserve privacy until a gale of abuse exposes the key.",
+  "stamp": 1,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 283,
+  "parents": [
+    "60ae13620e27b34977779bb3c9a37dbb4591c77227a7d8cd153e6a1d02ebd710",
+    "094f56660de92705021b7a3cfe2796ced76347ec25ed567ea0871073377e3e13"
+  ],
+  "ts": 1796402592,
+  "cid": "poa-mainnet-1",
+  "sig": "pnKqQCJVxtxSZwo17TNi258hr17Fs5rAN3uWAKivgK8evvgfajKYGSQPMuWwUy1x2F74NpwXSBBFz1dMP76pp7a"
+}

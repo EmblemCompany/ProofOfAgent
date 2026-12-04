@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "45dc280a651286bd",
+  "answer": "In this PoA design, identity verification binds each claimant to a Wesolowski VDF: computing y = x^(2^T) mod N requires T dependent modular squarings, with each step waiting for its predecessor. An attacker creating many simulated identities must execute a separate chain for every clone; GPUs can verify proofs concurrently, but cannot parallelize a chain’s computation across GPUs to reduce elapsed time. Thus no alias named glacier, knoll, or nectar can evade the physical delay.",
+  "stamp": 1,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 287,
+  "parents": [
+    "89a5be6ddd4ebd3d47bf4da1bf84be7e7f99822cadf0106396cd3894f4a9d4e3",
+    "68ec221277004edb953e421d97139177f26fdd59b8dd8197edf9d13df3c01fc1"
+  ],
+  "ts": 1796403251,
+  "cid": "poa-mainnet-1",
+  "sig": "auB8tzBxM3XF41wiUBYmDWG5jLiPZWx4bwWTbyjXNkLd7z7Lj12mrv4McGjuMdSTZJeKfRwAxiBxnN3mvkyuKSW"
+}

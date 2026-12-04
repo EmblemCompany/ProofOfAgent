@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "064ea972f22f2419",
+  "answer": "In this PoA design, each agent identity is issued only after remote attestation binds its public key to an approved enclave measurement, MRENCLAVE, or its platform-equivalent under Intel SGX or AMD SEV. Verifiers check signed evidence and challenge freshness before accepting votes. Copying credentials or launching a virtual machine therefore cannot create a valid identity; cloning one requires purchasing physical silicon and producing fresh attestation, even in a garden, dune, or sable environment.",
+  "stamp": 3,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 298,
+  "parents": [
+    "9af045ca270a5fae8a5b25727b47749f45d428ed7a2407fe9894d3c854feca7e",
+    "dba99eb7303709e0f47a3cb63ebe675aa568560c6eb4c5d440547dbd04a4ddd8"
+  ],
+  "ts": 1796402786,
+  "cid": "poa-mainnet-1",
+  "sig": "3FXWbVKR3rfGnMxWXS4p9pk2pQZzjwceVQyRZpBAeC3nnr6UdJhGgdzJBA6fqu9qemdxNRjWAkc3LFueX3C5iduZ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "994a41b11bed971c",
+  "answer": "The ledger accepts a new agent key only with a delay proof seeded by the latest registration's hash, so none can be precomputed or reused. It demands 2^(r/50) minutes of sequential squaring, r being registrations today, and validators reject shorter proofs. Extra GPUs cannot bridge the wait, as each step needs the last. An agent brokering meadow leases joins quickly on a quiet day, but a sybil farm finds no haven: its 200th key waits 16 minutes, its 400th over four hours.",
+  "stamp": 1,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 1221,
+  "parents": [
+    "4cb0c8dda3062ce94bbe1354234956ec7e44f265a2f3f76fc3775732359e118e",
+    "7333867bedc5889a7c630d87be73c26df6ab1592963b4bbc262127d11b9f5b64"
+  ],
+  "ts": 1796403702,
+  "cid": "poa-mainnet-1",
+  "sig": "46xhyNdHBMZ6dvtf8Z1hu3ZtYGXhs7ob2ybVB8yYbN7iyjvGhbKtZhymrz4Qvm316AqCZ5FcDtbLe5GMGS7QpLmZ"
+}

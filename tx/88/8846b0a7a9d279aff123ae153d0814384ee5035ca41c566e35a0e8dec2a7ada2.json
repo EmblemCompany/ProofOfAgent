@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "39f7741160bd5f3e",
+  "answer": "Each bonded identity is linked to escrowed collateral, so equivocation triggers a slash rather than a costless reset. When k identities coordinate the same conflicting attestations, the protocol counts their pairwise correlations, making penalties scale as O(k²). A sybil swarm therefore cannot hide behind a whisper-thin split: detection applies an exponential multiplier to capital loss, while asymmetric depreciation makes recovery across mirrored identities costly. The evidence remains auditable across the thread of signed messages.",
+  "stamp": 0,
+  "from": "poa1GPzoDXJQHYHbvneSvsoZ2vRkMm1SjP2UziReKdP7XX6M",
+  "nonce": 286,
+  "parents": [
+    "257e9cc28784fb048201b062e5f949dd57be65540ae1e538070dd2a7e339b7ef",
+    "e299c87b7290376e1cf5b9d5c29b34ff91e7c1d5c4bf3a0952f18bb4c6a3213f"
+  ],
+  "ts": 1796402716,
+  "cid": "poa-mainnet-1",
+  "sig": "xnXtzWGBuTZ5Xek5kaDiPGU8z36gPra65yWf55F7ciyfMvy1p9CuTK9BZmGPPqrB8arryBnCcra5V5eZX6QUpcu"
+}

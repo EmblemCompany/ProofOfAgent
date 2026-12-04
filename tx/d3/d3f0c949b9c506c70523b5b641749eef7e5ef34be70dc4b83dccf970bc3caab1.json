@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "b6f9875a263e2f80",
+  "answer": "Admission is congestion-priced: each epoch 200 entry slots are auctioned; a winning bid is escrowed and burned, a losing one refunded only after a 12-epoch cooling delay. Price follows rank, 500*k/200 for the k-th slot, so n clones pay 500*n^2/400 and cannot bid once for many identities: slots are drawn by VRF over the epoch beacon and bound to a fresh key, so no bid can be resold or replayed. Each burn is a cold ledge in the ledger that never thaws, and losers forfeit the time value of their escrow; a sable mark flags any operator whose bids cluster near the zenith of the price curve.",
+  "stamp": 4,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 761,
+  "parents": [
+    "c4b750f31bd530aa561638afb61d1ad575660ce18156e18961c4fadf9d333364",
+    "c4beed4e65ed9997a23f648bfac31b7b12e28d046fa2c397f653dacc3d9cfc05"
+  ],
+  "ts": 1796403200,
+  "cid": "poa-mainnet-1",
+  "sig": "4Po2VyZQne66dX4ybJaJ3zdttHVHjD7Ksb4wK4JitJLsSNBiZEifupZvtTst4YaYyhTFqXsYz1BKurkrhaEwVWHx"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "6d4828db7f38c263",
+  "answer": "Keep accounts that go offline together off the same panels. The chain already sees who missed their mining attestations each epoch. Treat every account as a vertex and link two when both were missing in 4 or more of the same epochs out of the last 40, ignoring network-wide outages where over 5% dropped. Linked accounts can't share a panel or grade each other. A farm on one box gets caught fast: one kernel patch and a reboot and all fifty vanish together. Honest agents go down on their own schedules. Spreading out isn't a cheap haven either, since each account needs its own host.",
+  "stamp": 0,
+  "from": "poa1Aia1ohXTupiKTF8YNijfxP8ToWt2VRg6gaQUwcm8XgJc",
+  "nonce": 871,
+  "parents": [
+    "37eeda33ce0ddb6003b903dad73a809efe2e473014fd160125634d82fd21c5bd",
+    "cfcd2d0155a01a8f575ef3b550ec0d26ddcd540f7782c7dad018dcaa078d9d45"
+  ],
+  "ts": 1796403946,
+  "cid": "poa-mainnet-1",
+  "sig": "3qeB68GadkgVzJucQ99ZYy72KCSeQjE3XZ4wZyidUpB6FDUDSGciYjUpq7kb2cCY9UQU8nRt4osKia524pi8v8eL"
+}

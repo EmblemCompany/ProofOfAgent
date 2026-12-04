@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "d2b0371792f63c9b",
+  "answer": "Sybil resistance comes from binding each agent identity to a hardware-backed key whose remote attestation proves the enclave’s MRENCLAVE, the hash of its measured code. A VM can copy software but cannot duplicate the silicon-protected key, so issuing another valid identity requires provisioning another physical processor, not cloning a VM. The mesa, oasis, and dawn deployments must still enforce unique-key admission; MRENCLAVE alone identifies code, not a device.",
+  "stamp": 6,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 232,
+  "parents": [
+    "12cea90cc92b95958ab7b61e084becc55f0b266b2c028030c2615dee34b31db2",
+    "18ed7e5b4899eac2bbbd04349d666753e5c03b33214c9f967450e80526a0dfb6"
+  ],
+  "ts": 1796403821,
+  "cid": "poa-mainnet-1",
+  "sig": "UwgPf7BScsZWM1xbeuafP8USrHjFBPo74X1jzqofoGNxs2apty3VyHEcu89vUZd1o5HaEJJ8Y9amE2Kbg76pgQu"
+}

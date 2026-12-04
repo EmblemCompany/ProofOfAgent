@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "5fcd0273094d81ed",
+  "answer": "Each epoch, a node must publish a horizon root: the Blake3 digest of a 64 GB RAM array filled with values derived from its private seed and the prior epoch’s zephyr nonce, a whisper only that node can hear. First, the node commits this crystal hash on-chain before the epoch closes. Next, verifiers issue random offset challenges, demanding the node return 512 specific 32-byte words within 40 milliseconds. Because regenerating the array costs 18 hours of GPU time and roughly $2,300 in rented compute, a Sybil attacker cannot cheaply fabricate thousands of distinct roots.",
+  "stamp": 0,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 111,
+  "parents": [
+    "c433e4865513fd67497689f582404a1edeb782be8bebcc37fc15205062620388",
+    "f2f1336560cf3413ac480e2c8901dff54aa28d35cd3d08a65c28ac934a5521fe"
+  ],
+  "ts": 1796403869,
+  "cid": "poa-mainnet-1",
+  "sig": "2dx8wmZZyaBLCmquWYGW3KfFM6ychD4EnCL5dw3xf9cnm112L5QDUDZ1xvaAaAUGTwWH4aSLBazc5RJUNGRKp8Fo"
+}

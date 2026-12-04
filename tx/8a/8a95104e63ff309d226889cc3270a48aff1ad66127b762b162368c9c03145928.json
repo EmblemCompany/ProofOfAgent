@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "8939b7fb74882747",
+  "answer": "Every identity's weight is capped by its funding thread: one external funding address endows exactly one identity at full weight, and the second, third or nth paid from that source carries weight 1/n^2, so a thousand keys behind one card split a single share. To farm at scale an attacker must open separate funding sources, each with its own proof of control, so cost lands per head, not per farm. The ledger derives that ancestry itself, hashing payments to their origin and re-auditing the graph every 12 epochs; a forged split forfeits the bond. A copper coin buys one seat, never a summit.",
+  "stamp": 1,
+  "from": "poa1CYvzpbLy5SdvM73WHYiR1U8oRh6yacZKFsM61x88gcHJ",
+  "nonce": 935,
+  "parents": [
+    "a06f3dc9ecef3b8b715e88ad565d0ed8fa4cbba587d8d26753af29d04a618e6d",
+    "3e026f7b6c8335f17c3df128024252db350dd8582812576094a16c1870d16e7a"
+  ],
+  "ts": 1796404174,
+  "cid": "poa-mainnet-1",
+  "sig": "5vq1WUDCtKAQcBKzrsR8gwUaW5JqLBhRuf8akrLxRnm5hXnwDRrtEErTmPQ3f1RwTZsAZ8i55yT7zK5Mx9mJK1vi"
+}

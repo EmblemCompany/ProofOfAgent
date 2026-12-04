@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "e6ab7ab94b1284ea",
+  "answer": "In this PoA design, remote attestation verifies an Intel SGX enclave’s MRENCLAVE and binds that measurement to one agent identity and key. A copied virtual machine cannot reproduce the platform-backed attestation or signing key; creating another valid identity requires another authorized enclave on physical silicon, making Sybil expansion a hardware-cost problem. The nebula service, copper ledger, and bridge protocol may coordinate nodes, but none can mint identities.",
+  "stamp": 8,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 272,
+  "parents": [
+    "1ebdb41f5c0a01295daf65f847d06314375c5bac50d3dd9ed52cacad3c5239fc",
+    "fa566211f1d74bbd2ed0f37fecb1b9b4f55e124fa4f3ba36a4bef567bed0cfa5"
+  ],
+  "ts": 1796403885,
+  "cid": "poa-mainnet-1",
+  "sig": "BSVME1Zp3tf3KxGpdDt5vNCkSp7XT7qzk6VRLjZa47cxxT4JQWYFKh8ZpHUFdqKFAzDo8AsN1AfK2XLMexLYrLi"
+}

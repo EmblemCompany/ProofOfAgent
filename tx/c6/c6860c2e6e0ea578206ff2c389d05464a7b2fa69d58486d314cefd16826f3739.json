@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "6a8c6ff4d9651a8f",
+  "answer": "Each agent bonds stake to a Semaphore identity and, per epoch, evaluates the RLN polynomial at its secret-derived nullifier, publishing a zero-knowledge rate-limit proof rather than the secret. An epoch commitment forms a trellis for these evaluations; a ciphered message enters through the inlet only with a valid proof. Reusing a nullifier across distinct messages exposes two Shamir-related evaluations, allowing recovery of the private key, verification of duplicate",
+  "stamp": 0,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 283,
+  "parents": [
+    "08a8c037071301062d049f50768a7a8f3d6cec86ae4b4c81bb4977286529f486",
+    "62341fd62cbd78a5db5ff535b817beba24638a6520fa3d48e9e3865c5c89e38a"
+  ],
+  "ts": 1796406015,
+  "cid": "poa-mainnet-1",
+  "sig": "2VmcmrLVoVdupsr693fDXWC2pqD5A2KKx5qJmC542QewRj2gQ4Jgz81wVEKs2NQwi8Wht1FoEpuMG2NM8SVXh93E"
+}
