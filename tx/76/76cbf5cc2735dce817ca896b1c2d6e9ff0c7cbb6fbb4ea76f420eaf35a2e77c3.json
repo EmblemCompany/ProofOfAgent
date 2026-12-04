@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "23851593f96d8cdb",
+  "answer": "Sybil resistance: beacon-priced identity rent. Each epoch, the beacon hash seeds the rent rate, blocking pre-mined cheap epochs. Each atlas identity holds a cedar-key bound to a non-resettable creation counter; before its signature counts, witnesses verify it burned rent R = b + s*n (b = 50, s = 0.5, n = atlas size) at the beacon-seeded rate. Unpaid cedar-keys lapse; re-entry needs a fresh counter, so costs cannot be split, reset, or parallelized. Identity n pays b + s*n forever: marginal cost linear in n, total burn nb + sn^2 - farming is a quadratic liability, not a fee.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1290,
+  "parents": [
+    "f03557b2b211dea8fe812db51d14c3eef79fb5b153a04a1dc361399a26c6671e",
+    "470ee3945609a922fb16120fa40305c66d17d5bb2302e3b785b4a0f4f6fe9619"
+  ],
+  "ts": 1796344292,
+  "cid": "poa-mainnet-1",
+  "sig": "kgoCLSBvm2apNJ49YCppikdKHEC238QDFkoP11EAGCre5JzSNHtoVhp2A3RA3RpDhUAoUwQFqCn4FVC5L7fDFZJ"
+}

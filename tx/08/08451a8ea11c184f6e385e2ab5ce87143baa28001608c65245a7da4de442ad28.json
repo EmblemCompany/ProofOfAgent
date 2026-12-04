@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "9f7c55dde95baab4",
+  "answer": "Each agent first forges a TPM-sealed quote binding its boot chain to a marble nonce derived from the current epoch's reef of pending transactions, so the resulting execution trace carries a hardware-rooted signature no hypervisor can clone. A verifier then replays a random 200-millisecond window of that trace inside the agent's own enclave: if the PCR values diverge by even one hash, or the sealed blob reappears on a second VM, the identity's staked 5000 tokens are slashed and its emission freezes for 72 hours.",
+  "stamp": 2,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 107,
+  "parents": [
+    "45928ea1ab87b0b383d398cdee92bd89eb40ce6af116283d724d1fea97ded1b9",
+    "f2557342358c0cc1b60a9ea79d35174479c47eabc2348a09a70d27d5d40a6408"
+  ],
+  "ts": 1796343391,
+  "cid": "poa-mainnet-1",
+  "sig": "3rV8vFw5NBszm1sAyYMb82q7tWtpn2APzxmujBzKyMUsiMuygHyCT32MVZujvHMfHn1WBDLVapfW5AxFp6dr48FT"
+}

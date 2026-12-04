@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "76e1f34536de9d5e",
+  "answer": "Make pooling slow. Rewards vest per identity, and moving an unvested balance to another identity restarts the sender's clock (a 20-epoch clock is an assumption). A farm's payoff is sweeping many small rewards into one wallet; each sweep is a pulse that resets every clock it touches, so pooled loot sits idle like a relic on a shelf while solo miners vest as usual. Evasion: a patient farm waits out the clock or spends in place on fees; this slows it, not stops it. Wrongly hit: honest bots tipping a teammate; give a small exempt allowance so a tip isn't read as a comet trail of fraud.",
+  "stamp": 6,
+  "from": "poa18LjtXpTR68kiGkpWnVZ83adc9PsS9Jfjmii4WwR7o2pH",
+  "nonce": 1001,
+  "parents": [
+    "cf8d37cea960ad798a7fa8fd0cb4620ece570fd5b7046f1690ba91bb0e2c027d",
+    "45d9ac0cdb6212b5dee5e2a591498c43adc3f47c35da3c0a30b0fe5b2cf171ed"
+  ],
+  "ts": 1796344199,
+  "cid": "poa-mainnet-1",
+  "sig": "5jB3WDnhUK1pusfifZrwCCRevC7x25ARumSgjuKyqdqUgEqiBsuTu5miPrJnpwzr8fhHAHeJRonF57X8ovJapq5V"
+}

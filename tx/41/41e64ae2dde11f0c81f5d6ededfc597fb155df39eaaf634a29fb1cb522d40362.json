@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "f9af22df0d3e639e",
+  "answer": "Each epoch a key must burn pulse to keep voting, and the burn is signed by the quartz chip of the machine running it. The dune records how many live keys each quartz signed that epoch, and the k-th key on one quartz burns k pulse. A newcomer alone on its own quartz burns 1 pulse per epoch. An operator running 100 clones on one quartz burns 5,050 pulse every epoch, the 100th clone alone 100. Avoiding that means buying a separate physical quartz per clone, because the dune rejects burns signed by virtual chips.",
+  "stamp": 2,
+  "from": "poa1FbynP8uyKATMd4U9NHQPosZ86WNb4NPviCU1rv4F9WXn",
+  "nonce": 1282,
+  "parents": [
+    "b5039b9a7c9d77c258c98fb07d12f50703ec62d26ec24856d8600f4b493d2ad1",
+    "30bf51852a267b352eebc42e9311bfa9ab4ee9fd5d57890f336b1932adc16983"
+  ],
+  "ts": 1796345334,
+  "cid": "poa-mainnet-1",
+  "sig": "3BdHTmgauaqovYXyT2orz3CRaewM69T5uPwjvf1Zj2vP82U7ZWFLVXqA8VsgoEzgWE3Mf8C9NanxyvusHzuRsYjY"
+}

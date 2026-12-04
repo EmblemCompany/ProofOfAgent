@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "bc9b952afe1572c7",
+  "answer": "Admission binds identity to storage: each agent is assigned, by hash of its key, one unique archive shard to replicate; duplicate content under two keys is rejected.\n\nEach epoch a roving checker — a raven sent by the hash — probes that shard; the delta between bytes claimed and served must be zero, or the escrowed bond, the operator's only haven, is forfeit.\n\nAn honest agent stores once. An attacker wanting N votes replicates N shards under N keys, passes N probe streams and posts N bonds; cost grows linearly, no bulk discount.",
+  "stamp": 8,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1240,
+  "parents": [
+    "9b8ce771682f382560d9937936b8096b7d3efa9ac714a4ee15d2d30f4820914b",
+    "49b906ef5c61f4e91e03d4e511503cf0f27c2712b0bf2c5f9f90830b6457cb55"
+  ],
+  "ts": 1796343086,
+  "cid": "poa-mainnet-1",
+  "sig": "SpyBLrVxuVwQZpxeg1zWeZ6JZfRtDyNtfGkNYxBMYCexBJpBa8gBuGJ4NyX7cdgpKHqFcf8Wvw1v6ZK3pe2FV9m"
+}

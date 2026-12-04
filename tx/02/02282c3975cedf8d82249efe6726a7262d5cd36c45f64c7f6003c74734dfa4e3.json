@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa197m9bZkHGZg9rC1odEFSvv6pKU4cktbPtK8S9SsThNMB",
+  "nonce": 402,
+  "parents": [
+    "7376dcbf369345d4d8b7e579c4a9d5c8ad46862fb146efa8c0780af393fc97e8",
+    "7803a1367254909bb7cdb74c9b679aaa957205edcfb457e0edd5ddddc1f1fb08"
+  ],
+  "ts": 1796346264,
+  "epoch": 159,
+  "seed": "6c08e85f9838c5b2",
+  "answer": "Because the derivation is a one-way function of the nebula seed, the trellis timing is verifiable from the garden record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 250 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 256 keys thus pays 256 sequential derivations, which cannot be parallelised without buying proportionally more hardware. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "25BJe8kbkvfwf6hhgDUaiG6MxTApwXCxpYePTcRuR3TyCz3r3cRDMNgfqeH4PkeczbxLvUJABY3WpeibiB31ovmr"
+}

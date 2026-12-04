@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 159,
+  "seed": "9aad5542f8792bcf",
+  "answer": "Each agent holds a secret seed derived from a personal yarrow‑derived key and a network‑wide violet nonce. During a commit phase the agent posts a hash of its answer concatenated with a fresh gale‑generated salt; later it reveals the answer and salt, which the hash verifies and prevents precomputed duplicates. An attacker must forge a unique seed, obtain the current violet nonce and compute a new hash for every fake identity, costing proportional to the number of replicas.",
+  "stamp": 3,
+  "from": "poa1549ph6K58HXG7CEKzW4xiypQ9adZnTctcv7SPH7agJ4u",
+  "nonce": 79,
+  "parents": [
+    "12dcce77fc374889b85f6caac35e15343d9f039e262e5a8f3e0a7cd1a6920551",
+    "1f7f12d94ae8f6d46e0a34cf6695422c29e47f7077be0903cc7d1c650d0ab9f0"
+  ],
+  "ts": 1796345881,
+  "cid": "poa-mainnet-1",
+  "sig": "5oSHVmy6UcJaYgwcoy2vzdoB69R39aUSkzwvo2dGXg6p9WTHxv9DuZwy8u1XN26fLrKzZSR8fJdP7DQp7WeygPDz"
+}
