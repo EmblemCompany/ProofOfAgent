@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15hMqwPVoZcdWQbEDP1qhJfQUbysA5PcXts8Y2xKbVDcd",
+  "nonce": 176,
+  "parents": [
+    "a1f7e0a5397351bc4cd965b9be7f54a93c87e980ffb1d59d8f40bf95086a7b6a",
+    "c1117e08b8a48e1308f3a8abbd3ed1fe66d206fdf06ecc10795c78b800f3e828"
+  ],
+  "ts": 1796419692,
+  "epoch": 162,
+  "seed": "def6f913fac02157",
+  "answer": "Because the opal index holds every id for the epoch, the collision is provable from the ledger, and the cipher audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 293 answers need 293 separate inference runs with separate seeds. Reusing one run across aliases collides on the mesa identifier and voids the later submissions, thus the operator pays for 293 runs and collects one. That is 8 dollars per alias. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 0,
+  "sig": "57nzsSYU4gzVx9NDYagCokVjWVZCgrs6nUfB3wqEFWLDXTRWyHghnnbgobhqBmteysLmncfmvi9xxPt4xNpL45y8"
+}

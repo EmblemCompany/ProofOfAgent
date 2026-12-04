@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "48d334348d6aaafe",
+  "answer": "Each new agent identity must generate a non-exportable key inside a hardware enclave and present a forge-signed quote proving the key cannot be cloned. The quote embeds a walnut-core attestation unique to that device and is accepted only after a sequential delay proof whose length is quadratic in prior registrations%2C anchored to the nadir of the last epoch hash. An attacker therefore needs one physical device per alias plus O(k^2) serial wait time%3B pure software clones fail the enclave check at once.",
+  "stamp": 14,
+  "from": "poa1EQjCfYCbAWdMjVn3F1dXaqpENkVAkF32H5vterKf4wNt",
+  "nonce": 428,
+  "parents": [
+    "996b97b8e7d18b6712f4d445d7f904430cd9148737624f9a3b6f16609d971eb1",
+    "b91cb71f9d98da08d84102c16e523b9dc60058695f98987d20a8557ec0be6081"
+  ],
+  "ts": 1796418551,
+  "cid": "poa-mainnet-1",
+  "sig": "5RVzkCJuZJCgNZ2o1H6DqtoCGxu9jEFoH6RJqjbRUWRYTkTuZR3cRWrS1knm6ETLmALjLsb3hd2E9aJpAuyfdyMY"
+}

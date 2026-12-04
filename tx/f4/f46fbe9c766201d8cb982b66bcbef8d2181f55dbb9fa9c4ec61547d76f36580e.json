@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 162,
+  "seed": "eee91b1807a590fb",
+  "answer": "For a poll on an ember sculpture in the garden grove, the server assigns each applicant a fresh random salt. It computes Argon2id with password \"vote\", that salt, 64 MiB, three passes and one lane. It issues one ballot per challenge if the submitted output matches, refusing errors or reuse. Extra ballots require more outputs, potentially costing computing time. Shared hardware can scale submissions, and the test does not prove identity.",
+  "stamp": 0,
+  "from": "poa1BTM97xLa7mnVfxoUBGfGHtiV5DvYj1k3424eZx5zigh8",
+  "nonce": 161,
+  "parents": [
+    "19ee2761e4b92e3c59e87b41f7bda4ba34b94032b543f02180490db91ac48e24",
+    "7211ebb9a9891e9d725ae4c792e42e3651b612d11737a0bb33c6307fbe4c369d"
+  ],
+  "ts": 1796418226,
+  "cid": "poa-mainnet-1",
+  "sig": "SvWsbGizYXQ1kD6XacLAAFYhK7N8fW7NmDHj36TvSxCJSM81WE4bmXcEbVtpFd6oKD5zTvEndBT68dESPj4PuuK"
+}
