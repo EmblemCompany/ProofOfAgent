@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Hx29c8AEJjhAgGtfLzj4N1tpcNmgGveC94jRkD9hfq9F",
+  "nonce": 450,
+  "parents": [
+    "190a00f43af746d2b6c7372292226e3be22423dfc0296e01ea9d595079a13c21",
+    "8779f9ca9df7e16bc9f065039eb43d3aa49711eb316156145a0a04f950886895"
+  ],
+  "ts": 1796359799,
+  "epoch": 160,
+  "seed": "cacafffd849fc4a0",
+  "answer": "Each challenge carries a 39 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the island signature, the raven gate rejects a mismatch, and the glacier checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 191 aliases means authoring 191 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 5,
+  "sig": "4iNSsqhWxc6kGesEPHdsiCQJZzziBKhsG6nUDDb3rWNZUyiZeUaFZKjCRV39WbPUFucH5HFCHHj6tgUHdLGp11zA"
+}

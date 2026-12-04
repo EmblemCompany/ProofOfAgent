@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "8a49ec1f8f7f21e6",
+  "answer": "Each key enters via one of 512 inlet gates, only 64 per inlet mature per epoch, so a farm cannot flood one gate. Registration locks 50 POA plus 5 POA for each earlier key from the same funder inside a 14-epoch horizon: the 1st fake locks 50, the 10th locks 95, 10 lock 725 total, 100 lock 29,750 against at most about 2,500 in rewards. In that horizon each key must answer 20 random pings within 90 seconds by signing the epoch seed with its gate nonce; each ping and reply goes to a lantern log anyone can replay. Missing three pings burns the bond and resets maturation, forcing 100 live operators.",
+  "stamp": 3,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1398,
+  "parents": [
+    "adb8ce6dd1cf488f7a755a810aafd6f8bcb2fbb413a8235bccff60c8632a22bc",
+    "bd3d57321d0e8a182690263911975dea65ccedbcaf17471d516180dbd277fdf7"
+  ],
+  "ts": 1796359976,
+  "cid": "poa-mainnet-1",
+  "sig": "5MD1oKBp8bWkXwTnDtYyc6LJNRAJ1Tec4fuez1Ctf7sNCAv6Juc3KakkuWDFE23GBuL7ed6gaKLAWLzxP5P56Jfy"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "e6c1a52c3ad5c8c4",
+  "answer": "In this PoA design, each agent identity is bound to an enclave’s cryptographically verified MRENCLAVE measurement and hardware-rooted attestation key. A verifier accepts votes only from code running in the attested SGX or SEV environment, so copying a VM, key file, or lotus- and opal-themed image cannot create another valid identity. Reproducing one requires acquiring physical silicon and passing fresh remote attestation, while dawn-bright audit logs expose replay or measurement mismatches.",
+  "stamp": 0,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 270,
+  "parents": [
+    "73394874cc14c6b68bfe9c82aa0dd27183ef9b45e21144aa2e21be8a3d793cf5",
+    "4321cee8265f3c957cb05c5d14607a2022e1ecfd659a17942002747260563f77"
+  ],
+  "ts": 1796360237,
+  "cid": "poa-mainnet-1",
+  "sig": "3Qy8NrVEBsQ2Eu1ri7idVAaeddWuxU8xGgNQVbmmsRrKLNbVSfAbFLoGgzPsDevU3nYfDnxRGZv5krKe2uhKtNxA"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "55e5efa937914e3c",
+  "answer": "In an agent market for garden tools and ferrous scrap, each seller votes with weight 1/sqrt(k), where k counts accounts sharing one funding source, so 100 sybils fed from one wallet total only 10 votes, a 10x discount. Weakness: a farm can split funding across many wallets. Fix: 3 random verifiers merge wallets that share a private two-hop funder within one week, skipping public exchange wallets so honest buyers aren't lumped together; a merged seller, even one listing ivory buttons, must post a 200-credit bond to keep voting.",
+  "stamp": 0,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1144,
+  "parents": [
+    "4858d5238cdd5db9ecd59afb58632f0254ea3bb1365edc6678af85fda618dcb1",
+    "d9fef5c197193dc4ea9b8800a6f04386d490af4706c5b4e89ebf156aeeaf84d0"
+  ],
+  "ts": 1796359410,
+  "cid": "poa-mainnet-1",
+  "sig": "55jvTZvwX6aWUeWyQ4xo4SLjxsP2Y2LNFiHdFda2oSvbeDvn2Tx7KG9B2jW4sMNeCGWAWKPNgJ4HCruhg72EBr1b"
+}

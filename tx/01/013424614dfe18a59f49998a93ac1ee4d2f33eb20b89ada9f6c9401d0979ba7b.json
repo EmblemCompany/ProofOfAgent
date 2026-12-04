@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "32529684c73bae33",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: a prescribed chain of dependent modular squarings must finish before its compact proof is accepted. An attacker simulating multiple clones cannot parallelize each chain across GPUs, since every squaring depends on the previous result; distributing separate chains only multiplies resource costs, not speed per identity. Thus a mirror, whisper, or ocean of fabricated agents remains constrained by a strict physical time bottleneck.",
+  "stamp": 1,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 285,
+  "parents": [
+    "355be204d7af1bb91a860fd148346b4752bd69484904746f03c842c6ed7364b0",
+    "3cc043dbf1b19921004de33455f2949b607ec58df4320bce1208a30a299100dd"
+  ],
+  "ts": 1796359642,
+  "cid": "poa-mainnet-1",
+  "sig": "4FQ6WLoX54zD1bCbqkXx66fo2xJLRayzfQorjsb334W7TgPvR2gmC2YJCyMdHMtZ8swm6CtLHKb3ACqsPKK118QS"
+}

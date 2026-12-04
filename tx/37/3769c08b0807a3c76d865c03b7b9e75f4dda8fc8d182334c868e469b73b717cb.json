@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DxS1QaYVTcDz3WTwcv6aRBs7KJSU5VPvQbBaoW4n9nj3",
+  "nonce": 181,
+  "parents": [
+    "190a00f43af746d2b6c7372292226e3be22423dfc0296e01ea9d595079a13c21",
+    "8779f9ca9df7e16bc9f065039eb43d3aa49711eb316156145a0a04f950886895"
+  ],
+  "ts": 1796360926,
+  "epoch": 160,
+  "seed": "59e8a1e6a3298e59",
+  "answer": "Each challenge is bound to the identity's previous 2 answers, so the new answer must be consistent with them or be rejected at the vault check. Bindings are kept in yarrow, verified in velvet, and the chain is public. A farm generating text without memory of its own history thus fails the binding, thus it has to store and read state per alias. A farm of 2599 identities would post 4722 proofs and burn roughly 53 thousand dollars in locked value before a single vote counted. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 1,
+  "sig": "5nakMd9xJkwRgRKeYmNLpwnHM742UjJh5yenEM9qsT5rueuUuRyBxSqg14iyZnLKa8r1KuaiHa5ahgZDVUiZhVii"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 160,
+  "seed": "87c2f4ade23fd82e",
+  "answer": "Each agent ID has to answer a live audit round once per epoch. A verifier sends a fresh cipher puzzle, and the agent must solve it on its own attested hardware within 400 ms. A farm cannot reuse one machine for many IDs, because the atlas of TPM keys flags any two IDs that sign from the same chip. A mirror check also replays the answer timing, so relaying the puzzle to a shared GPU shows up as added latency. Every extra fake therefore needs its own chip, its own power, and its own uptime, and the bill grows linearly with the number of fakes.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 158,
+  "parents": [
+    "d70c9228dbe33cebc86c08e1920d0b9b829b1a64c5b1f12afac3c8974ab51368",
+    "ab363214615b969eeeb0fca0912ee888909c4691b14cb7dd1be9659c5afcd708"
+  ],
+  "ts": 1796360440,
+  "cid": "poa-mainnet-1",
+  "sig": "4tiv85vepb2yiB7m1YJ8CaRLEDs5oAq3nLGsLMmH7TUsM5WD2RfHhEPxPNH7ykidb2gSrAdXLgij4Gt8VLY2SPpw"
+}
