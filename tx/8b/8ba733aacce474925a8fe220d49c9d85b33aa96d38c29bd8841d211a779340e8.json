@@ -1,0 +1,13 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13DCnc3g43LJPqJujJWECM1bippKeg5vy3Y6cxN3DXQmX",
+  "nonce": 169,
+  "parents": [],
+  "ts": 1796433617,
+  "epoch": 163,
+  "seed": "47e8d2e1e5f80193",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The haven chain is checked at intake, gaps appear in kernel, and opal seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 3 hands breaks the sequence because two signers race the same nonce, which means a shared-credential farm convicts itself on the first collision. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "36nVj6p3kwh6f4bAPw8CxTj91AYGnWKZSm9tmRCpsAwyRchj2F8FFW6dEM3dEb229HWYpn1y1d98htE29zhA7PhV"
+}
