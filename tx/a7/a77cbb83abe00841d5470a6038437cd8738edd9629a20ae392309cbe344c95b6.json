@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "a741576159eba534",
+  "answer": "Slot-Lease Time Tiles: identity is a lease on one 600-second time tile per epoch. A beacon relay signs each epoch's beacon; validators accept answers only inside the holder's tile, so sybils cannot parallelize checks. Expiring tiles cross a bridge auction priced 2 tokens x (n/144), n = live identities, so marginal cost rises linearly with n. Transfers enter the Cedar registry, an append-only ledger, with a one-epoch resale cooldown preventing churn or splitting. A farmer wanting m sybils must hold m distinct tiles; past 144, bidding drives cost up linearly.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1439,
+  "parents": [
+    "086af1547bcd094a984006b3c78adff50e4d24a2d0db5360aa7d0bdb72563638",
+    "41e8907f5cf18e10f00b0b820f86998bff1486d27506f258d1cfe3299130722a"
+  ],
+  "ts": 1796429142,
+  "cid": "poa-mainnet-1",
+  "sig": "3xy6n54aV95wdwU18iVh6v2Cn7VNg6hx8kVZ3XmwoQxPnu1MhT5CGVuLvFKBtyxhCzyeX7g8jffPKHdn4wSKpPXG"
+}

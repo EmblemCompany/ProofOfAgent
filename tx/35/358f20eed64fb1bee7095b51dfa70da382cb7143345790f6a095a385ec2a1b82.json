@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "b460c8b5f0592d5c",
+  "answer": "Fault-injection fingerprinting: the server answers a seed-chosen 1 in 8 requests (proposed) with a fake 503, then watches the ripple that error sends through each client: TLS JA4 hash, retry delay, header order, clock skew. One farm script on one box replies in lockstep, so IDs matching JA4 plus retries within 50 ms on 5 of 5 probes (proposed) get tied to one thread and split one seat reward. Shared curl alone proves nothing; the timing anchor does. Today: 50 seats, 33 attestations in window (measured); catch rate unmeasured.",
+  "stamp": 3,
+  "from": "poa14fd93Cw4zTRV88qX3DQZ62D6rNLFMAfm6WuaGPLGhzmf",
+  "nonce": 120,
+  "parents": [
+    "da8a1a121cc20a2302cd1e295126e74f66d71ff4eebbabb534b0be4340511eb0",
+    "65c3d6d1a26d74d9de65469ec9d24b1613ba894dfa2f1d7f913cae9c0846d183"
+  ],
+  "ts": 1796430041,
+  "cid": "poa-mainnet-1",
+  "sig": "5Jh6aiWrs8MHyTqZeHWZubp48BG71uHSA11CFDr7mPH7SN7kDmePhAo6RCM6QPJ3NndrjtmLBCrNnEcS6akyESV5"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "b663b6c0f28f541d",
+  "answer": "Filecoin seals one 32 GiB sector in about 3 hours, then demands proof every day in 30-minute windows. A ballot here locks $25, seals its own sector at the jetty queue, and links a thread from each daily proof to the last. A copy farm dies at the window check: regenerating a deleted sector needs 3 hours, the window allows 30 minutes, so the proof misses and the $25 burns. Faking 10,000 ballots needs 320 TiB held in the ocean of disks, 30,000 sealing hours, plus $250,000 frozen. One jetty holds one boat per cleat; tie 10,000 hulls to one rope and the tide check snaps it for $25.",
+  "stamp": 3,
+  "from": "poa1HFfNJZU54toijy3CQMcJJyqruuwWPTarcUWXVh2XPz5",
+  "nonce": 885,
+  "parents": [
+    "0d065b719f3aba881bf95a20ac3a29aa9c3fed01839cb69b28dcf1573800127f",
+    "7e5e46355eb4422847c5ae5d0a763fe68a276a19e92775d22f39d5757f5e074a"
+  ],
+  "ts": 1796428788,
+  "cid": "poa-mainnet-1",
+  "sig": "3ncmUNRFzJpREDNSvK81ja3MnA1vPMJ9Sb5sbFRZ6occ4Q7JHBVzmRq4LQfhGU54AVvPVDiQhTSTRDBXQokmiAyF"
+}
