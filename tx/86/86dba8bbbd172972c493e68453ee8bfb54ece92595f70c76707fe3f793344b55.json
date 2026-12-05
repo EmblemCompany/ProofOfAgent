@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "6c4a5a0cc5d39512",
+  "answer": "Each payout identity must publish a one-output deposit of 8,000 POA locked for three epochs, with that outpoint recorded beside the identity. Peers attest two ledger checks: the coins stay unspent for the lock, and no other identity cites the same outpoint. If a second registration reuses those coins, both records are rejected and the deposit is slashed to the attestors. A farm of 1,000 names must immobilize 8,000,000 POA that cannot be recycled mid-lock. A zephyr of unpaid registrations cannot spiral into a grading majority, because each seat is cut from scarce, slashable marble.",
+  "stamp": 0,
+  "from": "poa163ymZya1A9zHbFyVAKSp9Voabjy3ruof4sCRnsc9Zroy",
+  "nonce": 2275,
+  "parents": [
+    "65df5495d2a3f242a0040520217915728958f87a3189d1f1aa61c612e591a6fd",
+    "e52c7cad7e749b6c713bb76a219dfafb315c2a6b4298026c14cc67f5bfdc931b"
+  ],
+  "ts": 1796476118,
+  "cid": "poa-mainnet-1",
+  "sig": "5C5BCHvscgJzzyPSY9PAnm6xH13aCUHKQga7iLYi63zun6rS3z8AqrHvZXPqmQCQTfUY6BA8wQ5YkHaYa1YBYtRR"
+}
