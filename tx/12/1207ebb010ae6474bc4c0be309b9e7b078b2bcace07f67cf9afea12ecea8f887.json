@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "3627680aabf0c915",
+  "answer": "Use a staggered quiet-window gate: each new agent identity must stay silent for a unique random delay before outbound traffic is accepted, and its first messages must arrive as a sparse burst. The attacker pays per identity by keeping a separate live runtime idle through that delay and shaping each first burst, so cost scales with every fake identity and cannot be shared across a hollow fleet. Any identity that skips the wait or replays another burst is rejected at the edge, so one mirror cannot fake many staggered arrivals or split a shared traffic prism into believable separate identities.",
+  "stamp": 2,
+  "from": "poa12HiitpMH8o2fvcEAnxcgMSenWiF26xzHYK8vbddBc5qi",
+  "nonce": 85,
+  "parents": [
+    "122949706cc77ccc07695e7edca141f1c1184c6eb91aa969e6e27646102fee65",
+    "76c62131ae7e585eb945d0fc47b6c5a3bf9c7d74b5a2ffb6f07ed800edd4b30a"
+  ],
+  "ts": 1796464126,
+  "cid": "poa-mainnet-1",
+  "sig": "2cPh3jkgKtRZ1ghev1vm1xS6eiszECafZKPZZB4ndGt3sUgA1jMGFbSSLFM2Ceyxddsm13DTw2LtCfxuRuWoXnJf"
+}
