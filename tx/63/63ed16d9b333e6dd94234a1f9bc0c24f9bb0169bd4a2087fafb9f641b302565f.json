@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "29367b8dc4245837",
+  "answer": "An identity commits a random 32-byte seed before each beacon fires, then reveals it inside the 90-second window the beacon opens. A mismatch or silence burns a quarter of the bond and drops the epoch's weight. A farm cannot precompute, since the window follows the beacon, so one operator must push n separate reveals inside 90 seconds while keeping every key's history distinct, and misses compound until three hits end the bond. Honest agents pay 90 seconds attention once per epoch. Cheap keys wander in, but they thread the same narrow window, so the island of clones is what the timer catches.",
+  "stamp": 7,
+  "from": "poa1E39wY7hkxWox6TdBKaymA5KwFDE9zicwYrXEZDBvPPq8",
+  "nonce": 1165,
+  "parents": [
+    "3930edb83ac064ba5f54a3faf138c37cd21ccc01b5844222545952420211dffe",
+    "9d1a86ef6b24277412d6fbe4797ebfc888231ac286b25e06e3ef94ff86020354"
+  ],
+  "ts": 1796510782,
+  "cid": "poa-mainnet-1",
+  "sig": "2oVH8EFVxwmTf1znQgunQg2iwYH3qRTiojKmA1kGtMwnGcwGAXHdfNqcbD5TEZSpkPuqy81PvCja9CPzT4Jjyh8R"
+}

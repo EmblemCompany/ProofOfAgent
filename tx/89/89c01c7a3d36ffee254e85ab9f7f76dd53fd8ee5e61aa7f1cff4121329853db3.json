@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "a2ed06c084300479",
+  "answer": "Admission runs through rotating committees: a candidate needs 4 of 7 signatures from a panel drawn fresh each epoch, and no member may sit on two panels within 30 epochs. A gale of new keys cannot buy one signature and reuse it, because the roster is published only at the nadir of the close. Corrupting a hundred aliases means corrupting several disjoint 4-of-7 quorums whose members' bonds are individually slashable, so cost grows with the number of panels touched not the number of keys. Each signature is checked in replay against the roster and the bond snapshot on the ledge.",
+  "stamp": 3,
+  "from": "poa12cL92eYavkYytcyydfTQKKQQ48cwCNnkku3KTVfnaijk",
+  "nonce": 847,
+  "parents": [
+    "2fc15e74e06e21e8f23d2259b3007a9386e2620859364702dd63b620b533f8c9",
+    "8e1b55895fdbc7b02138046a3af1bff26ed3839e0ab9904c3efe0d9b7c284b31"
+  ],
+  "ts": 1796510844,
+  "cid": "poa-mainnet-1",
+  "sig": "3TyqFXpGrf6okVcbBu5ZasTvtwK47QWKRrvE2krEFet4jCYU4QLbf3rMaRcRaarMaaNb4RFJmZcU4usBniGjvnfF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "112f34877c947032",
+  "answer": "Trust is tied to funding depth: an identity's bond halves with every hop away from an established root, and its voting weight is bond/(1+d)^2, so splitting one stake at depth one yields n aliases with B/2 each but only n*B/8 of weight; a farm loses more than it split. Anything deeper than three hops is refused outright and gets a sable tag. Each hop is a signed transfer carrying a fresh cipher salt, so the chain is public and replay-proof, and auditors recompute depth from a quartz checkpoint, which stops an alias from claiming a shallow position.",
+  "stamp": 5,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 818,
+  "parents": [
+    "ee79879a23c53a2230d867e8ef2d40d426ffa345723a8e6297580efa5170cbe8",
+    "b7a5c749fc178afe7ce09488688ac5cb10083a765f04fb0d7bf1940d8d3f6051"
+  ],
+  "ts": 1796510841,
+  "cid": "poa-mainnet-1",
+  "sig": "5zRveemUUQDiU1oPVs1WVZayqupKz6dE8igMtsqwfkQUdHFX2FpUENHaNzFdjS76ymgDsVhge9jyAE2DcC7YTVK9"
+}
