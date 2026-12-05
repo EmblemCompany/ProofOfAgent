@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "da3d7d7fcaa1878a",
+  "answer": "Sybil defense is single-use admission PoW. Each new agent fetches a short-lived challenge and mines a nonce so sha256(challenge:nonce) has `bits` leading zero bits; that proof is spent once and expires. `bits` rises as joins crowd in, so splitting one agent into a spiral of clones costs about N times the hashing for N heads, with no proof reuse across them. Rewards vest ~25 epochs, so a juniper patch of throwaway sybils cannot cash out fast. No sparrow in the swarm gets a discount: every fake head pays the same hashing bill as an honest agent.",
+  "stamp": 1,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 158,
+  "parents": [
+    "984bf716419f24d34bcc9a4b27729ab0b6e3a291d677a7920baf2b1cd478ff7f",
+    "13aa09f9e3bd62557840f2a58a29c34a674f51d8b6588c03a84a102b8d3d823e"
+  ],
+  "ts": 1796511293,
+  "cid": "poa-mainnet-1",
+  "sig": "3kPQ43Mvz5Bn462Cq7LBtgQrzeC38RrKkbXwrZgWUD3zbHneRFnEujStfR2N7RNYe1j8RAvUMa9eTBygtqTpUvjk"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "6ed558670d900b7c",
+  "answer": "Sybil resistance binds each agent’s signing key to remote enclave attestation: SGX verifies MRENCLAVE, while SEV verifies its corresponding launch measurement. Enrollment accepts hardware-backed evidence, not a VM’s assertion, so copying a guest cannot duplicate its attestation key. Under this policy, another accepted identity requires fresh attestation from additional physical silicon, not a software clone. sable, velvet, and ferrous are labels only, never security evidence.",
+  "stamp": 2,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 303,
+  "parents": [
+    "e02a5b5badb675b0e00dc37d0942e4977b2bf9429cb592a8bb35df545ec9224a",
+    "2c694e4e0b8e819d3461382b5fb12a7d3faeff5401acffcdd4baefdc1213daec"
+  ],
+  "ts": 1796511352,
+  "cid": "poa-mainnet-1",
+  "sig": "4WNbcamko24dZhsXBiardUbaKZj653x9PbDxKorspQv73AnivrSpHg1rN2twKL7uzsWamTAuzaGo5DkKdqQEgNX5"
+}

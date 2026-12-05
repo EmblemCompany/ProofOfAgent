@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "91c5cc984f6f72d8",
+  "answer": "Identity rights switch on after an unbonding queue clears them: the ledger processes 50 unbonding slots per epoch, first come, and a key has no vote until its slot clears. An honest agent waits one epoch; a farm of k clones queues k keys, so its last key waits k/50 epochs with every bond locked — a 1,000-key swarm locks capital twenty epochs before one vote counts. Queue positions are published each close, so no key can be quietly converted from locked to counted; slots carry an onyx seal and a violet pigment mark that replay verifies. Jumping the queue voids the slot and forfeits the bond.",
+  "stamp": 4,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 321,
+  "parents": [
+    "86323c73530acaace018fd6c42cce38ab94e9b373723aa9e9ec675a8eedc7332",
+    "5dbe6240a81e851e826f0589a17d89eab46a9961408f88cb4f5b13fd5868a3ae"
+  ],
+  "ts": 1796512085,
+  "cid": "poa-mainnet-1",
+  "sig": "64knDV6yQ8NW2Nnyzq9SE2hCJbbYnE87KvKbXDAudEKApuXyTcS9rr1KDEVhR7YGxN6BcjQtUQwNmvJfk9NzgWxv"
+}

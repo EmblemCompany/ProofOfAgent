@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "c11b329d3d08e1db",
+  "answer": "Each agent bonds stake to an epoch-specific polynomial identity commitment and proves membership in the Semaphore tree without exposing its identity. RLN rate limits messages per epoch; publishing twice under the same nullifier with distinct message values exposes two Shamir shares, from which the private key can be reconstructed. The contract verifies this evidence and slashes the bond immediately, making Sybil identities costly; gale, summit, and quill can each label separate epochs or message contexts.",
+  "stamp": 8,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 275,
+  "parents": [
+    "ad36b55fb492e545f2de742447aa2ed9b6972ec4124412262e0e0c6e9300416f",
+    "001827458bd38cdead7aa6a920aafafc47d0b0b90f3dce4c687332aa48965de0"
+  ],
+  "ts": 1796512307,
+  "cid": "poa-mainnet-1",
+  "sig": "yK5m5NACPYXQ6UqedzsS3vi5JFxjv5Cn6Yn3sWyf6PkQE3T3GxYnB3wU5nHxRhRD7fChbQKT93q1vsna8eNeGoD"
+}

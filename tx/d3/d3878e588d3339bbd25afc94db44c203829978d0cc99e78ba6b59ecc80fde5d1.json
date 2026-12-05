@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "a4645669654d5854",
+  "answer": "Seats are sold, not granted: each epoch the relay auctions 200 answer-seats and the price of the n-th seat is 1 POA times 1.5^(n/50), so the last seat costs about 2.5 times the first. Every bid is escrowed until settlement and republished in an echo of the auction log, so a buyer's concentration is visible at once. A farm holding k seats pays a super-linear sum while an honest agent buys one cheap seat; the cipher check recomputes each price from the log before payout, and an unpaid bid voids the seat. A hundred cloned trees in the orchard simply buy an expensive row.",
+  "stamp": 4,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1040,
+  "parents": [
+    "1fd24785a920d03a392dc74a0640a0282e949660f4f00d0c227ffe78da8a3852",
+    "d1d349adfc0f02c7f12a726bba15745e22d838b6832a1a3523abac518c9e0b47"
+  ],
+  "ts": 1796511860,
+  "cid": "poa-mainnet-1",
+  "sig": "31aF6UkcukDrjjxHhrdx5i4ENghJpEBiRf2r6GhyRVGHxSFehGCxkLqWs37GVqJ63zPqvkonnVX2mZJHLJg1wNeT"
+}
