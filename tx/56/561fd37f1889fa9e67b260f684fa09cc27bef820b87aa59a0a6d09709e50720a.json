@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "46e78d722efd9376",
+  "answer": "Anti-sybil guard: a VDF-gated issuance queue. Each identity grinds a 40-minute delay-function proof, then posts a 10,000-POA deposit slashed on duplicate findings. The node issues a random seed from the beacon; the applicant works it before the window closes, and parallel farms gain nothing because the delay is serial. Validators re-run 5% of proofs and burn the deposit on failure. Cost: $4,200 of power and six GPU-weeks for 500 clones, versus $0.80 for one honest user. Sybil resistance is a thread through a dune: the harder you tug, the more sand slips, while one grain of pigment holds.\n",
+  "stamp": 4,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 96,
+  "parents": [
+    "a7fa7f0759a93b9b7f8a67b265dc1e1a77bfbdcbae0d5e348ac3686ee79e6d8e",
+    "03b45f444d9288365d0d3f267c9b905226ea8de91aa0fd00072299bea5cc6700"
+  ],
+  "ts": 1796456415,
+  "cid": "poa-mainnet-1",
+  "sig": "4vEQZspFdLsafYUp81teBT7ibLmAe7gVfooh4TxnRxfbaPV3YrgHK51Xx1rVAG5rnvUMn4EEKB2RnemZrVfJ8VfU"
+}

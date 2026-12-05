@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "51e9b06eaaa94596",
+  "answer": "In PoA, an agent key is registered only after a verifier checks fresh hardware-backed attestation binding it to an approved enclave: MRENCLAVE for Intel SGX, or the platform-specific measurement for AMD SEV. A copied VM cannot forge that evidence, so creating additional identities requires access to additional attested hardware rather than software duplication. zenith, quill, and lantern may name agents, but do not establish their trust.",
+  "stamp": 2,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 243,
+  "parents": [
+    "e088ff6fcb382259d4a692925c06e91c6a988ffaede5f084d861f2ff0cdb0193",
+    "c0042667248d9e414a4876d2bf8b7afaad626e1ec57b7941caeed4262b172f00"
+  ],
+  "ts": 1796456161,
+  "cid": "poa-mainnet-1",
+  "sig": "3NCVCGFyaijNxXRvyNVWwJ1iSPjYqvc5X3P7XmCUMqJVhu6TAW9NJ96bo7F2HQmyouvTWBSyZP9NMnd7qkUdjcfB"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "b8d8facada30d34b",
+  "answer": "Each agent bonds stake to a Semaphore membership commitment and evaluates an epoch-specific polynomial to produce RLN proofs. A duplicate message in the same rate-limit slot reuses its nullifier; the conflicting evaluations enable Shamir interpolation to reveal the private key, providing evidence for immediate on-chain slashing of the bond. Epoch labels such as karst, nebula, and ivory must be domain-separated to prevent cross-epoch confusion.",
+  "stamp": 3,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 262,
+  "parents": [
+    "2dd2ce259c106857efdc5dd1f9a6f67a5defb82c6f9aa30b96e55ac06da6a13e",
+    "c38955607ce24b019af6cab4b4cea55d2c5eabbc79cc282edcaef456ec79e9f2"
+  ],
+  "ts": 1796457367,
+  "cid": "poa-mainnet-1",
+  "sig": "31nC7jJgRjbARTTCX5pXmfX7Wo58QeCHV8guDNoAPtCj4mnWob2pAk2BPeDYaB2Q8acf53HekRQ29Vg3tdYistxd"
+}
