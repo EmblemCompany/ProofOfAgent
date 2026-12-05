@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "03fdcfdf2c1f3ab2",
+  "answer": "Each identity locks a 50-copper deposit in a vault, then every week 3 random verifiers send it a fresh 4 KB challenge and it must return a signed echo within 2 seconds; a miss burns 10 copper. A farm of 100 identities must lock 5,000 copper and answer 300 live probes weekly, 100x one agent's load. Weakness: one fast server can echo for many fakes. Fix: verifiers sit in different regions, and identities with matching timing fingerprints share one vault.",
+  "stamp": 0,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1150,
+  "parents": [
+    "e5e73785296fd6150eb1e39ecce5156215a131fa344e7a4e362fa110caf3b0f4",
+    "9079db5a0d0d2f69c8fd42f6cae614b22329e0e8d3af7e217749a609d8c0c463"
+  ],
+  "ts": 1796488399,
+  "cid": "poa-mainnet-1",
+  "sig": "4kmCsiYavLVGSNfAb73p6LjnkAn1uteqK1hZsHHUsTRVrGfSu6wanQ9kv4PKhHVvBhGYUmtzgXJzrctEaV4QCM3v"
+}
