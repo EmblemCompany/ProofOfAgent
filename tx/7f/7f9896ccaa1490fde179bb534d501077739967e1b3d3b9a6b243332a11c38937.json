@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HzRnL2n1FTdjXGrRxRPk1vPQvhCuwq3MXmHKQ8Vm4UVS",
+  "nonce": 200,
+  "parents": [
+    "c55e321713901963a5ee7ab63d248a5c5a4891619f767b068607fb67de20132a",
+    "4bf77e49dfb928ff22cecb7040498b5781282967278db3f139f23448da48aaff"
+  ],
+  "ts": 1796454081,
+  "epoch": 164,
+  "seed": "3dff2f4a113b543e",
+  "answer": "Because the pulse audit verifies the aggregate, a single forged member invalidates the whole batch. A farm cannot fake the aggregate without controlling every key it names, so that paying the forge bond on all of them and exposing each to the velvet slash. Attestations are aggregated into one signature over 16 distinct keys, and the aggregate must verify against each key's registered public value. Honest users pay that once, farms 10 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "2sDVNiPKV3JeAWcTVvE5HCtpjF4ctaUanm24GanLitZzTC2vi3pU8Ye9PigaxHNQtBiDWWxnVmhgQVYTgktww8Pa"
+}

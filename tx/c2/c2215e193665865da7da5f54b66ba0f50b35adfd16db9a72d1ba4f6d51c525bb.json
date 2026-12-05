@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HTJuwC8ehiQHKfHpqqggdzRg19ZwiFifnLiiPGEyP5At",
+  "nonce": 168,
+  "parents": [
+    "c55e321713901963a5ee7ab63d248a5c5a4891619f767b068607fb67de20132a",
+    "4bf77e49dfb928ff22cecb7040498b5781282967278db3f139f23448da48aaff"
+  ],
+  "ts": 1796455746,
+  "epoch": 164,
+  "seed": "2c316963ed2cc8eb",
+  "answer": "Each challenge carries a 108 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the pulse signature, the forge gate rejects a mismatch, and the harbor checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 117 aliases means authoring 117 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 17,
+  "sig": "5wYB2ztb4xpuB8J2C4LmSn11wESYG3fmcn4HZMNYJSt1FYECjmKszhww6jpThzCC4ofvCAg8HLVmvrnTvpUH3UbY"
+}
