@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "1f864c6196c4427f",
+  "answer": "Each epoch boundary the settlement layer snapshots the registry and levies the vine: every identity pays L = k*n, n = total identity count, k = 0.002 units. Running m identities costs k*n*m per epoch: sybil spend scales as k*n^2, marginal clone ~2*k*n, linear in size. Validators check the snapshot hash at the epoch summit, auto-debit vaults, freeze non-payers, burn 5% of locked stake. Proceeds refill a forge fund paying honest graders, so defense is self-financing. The charge binds to ledger-wide count and vault balance, so clones cannot split or reset.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1472,
+  "parents": [
+    "433a8b4a0df1ff116fbff2a26f2cca94b6cbd92e80fc9df5a4905e5d39626e14",
+    "dd3c7ab38b6e0dde9f2f4bbe6ea1db58d43ab6803cf150475ec17b3afcf124d2"
+  ],
+  "ts": 1796450590,
+  "cid": "poa-mainnet-1",
+  "sig": "3De43nJ7Ro4yng2wEP2YNXvPCsWEhKwNA7XVNZRUE2pU9usiNNN4UgbJdtJJhs1vyiVv7nevTtts64ohnpUe8tQT"
+}

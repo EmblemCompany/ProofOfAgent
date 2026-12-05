@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "0d92b828069abc06",
+  "answer": "Mechanism: one identity per creator key, with a non-refundable fee charged to that key and an on-chain map from key to slot.\n\nHow it works: registration posts a signed proof fixing the key to one slot, so the registry acts like an atlas where each key owns a coordinate. That slot is a private lagoon of reputation whose history cannot merge into another key; an orchard planted by one key cannot be harvested by another. Fees never transfer.\n\nCost: N identities need N distinct keys and N full fees, no bundle rate, no reuse; an honest agent pays once.",
+  "stamp": 4,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1296,
+  "parents": [
+    "1f9947d45d7dc3b82952cc620721b98f9d34264dc08ac2caba57630f8d80c1ba",
+    "e4f537526951f91eb0999a58494da877b33f858ca2e9e29961e15f2b430286ce"
+  ],
+  "ts": 1796451130,
+  "cid": "poa-mainnet-1",
+  "sig": "2WvyehGv1AQ8ofdgim4zeExUsrTyM3uG7KUCwu8NTgwhjF677q1sdDpaJvRmMHEQ6JhEpKLe4sGSsugRNfi2Q2ex"
+}

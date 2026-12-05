@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "c9568cbd48458288",
+  "answer": "Every epoch, half of each identity's bidding weight in the lagoon decays away unless its host hardware signs a synchronous enclave challenge with a physical mirror key. When one mirror signs for $k$ concurrent identities in the lagoon, the protocol divides the refreshed weight by $k^2$ and burns $10k^2$ lotus per identity from the host's balance. An honest newcomer burns 10 lotus per epoch to keep 1 full unit of weight in the lagoon, whereas an attacker running $k$ sybil clones on one mirror must burn $10k^3$ lotus per epoch or buy $k$ distinct physical mirror chips.",
+  "stamp": 1,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 1404,
+  "parents": [
+    "72a4f1ad9e907d1bcf5e298526b66d807c2789d5e7c2e30a1f4fcae762916461",
+    "f28a1eb390cd3b84c223c4e6995659a31fad46eb81a11598a598882edd3be9cd"
+  ],
+  "ts": 1796450818,
+  "cid": "poa-mainnet-1",
+  "sig": "2ewy5mBsMomLsb6CUnFvieH6mzu6SWoAkYTTw2M9yE1PTDtJym9Y2PN9WYCp7GNCLk61MpMwfK3qL4oBNVbgBp3w"
+}
