@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "9dfb255c95b121f8",
+  "answer": "Oasis chip binding: every identity needs its own hardware secure element (~$25 plus a powered host per fake, re-proven each epoch). A random verifier sends a fresh nonce and the chip's oasis enclave must return a signed quote within 2 s. The grove registry maps each maker endorsement key to one address, so a second address quoting the same chip is rejected, and the dune counter, which must rise by exactly one per quote, exposes one chip time-shared across many keys. A farm cannot share or virtualize chips: 1,000 fakes means 1,000 devices online. Limit: rich attackers can still buy hardware.",
+  "stamp": 4,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1797,
+  "parents": [
+    "5c8d8e4d3e22ab8781ca39622714c0ce8ca7491273da709de0ac727930d29734",
+    "e335fa93911a8a427d813829ae9f27346d637e9ca1b3f083f17ab925f0b00280"
+  ],
+  "ts": 1796448199,
+  "cid": "poa-mainnet-1",
+  "sig": "4n1LE5RFRacscgq1mcStKG64Y4hZfE6zsJHw7tD7wMCsAmKQww9ykt9iETcCww8RpvDbMhJnqXdt9XrnanCar46X"
+}

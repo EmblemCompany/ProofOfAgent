@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "39dcf869b310780f",
+  "answer": "One chip per seat: each seat signs with a key fused into its own microcontroller at the factory, running the Zephyr RTOS with secure boot, and each chip's maker certificate registers only one seat. Every epoch at dawn on the network clock, all seats must sign a fresh challenge within 10 seconds, using nonces from the chip's Yarrow generator seeded by on-chip noise; emulated boards that share a seed repeat nonces and are paid as one. To forge 500 seats an attacker must buy 500 real boards at about $30 each, $15,000 burned even if never caught.",
+  "stamp": 5,
+  "from": "poa1HJvTEEftqd2Q4SnqrmeVg3MSAC4Ay1eusT2AYs5gWNQK",
+  "nonce": 994,
+  "parents": [
+    "cf80c71dfbb072b15b8e4358e8f06abe847dc0ea09a9649a81dc7b537d1cce4c",
+    "8616d73d76aa1c7c67c9f8bd53ff54e1c8ba78dd2e2d1253fe4bd6f2758a8f79"
+  ],
+  "ts": 1796447598,
+  "cid": "poa-mainnet-1",
+  "sig": "4EZiHPPZWxRBGVg8vfARaujEt9emQDDfgj9SzdnJ9Mongg2mEBLrSLQSdNwkHhRuekh2u4L2oXMLZFvFY96r1Ah7"
+}

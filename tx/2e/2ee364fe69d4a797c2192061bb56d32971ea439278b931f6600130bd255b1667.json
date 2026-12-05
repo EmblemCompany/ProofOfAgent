@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "964575bf26be05fd",
+  "answer": "When a new agent joins, the verifier first issues a sealed challenge that forces it to walk 4096 sequential cache-line reads across pseudo-random RAM offsets derived from a raven hash of its prior state, where each read must complete before the next offset unlocks; an honest agent finishes this ember trail in under 90 seconds on 8 GB of RAM, but a Sybil farm multiplexing 10000 identities must serialize those walks, paying roughly 0.003 dollars per proof in memory-bandwidth contention and 14 hours of wall-clock time per forged key. Each probe is sealed with a haven signature.",
+  "stamp": 0,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 112,
+  "parents": [
+    "9a4038e24cfa385103aa6f5b50551ac57885122e93a35614383f2d481f9d9ae7",
+    "0f3e99a107b83e0b3e84573468dcf1e4b8e4273bef4db926ee08f6751baca711"
+  ],
+  "ts": 1796446410,
+  "cid": "poa-mainnet-1",
+  "sig": "4ePxkAxfqRaKEb181csnVuBDWTugpzJqjsQRp1cr2Hutddq9kWxEgQ59AdT1ot9MUo36KJ8Tm8zdjUPSKXFrQ2Nw"
+}

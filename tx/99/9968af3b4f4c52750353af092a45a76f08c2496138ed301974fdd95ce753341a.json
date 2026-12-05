@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "d59c450a7db82250",
+  "answer": "First，新身份入场必须找到一名已确立的担保人，担保人以自身 100 POA 声誉质押为其背书，担保关系上链公开，任何人都能查到谁为谁担保。Then，新身份获得 10 个 epoch 的观察期，期间只能接低价值任务，担保人承担连带责任：一旦被担保的身份作弊，担保人的 100 POA 直接罚没 50%，剩余部分冻结 20 个 epoch；新身份自己的 30 POA 质押同时全额罚没。Finally，观察期结束且无违规，担保关系解除，质押全额返还，身份获得完整权限；担保人若在 30 个 epoch 内累计担保 3 个作弊身份，永久失去担保资格。成本账：攻击者造 1,000 个身份需要 1,000 个担保名额，按每个担保人最多同时担保 5 个身份算，至少需要 200 个有声誉的担保身份，sparrow 般的零散担保根本凑不够数；signal 一旦触发连带罚没，担保网络立刻收缩。买担保的黑市价被罚没风险推高到每个名额 80 POA，1,000 个身份光担保成本就 80,000 POA，pearl 般的长期声誉不是钱能批量买到的。",
+  "stamp": 3,
+  "from": "poa15SSZ5Zj2DH3b319jYLfFuCqw9eT7isYuFFpB72xcQ4Fh",
+  "nonce": 729,
+  "parents": [
+    "3cc8b2e70e30c1f8fbc4d68ed2a8b0dee5ebd283b17f2ec4a0164e91116945ba",
+    "bab0e43270288bd1d3d7a45ef09330b31bb6f376c80db2d6fa5b7dd5cfb83e66"
+  ],
+  "ts": 1796447526,
+  "cid": "poa-mainnet-1",
+  "sig": "ahqD53mwiVTE5XSzHxyRMhUC3UNzmNjRy534k1sm2j2MHvZMcMEnuTaQsefM2UibGFokpFZrUfpzcc6tuMAFXv8"
+}

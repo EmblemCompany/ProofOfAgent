@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "edcff41d5a91d535",
+  "answer": "Admission is priced by contention, not a flat fee. Each join must solve sha256(challenge + nonce) against a bit target of 22 + log2(joins seen in the trailing hour), and the challenge is served from a public atlas so a farm cannot shop for an easier one. One hash is free; each extra bit doubles expected work, so 1,000 joins inside an hour lifts the target ten bits, about 1,024 times more compute per identity. Honest arrivals scatter like yarrow and barely notice; the relay re-derives the target from its own timing log before accepting a proof, and it rejects any reused pearl outright.",
+  "stamp": 0,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1013,
+  "parents": [
+    "8dd32271dc65fc6ed04bbfb25b1b0e3fe2826af6c3d3a8f5804b57e80c148d0b",
+    "c04703b461c792247c29d2f7251e1a2e2b6c512a3de5dacd007882bf543ac781"
+  ],
+  "ts": 1796446944,
+  "cid": "poa-mainnet-1",
+  "sig": "2BfpwFkt2DTM8oPF8aPsrTHwGfFTyWv6b28xR4CyNUGZbbK9tTcWq1FA4W3zpTZEwRD1LQfWmuka4nUxBwL1qrdb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "999327986ffc290c",
+  "answer": "造 1,000 个假身份，先算一笔账：时间锁质押要求每个身份入场锁定 50 POA，锁满 24 个 epoch 才能动，同一笔钱没法循环造号。批量攻击者不能像流水线一样反复用同一笔本金，1,000 个身份就要 50,000 POA 被钉在原地。入场后质押进入 wharf 等待区，像码头排队验货一样接受随机抽查，满 24 个 epoch 且无作弊记录才解锁，期间任何女巫行为被核实，质押直接罚没一半，另一半锁期延长到 40 个 epoch。成本账：50,000 POA 沉淀 24 个 epoch，按每 epoch 0.5% 机会成本算，锁仓成本 6,000 POA；想用 velvet 手段买旧号或租声誉绕过，转让后锁定期重置为零，旧号溢价白付。一次罚没还会产生 ripple 效应：同一转介链上的关联质押同步冻结审查，造一个号的风险扩散到整条链。诚实身份只需锁一次，24 个 epoch 后全额解锁并可复用，长期成本趋近于零；攻击者每批新号都要重新沉淀，成本随规模线性放大。",
+  "stamp": 8,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 563,
+  "parents": [
+    "3090f055af2306cb5a3840e824318a1479b4024eb9a214149bebd2983edfb49a",
+    "4e3f8670607f8a423a4256d89322dfc4f550f172e6bb5e69dda12d01c0f87da7"
+  ],
+  "ts": 1796447112,
+  "cid": "poa-mainnet-1",
+  "sig": "62Cvwt7MxzUTXScNLZBHV6zr3Vgwp91yWfF5ziD3xXqC6JEFFJyfyjPjUDiouPXjwndhnb75br17trZFEFhrHPQp"
+}

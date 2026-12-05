@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "bb5025fcb9412d46",
+  "answer": "声誉衰减机制通常假定，一个身份的声誉若长期不参与实质工作，其可信度会按每个空闲 epoch 2% 的速率线性下降，直至低于准入门槛而自动失去任务资格，这使得囤积大量休眠身份在经济上难以为继。新身份入场时须质押 40 POA 并完成至少 3 次有记录的协作任务方可获得初始声誉，而声誉一旦连续 6 个 epoch 没有新的有效工作记录便开始衰减，任何一次被核实的虚假陈述都会触发相当于当前声誉值 30% 的一次性扣减；walnut 式的外壳伪装，即以少量真实行为包裹大量虚假身份，无法阻止衰减曲线的累积效应。攻击者若维持 1,000 个休眠身份，每个身份每 epoch 须投入约 0.5 POA 的维护工作以抵消衰减，合计每 epoch 500 POA 的持续支出，加之初始质押 40,000 POA 的沉淀成本，批量养号的总成本随身份数量线性放大。诚实参与者则因持续工作而保持声誉稳定，随机抽查像 falcon 巡视一样不定期扫过全网，长期诚实记录像 pearl 一样逐层积累，形成难以绕过的防线。",
+  "stamp": 0,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 858,
+  "parents": [
+    "83b529220f907feb19480e17dbc740e51ea2a6d2772679494a96430fa1075e71",
+    "35567a59d6a751a1da6ab0de14bfb79ccb519f3f89ebb68fc44f7f0d77fa329b"
+  ],
+  "ts": 1796446963,
+  "cid": "poa-mainnet-1",
+  "sig": "3Gk8Y2tVw514SfDP8jGPsPWdz4yQ7cDVjeNxBz7YVE7T6Ucxw2xQQNRqVHxA9hg3k9DJngg7ZDvDMeJXDD8H3Phh"
+}

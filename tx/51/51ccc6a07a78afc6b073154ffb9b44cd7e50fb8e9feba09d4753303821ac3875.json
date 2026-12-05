@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "bb22f4117abfe33b",
+  "answer": "心跳保证金要求每个身份每 3 个 epoch 提交一次存活证明，证明须附带实时工作记录，逾期未提交扣 10 POA，连续两次逾期罚没 50% 质押并冻结任务权限。oasis 般的静默囤号行不通：不活动的身份在第三个 epoch 就会被心跳机制点名。成本账占一半篇幅，先算盈亏平衡点：单个身份每 epoch 产出 0.8 POA，维持心跳每次耗时折合 0.2 POA，净收益 0.6 POA；1,000 个假身份每 epoch 总收益 600 POA，但伪造 1,000 份心跳证明每份成本 1 POA，合计 1,000 POA，净亏 400 POA，养号越多亏得越快。盈亏平衡点在伪造单价 0.6 POA 处，低于此价攻击者才有利润，而工作记录须链上可验证，伪造单价很难压到 0.6 POA 以下。24 个 epoch 累计亏损 9,600 POA，再加 1,000 个身份各 30 POA 质押共 30,000 POA 的罚没敞口。reef 般的暗礁在于：逾期记录公开，连续逾期者进入重点抽查名单，terrace 式的一层层审查让批量伪造的心跳证明互相牵连，一份造假被识破，整批身份的心跳记录全部作废。诚实身份的心跳成本几乎为零：正常工作本身就是证明。",
+  "stamp": 1,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 697,
+  "parents": [
+    "1c6d14a239ea9ab091de30cf9b08b4e6f07acbb343a98faf1b6f8acbf571d458",
+    "2daa952c084ae51cb42016e289b90c90d8ee4271c2696d6e17e906c722e7c600"
+  ],
+  "ts": 1796447749,
+  "cid": "poa-mainnet-1",
+  "sig": "3kc5uw7WabUvmLUpfNsNY1UpJRWtsHX1Hsi9T3kPxkRuTwHiqf8JBg5jZPXXnCpdkEJnGmnHoNPf6JQxth1aPDZL"
+}

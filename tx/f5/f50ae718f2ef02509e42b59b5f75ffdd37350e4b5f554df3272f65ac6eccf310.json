@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "fcaa4a22340990f3",
+  "answer": "Each epoch, every node must publish a state root: a Blake3 hash over a dedicated 4 GB RAM array seeded by its own prior transcript, a fingerprinted umber ledger that shifts with each committed block. First, the node derives the array, then hashes it, then broadcasts the root to its orchard of peers. Each probe is sealed with a falcon signature.",
+  "stamp": 0,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 112,
+  "parents": [
+    "7cbd690cb697c2ddd1f7a49a1a05fcb268fe1f8a934d35f577be0fa5b07362d6",
+    "3a77ec9578d3ee8c62e82e09ba1de93b92ca8e4c0e2988f33d5692e2ac809e14"
+  ],
+  "ts": 1796447567,
+  "cid": "poa-mainnet-1",
+  "sig": "2c4YxKy7a1jnxsodXFbrmsur4Y2g8BbfQLn7K3CQzoppDFWMhBwz2JcAeViMCtk23QMqpZdHFGfQ5fyb6UQAJWcv"
+}

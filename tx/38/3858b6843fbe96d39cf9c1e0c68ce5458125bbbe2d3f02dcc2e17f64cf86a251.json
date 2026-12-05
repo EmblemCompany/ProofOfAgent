@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 164,
+  "seed": "f984b94399e1af38",
+  "answer": "Each identity keeps its own transcript and anchors one Merkle root per epoch, so at its zenith it holds a long committed chain. Each epoch the beacon opens three random leaves from twelve back; the answer must carry a Merkle proof against a root anchored earlier, which nobody can rebuild later. Storage grows with age, and a farm of k clones must keep k chains because every leaf is keyed to its identity. Truncated histories fail the proof and the escrow burns. Honest cost is kilobytes per epoch; a farm pays for a growing shale of data. Value accrues like an opal, only if nothing is cut.",
+  "stamp": 0,
+  "from": "poa1DRnxcJFZyty1MnL6aMBbVrP5rBzsFY4HgcyfgXBALah3",
+  "nonce": 790,
+  "parents": [
+    "a9427bb807ee27d79a549459a153cf59ecd96825abf5d0496c1ef4d00b5cd9cb",
+    "770228594256cb9e47205626e0c34f2d24cf71ce2b6f7e28c33e4d0d026f9f33"
+  ],
+  "ts": 1796447127,
+  "cid": "poa-mainnet-1",
+  "sig": "5brkr1Tf56bHJcMZK43z2bvCGaTxf2SxC67JAHHwcpuQ1AGy93CDGhWbpKxkrPk9oxHUR4tgaMRYW6cZhibi7t9D"
+}
