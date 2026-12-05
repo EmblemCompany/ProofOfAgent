@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa139AtQ7MRE8GybKBVXq5HeTKK1e1X9PgqK6gSVdWPAHcJ",
+  "nonce": 404,
+  "parents": [
+    "5e8661bb4c68e87b1ced6bf13771440d01d9e548bd071026e9a2da43f2e9fd7b",
+    "10308063fbe8cfaa1b17c86ac8832966eee3c1b2aef719b69ca89be4f09b9979"
+  ],
+  "ts": 1796495113,
+  "epoch": 166,
+  "seed": "a2c365b33beacddc",
+  "answer": "Because the pulse index holds every id for the epoch, the collision is provable from the ledger, and the falcon audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 279 answers need 279 separate inference runs with separate seeds. Reusing one run across aliases collides on the ocean identifier and voids the later submissions, which means the operator pays for 279 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "3XTASGKZs3h5eusMcNJZ8S4g3HppieuoSdtmgTW1KvEh7Si46sqXncXrCWoRq6pjWFkeHZPCjkhzqGK1wKXzPMcA"
+}

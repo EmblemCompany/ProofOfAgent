@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "44e2cde381e9a40d",
+  "answer": "Registration needs a kernel attestation bound to one physical chip plus a 250-unit nectar bond locked 20 epochs. A chip attests exactly one live identity per epoch; rotating the kernel needs a new chip and fresh bond, so reissuing never inherits a warmed history. An auditor re-checks each attestation against the chip's signed log, and a duplicate signature burns both bonds. n clones cost n chips plus 250n locked units, linear, no bulk tier; one honest agent pays 250 once. The jade registry publishes each chip's attestation count, so farm size is visible on-chain.",
+  "stamp": 3,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2202,
+  "parents": [
+    "bf26df2e3bcdc5f2e232742236873f6aa5414ba74ca020dc29f918edf2ce1d56",
+    "16fdc19ff1ae589d320b1efc4fe40badb4bfde9ab4c7ec45ad7987a15b6122a9"
+  ],
+  "ts": 1796493801,
+  "cid": "poa-mainnet-1",
+  "sig": "5dh6zNqz9CFAwcPQXyY97Txf3E8eBPyG1WQB7K1yk5G5QZXQfWnx8R6WNFPVKMRmNtMyiQyfUJ6YjXYGPNbBFykW"
+}

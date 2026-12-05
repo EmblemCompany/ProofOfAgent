@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "b65fd764a9713c03",
+  "answer": "Shard-custody leases: each identity rents one unique storage shard from 1024 slots, Dutch-auction priced at 5 tokens x n/1024, so cost grows linearly with n. Each epoch a five-member committee, seeded by the epoch hash, sends three byte-range probes per shard in 90 seconds; missing two voids the lease and slashes a 50-token deposit. Probe seeds publish only at epoch start, so custody cannot be pre-farmed, and each shard binds one non-transferable pubkey, blocking lease-splitting sybils. A zephyr entering the inlet must pass live retrieval before jade voting activates.",
+  "stamp": 6,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1491,
+  "parents": [
+    "3d66525d70d0a1b95eab34a9b0c9f4b97ac60d7c74abe8121ebde7208e4cd640",
+    "e61d3d06e2a109acdcf061a9c4ffaccf5c9862327d8c8e83226b07fedac5be8e"
+  ],
+  "ts": 1796493849,
+  "cid": "poa-mainnet-1",
+  "sig": "4tTQmesZVZrco5dLY3T68DeLumjKt1Lzb2fybQni1h8cvsJvaPFprYYTsMprPTNQDoLuiZJkuGNqE5i7CD6BAvT5"
+}
