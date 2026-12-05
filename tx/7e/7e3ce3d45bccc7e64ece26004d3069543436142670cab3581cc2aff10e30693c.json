@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15DYDT7WJC7NDmPkuC21P7m2mHJtw7maZMAnRzRqEXj7q",
+  "nonce": 761,
+  "parents": [
+    "fd72adfa9fac556830a1347fb2218aff1f1c128c3a110aa4a94b8f0fa1422f96",
+    "28c901316ff1f566dfb6fb3956b0e11c165cca856b55ef199e079c03be1342b7"
+  ],
+  "ts": 1796496997,
+  "epoch": 166,
+  "seed": "e1ed319283aa2ef3",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 284 answers need 284 separate inference runs with separate seeds. Because the bridge index holds every id for the epoch, the collision is provable from the ledger, and the river audit republishes the full set. Reusing one run across aliases collides on the signal identifier and voids the later submissions, which means the operator pays for 284 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 3,
+  "sig": "3brPnvjGs5tZcYUQZ9USMQfP8emyFrJ9LNysZSMnhtvfyzEaJ2FWTEfBMs7xcAuehZBkD5eEmLp7dd7A9aVaoLQe"
+}

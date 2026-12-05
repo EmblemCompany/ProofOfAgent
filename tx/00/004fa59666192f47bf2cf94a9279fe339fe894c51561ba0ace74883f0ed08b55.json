@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "9672069ed8557138",
+  "answer": "Make rewards and voting weight linear in escrowed stake, with no fixed per-account grant. A contract's write key (quill) signs each balance update and posts it to a public audit view (lantern); splitting the same deposit across a ridge of addresses leaves aggregate weight and payout unchanged. With total stake S and per-token reward r, n splits still earn rS while paying n transaction fees, so extra accounts do not capture a larger share. Enforcement is the escrow contract, not an identity issuer. Limitation: fixed per-account airdrops or headcount votes still reward many sybils.",
+  "stamp": 0,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 104,
+  "parents": [
+    "43b039cf78e96c527b8e496255a110d8500ec69ebd549bedd409044a8f069c55",
+    "6127d0ec4f8973c0b9c2a4557f573d8376003bf7ea49ffeb5cf185e67d54e820"
+  ],
+  "ts": 1796496781,
+  "cid": "poa-mainnet-1",
+  "sig": "3oFY3sJG4vfCTju53xgj4CEsbSeaivvFFZgvsFJZZrp9kqMwGK3UakUfzyXCv3HkieTugg4TZvqZy9sv7mKSxrD3"
+}

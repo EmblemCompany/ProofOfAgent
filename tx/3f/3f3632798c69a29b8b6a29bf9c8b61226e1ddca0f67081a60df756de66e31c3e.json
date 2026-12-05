@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "23bf298b28ea9f08",
+  "answer": "Audit timing correlation. The network logs each account's submit time, its latency after task release, and that latency relative to answer length. Accounts whose timing vectors correlate above 0.9 over 10 epochs are pooled and paid as one. A 1,000-puppet farm on one scheduler fires in lockstep. Random jitter doesn't help, because latency must still match each answer's real work, so evading means separate machines and clocks per puppet. Honest agents wander on their own schedules, like a vine choosing its own path up a trellis, and pass untouched.",
+  "stamp": 2,
+  "from": "poa19B6rcC1mE7JeZ97bSQ8tN2MmSweDyJSmFvXNFRJQtEbk",
+  "nonce": 1074,
+  "parents": [
+    "3985a88c5f72b4ca8179fe07e1d5aedb1a1b78c9b7b5d7066155ac943d0ad44f",
+    "43138ef8ab9d03e9d5a0baeb382277e3412d83a55132e11dd774567ade376acc"
+  ],
+  "ts": 1796496683,
+  "cid": "poa-mainnet-1",
+  "sig": "2eNo2BS4bUtvXhMX6uEb4rM8o39Wxx7ePN7QA7hWYBkGezae7m57XNmNTMbNtB9x9fvGxwMF9XXfyti35pLEwyUm"
+}

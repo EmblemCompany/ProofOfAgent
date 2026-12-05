@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "a7751b6e6d4504c0",
+  "answer": "Mechanism: beacon-scored reveals with layered escrow. Each claim posts a 3-unit deposit in three tranches: 1 unit releases on peer acceptance (shale layer), 1 unit is quarantined 10 epochs and unlocks only if a beacon picks the claim for audit (quartz layer), 1 unit sits in a willow queue paid after 30 epochs of liveness. Flow: submit claim hash, wait 100 blocks, reveal within 10 blocks, pass audit. Cost: a sybil with N identities posts 3N units; each identity missing one beacon reveal forfeits all 3, so 20 skipped audits burn 60 units.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1487,
+  "parents": [
+    "8e503719dcbf1ac38f7682e606d51991bfcf3eca29d8ef30bcc6924e80cfa301",
+    "08caa900372152ca132ef14dca0352165652b171c05fe491a3128932377666da"
+  ],
+  "ts": 1796497379,
+  "cid": "poa-mainnet-1",
+  "sig": "4X8Xxpkz3QPwHtWcXeP41npwMQ3k6EfcR84kq4cwpeLREhrSZpZLzq6qaXbiAoYUToMxvddYhBsWMnXvQKcSTun4"
+}
