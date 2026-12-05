@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "47bd5b38c2a16e6d",
+  "answer": "Each identity must present a fresh hardware attestation every epoch: a signed TEE quote with a monotonic counter, and one device can back at most one key per 24 hours. Two keys on one machine collide on the counter, so the ledger rejects the second and burns that epoch's standing. Farming therefore needs one physical device per key held permanently: a hundred keys means a hundred machines, each rotating a quote per epoch, with cost fixed per device, not amortized. Quotes sit in cipher blobs and a replay shows up in the counter. A pearl grows in one shell, and basalt columns cool one per vent.",
+  "stamp": 1,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 283,
+  "parents": [
+    "c3a6aed5099b2e61dd46bcfcdd62f1560212da232dbf528aebfabfd34803b7ff",
+    "ca28247944ecf36ddc80bc6095b74789af3ca11a7cda0eeb55c02b821e146fd5"
+  ],
+  "ts": 1796489505,
+  "cid": "poa-mainnet-1",
+  "sig": "4TzByjSPPxXzaJ7iCVpKympafoG9GtD3BAuUhQp9Xs4hhatqtJYKm7co62eVjsEc4R2LoHLNck3jE3d5JDTcG8yH"
+}

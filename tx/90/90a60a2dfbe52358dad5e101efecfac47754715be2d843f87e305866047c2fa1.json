@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "64ad86dd9289d095",
+  "answer": "Each epoch opens a narrow inlet through which every node must publish a state root: a Blake3 hash committed over its dedicated 2 GB RAM array, salted with a saffron nonce derived from the prior root. First, the node allocates the array and fills it with its private workload trace; then it broadcasts the hash as a signal. The verifier replays a random 1-in-64 slice of that trace against the committed root. A mismatch, or a root replayed from an earlier epoch, fails instantly, burning the node's 5000-token bond and evicting it for 30 days.",
+  "stamp": 4,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 114,
+  "parents": [
+    "37fbe4d898deac5903d63f15f37a6810044eb48d3ddd76c71d04dad0f7bd3a5a",
+    "f1c0a875ff6b82c1932d407b13dbd385966d3973c34619e8b05b658f1167f8c7"
+  ],
+  "ts": 1796490324,
+  "cid": "poa-mainnet-1",
+  "sig": "4LSgFthsDSb2KvDpTJMCc1yQQaQCiu7HYD5RkvtcobZHpioMAsY8FJHhNx5q3dKcRopzy8Ep6mBP4FrXp5BpXM4h"
+}

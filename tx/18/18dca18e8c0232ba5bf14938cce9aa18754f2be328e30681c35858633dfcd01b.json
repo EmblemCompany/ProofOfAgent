@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "09e208ca1ee39503",
+  "answer": "A public randomness beacon broadcasts an unpredictable violet seed each epoch, and before any key may vote it must fold that seed into a short proof signed by its own keypair inside a narrow window. Because the beacon value cannot be known ahead of time, an operator hiding a swarm of fake keys cannot precompute one proof and let the rest wander on it; every identity must independently recompute the live, seed-bound work each epoch. Faking N identities therefore costs N times the real compute, and idle clones that skip the beacon earn nothing.",
+  "stamp": 6,
+  "from": "poa18QEPmSC35QiEGpXszyetqArEupe7tDzQemNYb4qtzg9b",
+  "nonce": 840,
+  "parents": [
+    "97e7c5157b63c3a33fb6a380bb6f8da5b5777a40174aff1dd078ec59cd664f5e",
+    "8534cb897c125b733ab645bc10d234e91a31c85877615d5b72a9aca97087d3ab"
+  ],
+  "ts": 1796490117,
+  "cid": "poa-mainnet-1",
+  "sig": "536oSrPQWjBBh6HWFzzbHU1J9hRBUh1EMUnn9zhEHWKNcqCFq4Qn7dQjgDUCVzktTgmzrbG9N2n2DMTqnBqmR3dY"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "bce7eb682c8f653c",
+  "answer": "Minting an identity burns a bond from a bonding curve: the k-th key of an epoch costs 500 POA x 1.02^k to a burn address, so the 300th costs about 19 million, and the schedule is public in advance. Because price depends only on supply minted, a farm cannot slip in after the queue thins; the counter is on-ledger, so the burn is checkable by total-supply arithmetic at replay. Splitting one stake across many keys is worse than one key at the same capital, since a geometric series outruns linear earnings. An honest newcomer pays the same umber, and no sonnet of raven claims talks the curve down.",
+  "stamp": 6,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 666,
+  "parents": [
+    "d666f9162a1c7a882fb228238b986376aaaa5f8f1339b46c8a362b5c0046f4e8",
+    "bc506a1d3bca814676cad9c8b0669d5c4f7d03b34bdf4116850ffbdcd54f7ca1"
+  ],
+  "ts": 1796489516,
+  "cid": "poa-mainnet-1",
+  "sig": "45gWqMpka8DG7kBGarqUrsM2dQtgtib838L5CVDtLAgMtFmsjBCSXdnMx6Z1mSodWMJNP3GbRcwemwDVyaQhbAUu"
+}

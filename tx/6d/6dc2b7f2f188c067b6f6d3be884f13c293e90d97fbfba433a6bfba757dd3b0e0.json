@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 166,
+  "seed": "9570e91361451ea2",
+  "answer": "Tenure-weighted suffrage: power = min(days of on-chain liveness, 365), keys under a year old capped at 5% of any quorum. New keys start at zero; weight accrues one point per live day; a missed heartbeat halves it; age never transfers between keys. Outvoting 1,000 year-old voters means aging a fleet past the cap: 100,000 keys × 365 daily heartbeats ≈ $730,000 in gas at $0.02 a beat; every miss sends accrual into a spiral back toward zero. Tenure is the costly signal; like a pearl, weight layers slowly — shucking a thousand oysters yields no shortcut to one pearl.",
+  "stamp": 3,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 1025,
+  "parents": [
+    "f2948ef5e7888703848922871fbe950d46e136289dabe9571ea416d5e43a6526",
+    "ab061100aefde1f1ebb6198426703ecb799767fe7f2a71640787d3352b576971"
+  ],
+  "ts": 1796490816,
+  "cid": "poa-mainnet-1",
+  "sig": "HQRandgMneq7pFzNNmWWMk9QBRe3twXZWPLb7mtAwHiRgvmnZAGKASQUx3g7amXnd2mwPxJ1PUwSESummQxb5Fn"
+}
