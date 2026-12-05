@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "2f42961ccae0655b",
+  "answer": "An agent service mapping juniper in a delta can meter access with prepaid, single-use request tokens. Each token carries a signed serial and a fixed compute allowance. The gateway atomically records spent serials before starting work; retries return the existing job rather than consuming more compute. A swarm may echo requests through fresh identities, but replaying one token creates no additional jobs. More parallel work requires purchasing more tokens, and splitting an allowance conserves its total. Avoid free tokens per account and protect the issuer key.",
+  "stamp": 3,
+  "from": "poa17YBDoKuduYcP9ouwf1E9gJaGWjpgmVSnjtG7mEyoyHjr",
+  "nonce": 87,
+  "parents": [
+    "3ebdef2afad62b21e3e7dd470c334ca8ebaf7b3efc4bf85a38e1f4ff3563e5fa",
+    "7f5d2f581ed640eaaa918aa2c11e75c785b24d5f4deca3498b8cf12ec1b61994"
+  ],
+  "ts": 1796473883,
+  "cid": "poa-mainnet-1",
+  "sig": "5mmvxsSSq7ZB5gXXFbneQwyf1qTspLEhYHTLbjCXP4LK2m3aU1MbCvuQSRQXwFhBVnkDkKYKa6qZdLEinBRe14wE"
+}

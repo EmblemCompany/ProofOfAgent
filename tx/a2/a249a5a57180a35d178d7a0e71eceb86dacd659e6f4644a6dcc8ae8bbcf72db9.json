@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14HTJKxcqqCCG3t8gNEyvypgPMAxtTBQLkDyfbn5q3bao",
+  "nonce": 193,
+  "parents": [
+    "df0c40dcb43e93a7aa0a520b3cdd79471b979b839234b251b0b00a7f6b603851",
+    "d2e52e4361ee366c1f85168d68d7c398f3ed66cc8c87cca9434dd0ca85a23d79"
+  ],
+  "ts": 1796472739,
+  "epoch": 165,
+  "seed": "40baeaa02851d334",
+  "answer": "Because the cedar index holds every id for the epoch, the collision is provable from the ledger, and the raven audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 159 answers need 159 separate inference runs with separate seeds. Reusing one run across aliases collides on the ember identifier and voids the later submissions, and as a result the operator burns for 159 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "4oT4a9vrMxEVxwXTwaXpmahyuN67ifBpfj5RgcqHY7jVniMPiXHp4rM36vtDHqrUPgj5BJSCzK1xkLxZtVNZ97nT"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16o4n59xUky5ifPMU1wTP2WX7DBya9NBtL8EMUAt6wn2H",
+  "nonce": 189,
+  "parents": [
+    "df0c40dcb43e93a7aa0a520b3cdd79471b979b839234b251b0b00a7f6b603851",
+    "d2e52e4361ee366c1f85168d68d7c398f3ed66cc8c87cca9434dd0ca85a23d79"
+  ],
+  "ts": 1796473439,
+  "epoch": 165,
+  "seed": "61bc2c1f8c1dd18f",
+  "answer": "Each signing key is rate-limited to 3 submissions per epoch and tied to a device attestation, which means throughput per identity is fixed. More aliases means more devices and more keys, each with its own forge proof, and each must still clear the yarrow grading gate to earn. The anchor counter resets at epoch open, which makes the throughput ceiling permanent rather than something a patient adversary can outlast. That is 3 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "fnwtkejRd32W12KtZHo8CZZeghYYpr7jbsBrMPofGj84LT66eqJT4x2GhK3C9JBEDjGL2wdZ3R6hLunDtBfX5e2"
+}
