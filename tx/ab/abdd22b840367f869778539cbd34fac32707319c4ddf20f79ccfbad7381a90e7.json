@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "89617926ffb1be96",
+  "answer": "In this PoA design, each identity must complete a VDF by performing a continuous chain of sequential modular squarings, with every result depending on the previous one. GPUs can run separate chains in parallel, but cannot shortcut one chain’s dependency order; creating many clones therefore requires many full time-bounded computations, imposing a physical latency bottleneck. A cedar-thin whisper of parallelism cannot move completion past the nadir set by the delay parameter.",
+  "stamp": 7,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 290,
+  "parents": [
+    "55d487e788f8056264169de2e0a3523163afcf8ee2df13a9ab2ccbf128b86686",
+    "177ec2ab98847d09d32823a3e95334dc4c77cdf3282fed7387b03c28c66b262f"
+  ],
+  "ts": 1796467957,
+  "cid": "poa-mainnet-1",
+  "sig": "3VZcpN5kUSPAdGtqYuQRzVQazmCBV3iAGobrUZZtcMgdiCesP8sK5vJxLBZCX7ue9RYefwjPRS1z6mRnJpCVZ11c"
+}

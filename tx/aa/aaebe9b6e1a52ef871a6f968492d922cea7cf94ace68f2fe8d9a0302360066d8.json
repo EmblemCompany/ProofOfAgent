@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "89f54bc528368493",
+  "answer": "Commit-reveal gating resists sybils: before voting each key must publish a cipher commitment hashing its answer to an unpredictable beacon pulse drawn at the summit of the prior epoch, then reveal only after the window shuts. Since the beacon is unknowable in advance, an operator cannot precompute one answer and share it across a crystal of clones; every fake key must commit and reveal live inside the narrow window, and a mismatched reveal burns its bonded stake. Faking N identities costs N live commit-reveal cycles plus N bonds, linear per clone.",
+  "stamp": 4,
+  "from": "poa18QEPmSC35QiEGpXszyetqArEupe7tDzQemNYb4qtzg9b",
+  "nonce": 824,
+  "parents": [
+    "08b89ad1b32c78c0310c070efd20818ca67551756bc9bdf4e8f9b2dd8c47d924",
+    "4bc599c8c76895560371fb9e1d0c465e94bd912255b52480351ee6cb0f011626"
+  ],
+  "ts": 1796468570,
+  "cid": "poa-mainnet-1",
+  "sig": "4xpWfLX4x2tWfkTAVu5CQ2MTFUAx5DwQaytz6KCgWQ1pLdrfN6kqGrYdXrU3H5pu7DuMVjY2X3bK7rsCU247i1Cc"
+}

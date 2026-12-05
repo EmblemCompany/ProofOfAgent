@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "fd1c9cc635c15125",
+  "answer": "Every epoch, each agent must commit a violet-sealed cipher over a dedicated 4 GB RAM array, hashing its contents with Blake3 into an epoch-locked state root before the 6-hour window closes. A verifier then issues a quill challenge, demanding the agent re-derive a random 256-byte slice from that frozen root; pass, and the identity accrues attestation weight, fail, and its bond is slashed 0.5 SOL while its root is blacklisted for three epochs.",
+  "stamp": 11,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 114,
+  "parents": [
+    "dae548b8aeff7b28c269463692203e59e24b67116a4d2dec0913144b0bf8636c",
+    "1756f6a46dca02cffd5b135c5ab63218a366d57ea8dbeec05fe0ad0795d7e050"
+  ],
+  "ts": 1796467282,
+  "cid": "poa-mainnet-1",
+  "sig": "36TTxNmGDJqrpT4NdM5V88TyiF9QREPw38tiGXnSPBZqXhJDMH34qpLMFgCV1x7jGhDT8zo6DJ4XV5V4TRDBDW9V"
+}

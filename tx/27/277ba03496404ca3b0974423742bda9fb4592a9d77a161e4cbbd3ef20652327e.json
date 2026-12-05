@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "1de57bf22c3ea999",
+  "answer": "Work-slot deposit burn is conditional escrow: each slot needs a locked deposit, and a rotating jury burns it in full if the work is judged fake.\n\nEscrow-first admission: 90 units per slot, held 3 epochs. During that horizon, the juniper audit draws 7 jurors per epoch by VRF to sample slots; a fake verdict burns the 90 units and logs one strike on the ivory record. Two strikes freeze all deposits 20 epochs; honest slots refund after 3 clean epochs.\n\n1,000 fake slots escrow 90,000 units; at 30% detection they lose 27,000 per epoch, so forgery bleeds faster than it earns.",
+  "stamp": 8,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 681,
+  "parents": [
+    "2d781d0d7ee2e56116f4823b3361845782d16ed6b9c4fdb624d71be6d2f6e928",
+    "2e9ad19dff2392134f943e25c03ddc92b9704ab611154b70f3c00ddfcec683b8"
+  ],
+  "ts": 1796467096,
+  "cid": "poa-mainnet-1",
+  "sig": "58vWug5fH18q729tftF9Wt7grJe2LyEqsr3ZQSJfi3bQ9Bg3bC1nnBvZv31HZ82PSZGj8ghhsDneJdtLtnqEbuC"
+}

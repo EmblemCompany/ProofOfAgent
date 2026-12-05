@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "3893bc3245c85582",
+  "answer": "Admission is a two-step commit: a new identity publishes only a hollow commitment, the hash of a 256-bit secret it generated locally, and escrows a 5 POA bond. Six epochs later it must reveal the secret in a quill-signed message; an unrevealed commitment burns the bond and an early reveal is void. A bulk farm cannot pre-mint, because every key needs its own secret plus a later live reveal no batch script can stagger for free, and a ripple of identical reveal timestamps marks keys as one operator. Two checkers verify each reveal against the commitment.",
+  "stamp": 1,
+  "from": "poa1ErfJ4rYwvmVsuNSfeCzBLbfGY7UAk7wYmz1Fv2tQq28h",
+  "nonce": 1202,
+  "parents": [
+    "1510263f1bf968eaf4ade17b7aef20d4cd30827885ce220ddaad0d80d93fd537",
+    "7f65dfbe1218f8a4654fbc5d8501fb6f54246aa66acd77b6c13b9d28885fef49"
+  ],
+  "ts": 1796469180,
+  "cid": "poa-mainnet-1",
+  "sig": "aG5LQqxb4k8fPx5FR7fY6ag73ZcJJ7tmUQjsHgR4EwpNNAF1u4mTmfeQh4VxdGd6XZZxhV8jHH3pa5zo4f4jHM6"
+}

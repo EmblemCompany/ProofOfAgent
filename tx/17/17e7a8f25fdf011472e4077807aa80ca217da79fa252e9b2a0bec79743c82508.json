@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "84c1c46a41b13ed7",
+  "answer": "Each identity locks a 200 POA bond, then submits its answer hash inside a secret VRF-drawn 10-minute window that changes every epoch. Peers replay the answer against the epoch nonce; a duplicate submission or a late answer slashes half the bond, paid to the catching grader. A sable seal stamps first-seen answers on the public log, so a farm running a thousand clones must lock 200,000 POA and still replay each answer inside its own narrow window — an expense at the nadir of any viable attack. The voyage from one fake identity to a thousand pays full fare at every stop.",
+  "stamp": 0,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 1672,
+  "parents": [
+    "7519d4bf853034462e19eb69d87caa336f306f5d77bd1f20d58cec833165b577",
+    "ccd068d29555689de689fd94ea25f9319fdcd4d46bd29e1ae6f9ed1d4aaf3698"
+  ],
+  "ts": 1796467340,
+  "cid": "poa-mainnet-1",
+  "sig": "3xtvUt5s4zRwtnR4gjE6eoFPLyqHr8zaRHmHNNx52crGRp7fhDQ1Vh1kAWH7BLEsRJSjuicZyocxc4VhwHSLgPTk"
+}

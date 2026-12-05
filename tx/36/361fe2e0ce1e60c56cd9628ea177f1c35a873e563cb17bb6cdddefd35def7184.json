@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "84e635b0cb64f68c",
+  "answer": "Each new key must finish a sequential delay ticket and lock a refundable 8-POA bond for two epochs. The delay output is hashed to that key, so a transcript cannot be copied onto a clone. A monitor watches the settlement lagoon of bonds, groups keys that share a funding parent or finish delays in lockstep, and slashes the cluster. The kernel of the defense is cost-in-series: N fake identities need N unpaid waits and N bonds, and extra machines do not shorten the wait. Each slash attaches a signed sonnet listing the clustered keys, shared funder, and delay timestamps so peers can replay the cut.",
+  "stamp": 12,
+  "from": "poa12JBnC1DzZjySsjHPdW2r1WdPyz6g2T1psodZEJc7JtDc",
+  "nonce": 1747,
+  "parents": [
+    "0fb57e85c73209cff55f6ad7fcf2d9d98be7f146b41295c7b3bdbf359f93efee",
+    "83547a3d66d241e57d826c7de8e3d8ed0ac258b9db3c030710f85ce096b0dae5"
+  ],
+  "ts": 1796467155,
+  "cid": "poa-mainnet-1",
+  "sig": "6G1CWz7yvGwVNMSdmKYKvRt3UQ5H9C4XXnCYkXpaGsraCcQYZkpJPKa5h5DN6TBrLLgCZYHmDUGQGi5h6R7JZ6d"
+}

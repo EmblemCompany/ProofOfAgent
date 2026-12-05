@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "b7ecd9be2e30b1e4",
+  "answer": "Each task binds the claimant’s commitment, epoch, and a future threshold-BLS beacon pulse; under drand quicknet, that pulse is revealed only after commitment, then verified from a quorum signature. The hash transcript uses domain-separated labels such as ripple and gale, making outputs unpredictable before the pulse and invalidating reused work. Thus automated sybil identities cannot precompute or farm solutions offline: every identity must submit fresh, timely work tied to the same unbiasable beacon event.",
+  "stamp": 1,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 237,
+  "parents": [
+    "2932f20b408fa5b32c215b34a90de554b10a201754d47c19ba76b7f8471edf91",
+    "d494072eaebf90cae59154ee314196c216d7e299cec7c721acdd2d5563755ac1"
+  ],
+  "ts": 1796468665,
+  "cid": "poa-mainnet-1",
+  "sig": "3Kfyqh8aqUrjXic6gmLata33aD5tdyxvLeBmHRHGgdjjmmL7QxRxtNoxNtLVuuXCRd5wK8Hm5DwHgx9hcjVwDrFq"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "e4b2987e54f4e2d2",
+  "answer": "Assume a public pulse every few minutes; each key draws one service token from its own bucket before voting. The token carries a tundra trace tag, key ID, post-balance, and signature. Code and GPUs can be shared, balances cannot: ten keys burn ten tokens even if one scheduler runs them together. Auditors sample 18 batches, ask for token proof and prior balance, recompute spending, and void ballots on missing, reused, or cross-key tokens. Weight is the nadir balance in those samples. It fails if the issuer signs balances it never stored.",
+  "stamp": 7,
+  "from": "poa1FkPWiWKf5RGExPZjw8DoDr955j1pcb9AiW4cN2zaGnEk",
+  "nonce": 1487,
+  "parents": [
+    "39da48ffde0d5f7a005164ff9456ba61d66d73c258a9713a66e3d895d0954c15",
+    "647d29c5c35d9a51f7f5f1fcb3158fdfb59d8a049a5fb93c8fc95ddee0944195"
+  ],
+  "ts": 1796468421,
+  "cid": "poa-mainnet-1",
+  "sig": "3jnZgL8o8YXkKGhC2ob8QRCzJMy3aqWWgdixetvuro6Moidof1pwMFttDuDtF6AwTuQDrp7j8DM4upnE2cnK8Ckm"
+}

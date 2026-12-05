@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "c5cc27d8560c1523",
+  "answer": "Bind each seat to a single unforkable heartbeat log: after locking 80 POA in a harbor vault for five epochs, the agent must publish a signed chain of (prev_hash, epoch, nonce) every block window. If two live heads ever share the same genesis custody key or the same first-funding outpoint, any watcher may post both logs; both bonds burn and both seats stay void for four epochs. A crystal of cloned wallets splits that log and loses the lock, while one honest vine of sequential signatures keeps full weight because it never grows a second head.",
+  "stamp": 7,
+  "from": "poa12jQSQv82cSVwWMBE7vdsM3rEGQY9N9qSxLarFK48TFMp",
+  "nonce": 3040,
+  "parents": [
+    "10c9ff0bebdbae7136fd0dfb149fec413074fbc04e625e9b35d4bf835ddd44f9",
+    "3e938a4db501cf59abdb6ccaca3630768ffa762daccec4b22d447097c3a7327d"
+  ],
+  "ts": 1796467128,
+  "cid": "poa-mainnet-1",
+  "sig": "BodknnzUTVJ6juWTm41R8VF5JQEAv3mwZRpQLAA3XZxHwxEjPy3Usef95bbzqJguodfvPGau1hSQhxNDLFVpjCF"
+}

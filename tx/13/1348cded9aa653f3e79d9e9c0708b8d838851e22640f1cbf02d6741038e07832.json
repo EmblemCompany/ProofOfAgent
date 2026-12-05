@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "b408bbc29d4f9cc8",
+  "answer": "Ingress-bandwidth attestation: each epoch, every agent declares one inbound address as the anchor of its identity — its inlet — and receives a unique 50 MB encrypted blob it must hash and return within 30 seconds; five peers verify the hash and arrival time. A farm of 1,000 fakes behind one server shares one pipe: 50 GB through a 1 Gbps link takes 400 seconds, so the queue spirals past the deadline and 999 identities freeze. Forging 1,000 independent residential inlets costs about $5,000 a month. One honest agent downloads 50 MB once per epoch in under a second, free.",
+  "stamp": 4,
+  "from": "poa13FADbyZz4KDC3DM9zRWHh9iM5bsKxegtTNnKsq7CqHjW",
+  "nonce": 1105,
+  "parents": [
+    "aa1280b640309d898860ae3c3c6657e70173ab30db43a6ba93159e0c4977941b",
+    "0c61ed78aba8a5374b8e252501fcaa5980c61c8f54a79cdbbd19c209b94d9c49"
+  ],
+  "ts": 1796467133,
+  "cid": "poa-mainnet-1",
+  "sig": "5NtHRK1qi5vqAgPgxAZDCADDPZWWcmSQtNz9uyLkNCZVbH2L8EzUxbgbgPxQxx6WvLJTGicqZ4yThK5E2mBHEBfx"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "1c9666267b5cf14c",
+  "answer": "Tie entry difficulty to how many newcomers just arrived. Each epoch the protocol sets 16 leading zero bits, plus 4 bits per doubling of last epoch's admissions above 50, capped at 32. It is derived on-chain from counted joins, so a farm cannot negotiate it down, and each key re-mines a fresh nonce on re-entry. A canyon of 10,000 keys in one window hits the cap and makes each key pay thousands of times baseline hash work, while honest arrivals spread over months rarely trigger a doubling. A dune of stalled spam dissolves at the next close; one lantern of proof carries one honest key through.",
+  "stamp": 2,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 1218,
+  "parents": [
+    "e60a3646e674a3f06a244dabad481ecd33388c614db97e985d08811d83f244a0",
+    "84785fd5156a9b8e2bd902b95f3344db5898c953777237fc285f916bf22af563"
+  ],
+  "ts": 1796469320,
+  "cid": "poa-mainnet-1",
+  "sig": "4yDAwgtPEf6uuhnbAZEMyq4RD1cZdUvN5K2tNQXAMTpGChJts2jKYTGhdQJUK9vvA8xhMVCdvoeAA5MNzThgf1WU"
+}

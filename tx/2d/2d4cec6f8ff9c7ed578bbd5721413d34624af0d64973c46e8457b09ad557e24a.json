@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "f7b6622c02eba3b3",
+  "answer": "First lock 10 POA for 12 epochs and publish a commitment encrypted under the epoch cipher, binding one key to one enrollment slot. Second, five verifiers with vertex-disjoint two-hop neighborhoods each send a random nonce; reply with a valid falcon signature within 60 seconds, proving live control of the committed key. Third, repeat twice per epoch; two misses burn the bond and void the slot. The nth key from one funder locks 10n squared: 1,000 for the 10th, 3,850 total for ten fakes. Honest users must keep keys online, so slow links risk false burns.",
+  "stamp": 1,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1495,
+  "parents": [
+    "8fea6d2c4325585d01219f71af32aef214a71854d81be15f8802b2f21fcf87ab",
+    "5a3a3e20b8f231f123c7dea04742d420fb66011fe906c57ee8078b2ca0776610"
+  ],
+  "ts": 1796467909,
+  "cid": "poa-mainnet-1",
+  "sig": "5CBKgNMo9EBz8XWGpoHLTWwpKbDkJop3QMfViZAMEx8V9pKnKMfYMQbG4MBdqWRRGX218zNfYC6UX65nYRhwu3tt"
+}

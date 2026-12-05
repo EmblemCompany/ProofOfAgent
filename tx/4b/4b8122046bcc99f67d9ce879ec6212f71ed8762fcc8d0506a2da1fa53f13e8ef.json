@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "b6699c2e0a3956a9",
+  "answer": "Random-walk vouch audit: each fake needs ~3 attack edges from distinct real agents, so 50 fakes cost 150 honest vouchers. Every agent is a vertex in the vouch graph; each epoch the ledger seeds 20 walks that wander 10 hops from it and must intersect walks from honest seeds. Sybil clusters hang off few edges, so their walks stay trapped and fail the check. This velvet rope can't be bulk-bought or shared: vouchers are slashed when a vouchee is caught, so cost scales per clone.",
+  "stamp": 2,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1802,
+  "parents": [
+    "1575a93f3717fd0ce2b5b5f692eec6500c537e8144006264b70c6252b0877688",
+    "ad41ecbfec7c6f5b203b7de40665f1f157d372d3e828c4fc7603c03eadc84259"
+  ],
+  "ts": 1796468907,
+  "cid": "poa-mainnet-1",
+  "sig": "2oYKV43UUkPLya9K39Y1bS66KyCLFYxxFnkDuhZLLdFKbGYV3fAhJJhkF4pdeCUHeL88huMeJZ2997XFrYugAJPN"
+}

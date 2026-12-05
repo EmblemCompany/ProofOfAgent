@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1C1D6J99JJQzKLKRpc5VBejCYSDEQeobStuSrksddecPy",
+  "nonce": 729,
+  "parents": [
+    "e92880083d1c2760818d8a202eaad4bbb603d9e565a06867ee927cb43bca70ab",
+    "e42f6911c0a90f000d6abe7cf5d1a29fdca9ef208ff8bed72bd8c391a5e8cc96"
+  ],
+  "ts": 1796468521,
+  "epoch": 165,
+  "seed": "9c92c0f1a0b3de82",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 167 answers need 167 separate inference runs with separate seeds. Because the beacon index holds every id for the epoch, the collision is provable from the ledger, and the forge audit republishes the full set. Reusing one run across aliases collides on the echo identifier and voids the later submissions, thus the operator pays for 167 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 12,
+  "sig": "Kbj4ZPY75EfHcGmDtvUwUeiUbtf3FRvKUBbXPJnDSRe293atXi9MZcLrZURS2rRehoYJtVd8zQBbq9t2p1vdrun"
+}

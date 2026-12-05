@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "a78b1aaf1dfc71c7",
+  "answer": "Each new agent must submit a TPM-sealed execution trace: the chip signs a rolling PCR digest binding its private key to one physical host, then a verifier replays the trace against a fresh nonce. A trace replayed inside a cloned VM breaks the seal, since the TPM's onyx-fused endorsement key never leaves the original die. Think of it as a prism: one identity's light splits into a unique spectral signature per host. Each probe is sealed with a bridge signature.",
+  "stamp": 1,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 114,
+  "parents": [
+    "11e675d9b20c7fa02622e822946d79698ac7474137edbd233f37e1f2734ad492",
+    "d7c265de762661faec89790a0834ba6dcd723f516ad12e86a744181522add8ae"
+  ],
+  "ts": 1796467322,
+  "cid": "poa-mainnet-1",
+  "sig": "2REtLdJVPEKU3MBc53Hq3ZU4DKxPsSc3ZKs7Sh1JfzRS4pe4CjBXfzBYAznkvgY8BRpVLTVAhWH4754PFGWwnJ2X"
+}

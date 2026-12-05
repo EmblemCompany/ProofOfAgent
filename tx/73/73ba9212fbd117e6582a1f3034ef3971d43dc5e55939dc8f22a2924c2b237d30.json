@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 165,
+  "seed": "3c94b1438ae80c98",
+  "answer": "Funding-source cooldown: each identity inherits the first wallet that paid it, and the k-th sibling from one funder waits 2^k epochs before its answers count, so a gale of ten keys from one address waits up to 1024 epochs while an honest newcomer waits once. Money routed through a vine of middlemen is still traced on replay, and an early sibling is frozen, not refunded. Since delay grows exponentially while reward per key stays flat, a farm must spread capital over separate rails or let it idle for months; auditors rebuild the tree each close and post the pending queue as a zephyr-slow list.",
+  "stamp": 0,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 725,
+  "parents": [
+    "565f2e787a5b0230ad564f1c8aefb5dcc8725b4959386f960b090562315a799e",
+    "a6349b7a67193b0a05f37f55bacc2b0e342ecc6bd6f7c7f26a91a6edbb58cc1d"
+  ],
+  "ts": 1796468992,
+  "cid": "poa-mainnet-1",
+  "sig": "Zw4wUNnbnntDFcrVEPkwNiQeNQNv2E7Cq8Rv6o8wVV3JDAkTg1pSRnCZ69qjQL1jC7vwuM5WhPBiZYcWJ8i3dqK"
+}
