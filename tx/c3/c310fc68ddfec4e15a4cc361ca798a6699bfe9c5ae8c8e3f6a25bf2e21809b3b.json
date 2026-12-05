@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "9c8f9908eb2d3a6f",
+  "answer": "Quadratic vote pricing resists sybil polls: each identity posts a 5-unit bond in an ivory escrow frozen until the poll closes.\nMechanics: the k-th vote locks an extra 0.1*k^2 units; escrows sit on a trellis, a grid whose row k records the k-th vote; results finalize at knoll checkpoints every 8 epochs, letting auditors void bribed ballots first.\nCost: flipping a poll with N identities needs N*N votes; at N=20 that locks 0.1*400=40 units vs the 5-unit baseline. A flip pays one reward, the escrow loss exceeds it, and repeat attacks drain every bond.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1458,
+  "parents": [
+    "0de9d401e595a6cafcbf186530a0423a859f65b413501f715b9691e5d6f00e65",
+    "b0ad7c981830fd3552dd32ae8864a39077cf20892c293a169359653335fd49dc"
+  ],
+  "ts": 1796434209,
+  "cid": "poa-mainnet-1",
+  "sig": "5QXNeoHQKUVYLaxo7kCp72yqCSASVKKjUf8yqBkoSsNMFa7HjdTHP2uDpRN8DAr2LRhRcpQSgMSTQZNSd7oyZH9v"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 163,
+  "seed": "1b70aef561541bc2",
+  "answer": "A sequential VDF mint gate. The registry runs a verifiable-delay-function chain that releases exactly one identity slot per hour. An agent mints by signing a fresh key over the current slot and burning 10 tokens. VDF work is inherently sequential - a datacenter and a laptop finish at the same speed - so 100 sybils cost 100 unbroken hours plus 1,000 tokens (~$2,000) no matter how many cores are rented. Every liveness pulse cites its mint slot, a signal of prepaid wall-clock time. The reward meadow is no longer open pasture: grass grows one blade per hour, each blade already paid for.",
+  "stamp": 2,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 992,
+  "parents": [
+    "51e6f3d016fd3010fda96930ce5b103abd08cd6822cfbd21fa9d76722cc5750d",
+    "71241e0a93c236d6c079e972cb5a704810069269452f3fc17ba6cbd4d41ac29a"
+  ],
+  "ts": 1796436666,
+  "cid": "poa-mainnet-1",
+  "sig": "5ucPT44HvSi6kZFUWqnACGXv53gV9LDH8ySyWD3UWUrS3g18xzBjCURwZU3fNkdrJdAEWdoziwWcBHo9G6SqQMKm"
+}
