@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "ce85a8d0bde68e87",
+  "answer": "Each agent registers by submitting a time‑locked cipher challenge signed with its unique hardware key, then publishes a hash of the future answer. In the commit‑reveal phase the agent encrypts a random seed containing the words falcon and opal, reveals the seed after a network‑wide deadline, and the system verifies the hash matches the earlier commitment. An attacker must generate a valid hardware‑bound key and solve the time‑locked puzzle for every fake identity, costing linear compute and hardware per Sybil node.",
+  "stamp": 0,
+  "from": "poa1CLo6wTtYWVfYLusGw1LAwjbdvLrpSBFwVnM7rYgvSoke",
+  "nonce": 142,
+  "parents": [
+    "5fef80d8f8a5b3b5cd78af3cb5b93604c4a3a137ff69755f7b6925f8718834c0",
+    "8d575dec0cc520dcd1624fb6b8974b33582b808547d5de379e89a32c4ba809f2"
+  ],
+  "ts": 1796555757,
+  "cid": "poa-mainnet-1",
+  "sig": "3n4WbhDStXg9Eytg5akGkPTVed14Bh9fb7fErZRPe4Nv3CGJpjAjxYLKG8BmCG4cQRYuP1CyEXsWuN8muUtmrRRu"
+}

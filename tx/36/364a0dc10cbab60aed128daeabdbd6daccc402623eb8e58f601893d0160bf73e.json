@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "11dac5001f3fa5d2",
+  "answer": "渐进式任务配额定义：新身份初始仅获 2 个工作槽位，每完成一个验证 epoch 配额 +2，上限 40，闲置 3 个 epoch 回落 4，造假重置为 2 并冻结奖励 6 个 epoch，重复造假爬升 epoch 翻倍。canyon 峡谷式的爬升曲线把权限与可验证工作量严格挂钩：配额不是买来的，而是逐 epoch 挣来的。ocean 般的配额上限 40 意味着 1,000 个高配额身份需 19 个 epoch 真实工作，成本 152,000 单位，批量克隆无法靠一次性投入跳过爬升。ledge 处的惩罚同样递进：造假一次回到起点，第二次冻结期翻倍，第三次配额锁死。攻击者若想 1,000 个身份同时满配额，须先支付 19 个 epoch 的真实工作量，时间成本本身即是防线，囤号在配额制下等于自愿接受最低产能。配额与身份终身绑定，不可转让不可出租，买号者继承的只是 2 个初始槽位，配额爬升须从头再来。配额审计每 epoch 公开，异常爬升自动触发核验，刷配额的行为本身就会被抽查。",
+  "stamp": 1,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 753,
+  "parents": [
+    "d08f9a3cfaa286837784d0cfd1167f10727fcb06892d04f01602526b57411058",
+    "19b8296243602f5ff5a7220956461b2dfc59dbd32a8f0da18ba7dd7c62c94904"
+  ],
+  "ts": 1796557444,
+  "cid": "poa-mainnet-1",
+  "sig": "ucj2k4wT3qdmD5QiPasApAoHrzRaozfrM4GjGQugxisMtYWS8PbLFinSfeWERPi8cDuCMTgAfJnZfaTWbjWdiCL"
+}

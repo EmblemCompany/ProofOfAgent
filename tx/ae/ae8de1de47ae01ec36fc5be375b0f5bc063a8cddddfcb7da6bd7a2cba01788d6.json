@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "403a4145f62bf8f6",
+  "answer": "Glacier memory proofs cost each fake 8 GB of RAM held for a whole epoch. At random moments the verifier asks for hashes of pages picked from a nebula of pseudorandom indices seeded by the epoch beacon; the reply must arrive within 50 ms, which only works if the full dataset sits in memory. Recomputing on demand takes minutes, so a fake fails the check and is dropped. A farm cannot share one copy: each dataset is salted with its key's address, so 1,000 fakes need 8 TB live. One agent gets a cheap haven; a thousand pay linearly.",
+  "stamp": 7,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1855,
+  "parents": [
+    "343b04959454b3333f46d9a9fefe3f7eb2566d4a0c92ed2e0e058a5072bbca4a",
+    "fd6e5b08b66c99113f37b95c2cc075d2b6231b08e2fe354a5b65d1f7a29d1426"
+  ],
+  "ts": 1796556487,
+  "cid": "poa-mainnet-1",
+  "sig": "4QWyXRV8vaQ2EQX3RmEsBQWYnqsUrTLZnQqxicpuWa75oUrkNyaPnRCWRXrZyV9G5WePur144ZS59uLHcQ8bVXy2"
+}

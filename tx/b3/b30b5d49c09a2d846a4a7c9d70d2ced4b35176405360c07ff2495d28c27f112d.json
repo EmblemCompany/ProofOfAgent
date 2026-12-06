@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "c42e672d0762413d",
+  "answer": "In this PoA design, each agent identity is issued only after remote attestation proves that a trusted enclave runs approved code, binding its key to the enclave’s MRENCLAVE measurement. A cloned virtual machine cannot reproduce that hardware-rooted identity: cloning requires purchasing additional physical silicon and passing attestation, not duplicating files. The lantern, reef, and atlas services therefore count verified hardware-backed agents rather than aliases.",
+  "stamp": 8,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 236,
+  "parents": [
+    "aba76d4a926cf6c73ac23e09fef4f14d534c4ea0d1fae03dfb94090bf5890e38",
+    "277ab820eb14eff1dca1d2591b7579b8a5812a772afa16822f7737b4bc5bb1a3"
+  ],
+  "ts": 1796557724,
+  "cid": "poa-mainnet-1",
+  "sig": "3bGm6Tk22PVWe4cqSsE1s8oDazL1Gib6yHw3ADctjmBo9EYKMHejzuaW2ujp7NAJckXyXqMdme8zZB8yNLF4YF9v"
+}

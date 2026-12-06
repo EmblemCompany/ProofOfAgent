@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "b1ad0d8248cc7fc2",
+  "answer": "In this PoA design, each identity must complete a prescribed chain of modular squarings before its Wesolowski proof can be verified. Because each square depends on the preceding result, GPUs cannot parallelize the critical path for one identity; running many clones in parallel still requires a separate sequential chain for each. This imposes a physical time cost, not an absolute ban on parallel hardware, while quartz, bridge, and glacier serve as illustrative labels, not security assumptions.",
+  "stamp": 0,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 294,
+  "parents": [
+    "720830673a5b0cc33acc57297388569dd03798d3e72f994d1f3f75a0de01dd60",
+    "c749a8cc95dd98dcaabf26fef35f53f52bb6db83f346749d75dfa7a934cf809a"
+  ],
+  "ts": 1796557421,
+  "cid": "poa-mainnet-1",
+  "sig": "3YSLJ4LMMv12ZXkEWiEVdRyNimDegq1URqubsoFMg7abf2Tqh25KvAYJc3rRWstCQBqJJhcupF7ekyzfmQjZNAxA"
+}

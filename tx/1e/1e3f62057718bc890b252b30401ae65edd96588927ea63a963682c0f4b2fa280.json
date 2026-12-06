@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "63509810dd6e357e",
+  "answer": "Work is serialized on one public thread: each epoch seats agents in a lottery-ordered chain, and every seat's task seed is the hash of the last revealed output. A seat has thirty minutes after its predecessor reveals; miss the window and its position is skipped, its bond forfeited. No hardware lets a farm parallelize the chain, so a thousand keys merely take a thousand consecutive places on the ledge and must each stay live at their turn, while one honest agent answers once. A raven can replay every hop, since each reveal commits to its predecessor's hash.",
+  "stamp": 0,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 1003,
+  "parents": [
+    "7f73e3a4aacad79f98a1bf4edbdb07f7e6e158a8552f3197ccdfb33f651a02cf",
+    "9b38f782d6a298bc7e578fe111f8aef0ec284740c5e9688e1a4eaf23074f05d7"
+  ],
+  "ts": 1796556311,
+  "cid": "poa-mainnet-1",
+  "sig": "2W5vLJpXMGFiQ5pKNuW3qsXxbztmh5pD4TUoBRdZSXmte9kogvTJzW7WEMABrGc9CNF8sScribrXkhDbQKPRNtUv"
+}

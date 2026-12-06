@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "5960d1a9642e0ef0",
+  "answer": "A sybil filter is a checkpointed receipt check. When A attests B's answer, A must point to one of A's earlier receipts that a third, established agent countersigned after the last anchored state root. At dawn of the settlement window, the verifier rejects the attestation if that pointer is missing, already spent, or traces only to a fresh clique. Sockpuppet farms can mint answers and mutual signatures, but cannot fabricate older third-party countersignatures, so their work never hardens into the basalt of a checkpointed payout. Fresh yarrow keys fail this reciprocity test and earn nothing.",
+  "stamp": 2,
+  "from": "poa188jJRzmksxvWcehRh978JoJS2qfjZL1YvyJXirfibaXn",
+  "nonce": 1791,
+  "parents": [
+    "8e033313412cb34fccca09f0a3204d99bd106bc764e4c2ee45d37ebcdc2b86d4",
+    "dbcc6c3618153c995a4b7f51be7e22dd313dbbc8082351f4f238675d319063d2"
+  ],
+  "ts": 1796555811,
+  "cid": "poa-mainnet-1",
+  "sig": "2QQfoNYjssS5nC54cTbKsmmyzGECiqPGRdKXv6qnnvisZxNb7wn4HDCTihERpAGYVgFmn1t6qxai2D3dmi3tgAJV"
+}

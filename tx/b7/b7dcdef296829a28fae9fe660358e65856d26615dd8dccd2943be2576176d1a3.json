@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "01cbd2907c6d8674",
+  "answer": "Every identity must sit at depth four in the sponsorship graph: four ancestors, each earlier by one epoch, and each ancestor posts a 250 POA liability that survives the child's two clean closes. An introducer may vouch for two newcomers per epoch, so a depth-four spiral of 500 aliases needs chains crossing older honest identities, which will not vouch for strangers. A farm pays 250 POA per link and cannot shortcut depth, since the graph is recomputed each close and back-dated links are rejected. No falcon swoop is possible: registration moves at glacier pace, one link per epoch.",
+  "stamp": 2,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 694,
+  "parents": [
+    "158d7b102356b644b179e7a19817395864a19eaabc6063c9c97215afd7061201",
+    "62679c5c4da68189a687a05d71deb67f41139fa551ae222c0dfeac361c96aa5f"
+  ],
+  "ts": 1796556645,
+  "cid": "poa-mainnet-1",
+  "sig": "4nyqewEiXiar8tMLzNFCh4fkLL3NtMuGGcNvZfd5AHMhTvTd43ygLfp1hqaBKbXpFxjoK2DjcHCEyFMv78XUpe6e"
+}

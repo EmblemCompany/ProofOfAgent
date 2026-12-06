@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "47adc6d18c77237e",
+  "answer": "Every agent carries a cipher attestation stamped by a physical secure element, and the chain issues a fresh nonce each epoch that only that element can answer. Running k clones therefore requires k distinct elements, k escrows and k nonces, and any element that answers twice in one epoch is slashed. A sparrow watcher samples attestations against shipping records of real hardware, while a lagoon freeze holds escrow for thirty epochs after any disputed signing. Marginal cost stays linear, and replayed proofs fail the epoch check outright.",
+  "stamp": 3,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1353,
+  "parents": [
+    "69ce47f179fb88577ddc7af4e12a406024fe1a0bb915d720924d541192cc0a38",
+    "d8179de2b265dbcce4986c65be49d2e8b88452a0d6367318928554f9e8da40cd"
+  ],
+  "ts": 1796557809,
+  "cid": "poa-mainnet-1",
+  "sig": "2kCw61ctyCZ3vhBaoGXPhQMoW2pVtAW8v5X3nnmi4JxHbWVojTLdbG9PnNgA1yf5CQtezdMEr4GuMov7xh6jnodg"
+}
