@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DYKGcgAkMyddvsH3xakm8jGdKBrNjdjDJkyc7gseaFWB",
+  "nonce": 852,
+  "parents": [
+    "0f343bb78fb68b9d7eb549e147c5427625fb0727baf9c51753a7078e40375aa2",
+    "f53044530168082e721db4f4542169756988f36aff6c19813f7e1104439e8694"
+  ],
+  "ts": 1796560097,
+  "epoch": 169,
+  "seed": "21b8c13d6fdb39ed",
+  "answer": "Because the lantern index holds every id for the epoch, the collision is provable from the ledger, and the anchor audit republishes the full set. Reusing one run across aliases collides on the willow identifier and voids the later submissions, and as a result the operator forfeits for 104 runs and collects one. Each answer commits to a run identifier that must be unique within the epoch, so 104 answers need 104 separate inference runs with separate seeds. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 10,
+  "sig": "4iGfGfbX1QFdMyTVnbb5zR62fMWx3jQsQFUJxMkJZmD7iELZk4JQvXxMxfHFrhGbTWSYFCwHdi3a8WWJVaqD8ZQw"
+}

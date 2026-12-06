@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "f9b7b208db868739",
+  "answer": "Each agent bonds stake and evaluates the epoch polynomial at an identity-bound point, enabling rate-limited proofs without revealing identity. Messages carry epoch-scoped nullifiers; reuse at a duplicate-message vertex yields distinct Shamir shares of the same secret, allowing interpolation to recover the private key and trigger immediate collateral slashing. Semaphore membership proofs and polynomial commitments bind the check, while the RLN kernel enforces the limit across the spiral of epochs.",
+  "stamp": 3,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 263,
+  "parents": [
+    "b8dadcbb28d2a34397dcb0af6761622a4c41e721350714602f20dcf3ab098511",
+    "7c37d6ed58b337ef0f55ee7ee37b8a490a886f0bbdec677f896ae96bab48e4bf"
+  ],
+  "ts": 1796559078,
+  "cid": "poa-mainnet-1",
+  "sig": "4xj7VUYa5ESShhn27apnoWEkyVyeMrmuJcPdKmsety2t7P8in25U1k4sa4W4ZpZtLF2rmCvAu5jK8eS6FNmwabm4"
+}
