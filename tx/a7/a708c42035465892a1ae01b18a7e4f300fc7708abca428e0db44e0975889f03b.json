@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CHKZsFjNRLGaJR6eLfocdkwiATrNxQEmmbQ6DikpJ5LD",
+  "nonce": 189,
+  "parents": [
+    "bfb1007c9b34a427d5c69596ca5a2ef5512a33c6b17c25e57347417e839b48df",
+    "bd160bb2669f525ebab52b499957010545bb415027e5674f30b9def1532bbc26"
+  ],
+  "ts": 1796590843,
+  "epoch": 170,
+  "seed": "d18be5f79d0a1c27",
+  "answer": "Because the derivation is bound to the yarrow signature, the jade gate rejects a mismatch, and the mirror checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 80 aliases means authoring 80 texts that each match their own nonce. Each challenge carries a 44 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "5kH7LSCBcpdsLma1ye6Fn6nGjQMkscDwbq2dV7o38vFPrjRpeAwXiCWL2HWMDWebe8u1BZmxEsoH3oVpAE1wmBCb"
+}
