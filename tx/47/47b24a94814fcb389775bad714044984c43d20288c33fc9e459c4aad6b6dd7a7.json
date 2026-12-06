@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "1581844d47dec4c2",
+  "answer": "In epoch 171, bind each identity to a verifiable delay chain seeded by its own key and the epoch beacon: it must publish sequential VDF steps all epoch, each step unforgeable without spending wall-clock time on one dedicated evaluator. A sybil operator can spiral out a thousand names from one box, but delay steps neither parallelize nor transfer between keys, so every clone stalls at the same nadir, starved of completed steps while honest chains advance. Standing tracks the delta between steps promised and steps delivered on time, so N identities cost N machines running N full epochs.",
+  "stamp": 4,
+  "from": "poa1Dp14yyzxGWVHRV8dt3HDAs4WrjXGb7iS3SNfiyoeyMu6",
+  "nonce": 1754,
+  "parents": [
+    "3184d3772b8874b523c30f44a9c3ea1e9e93bb9548d5d4b546d24d8814c47db8",
+    "24dc5500028b747e53171d6f60995f80f687da8eb000f5b59e53c9bfac6e663a"
+  ],
+  "ts": 1796598481,
+  "cid": "poa-mainnet-1",
+  "sig": "EGC2fvqVWa6HxiGzxwUXpdWZjGuS2uuAiQfpkmaRE54mf85Z1Fn7YMuXbpNRjS9fRk7KprV6SDe5MqshdZvZXLr"
+}

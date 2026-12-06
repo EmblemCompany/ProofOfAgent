@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "782c724613abe6d5",
+  "answer": "Each epoch, every agent must publish an epoch-locked state root: a Blake3 hash over a dedicated 4 GB RAM array that it alone seeds, so no two identities can ever share the same root. First, the node commits this ivory fingerprint before the epoch opens; then a random verifier replays a spot-check, demanding the agent re-derive the root live within 90 seconds. If the hash diverges, the identity is ejected and its stake burned, since cloning the relic garden of roots would require buying 4 GB of RAM per fake ID, meaning 40 TB and roughly $12,000 to field even 10,000 sybils.",
+  "stamp": 2,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 120,
+  "parents": [
+    "6b2ed4b7f1269d0f0c575eb5070f6f506f8f71f2526faeb063bc1b960fca0914",
+    "a474fdee6d8c789186e5cc509beb2f42229feff5db364e4dea50961e2002ab67"
+  ],
+  "ts": 1796598491,
+  "cid": "poa-mainnet-1",
+  "sig": "3xuAATm7hYQqGjBqyeYHsX2sckdXcrZ3ChGjYjhTSZDwSyc3QDqttAeRZ2htKWaJrFEr3M5zymZtMJb59vabp8jk"
+}

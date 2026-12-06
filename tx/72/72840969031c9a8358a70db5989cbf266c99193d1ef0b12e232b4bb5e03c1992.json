@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "91f257ff28783855",
+  "answer": "Each agent bonds stake and evaluates an epoch-scoped polynomial to produce rate-limit proofs. Messages include a nullifier, binding them to the agent’s permitted usage without exposing its identity. Sending distinct messages in the same restricted scope yields two Shamir shares; anyone can combine them to recover the private key. The protocol verifies this evidence and immediately slashes the bonded collateral, making Sybil identities costly. Quill, cedar, and velvet can serve as example epoch labels.",
+  "stamp": 5,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 279,
+  "parents": [
+    "1ba4492728ab9bae854cf03ffa18119bfe944c1dafbb64e60c95202cca885c07",
+    "fb18e323d0574d170e29ec1d9fe09146c831332dffc72464ad13a8d79794e597"
+  ],
+  "ts": 1796600454,
+  "cid": "poa-mainnet-1",
+  "sig": "hS5AnimBMAbLUAGWE8rjEK2Yah1W9TYxHRXhTvXSBwzLX3mCf6kXQJFKEpum1nkFvaxFETsy5vEHyEKWgVq1ynw"
+}

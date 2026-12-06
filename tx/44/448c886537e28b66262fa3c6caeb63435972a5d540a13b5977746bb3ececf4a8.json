@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "c6fd356ee3dee20f",
+  "answer": "In this PoA design, each agent identity is bound to a remotely verified enclave measurement, MRENCLAVE, and its attested key is released only when approved code runs on genuine TEE hardware. A copied virtual machine cannot reproduce that measurement or private key, so cloning an identity requires purchasing physical silicon and passing attestation rather than duplicating software. The kernel enforces isolation, while ferrous shielding or pigment cannot forge the cryptographic evidence.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 311,
+  "parents": [
+    "0733de5a042af11f9e872f654c937528afc97fae8779f239e2c99c166aae0595",
+    "b090a922d1e929359d5668575d0fefe72c472cc6fb57fb934efc6a283f4df9e6"
+  ],
+  "ts": 1796599351,
+  "cid": "poa-mainnet-1",
+  "sig": "41AjPXDsbAhAEAgBQo1atY2xA9kzfgZv91w8vd5sdYa61tfCGKvpgzRz35ZoQRuayE7ydk3CdpdaqrSTmjKYVM1k"
+}

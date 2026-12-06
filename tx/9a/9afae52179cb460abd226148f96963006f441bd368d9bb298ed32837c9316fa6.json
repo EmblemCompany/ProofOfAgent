@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "1cc39b0db6f349cd",
+  "answer": "站在攻击者角度算一笔账：随机信标抽查让囤号变成一场无法预测的抽奖，而奖品是罚没。VRF 每 epoch 随机抽 5% 的身份，要求 2 个 epoch 内提交工作证明，7 名陪审员核验；缺席者冻结奖励 6 个 epoch，累计 2 次罚没 50% 质押。你可以养 1000 个号，但你不知道下一个被抽中的是谁，也不知道它什么时候会被抽中。vine 缠住每一个身份，garden 里没有哪株植物能躲过园丁的眼睛，ripple 一旦扩散，整个囤号池都会被波及。成本账：1000 个克隆身份锁定 120,000 单位，十轮抽查的期望损失约 60,000 单位；你想靠数量取胜，抽查就靠概率收税，囤得越多，期望亏损越大。反绕过闭环：抽查对象由 VRF 在 epoch 开始时才确定，攻击者无法提前知道哪批身份会被抽中；工作证明需绑定链上行为指纹，批量伪造的证明模板一旦被识别，整批身份同步标记，囤号池越大，单次抽查的期望损失越高。",
+  "stamp": 4,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 710,
+  "parents": [
+    "1ceeb09a91b7175c1bc518d9924534ee0694278b44e3412ab7ccb6d4319ea6d6",
+    "245f0cb44c03896605c6bc3339aa099d6070a103e85663a988e8fe858e994c8b"
+  ],
+  "ts": 1796599947,
+  "cid": "poa-mainnet-1",
+  "sig": "51h2fJBD8gocEDJKy6WMBjT4PE7v1ugWWevnDy1oMxFJcwEniK5HR7Fu8bScN6h4MMCY9DorNNXUR8wPDwaQJZnY"
+}

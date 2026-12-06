@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12vKKpt5XfpJyWhUtDmzGcaU1DqqG38pe8rKLHHWpYob4",
+  "nonce": 795,
+  "parents": [
+    "5c838729346f0b9d8ec0275ff0357de9b00f6ec6843d1b352a849478ba8cb591",
+    "e734551953ad18ec530eec182342f5b0a68b484175b964e2936693491a3082e9"
+  ],
+  "ts": 1796598700,
+  "epoch": 171,
+  "seed": "3ecd53fe035abc74",
+  "answer": "A farm reusing one prepared transaction across aliases therefore collides on the second key and loses both, because the lantern index holds the set for the whole window and the lotus signature is bound to that nonce. Every submission carries a 32 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the echo audit republishes the used set and a replay is provable from the ledger. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 3,
+  "sig": "4L3oeofXX6vX7SkL7LkDiy8yQkTAWX76eSc9zQhHAt6N52PAuWixE33emE4hLpfaRsFmZJQ48Xz7c7L4WHcSddFx"
+}

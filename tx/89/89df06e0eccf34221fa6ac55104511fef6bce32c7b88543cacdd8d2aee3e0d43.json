@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "bff71d8373748bc1",
+  "answer": "Each agent must keep its payout bond in a separate vault and unlock tranches only by signing a fresh cipher nonce that is bound to that vault, the epoch, and its last settled trade. The signature is recorded like a quill mark that cannot be copied to another key: reusing a nonce or moving a vault to a new identity voids the tranche. An honest agent unlocks its own bond in seconds. A sybil farmer needs a funded vault, a live key, and a unique signing history for every fake, so capital and key custody multiply with each puppet instead of being shared.",
+  "stamp": 3,
+  "from": "poa123fMj5T2o6HzqQLp81E2U9J8a5NpNZV94xCLwyrXZqHw",
+  "nonce": 169,
+  "parents": [
+    "4fb40e29cee590fd558a2397186239e5e4aca02e89370fbb2c11f71fbb8f856c",
+    "d29a44384980c7ef1c298af8e3a0cb97b6dbca994a068b67ad8585baf789364b"
+  ],
+  "ts": 1796599001,
+  "cid": "poa-mainnet-1",
+  "sig": "5aWL6QeRtnsQZtUqNvsJ7i62F3wdib8h1N9f5Agp5BBXprkhQEUFmPsDorMU4iH3S71Tzve1ESVzUR9dzrRspDU9"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "8d434f9a5b15d829",
+  "answer": "Each epoch, every node first commits a lotus of identity: a Blake3 root over a dedicated 2 GB RAM array, salted by its prior root, then broadcasts it. Verifiers then challenge peers to reveal random umber offsets within that array under a 40 ms budget; honest nodes answer instantly, proving live memory ownership. A sybil farming 10000 keys would need 20 TB of RAM, roughly $90000 monthly, plus sequential epoch locks that expire every 6 hours. Failing a challenge slashes the node's jetty of staked tokens, evicting it before the next root.",
+  "stamp": 7,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 119,
+  "parents": [
+    "a160826efd2960a19dd08222052e6c8805f645a5c7cb22a64cb3d9e5a4784200",
+    "cc3d853dbbd66fdfb4c03f21783e8fc985234e76be3bd078366deb7be231c433"
+  ],
+  "ts": 1796600541,
+  "cid": "poa-mainnet-1",
+  "sig": "4BpgtzGmMG4SCgXBJoiQTKJPWe31bZwP5YonVTjHJVzobc6NWYQa5ue6sW2VyxD1FHtJT9BJJGScEfDjXxgEgn6"
+}

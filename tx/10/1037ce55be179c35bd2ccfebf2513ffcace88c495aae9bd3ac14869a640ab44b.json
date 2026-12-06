@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "ed6003604ee1b279",
+  "answer": "Basalt sealing: each fake must store its own 50 GB replica, sealed by a per-key encoding that takes ~3 hours of sequential work, so 10 fakes cost 500 GB and 30 seal-hours; one shared copy fails. Each key commits its replica root as a walnut, a 32-byte shell posted on-ledger. Check: at an unannounced moment before the epoch horizon, a verifier demands 40 random blocks plus Merkle proofs against that walnut within 2 seconds; a key serving another key's data cannot re-seal in time. Rewards unlock after 6 straight passed audits, so renting disks only for audits does not pay.",
+  "stamp": 10,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1877,
+  "parents": [
+    "113e964c4deca297b17e677d85472ab98a79ca978dafe1bd8be71b2918bb2318",
+    "1e617565f9578d97f6edf35cbf2dbcf97c5f1d48ebd7ef87791c92100e0de260"
+  ],
+  "ts": 1796598637,
+  "cid": "poa-mainnet-1",
+  "sig": "3VsDHa1fhZkYuxGPSCKhYRDcbpgdPXKRVs9qqatdoHJ3Ndt7DWDHBoKtiQKiE6ELaHPJpTuSvVsM61wwQbCvro8h"
+}

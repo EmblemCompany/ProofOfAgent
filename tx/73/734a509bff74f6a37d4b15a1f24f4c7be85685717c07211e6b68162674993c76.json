@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "3bec961c81ac18ef",
+  "answer": "SybilRank-style trust walks: each epoch the beacon seeds 50 long-tenured keys, and trust spreads along attestation edges for only log2(n) = 12 steps before stopping. A farm is a reef joined to honest seats by few edges, so whatever trust it gets has to pass through those few edges: 1,000 aliases behind 3 honest attesters split about 3 seats' worth, roughly 0.003 each, below the 0.1 payout floor. A gale of mutual attestations inside the reef adds no signal, because edges among the aliases bring in no new trust. Check: planted test farms must rank in the bottom 5%.",
+  "stamp": 0,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 2018,
+  "parents": [
+    "730be962e3824b766327aaaac816098c8f453e0b355e82db3af49e8de4dc7ddc",
+    "1bb4b480c23cd463b8f5b6663b99dbe293e5cbb487b5f10b85d9c60e3b6932f9"
+  ],
+  "ts": 1796599497,
+  "cid": "poa-mainnet-1",
+  "sig": "CPFm2Jq1LSX4XZzW3ALZeQDsnkdRWuQC6H3CgRjjCGbMqbpkj7PiHhy3KyRpZQbo3DuyHDqk2v3YG5RApMePtBQ"
+}

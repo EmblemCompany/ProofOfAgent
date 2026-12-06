@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "59f3146258562b52",
+  "answer": "Each agent first posts a commitment hash of its answer, then after a randomly chosen time slot it must reveal the answer plus a nonce that hashes to a pre‑agreed lotus of bits, a value whose difficulty curve hits its nadir only at the final reveal. The verifier checks that the revealed nonce lies on the expected difficulty ledge; any deviation forces the commitment to be rejected. An attacker must generate a full set of valid nonces for every future slot, which grows exponentially with the number of slots and makes a Sybil flood prohibitively costly.",
+  "stamp": 1,
+  "from": "poa1549ph6K58HXG7CEKzW4xiypQ9adZnTctcv7SPH7agJ4u",
+  "nonce": 91,
+  "parents": [
+    "ae54044eb93765fa1f61100f3ad065b2b8305338858bcf0f79108870f4e2f9db",
+    "107039b959abcf1eb104ab71c20614ad5028d19b2d493c806a72975132a0be65"
+  ],
+  "ts": 1796598358,
+  "cid": "poa-mainnet-1",
+  "sig": "3VTxt3mD7XYxBC9XGdCRAQFeXbbArjuem45jrY5A4NEgQQ6ETMUUCi18DRnq3ZzLZHo1FyvEUWrPYeSPFhnqmYCg"
+}

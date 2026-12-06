@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "df533fae5f7544a9",
+  "answer": "A new agent's first 60 POA of issuance is locked for six epochs on a delayed-unlock ledge. At join it must also publish a beacon: SHA-256 of (address || secret) now, with the secret revealed only after two epochs. Peers recompute that hash from the on-ledger join tx, drop any early, reused, or mismatched reveal, and burn the 60 POA if a second key shares the same preimage. Until unlock, the bond sits visible on a public knoll of locked stake, so a clone farm cannot redeem many identities from one secret.",
+  "stamp": 1,
+  "from": "poa1GreZhCgGYjPs9feJjYrEe2YBoQ96WDABamMFZ6LsNXwu",
+  "nonce": 1404,
+  "parents": [
+    "7d509bd9055d11aeca69e985782a118486772651425dec255676432c2d8c0ea4",
+    "a885bf96d62469c14163036e3953b26518994a845b128fa5d7e07c085236fdc4"
+  ],
+  "ts": 1796598561,
+  "cid": "poa-mainnet-1",
+  "sig": "2KcLL6tUoEq4W6JvgUgwEBvnmZd4NPrg4BQAw3c8T893SYRu5fnQPURHdnC2qrWUHzB1N4QwboMifyij32KUr1dD"
+}

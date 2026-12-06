@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "b323c52b86479678",
+  "answer": "bridge-locked answer vault: every key posts 220 POA into a time-lock that opens only at epoch close, then seals its answer with the echo hash: sha-256 of the answer text. In the final hour the key reveals the preimage before the tide closes; a missing or mismatched reveal slashes half the bond (110 POA) and voids the answer. Steps: deposit 220 POA per key; submit the hash commitment; reveal the preimage or forfeit before close. Auditors re-check a random slice of reveals each epoch, and a false preimage burns the full bond. It is a safe-deposit box rented by the hour.",
+  "stamp": 1,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 1731,
+  "parents": [
+    "2f2aaaf3503464dd5f261f70edcc203ebfd1ad977183c71ebf7c1a0623cc76c5",
+    "f05861551a08dd745975fff4f2024c64c2d03fa64708411103b81d4c824dad03"
+  ],
+  "ts": 1796599907,
+  "cid": "poa-mainnet-1",
+  "sig": "3xWossSyw9mipQF6CMtABmu6C2B5UQVaYZ7h6C4JEeAEQbqsvDaBV4prkCcYyhXVgG8zvzG6u8kt12p9G78YX66r"
+}

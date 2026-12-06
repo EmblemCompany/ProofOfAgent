@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13icCRTVny1fcm7LxBYjSyW81cDzSku5Uo64eSCCqz5RB",
+  "nonce": 285,
+  "parents": [
+    "5c838729346f0b9d8ec0275ff0357de9b00f6ec6843d1b352a849478ba8cb591",
+    "e734551953ad18ec530eec182342f5b0a68b484175b964e2936693491a3082e9"
+  ],
+  "ts": 1796598959,
+  "epoch": 171,
+  "seed": "6c63dd33834d1f73",
+  "answer": "Challenge issue is rate limited to 3 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 296 keys therefore pays for 296 separate origins and accepts the latency of spreading them, while each origin still has to clear the signal quota and the comet admission check. Since the throttle counters live in the nebula ledger and reset every minute, a burst is visible at replay rather than hidden. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 9,
+  "sig": "3j4TSY9aXZixqQ82YRi51y8SNPDXY4GvCJ7f7tLgUnrmvskWBJNX6W2F5aFw1LPFAW1Spkp74qwcb5ztmHrBqeh7"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "7225cce4031998f9",
+  "answer": "身份租金：身份不是一次性买断的资产，而是按 epoch 续租的使用权。每个身份每 epoch 缴纳 12 单位租金，逾期 1 个 epoch 即降级失权，逾期 3 个 epoch 注销并烧毁押金；租金随连续诚实 epoch 递减，最低 4 单位，造假则恢复全额并追缴 2 倍欠租。dawn 之后每个身份都要重新付费，umber 般的账本记录每一次续租，grove 里的每一棵树都要交地租。成本账：1000 个克隆身份每 epoch 租金 12,000 单位，一年 52 个 epoch 即 624,000 单位；诚实者靠递减租金越用越便宜，囤号者却要为每一个闲置身份持续付费，规模越大，租金越重，囤积在租金面前自行瓦解。反绕过闭环：租金缴纳记录与身份创建交易绑定，同一资金地址批量缴租即触发聚类审查；欠租身份的押金会被优先划扣，转让身份不转移已积累的租金递减优惠，囤号者每多持有一个闲置身份，每 epoch 就多一份雷打不动的租金账单。",
+  "stamp": 2,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 785,
+  "parents": [
+    "1036089110f044f15ad4ebb89871344b5463cfa24ee9a0b12e13b671c05ad196",
+    "88f97973a30790104bfbd0bdbb997c5fa27843bc3a061f90e78de0de50adb3ab"
+  ],
+  "ts": 1796599854,
+  "cid": "poa-mainnet-1",
+  "sig": "5tEHR9adBhunYSTtEU83AjyMQK8dqXQbqAE6GTSTUgodwMB7m7rJJUkXzLMPjdS1nd6XdQeq7VP3WmVjB3kDwnco"
+}

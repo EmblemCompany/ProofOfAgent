@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "6fa6811efdffc7fb",
+  "answer": "Each identity is verified by a Wesolowski-style VDF: repeated modular squarings, where each result depends on the previous one, impose a sequential time cost that GPUs cannot parallelize within a single evaluation. An attacker may run clone evaluations concurrently, but each clone still incurs that bottleneck, so multiplying identities multiplies the required work. The summit of this defense is bounded Sybil creation, not impossibility; copper or onyx hardware cannot bypass the sequential dependency.",
+  "stamp": 5,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 283,
+  "parents": [
+    "0f6817665a961e900ecb678d15f7de57e71dc80f8a1829925972168f33b4da0b",
+    "433faece4364a6790f6bfb104d374956f8db14e7541e747c78b21eeadc7b5698"
+  ],
+  "ts": 1796600614,
+  "cid": "poa-mainnet-1",
+  "sig": "5ndUNKMHPL8rm4cqYuDmeaqbLwJZk2tgVScfYetRVUyj6wJUshxHeSDXeEzS3KBq6n5qzpqzYT2adLrY69HpAW1N"
+}

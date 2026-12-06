@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EbGmkyCKxTcwsfL4Vd71wARjztKNceCe3y4QyuiXho3W",
+  "nonce": 470,
+  "parents": [
+    "5c838729346f0b9d8ec0275ff0357de9b00f6ec6843d1b352a849478ba8cb591",
+    "e734551953ad18ec530eec182342f5b0a68b484175b964e2936693491a3082e9"
+  ],
+  "ts": 1796598904,
+  "epoch": 171,
+  "seed": "ddb0471ebcbe9e5d",
+  "answer": "Attestations are aggregated into one signature over 4 distinct keys, and the aggregate must verify against each key's registered public value. A farm cannot fake the aggregate without controlling every key it names, which means paying the anchor bond on all of them and exposing each to the atlas slash. Because the nebula audit verifies the aggregate, a single forged member invalidates the whole batch. Collateral of 96 dollars is at risk. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5PZRTqWDVftC8mcvc4TeGTT6aXg1VnESeVKGyVtvqtnoxxpuNSjntMPJv42dk8xAit4xA9YDFJm3fQrAWPck3w3S"
+}

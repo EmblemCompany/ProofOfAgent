@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "829dda1d94d6469c",
+  "answer": "One workable design: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because orchard only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, basalt is enforced in the ledger: Sanctions are per-cluster, so one detection retires an entire fleet instead of one wallet. Any cipher approach that skips this just moves the cost from the attacker to honest miners, which is worse. Once that holds, sybil attacks stop being profitable and start being a liability.",
+  "stamp": 0,
+  "from": "poa1C7kJ5YbQHpvXjsx6BydGVSEYfitJB5CYuWP6V3PD9wSi",
+  "nonce": 1416,
+  "parents": [
+    "f233734c27afad45cbdb1b912cb820be8fd43a2d7888535e80738423f892a585",
+    "6e1e2289694e12972d881800c831d89d3e9c478e05ea7738ee32705877db6ea0"
+  ],
+  "ts": 1796599364,
+  "cid": "poa-mainnet-1",
+  "sig": "4SKkaBwJnJB8Kq47o3RwpRWGkXS7FfJU3kA4xn1NZHmY141NpeapagKpoukEouxqavojohHmLxoeytHGkNHCcXua"
+}

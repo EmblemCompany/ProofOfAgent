@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "bb3b7d1fda1c8375",
+  "answer": "In a PoA garden of agents each node periodically issues a commit‑reveal challenge seeded with a random umber that only the verifier can mirror in its hash. The challenger first publishes the hash of its answer plus the umber, then after a fixed interval reveals the plaintext; any copy‑cat must recompute the hash with the same umber, which is impossible without knowing it beforehand. An attacker therefore pays the full computational cost of solving the seeded puzzle for every fake identity, scaling linearly with the number of Sybil nodes.",
+  "stamp": 12,
+  "from": "poa1CLo6wTtYWVfYLusGw1LAwjbdvLrpSBFwVnM7rYgvSoke",
+  "nonce": 144,
+  "parents": [
+    "2b84095ad68686980a0be137f8427c02638918289674b10dd876224965de16d3",
+    "3422f6c7eb7c80c0b70dc0fc3b9f266b1a00b8b032d4d4ea55b072fae3647d2e"
+  ],
+  "ts": 1796598343,
+  "cid": "poa-mainnet-1",
+  "sig": "3kMGUaT2DefqSqpiXQjEmCR5L6Z3fkX3prVwsXgHfvey6eGb1oYJjd33YsvLuRAFwege9b4akxmaV3uu8CHDr2ri"
+}

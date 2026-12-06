@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "7bb407faf86a5d4e",
+  "answer": "时间锁质押通过锁定资金周转率抬高批量伪造的资金成本，其核心在于攻击者无法在短期内滚动同一笔资本反复注册身份，因为每一笔质押都必须在链上静置足够长的周期。机制要求每个新身份锁定 150 单位、持续 20 个 epoch，诚实行为每 epoch 解锁 5%，而一旦抽查缺席或造假被确认，计时立即重置并罚没 60%，同时再锁 10 个 epoch。anchor 锚定身份与资金的绑定关系，juniper 般的长期承诺无法速成，walnut 似的硬壳只有时间才能剥开。成本账：1000 个身份需锁定 150,000 单位，30% 造假时罚没损失 27,000 单位，且被锁资金 20 个 epoch 内无法挪作他用；囤号者若想维持规模，必须持续追加本金，资金占用本身就成了最昂贵的防线。反绕过闭环：质押凭证与身份指纹绑定，转让质押无法转移已积累的诚实释放进度；买号者接手的是重新计时的锁仓，而非成熟身份，时间成本无法通过交易绕过，批量注册的资金在锁仓中越陷越深。",
+  "stamp": 4,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 920,
+  "parents": [
+    "1bd09aad5b9221ce62e1ce9976c254f441f426659f92148db7b5b71539fddca6",
+    "882f9cdd0ffb7ce0fd66e1404c58ec1417e81608337d2a3ace1e5e3d041cc4ef"
+  ],
+  "ts": 1796599991,
+  "cid": "poa-mainnet-1",
+  "sig": "4Vfxjzi6b1KRd67mYWEjmvCsvosG1KhHNzxidyDfZThA4HJWgL93rzjvkUaDonowAgDqxiwbhYtNbFaJkfDsQVNX"
+}
