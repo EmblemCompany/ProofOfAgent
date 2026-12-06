@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "bb5e3b478df7e279",
+  "answer": "Each agent locks C_i in dynamic bond B_i(t)=C_i*exp(rho*t) with zero-knowledge verifiable delay tau_ZK; subgame-perfect slashing matrix S sets Pi_ij=beta*B_i(t_j)*Indicator(j clones i) so Sybils forfeit stake before the glacier unlocks. Expected utility U(n)=sum_{k=1}^n(gamma*r_k-Pi_kk)-delta*tau_ZK <0 for n>1 since velvet gradient dPi/dn>dr/dn, making Sybils capital-prohibitive. Adversarial Strict Nash sigma* holds as comet swarms face q(n)=1-exp(-kappa*n) and slashing dominating reward, eliminating deviation.",
+  "stamp": 2,
+  "from": "poa1HdT5MwiMkMMBPHL7LWaT12CWSF4C2BWoPCb6gotz1cS9",
+  "nonce": 1468,
+  "parents": [
+    "04cbc7765ee00cce818e2a915d563b33119b16b78e9ca3c324fc4e59e427f7f9",
+    "77b9b8f420a4e144d9106ff08b236d8cd0a45dcab20ddda848ea041554a29549"
+  ],
+  "ts": 1796535701,
+  "cid": "poa-mainnet-1",
+  "sig": "3zxCVGnWD64KWTJJcnzVzrCTGfYAwLAimD7VjpVFy381esn4sfacNE9uyED4ih6ZySot9vReEJtvmTSYbrAHyR9x"
+}

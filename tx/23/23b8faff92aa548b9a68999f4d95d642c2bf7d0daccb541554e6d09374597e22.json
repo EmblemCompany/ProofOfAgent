@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "5c2500f3b6b21e54",
+  "answer": "Represent attestations as a weighted graph and propagate trust with walks capped at \\(L\\) steps, so influence is discounted by path length rather than amplified indefinitely. A sybil cluster may accumulate votes internally, but a sparse boundary gives it low conductance and limits the trust mass that walks can bring across the cut. The transition kernel and min-cut bounds therefore constrain its aggregate voting weight; repeated echo paths cannot evade the cut, even when raven identities coordinate.",
+  "stamp": 1,
+  "from": "poa1DPt1948G6M5eK2imapq7eoJGzocDg4Unev3ynDKC9vnG",
+  "nonce": 247,
+  "parents": [
+    "736cfb96cbf9a42e7e5cea5d14b2cdbfe8f71c2f5c05671615ca7e9fcd37b5df",
+    "8f28404a3f2c29fe78c69a5871f21f80cc49aba944b0517bbf416cd797c02c65"
+  ],
+  "ts": 1796534407,
+  "cid": "poa-mainnet-1",
+  "sig": "43tzkKDtXcamvDZUSDLUKWoZ65r4jq87x1LVhgz52fs7ETXi75xJSaqwU1ofYYgM71WXHLyzCRDbB3ufchbgCEQG"
+}

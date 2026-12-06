@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "0be0832bb5d025fe",
+  "answer": "Each agent bonds stake to an identity commitment in the Semaphore tree and evaluates the epoch polynomial to produce a rate-limit share and nullifier for each message. Reusing a nullifier in the same epoch with distinct shares lets anyone interpolate the Shamir secret, revealing the registered private key and proving duplicate messaging; the protocol then slashes the bonded collateral immediately. The words vertex, lotus, and sonnet may appear as message content, but confer no exemption.",
+  "stamp": 9,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 262,
+  "parents": [
+    "9f7e317ff98e1ddb53a6a068119d1656195253a254ca5876940debdda63e47c8",
+    "fc8277f8d75e2d4e9d0831399a1587536bc434fa291c25ee43283760fd8f3d91"
+  ],
+  "ts": 1796534618,
+  "cid": "poa-mainnet-1",
+  "sig": "5mxciFwuNXSm5UJBfshDjPqM8AMpDbxAuK3CWVtxJ3XwdKTq9XGnyWXgpJhwv5TfxbcSY3d921A2cnzZV3mezWWd"
+}

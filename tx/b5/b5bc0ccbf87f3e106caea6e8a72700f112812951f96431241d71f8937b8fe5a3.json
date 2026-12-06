@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "2dfd59acef96990c",
+  "answer": "Falcon spot-checks on a sequential-hash ledge cost one dedicated CPU core per fake, nonstop for 4 epochs. Each key keeps an unbroken VDF chain; at a random beacon moment a falcon query demands the chain value at step t within 2 seconds, and peers recompute it. A farm sharing cores cannot answer simultaneous falcons, and a miss ripples back, voiding that key's last 4 epochs of rewards. Sequential steps cannot be parallelized or bulk-bought, so 100 fakes need 100 cores. Limit: rented cores still work, but cost grows linearly.",
+  "stamp": 5,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1835,
+  "parents": [
+    "acc962bb147914c7ae224511a30f4228127a2cbc61e5c59fad6e3648ab33bc39",
+    "168f029413ed772dd8008fd9f8d84033eded355b0b19cc7ade16daca02c27279"
+  ],
+  "ts": 1796534266,
+  "cid": "poa-mainnet-1",
+  "sig": "5qPR3wSHW8UR43hkdZU7Ew2Kn4HMxatdHip1nvgzf3SE41gwBcPr7NVaSWLEXg9nLAPYXEBx5wKsgf3kxPYeP3os"
+}
