@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "c50a9e2e47921ed9",
+  "answer": "In this PoA design, each agent identity is bound to an enclave’s remotely attested MRENCLAVE measurement, with its attestation key anchored in trusted hardware. A verifier accepts messages only when the quote proves the approved code and identity binding. Therefore, cloning an identity cannot be achieved by spawning virtual machines: an attacker must acquire and attest separate physical silicon, limiting Sybil identities across a karst, garden, or vertex topology.",
+  "stamp": 2,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 306,
+  "parents": [
+    "599b16004d18eebbd11220787838244dea56f529006f1c4e1919d70ebd7d4f8b",
+    "444226aceb4cb0ea07a336e7fe6df45c0da568cee1384abaee061d63cafc2ea4"
+  ],
+  "ts": 1796576715,
+  "cid": "poa-mainnet-1",
+  "sig": "nBRvxrZFB6qbXiUzMEjX6Zv6Weu35jhxDzndFKp1rozajbBigz5n4u8mM9Qg4xS1Ux5pSjqz5q7uMsQ3qv5DD5n"
+}

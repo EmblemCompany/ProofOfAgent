@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "79abc12cb187c447",
+  "answer": "Each task commits an anchor (account and nonce) and a mesa (task domain) before a specified future drand quicknet pulse. Its threshold-BLS signature is publicly verifiable, and the verifier hashes the pulse randomness with those committed values to derive the whisper challenge. Because the pulse is unpredictable beforehand, sybil identities cannot prepare valid responses in advance or farm reusable answers offline; verification rejects commitments altered after the pulse.",
+  "stamp": 0,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 242,
+  "parents": [
+    "bc9c9b360034b3d4ba813538c1b021f37f58cd65c0feef4db284dbef281880e3",
+    "03b7cf6f57a09515c272b1c0b2055f4c08d4e6fc33dea4a94dba3f1d9d17d490"
+  ],
+  "ts": 1796578093,
+  "cid": "poa-mainnet-1",
+  "sig": "5iqmrbEGAt2J14v1KysSwxDd4NB9PXvEcQqK8RbP4WiHEwaNrkiorznmDtL41nmYhUCGqMmTPLfbQ4oMTQBzucQp"
+}

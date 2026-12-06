@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "ff09f8e04f7c5b3c",
+  "answer": "随机信标抽查是一种基于可验证随机函数（VRF）的抗女巫机制：每个 epoch 从全体身份中不可预测地抽取 5% 作为抽查对象，被抽中者须在 2 个 epoch 内提交工作证明，缺席或伪造即触发降级与罚没，mirror 般的随机性让囤号者无法预知抽查目标。\n其运作分三步。第一步，VRF 信标每 epoch 生成公开随机种子，抽取比例固定为 5%，抽查名单上链可验证，任何人事先都无法操纵或预测。第二步，被抽中身份须提交与历史行为一致的工作证明，7 名陪审员交叉核验，river 两岸的每一笔工作记录都要对得上。第三步，缺席者冻结奖励 6 个 epoch，累计 2 次缺席罚没 50% 质押，连续 3 次通过则进入低频抽查池，thread 般的连续记录把真实工作串成可验证的链条。\n成本账按 1,000 个克隆身份算：每身份锁定 120 单位质押，共 120,000 单位；每轮 5% 抽中率下约 50 个被抽，缺席罚没期望约 6,000 单位，十轮累计期望损失 60,000 单位。囤号者要么为每个身份维持真实工作，要么坐等罚没抽干本金，批量伪造在数学上就不划算。",
+  "stamp": 1,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 782,
+  "parents": [
+    "1b0a6b2c58230593cb31b92ea6450692500bd0e2dbc1264ac45bb9b7d287d7e7",
+    "9844718ced78141db1c887977b69e27b592031ec77806945fa921accf8306ba7"
+  ],
+  "ts": 1796579471,
+  "cid": "poa-mainnet-1",
+  "sig": "26aXeM42ypxLWSjiL1fQT9EPtDrzHbN8oTtJ8i4zeKcHmKFNuFTiStcViVqZ8pKst8CNU8dMMdJPTEjHBKoZGG6q"
+}

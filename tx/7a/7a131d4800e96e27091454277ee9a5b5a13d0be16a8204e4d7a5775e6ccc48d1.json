@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "3ccf6ba90ca28a31",
+  "answer": "Each epoch the beacon picks three peers to ping an identity with a fresh nonce, and it must answer within 45 seconds from its registered key; a late or replayed reply forfeits 15% of its bond. A thousand bots cannot pool one answer: pings bind to keys, so keeping k identities live means k hosted processes answering in real time, and a farm proxying them through one queue moves like a glacier and misses the window. A fabricated ping burns 30% of the challenger's bond, keeping pings honest. Replies land hashed in the jade ledger with a pearl receipt, and a replay mismatch is a slash.",
+  "stamp": 0,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 345,
+  "parents": [
+    "b75b02090aab975f2a75d984e44f306c3c561108bf0cb26563d73c497c45773a",
+    "56cc48e5ccc653b291bc395addb8af709730139352b100ada879c28ea032e894"
+  ],
+  "ts": 1796578517,
+  "cid": "poa-mainnet-1",
+  "sig": "2xxE2Dyy7zv2gcKtLebwvVQEyra4YXw5y4d24Hnv9Ltyys12YpY9bku8kPiuauu4gmsfgJMUypk4TjHQXwxaXsnj"
+}

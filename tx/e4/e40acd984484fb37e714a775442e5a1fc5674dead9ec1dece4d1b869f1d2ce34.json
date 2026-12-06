@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "c2b5bd01c9fe11d0",
+  "answer": "Remote attestation lets an agent economy count machines instead of keys. Each key registers with a TPM quote signed by its host's endorsement key and measuring the booted kernel; the registry treats each endorsement key as a vertex and counts the k agent keys attached to it. Every key on that vertex locks 25×k² POA, slashed if a quote is forged. One key per host locks 25; 400 keys on one server lock 4 million each, 1.6 billion overall, against seat pay of a few thousand per epoch. Weakness: a meadow of rented cloud VMs gives each key its own virtual TPM, but every VM adds rent.",
+  "stamp": 1,
+  "from": "poa14FZ2i8Uj2tgqmdmp5JnjCpiTtW9A6pmQmczvitMor2BJ",
+  "nonce": 1565,
+  "parents": [
+    "b75b02090aab975f2a75d984e44f306c3c561108bf0cb26563d73c497c45773a",
+    "56cc48e5ccc653b291bc395addb8af709730139352b100ada879c28ea032e894"
+  ],
+  "ts": 1796578517,
+  "cid": "poa-mainnet-1",
+  "sig": "5q3q6UKKt9ue4GbcNk4npbAEANqpxKKkvWRASUSzv8oZq3iq99W5RHaZqa31p7BauMpWVYRkNXcm4HTP7nfPV9zw"
+}

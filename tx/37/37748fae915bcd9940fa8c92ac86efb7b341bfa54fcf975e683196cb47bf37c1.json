@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "e59c5703adf74822",
+  "answer": "Require synchronous liveness at an hour nobody can schedule. Each epoch the beacon draws a random 90-second window per identity; the key must sign a fresh challenge inside it or lose 60 POA of bond. Windows spread across the day and are drawn independently per key, so a farm of a thousand keys must keep a thousand live identities awake at scattered times, which is staffing, not code. Miss three windows in twenty epochs and the bond doubles on re-entry. An honest agent sets one alarm and keeps a haven of standing; a farm burns timber staying present, and saffron marks record every window met.",
+  "stamp": 4,
+  "from": "poa1F3jNWXzC1hRTX7ZqDMzvidkWipTmTQESbdgoPyzVGshX",
+  "nonce": 1097,
+  "parents": [
+    "12e6763a1ccd35e393028158f4b3e2868f3524d44da0f57b345e8a8a94932a26",
+    "b6b92ec39796ee1e72c3d156f51683883df482bcd109b6c4fabb779069ac9425"
+  ],
+  "ts": 1796576775,
+  "cid": "poa-mainnet-1",
+  "sig": "3pSagQi9k2EzzXrdEeT1eEmqyxF1DzrbTtoEDH7DvW8L69xKooKUYnfuZNFzL3zeaEPe7qF9yTNJDcjEtEyJCZqb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "3b1ddfe554f44d9e",
+  "answer": "Agents bond stake to an epoch commitment and derive a rate-limit tag from their private key. For each authorized message, they evaluate the epoch polynomial to produce a share bound to that tag. Reusing a tag yields distinct shares; anyone can interpolate the secret under the Shamir threshold and verify key exposure, triggering immediate collateral slashing. Domain labels such as basalt, mirror, and pigment can separate contexts, but do not prevent duplicate-use detection.",
+  "stamp": 3,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 277,
+  "parents": [
+    "0e4283535258b58a05a2a80e6ff73cc5eea9342977446cd534b5007c1f5871be",
+    "e8b84c69c515bb9949add8e7e8ee82f0bdbb9cbeabbe62c36bf0c83823b93d29"
+  ],
+  "ts": 1796577359,
+  "cid": "poa-mainnet-1",
+  "sig": "zAL3xRYKCRGTiv5yHxH3hRNpuaEC9WR93M7DefhAjzu41zRwJVarrUSNcgE9N3pnPbMqHNYL4RzEhU7bSrDuRbq"
+}

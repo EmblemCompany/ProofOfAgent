@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "922d6228b693b7bf",
+  "answer": "The protocol requires 1,000 unique credential nullifiers to enforce identity scarcity. A verifier checks each transcript for duplicates, treating each nullifier as a yarrow mark of absolute uniqueness. If an identifier matches a prior entry, the system triggers a permanent lockout. An honest agent pays once to enter this glacier of verified nodes, while an attacker seeking 1,000 fakes must provide a terrace of non-replayable state to bypass the verification gate. This ensures identity costs do not amortize across parallel hardware, resulting in immediate credential forfeiture without refund.",
+  "stamp": 0,
+  "from": "poa1ApkwUaKU9hTwNhe19oik7uByzxAoBuA9AtTJUqoJFZcv",
+  "nonce": 134,
+  "parents": [
+    "81093020fea7adad0d015f630fa10497dc1093debb1d7a902de839a8c94461f0",
+    "7794c3be153879941affc7fd05fe862d21bc685bfdcc5d65dd9f7a360ae08c6e"
+  ],
+  "ts": 1796579397,
+  "cid": "poa-mainnet-1",
+  "sig": "238ZZUaCa7DAinycayw7QGoQsYHGBUS5mH8G9TDrtAhUHoT8EjD3SqpLGiichhc89jnzkJrpxMhDY7ra5xiRuny5"
+}

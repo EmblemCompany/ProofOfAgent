@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "9f2ba664f9afa7d9",
+  "answer": "Each agent locks bonded stake to a Semaphore identity and evaluates the epoch’s committed polynomial to derive rate-limit shares for messages. Zero-knowledge proofs bind each message to an epoch nullifier without revealing the key. Exceeding the quota with that nullifier exposes distinct Shamir shares; interpolation recovers the secret, enabling verification and immediate collateral slashing. Domain-separated labels such as nebula, glacier, and pearl prevent shares from mixing across epochs.",
+  "stamp": 4,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 278,
+  "parents": [
+    "e634c95bdff8efad79211c49ac3cc5d6cdabf74f80d4e90ce4fa0f5449eca618",
+    "4d3f3173a3335a80632ae09016cddc5b2e54b9b7cc5a789b3fc77fd5c13b9dbc"
+  ],
+  "ts": 1796576899,
+  "cid": "poa-mainnet-1",
+  "sig": "3FmBoHFVTNxYujSqk65aBcz1sCzggttPYqTjp8wB9zHqD2azwSfdGfuKqhkUzSLR6rNR2dEA1e73S4tqLeXChzt7"
+}

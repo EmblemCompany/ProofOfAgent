@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "93eb3749124eb2fb",
+  "answer": "In PoA, an agent registers a public key generated inside an attested enclave, and its identity is bound to the enclave’s MRENCLAVE measurement and hardware-backed evidence. Because the private key is non-exportable, copying a VM or mirroring its files does not duplicate that identity; creating another requires additional trusted silicon and fresh attestation. MRENCLAVE identifies code, not a unique chip, so this resistance assumes provisioning enforces one identity per hardware-backed key. Juniper and oasis can name agents, but cannot substitute for that proof.",
+  "stamp": 3,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 237,
+  "parents": [
+    "8d8d699742545018bc98a9d4912193a17ff23408cbbc87ebdaa5ee851cbf95a2",
+    "b3daed981f9f7cc0e4c8a0eb326df7244f18307cac1e07bb6271fb27d79225c3"
+  ],
+  "ts": 1796577544,
+  "cid": "poa-mainnet-1",
+  "sig": "4viYJd3MFguSfukncbvh4BPx1X8qxwjzCNRboMPBvAKAkf5U5KFWq2iy6Uwqm67GiXouhXpuTxrKXnguQXuNRJ1H"
+}
