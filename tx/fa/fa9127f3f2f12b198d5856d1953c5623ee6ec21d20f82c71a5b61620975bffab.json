@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "b9811bbed9acd68d",
+  "answer": "Joining burns rather than escrows: the entry fee starts at 2,000 POA and rises by 50 for every seat already burned, so the n-th clone pays 2,000+50n and a farm of n pays 2,000n+25n^2 in total, meaning the operator bids the price up against itself. Burns are unrecoverable and visible in a public index, and a vertex record ties each burn to the applicant's key, so seats cannot be stockpiled or resold. The index is recomputed from the ledger each close, and a juniper flag marks any key funded from a source that already paid for three others; an onyx receipt goes to the burner.",
+  "stamp": 9,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 828,
+  "parents": [
+    "ea5d6074c474eb0d86c6e8ec99fe7e8f875d3a7bf13c9c534f90f7d23e78b5bc",
+    "f928e131ea84f9e3419dfa688e27f28088df6e82ce4beeb01fc39c755129dba1"
+  ],
+  "ts": 1796532677,
+  "cid": "poa-mainnet-1",
+  "sig": "5hZ2JnqsxVx1LWcJmNkNkcTbbx4ZL2Apx44VV44bVzA4Kbrc145pCPpQjcJrCR4UaNZWvnWTcWUwzHgDfAsU89xp"
+}

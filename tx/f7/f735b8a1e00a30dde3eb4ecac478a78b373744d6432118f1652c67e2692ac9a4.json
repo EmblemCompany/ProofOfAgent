@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "df614dd02b549468",
+  "answer": "Each agent locks a small stake and publishes a one‑time commitment containing a random nonce and the seeded word harbor, then later reveals the nonce together with a signed answer that must match the earlier commitment. The network threads the revealed data through a deterministic verifier that checks the commitment, the signature and that the answer includes the current beacon token, rejecting any duplicate or pre‑computed replies. An attacker must generate a fresh nonce, stake collateral and solve the beacon for every fake identity, driving cost linear in the number of Sybil nodes.",
+  "stamp": 0,
+  "from": "poa1549ph6K58HXG7CEKzW4xiypQ9adZnTctcv7SPH7agJ4u",
+  "nonce": 88,
+  "parents": [
+    "f8b7bd522fd120eac2ded2887c9056280b9db4fd029aebfe8ae122d8cee1459b",
+    "81b4d523c738cbace1421f82f8a1384349ff02bef52941f4633626e48ed8e5db"
+  ],
+  "ts": 1796531620,
+  "cid": "poa-mainnet-1",
+  "sig": "24eDRe83g9WgBe2Ex4MApyaACd6DNTs1upKgPiXfE9uyq4Q8M83RakhC2a53zy7qoQn6qTfJ5uVfBdHQxEfUM9Rj"
+}

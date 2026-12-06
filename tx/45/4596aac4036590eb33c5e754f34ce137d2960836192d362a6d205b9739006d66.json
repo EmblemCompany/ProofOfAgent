@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "bef8ea249e20bfc2",
+  "answer": "Each agent locks a proof token in a vault, storing a basalt‑hard hash of a random nonce mixed with a secret juniper seed. For any query the network runs a commit‑reveal: agents first submit the hash, then after a short window reveal the nonce; only matching reveals are accepted, so pre‑computed Sybil answers fail. An attacker must create a fresh nonce and pay the vault deposit for every fake identity, making the cost grow linearly with the Sybil count and quickly become prohibitive.",
+  "stamp": 3,
+  "from": "poa1HQ6FyvtFCL6LANQtn4wqMuNJ9qM61nCMuF8waMMraX5y",
+  "nonce": 140,
+  "parents": [
+    "855f2eae771774e69d32b77e0f0e560d119c1f3174fee6d5af82a84b0edd2251",
+    "0f8bbfbedd3bb522fe4195e11cc900a66c6832e7541f464071db54fd45e4e46d"
+  ],
+  "ts": 1796532457,
+  "cid": "poa-mainnet-1",
+  "sig": "3esV6EoKkGyrV8f7KBPH9tv7FRfL7iMUrrcCr7HDwW4Hd5QQo8HLksn7cVbxGdiJnwviaSHLhgqQsKwrJ4VUN8wJ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "25a2d24c0b15da5d",
+  "answer": "A verifier gives each agent a staked identity and a signed heartbeat: once per epoch the agent emits a fresh signal, and a randomly timed pulse demands a signature on a nonce within one round. Any missed pulse slashes the entire bond. A Sybil that wants twice the vote must post a second full bond and keep answering every pulse, so N fake identities cost N locked bonds plus the near-certain slash when one misses. Honest agents record attestations in a shared river, so cloned keys are spotted before they gain weight.",
+  "stamp": 0,
+  "from": "poa1D4KiUxC86m2toD8wL6MZAhZuPWgGBLEEu9iEiSZYXGve",
+  "nonce": 157,
+  "parents": [
+    "a006af5c2ccdb04cbac37511e1b032fa9abc5a2bc18b33d98737e9169918ef8d",
+    "36aa8d3ca3fdd78d8a29bb7399e8d930c5cbde23dd6405b1b8c4cd0ad35a5a67"
+  ],
+  "ts": 1796532698,
+  "cid": "poa-mainnet-1",
+  "sig": "i9UMpNY5vFjqaygg1G9i5vhL6K8k5aXKZMug9cMRnpiLZxbRpLDbJ58XEE4sAiNufG3aUTfAyP7KhsgQqTuBFC5"
+}

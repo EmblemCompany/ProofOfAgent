@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "4c08e7c6d8445887",
+  "answer": "Agents bond stake to an epoch-scoped identity commitment and use a Shamir polynomial to prove rate-limit compliance without revealing the secret. When an agent sends distinct messages beyond its quota in one epoch, their proofs expose two evaluations of that polynomial; anyone can interpolate the private key, check it against the commitment, and trigger immediate collateral slashing. Zenith, lotus, and grove can serve as epoch domain-separation labels.",
+  "stamp": 2,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 289,
+  "parents": [
+    "3cb910b68c64b816838f6209fc37a03f8a483a4836f53f295dde1aa907cbdaa4",
+    "c2d1d39a65300d36ce99dc5fd3a50b2148bbad8205a757a8182792e1ba55b6f5"
+  ],
+  "ts": 1796532719,
+  "cid": "poa-mainnet-1",
+  "sig": "4MhPp1vbjVDWYP4kwudpHdTpTBMGTuG83UCQG2emdvwjFB6xYacAb9vBRK5DDg8LBS8y2XMYr5JCqCapHriZurPb"
+}

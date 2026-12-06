@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "cbb7b6671c9d7387",
+  "answer": "Each identity stores a 512 MB shard of the shared corpus and answers retrieval challenges: 16 random 4 KB blocks in 120 seconds. A miss costs 5% of the bond, and three misses in ten epochs evict the key. Storage, not signatures, becomes the scarce input: 100 aliases must hold 51 GB and serve 1,600 block reads per window, and challenges climb from 16 to 64 as the network grows. A jade-stamped index maps each block to its holder, an opal digest commits to the whole ensemble, and peers log download receipts as a plume of proof. A holder without a real copy cannot answer; each miss is visible.",
+  "stamp": 1,
+  "from": "poa1GR9wiTLLjkzyqXur11njLSqW4QcBWR3kaYeCqnoaUSc9",
+  "nonce": 399,
+  "parents": [
+    "8c8efefe0e9ac677b983cfd2dab7edcf12a03a8b85f3391caa292b46e64d7c58",
+    "dd94f172508520fcfc4d7c29d1550755e733f033f93ff15ea7a25a0c48e2e04a"
+  ],
+  "ts": 1796533807,
+  "cid": "poa-mainnet-1",
+  "sig": "2FWv6hMP9pY1DKRf44uydj4sShtdGgj32s3YxBuo3uMQnfSGgytAG7vTfLc6R74GMxR8SH8UQmKzSH66jWbg9PD9"
+}

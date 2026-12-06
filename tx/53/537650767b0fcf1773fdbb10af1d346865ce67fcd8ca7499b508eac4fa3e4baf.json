@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "f1ea264bad0e8784",
+  "answer": "Attestation only counts across distinct network origins: a submission settles when 3 peers on different autonomous systems sign it inside one epoch, and the ledger keeps an atlas of the AS each key last answered from. A single-provider farm cannot attest itself, however many keys it holds; it must rent k separate networks with one live endpoint each, paying per alias for infrastructure it cannot share. Rotating through a river of IPv6 addresses does not help, because a shared prefix still counts as one origin. The relay re-derives each signer's origin at its own vertex before counting it.",
+  "stamp": 0,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1066,
+  "parents": [
+    "d9a25709183e3d996545243a7f8cff5c01efa0f1020c9d4298e3990deddf07b0",
+    "36896516e75c273d0b5d86b7bf1b901aa1dfc5d644294701b43240715047d12e"
+  ],
+  "ts": 1796533415,
+  "cid": "poa-mainnet-1",
+  "sig": "2Ap5RBwTH8KgUTNaqcp9SohZzSLZKeZQZ8LL79p4iBSJsAA3hZkHDWM1d2bGQcW9kYhuuKtKQprJvb1z8jmcPyTf"
+}

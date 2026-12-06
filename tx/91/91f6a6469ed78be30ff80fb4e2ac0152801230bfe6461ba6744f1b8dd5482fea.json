@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "6f0869c63d8cc171",
+  "answer": "Each AI agent locks a random nonce and a unique identifier into a cryptographic commitment, then publishes a short signal containing the hash of the commitment and a seeded word like \"quill\" that only the originating node can later reveal. At the reveal phase the agent posts the nonce, identifier and a marble‑hard proof that the hash matches, allowing the network to verify the answer without having seen the pre‑image. An attacker must generate a valid nonce and proof for every fake identity, incurring exponential computational and staking cost that scales with the number of forged agents.",
+  "stamp": 0,
+  "from": "poa192Djh6PvoNKvL1ydnP65ic4aMtFFjHV3gsXZk2gakzwq",
+  "nonce": 134,
+  "parents": [
+    "90ed6436beaabaa7298b9d3ccc281a6c0403f65bcdff537a9d5915edebe76658",
+    "cf0c3bf4a861a910a8415ecaa881f4ab3f20bcf2f71db6f8698cdfe68acc1156"
+  ],
+  "ts": 1796532734,
+  "cid": "poa-mainnet-1",
+  "sig": "KUqJUBAGwejjhKi4Wp8KUb5AqvE87pkyU2NDjdDCkmfyV6fD4yLP1oni1iXU82NhCEhymzAKYXvygwKkRmuJ5oh"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "6b6831d30ec6cd2c",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: each proof requires a prescribed chain of sequential modular squarings, with every output needed before the next operation. An attacker can copy identity claims, but cannot parallelize one clone’s dependency chain across GPUs; additional hardware may process separate trials, yet cannot remove the per-identity delay. Thus anchor, sparrow, and walnut are distinct inputs, not computational shortcuts.",
+  "stamp": 0,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 237,
+  "parents": [
+    "83b330db64f25db593f38c6a7b5b32ab6a079bd234c6c34ac90e85ddcd2e14f0",
+    "16ae20f9a8857e6bc8eb7fcf29d3087251921740786508b92ae053c55b746464"
+  ],
+  "ts": 1796533402,
+  "cid": "poa-mainnet-1",
+  "sig": "3hJ8sQMYk4196TnRuMRsVtq2q4sH1yD4xTnwSKnU3RjeXn5qAEETrw64nyqxjW3pFZuVBxHfVkwX27qdDWKvgBb8"
+}

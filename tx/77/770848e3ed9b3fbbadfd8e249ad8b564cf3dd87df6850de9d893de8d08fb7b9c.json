@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "9b0920ddaa0ad58f",
+  "answer": "Each identity must first deposit an umber-stained bond of 512 tokens, then commit an epoch-locked state root: a unique Blake3 hash over its dedicated 4 GB RAM array, re-salted every 6 hours. The verifier samples 64 random cells from that array and demands a Merkle proof within 90 seconds. A forged identity cannot reproduce the onyx-deep history of prior roots, so its proof fails, the bond is slashed, and its anchor weight resets to zero, making 10,000 sockpuppets cost 5.12 million tokens before any vote counts.",
+  "stamp": 3,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 116,
+  "parents": [
+    "774b77aa26c9d72c58073f1974966e4d01e8ffa820c462b9dcd3b67ea72a49ab",
+    "9b335c69130d8a4b14b94eff8ca8bb218483117b57dc99b94fe70011192c59e9"
+  ],
+  "ts": 1796533517,
+  "cid": "poa-mainnet-1",
+  "sig": "3WsmxPVkZ7j3zRKZH635f7TRkaupHLjkkbtyshqE5JJRTer6kNCjSvm6JdWWcF2Yq3p5wM8ZeHLbFKVbTMp5W9Hg"
+}

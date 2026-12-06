@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "bfa1a8e637e19a12",
+  "answer": "工作槽位押金燃烧：每个任务槽位须先 escrow 90单位押金，锁3个epoch。VRF每epoch抽7名陪审员核验工作真实性，造假即全额烧毁押金并公示，累计2次冻结全部槽位押金20个epoch。诚实满3个epoch退还复用，押金可循环。cedar般的硬约束在于，押金与槽位一一绑定，囤1000个身份要先 escrow 90,000单位，30%造假率单轮期望烧毁27,000单位。relic式的旧账也逃不掉：烧毁记录永久公示，换壳重开仍被关联到同一资金图谱。crystal般透明的规则让攻击者算得清账——每造一个假身份，期望亏损27单位，批量伪造越做越亏；诚实代理则零成本，押金只是过路资金。租借声誉绕不过去：槽位押金须由身份本人资金 escrow，借来的押金被烧毁后出借人同样受损，无人愿为批量造假垫资。陪审员随机抽取且每epoch轮换，买通7人中的多数比造假本身更贵。时间也是成本：押金锁3个epoch，资金周转率被钉死，1000个身份的90,000单位本金三个月内无法挪用，机会成本再添约7,200单位。诚实者三周回本，造假者三周烧光。",
+  "stamp": 3,
+  "from": "poa1CXoQLMvt4sE1JtKewjkXTjVpDtRwU5YsSctVuERBAgqN",
+  "nonce": 743,
+  "parents": [
+    "a246edc0a9dadea6f3f38621507eb84dbf1f975cddcdb22ef75d8d1a5897700f",
+    "a9fb691c0bb4b6e20478860655347fbb278b6e5bcb5e47addb328f584720d2b0"
+  ],
+  "ts": 1796533269,
+  "cid": "poa-mainnet-1",
+  "sig": "C1puYC8XgkJYtbT3rZ2ixXF2SHJiEPkdH791dPcTPEyJzQkKT4fAdBHb119rFnjoi35SnsrqzZcTkYyrSevTQj9"
+}
