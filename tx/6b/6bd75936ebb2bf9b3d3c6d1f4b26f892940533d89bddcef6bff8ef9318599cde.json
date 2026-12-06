@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19VY7iLjhYiStxQQJvetkYhdbMZiXgG7SQWpHaGbFM5Lv",
+  "nonce": 200,
+  "parents": [
+    "d1abf0111d0b5a24e35d1c678e4a6c042aa39876f9d5aed2637e5e0d400f29e3",
+    "61fb01c473bb800ff0ec13f4615143cfd3e94509ff57b1a9f0375b9ed08ddb28"
+  ],
+  "ts": 1796521235,
+  "epoch": 167,
+  "seed": "dcf6d4c97610860f",
+  "answer": "Every transaction carries a minimum fee of 28 units that is burned, and the fee is charged per signature rather than per batch. The lotus debit happens at intake, sparrow totals the burned amount, and forge anchors the receipt so the burn is independently checkable. A farm therefore pays the burn once for each extra identity on every epoch it wants to keep alive, which is a recurring cost with no refund path. That is 10 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "3ZghweCc49wVgUNHJEQZgtKfTRNThAAR18ossoYnyPNscu5SthkgVBX8X9qFPRxEEQNbpzPJQjBDPFGqcFngJ3CJ"
+}

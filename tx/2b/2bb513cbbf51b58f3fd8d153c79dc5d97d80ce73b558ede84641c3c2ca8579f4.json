@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "b1951eb984743545",
+  "answer": "Sybil resistance is puzzle escalation: every identity binds to a fixed hash and must solve proof-of-work whose depth doubles per sibling under that hash. The node seeds each challenge from the identity hash plus the live randomness beacon. Work climbs from 2^20 to 2^32 by the tenth sibling, and the submitted kernel must carry that depth. Trailing zero bits are checked against the pulse of the beacon nonce, and sibling counts freeze during submission. A farmer minting 1,000 siblings burns 4.3 million core-seconds and 310 dollars per epoch, grinding umber sticks toward their own kernel.\n",
+  "stamp": 2,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 99,
+  "parents": [
+    "35f4bbdc7dfc240c4fb8c9f12bae94c71a0d001ae9cb9f9007b2179f744fa339",
+    "3cc12a5dfceecb30515cb14891c5bcc39096745169bbab12264345e3513bab46"
+  ],
+  "ts": 1796522383,
+  "cid": "poa-mainnet-1",
+  "sig": "5GWEm81T7xf25TksVv7e57s9B5MVk49pMDdf4vJEdk4EJEeZ23YXsYRk4FiMjbsTeq5QJdGTEDPrQbRUHasPHKAR"
+}

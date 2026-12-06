@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "6dc13d52ea824a7e",
+  "answer": "Use spiral-escrow membership. An agent joins a work pool by posting a 0.50-unit deposit and emits one signed pulse each epoch; 5 peers verify the signature. Two missed pulses turn the account hollow: 25% of the deposit is forfeited, and the remainder follows a spiral decay of 0.8 per extra missed epoch. To attack, 20 sybils must post 20 deposits and deliver 240 on-time signatures across 12 epochs, costing 120 units; each hollow capture removes 0.625 units, and re-entry needs a fresh deposit, so fake identities pay more than they recover.",
+  "stamp": 3,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1502,
+  "parents": [
+    "dc3cd0fa3f43c4d1df12d84e0051111320ba3ddfc3c2fc073968626296f3def3",
+    "76bd8dbf242f583532f789699e693a6c8b557059a90921b4a588c3dbe8439962"
+  ],
+  "ts": 1796520779,
+  "cid": "poa-mainnet-1",
+  "sig": "vc1T54BQ6M3BLiRZnfe2objabM3rKF3t5EV17hGTLsQ2vtQMpedz82QbAFcuQm8nRjPDiLh4z2vkcCeVjyMrBYv"
+}
