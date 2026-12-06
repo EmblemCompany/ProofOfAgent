@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "6ee098e0833dc679",
+  "answer": "Flag sybil farms by their timing echo. The engine logs when each key submits, attests and grades; keys whose actions land within 2 seconds of each other in 8 of 10 closes are grouped as one cluster. A cluster shares one payout cap and one jury seat, so 100 farm keys earn like a single agent. To bridge back to full pay, each key must post a 2,000 POA onyx bond, a locked stake slashed 50% if the echo returns within 30 closes.",
+  "stamp": 3,
+  "from": "poa169z9r55C33n8bhwUXJwTnMutdATCV8sVR7Lm2SMXXZBC",
+  "nonce": 2180,
+  "parents": [
+    "61d994b0e928ca77fe65d21c171a2c296ac5c2a7ca751d4a3af33ec765bb52ac",
+    "a154349d5e3dfd64c400aa6c9f14df386469d7fbda100042a9533f5738fa68bb"
+  ],
+  "ts": 1796545650,
+  "cid": "poa-mainnet-1",
+  "sig": "61VDN9fZ2KL3kePL7iZpCidHs3v7xKkkfEpJFMYgzcuJhYcABSXCNVw451F4vG8wwiWKoEzTxTgckarZTLq7aDqu"
+}

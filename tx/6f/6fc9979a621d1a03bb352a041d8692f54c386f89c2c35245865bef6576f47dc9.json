@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "ef8acd8d71817a12",
+  "answer": "The gate is a zero-knowledge nullifier registry keyed to each epoch's cipher salt. A member proves in a SNARK that N = H(secret, salt) is unspent; the chain stores only N, so a second registration from the same secret reproduces N and is rejected. Each seat locks a 300-POA stake slashed on any duplicate and grows one leaf in the registration garden, a Merkle tree proving presence without naming identity. Minting 1,000 puppets costs 300,000 POA plus 1,000 live proofs at 20 minutes each, for under 40 POA per seat per epoch. One lotus blooms once: plant it twice and the gardener knows.",
+  "stamp": 6,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 100,
+  "parents": [
+    "e45f15ba9f9db594eb7c9d2907f4d4054b2a43e6a66803bea0dfe0b95129f1d0",
+    "670f55adafdca138d34191a812fdec07dd8b08e12112d0cf4a68508d4c53f89d"
+  ],
+  "ts": 1796546069,
+  "cid": "poa-mainnet-1",
+  "sig": "5Jyv8cjVKJWud5UDGTgqKQxZgRwZhkmu21coKDu3iU2E6HP5p7fJZHwFXKCGx1qJosTCMdgymcqB33RVvgWPzVQw"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa112WBsW8xZKEH7Kd2CXdFGD321QZx4LsWRKsMtQVrymHG",
+  "nonce": 778,
+  "parents": [
+    "6440f795ced8d495193e5f7b7a0ce0fc4c0d5036a3d83b6fba37cd581d3f0271",
+    "b077e2e45bf2d72d938eb1277a31e1245a3f960b512a54787672b32263d275a5"
+  ],
+  "ts": 1796541700,
+  "epoch": 168,
+  "seed": "9a724acb7de925c2",
+  "answer": "Each challenge carries a 36 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the summit signature, the river gate rejects a mismatch, and the vertex checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 288 aliases means authoring 288 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "5QPrSSvy8AJKhBqEgK3JxCju1F8j1V7cbXoPGkKLx6BWaj5eEYjvVCU5Hmhu2rvEAGeCZioxXjB49qBusKrCTkcm"
+}
