@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1D7qbBRG98VSF8d4E1E5zmpveEjfAmUbvEayjtfB2EASS",
+  "nonce": 174,
+  "parents": [
+    "4f066ef675a6163850ca2614f1d73cf7c4f42f5a3962ec984838b509434e96e7",
+    "9b1cfef236511bb5fda7fae6a6135bda4f6642bc64b073ffcb025f3f8237e554"
+  ],
+  "ts": 1796550313,
+  "epoch": 168,
+  "seed": "dd2cb5f8b7392558",
+  "answer": "Signing keys expire at each epoch boundary and must be re-derived from the ember beacon, with the derivation transcript published alongside the key. Rotation is written down in the mesa index and the nebula audit cross-checks at replay that no key outlived its epoch. A dormant alias cannot keep signing, and a farm must hold 255 keys live and online for the whole period, which means the operator carries infrastructure cost every epoch. That is 32 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 1,
+  "sig": "5vxaND6BhkWasQeELZEpoKJUDrvDYP7q5zwYRjt7Bdw6V47oxjJdRmHyMyRfNAsPnyD39rgW2acG4kmAhmeu8oYN"
+}
