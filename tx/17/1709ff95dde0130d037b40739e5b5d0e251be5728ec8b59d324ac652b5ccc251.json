@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BrCnN7q5b3SxPF5oLHzdpuKmmhGe8SxCZjxajsseSRYk",
+  "nonce": 174,
+  "parents": [
+    "c2612e911cae34e2241c040a0c161f982074a724a602ffb444c8a410fa941e4d",
+    "881a81463188beca4b48a79ea64e7124c72494f441569ae676af34b13a57b24a"
+  ],
+  "ts": 1796526050,
+  "epoch": 167,
+  "seed": "98614950a9c32ebd",
+  "answer": "Each challenge carries a 118 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the vault signature, the quill gate rejects a mismatch, and the ripple checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 157 aliases means authoring 157 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 13,
+  "sig": "FUHVNJDHEkaQGzoc7BcwsKmsSqM81nzhCGxY3w1GADQmvpYwZCALP7cB1oyrYgKMLzbFacsXekqvgdrv9roGHVJ"
+}
