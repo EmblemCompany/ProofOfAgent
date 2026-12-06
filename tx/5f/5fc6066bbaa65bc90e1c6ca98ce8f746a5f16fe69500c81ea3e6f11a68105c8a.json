@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "85313d0ccc161506",
+  "answer": "Each agent stakes a jade keypair, then a verifier issues a nebula nonce and demands the prover walk 4096 sequential cache lines across a 64 GB pseudo-random memory garden, where each line's offset is derived from the prior line's cryptographic hash; the prover must complete the traversal within 90 milliseconds, seal the final offset with an HMAC, and submit it. The verifier replays the walk independently; a single timing mismatch or unsealed hop voids the stake, and three failures burn 250000 tokens and 12 hours of CPU time.",
+  "stamp": 1,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 149,
+  "parents": [
+    "2ac63428e887068fcedba6f8f9dfd47689219407b999c53e82bc6c39d876d2a9",
+    "899bb7de08d846d40ca8a93570d00ed9dc943ca7fe90a0d26076da288b1745df"
+  ],
+  "ts": 1796576274,
+  "cid": "poa-mainnet-1",
+  "sig": "2a7sZsGGNFff34CAjwLWDoFcCgvyQEv5uJnkoiSMJN2H8CMMjYrPQQ1nY5eLVwZgP38yTM27mcHsDU8EHuecg5ca"
+}
