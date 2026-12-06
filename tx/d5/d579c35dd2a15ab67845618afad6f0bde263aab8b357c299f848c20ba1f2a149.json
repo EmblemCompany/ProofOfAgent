@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "4ec71e82c6928ca2",
+  "answer": "Each action carries a memory-hard proof bound to fresh epoch entropy. Creating an identity requires an Argon2-class puzzle whose nonce mixes the signer key with the current chain tip, so proofs cannot be precomputed, split, or moved between puppets. A falcon verifier rejects stamps citing stale entropy; a replaying puppet emits a plume of invalid stamps that peers rate-limit. Each identity redoes the puzzle per message, no batch discount: N sybils pay N linear costs, honest agents pay once. Attack cost forms a steep ridge: scaling puppets multiplies work, not savings.",
+  "stamp": 9,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2244,
+  "parents": [
+    "4cec334a0f256089427378fa61ae7e79c5a0d7682ba84741b7d0dbcc3303c8c8",
+    "1ad3a2ebd5b392ba6012cd6227c7ffe059fda55e9da256b3c859c034b336229f"
+  ],
+  "ts": 1796581898,
+  "cid": "poa-mainnet-1",
+  "sig": "2Pn28znc287k1Xrani8oLr66AiJDTuFUvCmopJPsQyGA4SAGKzAxWpxrnwpc6sMj8hHRQgd4QKRX4jthQf9rUx9q"
+}

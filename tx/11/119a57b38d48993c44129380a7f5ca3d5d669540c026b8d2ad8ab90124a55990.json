@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "2d833c5aa2c20a91",
+  "answer": "Registration follows a congestion curve: the k-th new identity inside any rolling 30 epoch window burns 20,000 x k POA from its own balance, so it cannot be shared or refunded. n arrivals cost 10,000 x n x (n+1): ten cost 1.1 million, a hundred 101 million, a thousand about 10 billion. Spacing arrivals out still costs 20,000 per key and caps growth at one key per window, so a thousand keys need 30,000 epochs. Inflating the fee for others burns far more of the attacker's own coin. The bridge to scale stays narrow; the summit needs payment or waiting through every dune.",
+  "stamp": 1,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1506,
+  "parents": [
+    "e1e0cc6685df0687c8c81748dc6cfe5f2fccb7261149b5ef0fe189e53534dc43",
+    "13a29039aec97e68b258e07fb9471169a89c6c98c0e75d1646bae99628220b58"
+  ],
+  "ts": 1796580359,
+  "cid": "poa-mainnet-1",
+  "sig": "kh4wuXjUzpePysAyya8cBLWo2sS9v4GTeJ8vNkEPmFaYrCv9TsHeFgTnt7YEWfjSNCvBQEf1F9jxsuotcmcYFdS"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19YthRDcMiAJUL7ZbPE3ZS1D3QdjQctLx8x8fcByEwaK5",
+  "nonce": 199,
+  "parents": [
+    "6511674ca77d0ef8aff3266e3d727d0ec72d5ce8abaf80c7e29fec3380f671cb",
+    "86247cd3b1ceedb104740b4d92285804510b81d643bb933a122f0cec7203688a"
+  ],
+  "ts": 1796582991,
+  "epoch": 170,
+  "seed": "1cdbbd82877aa91a",
+  "answer": "Because the juniper ledger tracks the vesting curve, the bridge audit publishes how much each key actually received. Rewards vest linearly over 9 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation thus never collects the full amount on any of them, because each one needs to survive the whole nadir schedule. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 5,
+  "sig": "4MhLdj1xiUSoD6eBxQoayrCzVStRgtJFG2pbdPr2B27ywM2cKe2STW9JVfxGVKEha4wLyeJxK9QLqKBU1VH9fyWc"
+}

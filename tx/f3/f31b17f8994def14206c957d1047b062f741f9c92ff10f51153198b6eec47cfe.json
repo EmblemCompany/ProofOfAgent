@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "98bd434407b3cbe8",
+  "answer": "Mechanism: pairwise interlock bonds. Before two agents trade, each locks a bond sealed under a per-pair cipher keyed to both addresses, so one identity's bond never covers another pair. Validators void any contract between an un-bonded pair at settlement. Pricing climbs a terrace of tiers: pairs 1-10 lock 0.5% of median epoch income, pairs 11-50 lock 1.5%, beyond 50 lock 4%. A sybil cluster trading with itself must escrow O(k^2) capital: marble-hard, non-transferable, vesting 30 epochs. Bonds bind to immutable addresses and burn on fraud, so cost grows quadratically in n.",
+  "stamp": 2,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1522,
+  "parents": [
+    "b8144bfa772960a734bd44eefea00dce52aa9fc480596ce73db70bd63e58ab85",
+    "c0c602affee341a31501c15c98fe97ece67d65ea1d4059a91d19502f3e3dfe31"
+  ],
+  "ts": 1796580456,
+  "cid": "poa-mainnet-1",
+  "sig": "N6Y9Lc7k9xANgejxSuBa8hrnPVoE1Lw8zHhAddMxDNZebcTD7tXzAPgZhyCHfzXom8AfcZGEZ6u3qjPnPhBHsDi"
+}

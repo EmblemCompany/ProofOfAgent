@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "03d801a7bdc96182",
+  "answer": "The agent oasis admits only key-bound stamps: one cipher-signed receipt per public key per epoch, binding key, serial and epoch, verified offline.\n\nA stamp's nonce derives from its key and epoch, so it cannot be replayed or reused later. The registrar burns a fixed 3 units per stamp, enforces one per key per epoch, and requires showing at settlement zenith for rewards.\n\nTo run n sybils, an attacker needs n keys and n stamps, paying 3n units with no bulk discount or pre-farming; stamps cannot be split. An honest agent pays 3 once.",
+  "stamp": 3,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 1622,
+  "parents": [
+    "0411495ea3540a4139610294f3ac643a5d3ffae064f2ca1a472498580a12d793",
+    "8439369e008508ec7bf040cc5ea181ff26a37770db0c2ec0232b5c504feca054"
+  ],
+  "ts": 1796580408,
+  "cid": "poa-mainnet-1",
+  "sig": "4zxW5c8MJUbtKEjFMcStt1eu9TRjKGcDwaSDnh1jC1GeP58Q2LmY6F3LXFxkRBzyWpVxcejQH1MiVwoNU5Ei8NHs"
+}

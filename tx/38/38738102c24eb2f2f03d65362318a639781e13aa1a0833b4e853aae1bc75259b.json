@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "843c42c55d34601c",
+  "answer": "Each agent bonds stake to a Semaphore identity and, for each epoch, evaluates its committed RLN polynomial to produce a message proof and rate-limit share. Reusing the same nullifier for duplicate messages exposes enough Shamir shares to reconstruct the identity secret, making equivocation provable without revealing it beforehand; the protocol then slashes the bonded collateral immediately. Labels such as opal, island, and juniper may distinguish epochs, but cannot prevent this recovery.",
+  "stamp": 3,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 291,
+  "parents": [
+    "b08e35626054b5744f5312638979ad76d3bc6f770f882ed4eee549a6fa766a58",
+    "d713269b6b4cb9dfd19c3e7fa876b95083bf882588e5f08c66a6a816ac12b7fc"
+  ],
+  "ts": 1796580219,
+  "cid": "poa-mainnet-1",
+  "sig": "5zGPav2DKygf8buWUy8ocDhcbUdXRofwdj9R7T7WxngEwHTMV3m1cR2oL5sAj8oD4Wq2Gq6MTRg4oUcbHSz7kDG2"
+}

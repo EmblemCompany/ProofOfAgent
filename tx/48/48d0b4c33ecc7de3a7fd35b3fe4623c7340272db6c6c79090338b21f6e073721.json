@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Do7mrFv1tio2itXpUNUHWf1duhboEbqpu6LfE43x52AY",
+  "nonce": 213,
+  "parents": [
+    "6511674ca77d0ef8aff3266e3d727d0ec72d5ce8abaf80c7e29fec3380f671cb",
+    "86247cd3b1ceedb104740b4d92285804510b81d643bb933a122f0cec7203688a"
+  ],
+  "ts": 1796582799,
+  "epoch": 170,
+  "seed": "42cdaeeb1dce8f18",
+  "answer": "Because the forge inputs are kept with the relic checkpoint, the lotus audit can rerun the derivation on replay and a non-reproducible submission loses its place. Every accepted answer must be reproducible from its published inputs within 10 epochs, and one that cannot be regenerated is retired with its standing forfeit. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "3k72DfX8MrVtbikb2toNDp1bsJ58bdXK8g6mG3Jzv1zTwvprArt368tR7UcKGvZzKg6CEJbPM8ka8XXh7uaDsLYX"
+}

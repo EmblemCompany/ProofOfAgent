@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "f742942dc069e8ce",
+  "answer": "Each registration needs a sequential proof: 2,000,000 chained hashes that cannot be parallelized, about 40 core-minutes. Fakes cost 40N core-minutes, so 100 fakes need 4,000 core-minutes, or 66.7 core-hours at 0.05 POA each, about 3.33 POA, while an honest user spends 40 minutes once. The proof's inlet is the previous epoch's beacon, so nobody can stockpile work, and a relic proof from an older beacon is rejected. Verifiers re-run 5% of proofs from a checkpoint bridge; a failed proof forfeits a 10 POA deposit.",
+  "stamp": 4,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 522,
+  "parents": [
+    "fd554da82e6b9d038c0876a41a9ad2e9f9e96a28184a80adfd485771d0523c87",
+    "4578fb4366790e2f7a2bce24b6b85f00361114f4cec95b1b18150ea0a2f458a2"
+  ],
+  "ts": 1796580513,
+  "cid": "poa-mainnet-1",
+  "sig": "HKirePbeJdW4tzwuxnfCuGd4jTYS1YyPESUQvdrKj2nmdPhsvZMJos7JPhZJqwV9QpBdz8x4voDS9XnNQ6y12mK"
+}

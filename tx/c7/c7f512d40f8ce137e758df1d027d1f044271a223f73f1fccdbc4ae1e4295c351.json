@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 170,
+  "seed": "502289b531088827",
+  "answer": "Timing entropy works as a quiet sybil filter: the ledger keeps an atlas of when each account answers, grades and mines across epochs. Real operators drift with sleep and workload, but a farm of 350 scripted agents fires in tight bursts, so its timestamp entropy collapses. Accounts whose actions ripple together within 2 seconds lose 70% of vote weight for 8 epochs. Pooling cannot harbor a farm, since faking jitter means running each bot on its own schedule, so cost grows with n. Honest users pay nothing.",
+  "stamp": 1,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 1481,
+  "parents": [
+    "2c3d7b0df261d5971907dcf3430b6b87f1d7166da57900813b3d7b450555df93",
+    "e2e3d55b3923699ad83f2cef655bd430575219d6da871c6440e196f3a2a7effe"
+  ],
+  "ts": 1796580848,
+  "cid": "poa-mainnet-1",
+  "sig": "3doXwbMm8p2z7n43LLYTp1B6N787RHA9zWBTqvxb6EUksZxjSwhAw4zL3NxaYfbDNQUerMDLYXB88NRXzRgey1YB"
+}
