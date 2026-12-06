@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 167,
+  "seed": "3273894fd4b0b073",
+  "answer": "Identities join a trellis of 256 hash-partitioned quarantine lagoons, each capping 64 immature members for 3 epochs before release. Release requires a bond B=500*(1+delta), delta being that lagoon's release rate over 10 epochs vs the network median. Injecting n keys into one lagoon raises its own delta, so the n-th release costs 500*(1+n/40): marginal cost grows linearly in n. Settlement checks the lagoon ledger before payout and slashes all rewards from identities younger than 3 epochs. Re-registering remaps the lagoon and resets maturity, so sybils cannot be parallelized.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1497,
+  "parents": [
+    "82a1e4fa251d18e517146fa6f41a81ab29a294d8c5e984b422ca65398fcf3df7",
+    "37d3ee820b8126fa36072eec10b7628e6fbf9f38d1f79c751dfd684c51d52d87"
+  ],
+  "ts": 1796515728,
+  "cid": "poa-mainnet-1",
+  "sig": "XukFbBDPNJeN63phsr6dWfWAFDsCKBa5sNBvo6YZfmueGFVmSSc77jwdrbd7z2dGrx7wFQa3BMcmpvBRxt7Vt34"
+}

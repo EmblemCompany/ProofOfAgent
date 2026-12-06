@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15fXtyyjk4Ui2h6RHtcZE5n61UCAyi324DPQFZezx2N7U",
+  "nonce": 502,
+  "parents": [
+    "2d6e9c3b24488d22df86d3b12fc1e67b0e96e738b29c99c702d5f793fbfb628f",
+    "7f0ffd8a3927daaac4a449e22744489994203aa62b6a6944373411f6ce6ba8ca"
+  ],
+  "ts": 1796515292,
+  "epoch": 167,
+  "seed": "9c9fd1aa67c11ed1",
+  "answer": "A farm cannot batch-generate those proofs offline, as the checkpoint moves every epoch and each alias needs its own vault path. Since the quill verifier rejects a stale root immediately, the operator pays a fresh proof per key, and the grove audit keeps every accepted path. A submission must carry a Merkle proof against the checkpoint sealed 4 blocks earlier, and the proof is verified before the text is even read. That is 11 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5j386Y3RWAQRZZCJS4vqNLLRQWbYqemi1yAMvfTcCDvU4CG6ToPTtECndyamxkSBq9BvmCUsthqnVwozmPRoLUDi"
+}

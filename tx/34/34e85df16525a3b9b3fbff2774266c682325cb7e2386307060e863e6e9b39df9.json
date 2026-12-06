@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa183asBhLkKtrctT9ycp5aZsBH1LeNDzkmacRbifS4PpTo",
+  "nonce": 420,
+  "parents": [
+    "2d6e9c3b24488d22df86d3b12fc1e67b0e96e738b29c99c702d5f793fbfb628f",
+    "7f0ffd8a3927daaac4a449e22744489994203aa62b6a6944373411f6ce6ba8ca"
+  ],
+  "ts": 1796515215,
+  "epoch": 167,
+  "seed": "611f562f93c8dd52",
+  "answer": "Because the kernel index holds every id for the epoch, the collision is provable from the ledger, and the signal audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 43 answers need 43 separate inference runs with separate seeds. Reusing one run across aliases collides on the garden identifier and voids the later submissions, as a result the operator pays for 43 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "TaqonHjwhsQMbzXkQa6xBbaoLrEPRScCA7EeowKrxJy8ccjJjrHvJLhMmJMZUyKfJEuirLCWAtny3jdtQDdusNT"
+}
