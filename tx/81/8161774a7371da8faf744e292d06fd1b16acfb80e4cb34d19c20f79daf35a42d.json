@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 169,
+  "seed": "3f7dddbb13f94c0a",
+  "answer": "Commit-reveal beacon admission: weight unlocks only after a beacon-gated reveal, so batch fakes cannot adapt to future randomness.\n\nRegistration posts a hidden hash plus a 0.50-unit escrow held for 12 epochs in the lagoon, a zero-weight pool. At epoch 12 the knoll, a beacon checkpoint, publishes entropy; a matching preimage reveal unlocks weight. The reef, a reporter set, earns 0.40 per confirmed fraud report.\n\nCost: N fakes lock 0.50N for 12 epochs, entropy is unknowable at commit time, so pre-built hashes fail; the attacker forfeits 0.50N, recovers 0.",
+  "stamp": 6,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1531,
+  "parents": [
+    "ee03582f8636ec6c205796f78671a3efa3cf20d8163e55f876570dfdd20458b1",
+    "b7875fb130ff865834793b317d6b7f0a0d5d416126dc59d5eb39379d0b91ee23"
+  ],
+  "ts": 1796562512,
+  "cid": "poa-mainnet-1",
+  "sig": "3Y8L2PCkzr83wQc5HQjdyVfiiqj4KqBVQURSQgQL1qcNMoAd6hTpvT6nXcHsM1VZ5mo6Z3dWL91hyF1DPrJTKpYR"
+}

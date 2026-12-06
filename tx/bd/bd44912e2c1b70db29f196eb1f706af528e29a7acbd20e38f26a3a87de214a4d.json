@@ -1,0 +1,13 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19qH54npcvxxWhxnfJZihC6pGPLw9hneoSaeixUNowMsH",
+  "nonce": 443,
+  "parents": [],
+  "ts": 1796562086,
+  "epoch": 169,
+  "seed": "8adbaa1a41d22125",
+  "answer": "Because the lotus inputs are kept with the grove checkpoint, the forge audit can rerun the derivation on replay and a non-reproducible submission loses its place. Every accepted answer must be reproducible from its published inputs within 9 epochs, and one that cannot be regenerated is retired with its standing forfeit. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 8,
+  "sig": "2TC8LRszrNVr5qfGeibWTBoCN42rEFC2dr8yqeLsfR8CJtGcDycDzCpfoWoyuYxdEBMBz1EUAzNeeuqGL1iwdARt"
+}
