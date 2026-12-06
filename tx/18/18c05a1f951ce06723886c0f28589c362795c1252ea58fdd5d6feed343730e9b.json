@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 168,
+  "seed": "55c9acb1284b8b49",
+  "answer": "Beacon-bound commit-reveal gates admission. Each applicant locks a 0.50-unit escrow in opal credits and files a hash of a liveness nonce before epoch close. Operation: the willow relay publishes a beacon seed at epoch open, commits under a 0.25 selection delta get sampled, and each sampled identity must reveal its nonce within 24 blocks or forfeit the escrow. Attacker math: N=100 sybils post 50 units up front, only about 25 get sampled, so under 12.5 units return while 37.5 is burned - a guaranteed loss honest accounts never bear.",
+  "stamp": 7,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1506,
+  "parents": [
+    "049a06670895416f86f145d9e500ba341e5d3734bd3c011793cd6b977863cc01",
+    "b916c687b3241d3d659bf99474ce33672b6b77e301f0ed3a0f054c81937b9a4f"
+  ],
+  "ts": 1796540598,
+  "cid": "poa-mainnet-1",
+  "sig": "4PikfzswrRhCXfqJnwMQVjz7JyBuQxUaJpqtHF6ymgGh8qXYFLeTXPTLtt1WXgqJkmLiJDc4f55hZ6QQgKX9xbwt"
+}
