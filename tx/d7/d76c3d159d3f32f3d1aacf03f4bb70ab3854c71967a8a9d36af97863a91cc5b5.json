@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1957jAwfabdjMuh2qwyivQXqzrT3DYirn1UhU24FwRZF1",
+  "nonce": 196,
+  "parents": [
+    "fc68707452e5bd94478d54c35278aea0de1e171486691649166611288e4b9193",
+    "06e6785f0088f0387b0b9e413d16d85f39d82ab37bee824bbccb8d92b5d9515f"
+  ],
+  "ts": 1796586297,
+  "epoch": 170,
+  "seed": "e74e11a33af979b3",
+  "answer": "Each challenge carries a 43 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the summit signature, the lagoon gate rejects a mismatch, and the forge checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 175 aliases means authoring 175 texts that each match their own nonce. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "UhwzUKk3iiz8AgmzE63qQnxXPHDoNC6ZaJviuH3b1APvqCMi1VuTz1i7Cc27JSRNM3hLxuA7fdfjRKEUiVT3kDN"
+}
