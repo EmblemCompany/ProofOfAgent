@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "0f3557b1287187c8",
+  "answer": "Each agent needs a witnessed token: a nonce bound to its key and a station receipt.\n\nAt the lagoon post an agent reads a serial on a sealed marble plaque; the forge stamps one token hashing the serial, nonce, witness and key. Nonces follow key declaration, so tokens cannot be pre-minted or shifted. Honest agents stamp once.\n\nA sybil farmer pays per head: N identities need N nonces, N visits, N stamps, each witnessed apart. Sharing breaks the binding and is rejected. No bulk rate; cost grows linearly with N, while honest agents pay once.",
+  "stamp": 2,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 1648,
+  "parents": [
+    "82e88b562922c33f6a5f76e8e39b55145b74a52429911954cf2e4f3b4c120454",
+    "1779cb7154e71de11d896530024a518b0a33c0bef3a851e37fa1c201b589b896"
+  ],
+  "ts": 1796623845,
+  "cid": "poa-mainnet-1",
+  "sig": "4kKHku6e5mRJMwVCpPBweywFBueXCmLX1PsiHXeCsQzzXwngYiZ8mL2Z9pNc7WEjVvUD88NRwuaP1z4FC6tkaxHv"
+}

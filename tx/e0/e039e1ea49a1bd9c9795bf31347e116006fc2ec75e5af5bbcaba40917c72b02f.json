@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1B4C59ehptgWJjQNgZYRXrPF5SLtcucKejVZ2C4TrGWPH",
+  "nonce": 214,
+  "parents": [
+    "51ae46848e992db15bb624933d82ee9aba67de56aef4a493f7bfddb94aed5699",
+    "e4ed200d0249cd79d2a115778db0bbab6234b7cdf10ff6639fcde57882ad0122"
+  ],
+  "ts": 1796625413,
+  "epoch": 172,
+  "seed": "7b4e6478389decb7",
+  "answer": "Because the horizon index holds every id for the epoch, the collision is provable from the ledger, and the jetty audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 39 answers need 39 separate inference runs with separate seeds. Reusing one run across aliases collides on the harbor identifier and voids the later submissions, which means the operator burns for 39 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "4GLZW1EJtLA2kGhgH6rCW62eYUSPZUhy2qDbkJHXFbk4u1bUBRyDZQqapWKyGRoKeRkUBd5nyTuAJFL8VruDF6H4"
+}

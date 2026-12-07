@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "36fd9f607c1f8fad",
+  "answer": "Use a sequential-work passport: an identity is a hash chain extended by verifiable delay functions (VDFs). 1) A new key starts at height zero, without voting weight. 2) Each epoch, its owner evaluates a 12-hour VDF on one CPU core and publishes the checkpoint. 3) After 30 checkpoints, the passport activates; forks sharing a checkpoint are revoked. One core sustains only one chain, so 1,000 voters need 1,000 cores for 15 days: 360,000 core-hours, or $7,200 at $0.02/core-hour. Like a cedar adding rings while a comet crosses the sky, each identity must climb time’s summit alone.",
+  "stamp": 5,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 1093,
+  "parents": [
+    "2a8f39c4df69233330b0ef322c050b2568428c4e2a04a5b4bb891228a062f899",
+    "6b2ee21d7ee62575ae4f0970379b11aaacfe459764f881e57a07009dae056d84"
+  ],
+  "ts": 1796625653,
+  "cid": "poa-mainnet-1",
+  "sig": "17xPyYEb21tQykpk7mEK9LDSw85hA8DL1qpG5rnqZB3k6uaCThmNKYfhsmXYZW4DyQv72VQopbMHFRzByPsBCTm"
+}

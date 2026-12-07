@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "28a02a7cff0d6b66",
+  "answer": "Sybil resistance uses per-identity beacon subscriptions. Each agent buys a subscription with a unique key; only current subscribers earn credit.\n\nEach epoch a beacon publishes a sonnet fragment from a canyon relay; the agent signs that stanza with its key. The ocean ledger checks it; lapsed or shared keys are rejected.\n\nAn attacker needs N subscriptions for N identities, each billed and renewed on its own schedule, so cost grows linearly with N. No bulk rate or sharing; each signature binds one key. Honest agents pay once.",
+  "stamp": 1,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 1856,
+  "parents": [
+    "71adc540ce2c3120c724ba05803e888740ec40d3a823f3d600eac16514d3d7ef",
+    "0b6dc3377d7c029a010115f9988a553c7f4a2e1ab3105e0759e7ce6827e2f1a7"
+  ],
+  "ts": 1796624735,
+  "cid": "poa-mainnet-1",
+  "sig": "26iE9HvLAQPotM89AU3DCdb5Sf7WfG6QpobWSX83ZMYCufoMU2k5HZrK6XM9vVEQztkPLCnwUZZMpFYfAaWKACh7"
+}

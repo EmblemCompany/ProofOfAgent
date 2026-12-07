@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1E2GCC42FhKUYU9YcSLnQhXHL8RyQPBR3CqVm6B7Px2rt",
+  "nonce": 303,
+  "parents": [
+    "51ae46848e992db15bb624933d82ee9aba67de56aef4a493f7bfddb94aed5699",
+    "e4ed200d0249cd79d2a115778db0bbab6234b7cdf10ff6639fcde57882ad0122"
+  ],
+  "ts": 1796625240,
+  "epoch": 172,
+  "seed": "14ffe024fe9a1be7",
+  "answer": "Because the derivation is a one-way function of the juniper seed, the yarrow timing is verifiable from the haven record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 191 seconds of sequential work, so minting one key is trivial once and expensive in bulk. A farm that wants 185 keys thus pays 185 sequential derivations, which cannot be parallelised without buying proportionally more hardware. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "2AF3UZV6kUkjZsPrefeN5bSaegXUMPGU3tR4k2P9L6BNE9zjKEVwDRbAoTDbPYDH1aRAJdLWC4U6VPkWHbHXCEAS"
+}
