@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19kHE8V5V5jJ5MmmTqZAoKDtx8tcSMKbGNg4D1qUkzaVz",
+  "nonce": 206,
+  "parents": [
+    "8b01283019715c048212ad64853414e8866f50715629e7491888d9420eb73e89",
+    "8ac05f2cfdb393973bf62c95243ddd7f99990c03195d3deb57e884068b76af75"
+  ],
+  "ts": 1796656100,
+  "epoch": 173,
+  "seed": "99b5443ecd0e5a5e",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, since the delta index holds the set for the whole window and the nadir signature is bound to that nonce. Since the gate checks before accepting, the willow audit republishes the used set and a replay is provable from the ledger. Every submission carries a 20 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 6,
+  "sig": "2Waa1fjhc15EZ7girY98LP1DTyLMMMB1xS82KMhYF6xKQFLfScVeEuTzrzjbr43GzaNihvma3BxMFthnYUmYAtk5"
+}
