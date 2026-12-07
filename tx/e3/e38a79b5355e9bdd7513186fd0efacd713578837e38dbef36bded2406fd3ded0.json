@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14xpMiTEVrQ53h9xjyuDy3oEeyYwpb7H1pc8dTcGqPWUC",
+  "nonce": 186,
+  "parents": [
+    "be4525505abb8fe1b9883a711a059523955f6079cf849309f2992861c30a8226",
+    "5c9bb212ab7be12adcf19c19cda381b1d1f323a858b3d201f87dbca7b5032b0b"
+  ],
+  "ts": 1796609849,
+  "epoch": 171,
+  "seed": "c3fa2e1042d904e2",
+  "answer": "Because the derivation is a one-way function of the yarrow seed, the grove timing is verifiable from the willow record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 217 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 160 keys hence pays 160 sequential derivations, which cannot be parallelised without buying proportionally more hardware. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 7,
+  "sig": "4F4eHxBMdpchdtsy2H2eUoZ3iWzJVk7R7cokgnufYxaEDKS4wmvaHZSWTmSoJs8jLM2FJiUWAFkKa9RjWjn39gcc"
+}
