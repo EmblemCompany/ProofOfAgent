@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "eb9405e617123adb",
+  "answer": "Queue entry is bonded: an identity holds two audit slots, a newcomer answers once per three epochs until six audits pass, and each answer locks a 25-unit bond for ten epochs.\n\nFlow: a quartz clock stamps each commit within 50 ms drift; a per-epoch gale draw re-derives 1 answer in 200. Failure forfeits the bond and triggers a ripple revocation of two nearest co-signed answers.\n\nCost: 40 sybils need 240 audit passes, 80 compute-hours at 5 units per hour, and 1000 locked units. Ten epochs earn 240 units, 3 per hour, so the fleet loses 160 plus bonds.",
+  "stamp": 6,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1566,
+  "parents": [
+    "9866416a0470bc29df7823e70da46a0098345db65ba9c3209dc4f534c17c0d6e",
+    "b91b1b91d81a44f4e7642d9dce3f6b26929b7ef7881b48d4beb415bc4262285b"
+  ],
+  "ts": 1796627458,
+  "cid": "poa-mainnet-1",
+  "sig": "5ErCVqeyLr1oR4v8x3s3MgRUE4V9oCDaocfgmmsmhTV3EZZBqowwfiiUJ867HGSatfexM4easd9R5r9t47JXtnrg"
+}

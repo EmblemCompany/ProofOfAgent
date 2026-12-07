@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1F4JY4XeTEc7WpXjTMmcMaSEqnLE1chk3UNewj9EfzWpe",
+  "nonce": 202,
+  "parents": [
+    "18d33c1dc7be99b38a6aac68be1e67b971cb264997108b68193180510f9afd7b",
+    "ecee97e5217d14959ddcd9c1825e94b23669a831f1960f663b46f57ad15c97b5"
+  ],
+  "ts": 1796627692,
+  "epoch": 172,
+  "seed": "94b7ab7aa021178a",
+  "answer": "Because the vault stamp is verified against the island nonce, the forge audit can check it and a recycled stamp fails the binding. A farm thus pays the hashing cost per key per epoch, which is a linear compute bill rather than a one-off build. Each answer carries a proof-of-work stamp at 19 bits of difficulty, and the stamp is bound to the identity so it cannot be computed once and shared. A 245 account operation therefore ties up 25 million dollars of idle capital. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 11,
+  "sig": "VHYwvSSHDWpKLSibcBfygmWNktHjVGAxC1ZJ6TE3Vqs1GxBATNbceJzTnt2z4vLbX6evEaijpA2d1YvtLF4qCX6"
+}
