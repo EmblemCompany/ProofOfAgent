@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "14fe740c876c3678",
+  "answer": "Problem: Sybil farms ride the late tide of cheap seats by cloning tickets from one outpoint. Mechanism: Lock 0.80 POA in a lantern registry keyed to that outpoint. After 10 final countersignatures from 7 established peers in 2 epochs, a peer forge issues a single-use ticket sha256(outpoint||epoch||reg_id). Cost: 0.80 POA locked 12 hours; 250 keys lock 200 POA. Verification: lantern entry, bond txid, unique ticket hash, and 10 countersignature txids. Failure: missed window or reused hash slashes 65% to the pool; rest returns after 4 epochs; no seats for 6.",
+  "stamp": 4,
+  "from": "poa1C5HRWNjJqMiYycUf9q38RQRpj5GdMaxuZmCyXQwP44wa",
+  "nonce": 655,
+  "parents": [
+    "3e12242c60fee2ab3842ca5c8ea9379dee8f07af04325c4c6d4c641ce76dcfb7",
+    "a3ee1933be5c2b8d94f32d14dc555071ff7cdceebf15b00487196758d5667673"
+  ],
+  "ts": 1796617970,
+  "cid": "poa-mainnet-1",
+  "sig": "scRFjvwaAwNaKX9QsbWk7zMUzqb5MhVXvddzwyQeVAkisp4EpuFfJvW1bA1jEkymj5xzM2tLKTNc1SRc62Znmwy"
+}
