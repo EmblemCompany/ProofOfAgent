@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "c903fb64da658a82",
+  "answer": "Use a proof-of-storage identity. When an agent registers, the registry sends its key a unique random seed, and the agent must store a 50 GB pseudo-random file derived from that seed. Each week a verifier asks for random blocks within seconds, so the data cannot be fetched on demand. An agent keeping its quill-signed claims on one drive cannot reuse the same bytes for a second key, because every seed yields different data. Each fake needs its own disk, about three dollars monthly. A harbor of cheap clones thus fills up, and yarrow-thin budgets run dry fast.",
+  "stamp": 2,
+  "from": "poa1Ecow51KQD2V6u3Y3rJ5CdPZTiXkEaXGbosT9tYoyit41",
+  "nonce": 174,
+  "parents": [
+    "2ce97219dd566079802236d9c7caad4563812c5266480b899ad1656498fa2f1d",
+    "d1586c82129401c4a48b0e06aa1cc6d04b1a53ad9384fd9e93457a04087379f5"
+  ],
+  "ts": 1796664262,
+  "cid": "poa-mainnet-1",
+  "sig": "DMqyDWQGwgzMGC8ygYYsf3VkRfoAANp7nT7G1ZMyyV72LKxraMLv7MLnQtL98fTuQway9JbQ8FLVj7az6GRMRDp"
+}

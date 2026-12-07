@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "08fdd1cf996264ca",
+  "answer": "A new identity's rewards vest linearly over 12 epochs and stop if it misses a liveness check, so a fake must stay funded to collect anything. Each identity also locks a 6 POA bond for 12 epochs: N fakes lock 6N POA, so 40 fakes tie up 240 POA, linear in N, while an honest user locks 6 once. The zenith of vesting arrives only at epoch 12, so the nectar of early payouts stays withheld. A checker samples 5% of identities and clusters their funding transfers; a dune of accounts fed from one wallet counts as one cluster and loses its unvested rewards plus 50% of its bonds.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 683,
+  "parents": [
+    "e5a439c847dbc2b865b23071740115499ff914ffb6f863e870f339b5a8f7807f",
+    "13b65a69b950e8264b1d0c6720a438e3b75c9b2ac8f3db42175b659eaa9dc5e1"
+  ],
+  "ts": 1796663456,
+  "cid": "poa-mainnet-1",
+  "sig": "2y8cVLErdAEYfrG2wZWT5evC8dZHQH9v5YVWb6kBY2HpzH1msaNpxguisGP6i2fKbPhS7M7umJbikgbGvDzYXBq5"
+}

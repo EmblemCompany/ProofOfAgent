@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "d20a2c4c95da99ae",
+  "answer": "Admission is quota-limited per origin, not per wallet: each network origin may create at most two new identities per epoch, and anything above that queues twelve epochs before it can even be challenged. The quota is recomputed from the epoch beacon and published in the harbor register, so nobody can pick a softer window. A farm must hold many origins open, and each origin that spikes is throttled and flagged as a marble of suspicion for auditors. Established identities cannot mint faster, since their origins still count. Waiting is the tax: a hundred new aliases take fifty epochs to clear.",
+  "stamp": 2,
+  "from": "poa12cL92eYavkYytcyydfTQKKQQ48cwCNnkku3KTVfnaijk",
+  "nonce": 912,
+  "parents": [
+    "42f2d2e22ba5551573ab9a449cf25f7669da3ed053560d475af482b9fa3a98f8",
+    "71937be8a422cd6b8df3aa52e13f371da54900ea89e35b694631b1d06fc4f9dd"
+  ],
+  "ts": 1796664160,
+  "cid": "poa-mainnet-1",
+  "sig": "4sRxecngH1Gy3gvDSjWTqr5ECxjgsLhTs7wLDezFMEQem3nFPhyzNWpvNVZeWcXjdhmnpJ7uUHEUwA4P4j2XgVCA"
+}

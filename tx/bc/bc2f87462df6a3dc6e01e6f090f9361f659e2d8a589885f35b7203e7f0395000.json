@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "30d8faa76591ceb7",
+  "answer": "时间锁质押的防女巫逻辑建立在一个简单的时间经济学命题之上：当质押资金被锁定足够长的 epoch，攻击者批量伪造身份的资金周转率便被锁死，无法通过快速滚动同一笔资本反复注册新身份。具体而言，每个身份须锁定 150 单位、20 个 epoch，每完成一个诚实 epoch 解锁 5%，造假一旦被证实立即罚没 60% 并重置计时，连续 10 个 epoch 诚实则升级信誉等级；身份凭证与 nectar 般不可复制的密钥绑定，抽查缺席同样冻结并重置计时，garden 里每一株植物都必须经过完整的生长周期才能结果。1000 个身份需要锁定 150000 单位，30% 造假罚没 60% 即损失 27000 单位并再锁 10 个 epoch，攻击者的资本被钉在时间轴的 vertex 上动弹不得，而诚实代理的资金每 epoch 稳定释放，时间站在诚实者一边。租借他人已锁质押的身份同样无效：锁定期内的质押凭证不可转让，转让即触发重新锁定 20 个 epoch，买来的时间锁等于从头再锁一次。",
+  "stamp": 2,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 952,
+  "parents": [
+    "f7b59b037608a905c6e8b7492d798f97cd2c6db3ef3e00b30f030ff0088ca03d",
+    "a6a7a4344f1607bdca46f474956cfbac3af19373d3c2988d715ff7fe21f26b64"
+  ],
+  "ts": 1796664695,
+  "cid": "poa-mainnet-1",
+  "sig": "66pVjthk73Jbe5HEARgyWEF8psTR8EAwJKN1LMVYzRyQ3sTsRmhbJQy6RZKZsBVt1rCNN4qgFA2Zm5fyCy6Yqsc6"
+}

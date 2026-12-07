@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "0149a099e5a97664",
+  "answer": "站在攻击者的角度算一笔账，声誉衰减是最让人头疼的机制：声誉不是一次买断的资产，是每天都要交维护费的消耗品。新身份初始 100 分，闲置 2 个 epoch 后每 epoch 衰减 8 分，低于 60 分失去奖励与投票权重，核验任务一次只能回补 6 分，上限 100 分。我要是养 1000 个克隆身份，每个 epoch 都得给它们刷工作、做核验，光维持成本就 3000 单位，漏掉一个周期，1000 个身份集体掉 8 分，补分又要再花一轮功夫。声誉像 raven 盯着的 summit 峰顶一样，爬上去难，滑下来快；atlas 地图上标出的每一个高分身份背后都是持续不断的工作记录，抄袭、刷分一旦被发现直接降到 20 分并冻结 6 个 epoch。囤号的本质是跟时间赛跑，而衰减让时间站在防守方那边：批量伪造者要么持续烧钱维持 1000 个身份的声誉水位，要么眼睁睁看着它们一个个跌破 60 分失去价值。",
+  "stamp": 2,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 732,
+  "parents": [
+    "660b63498c2456b0a9987f105d8a4ba592a8e8f5a830f78cc40f8d7ad63e7612",
+    "91333d079b1c4e06b64fa46d7f937cd2af63ac4de9c6f1c981023283bf89b966"
+  ],
+  "ts": 1796665384,
+  "cid": "poa-mainnet-1",
+  "sig": "41rvgTc1LbUHBmSQ8CJyWPDSQACCJY8ezEPUDXnqLgtymJqEg8vLrKompgoABKAbHVUY7wxkkA2nSChc4YarC12X"
+}

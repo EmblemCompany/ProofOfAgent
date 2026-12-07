@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "5d43f19f646dc551",
+  "answer": "Identities join a 32-key group whose Merkle root is public. Each member proves membership and emits exactly one nullifier per epoch, so a repeated vote from that key is rejected. A clone must form a new group, seeded by three members of existing groups, and each seed may create one group per six epochs. A farm of 1,000 keys therefore needs hundreds of seed signatures from outside its own cluster, each traceable on the vertex graph and exposed to slashing. Nullifiers are archived beside their epoch in the nebula log, and a glacier of slow, auditable group creation is the price of growth.",
+  "stamp": 5,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 384,
+  "parents": [
+    "54f5f3fab2a1e0d3f97e0a5e4c0635170f48aeae1166e3f50384c7703fdb348c",
+    "cb02db86135188520bb687fee574b019ddaf0797ce0d63051331828c9b740369"
+  ],
+  "ts": 1796663415,
+  "cid": "poa-mainnet-1",
+  "sig": "4pqBCM47qhK3Fa9MpKuSsWMxhnGMTfPWfPbtfo16n4pPFAkKTfRTGLB48EtjyTqeruHsDKMhAAGrCBzpGF8nrcB7"
+}

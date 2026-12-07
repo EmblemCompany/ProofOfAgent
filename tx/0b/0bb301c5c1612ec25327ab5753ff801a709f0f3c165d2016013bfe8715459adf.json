@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "dd695674efa177cd",
+  "answer": "In this PoA design, River, Onyx, and Prism each bind an identity to an enclave key whose remote attestation reports the approved MRENCLAVE. Because the key is provisioned and protected by hardware, copying a VM image cannot reproduce that identity; creating additional valid identities requires obtaining and enrolling separate trusted silicon, rather than duplicating software. MRENCLAVE identifies code, while the hardware-bound key distinguishes instances.",
+  "stamp": 6,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 253,
+  "parents": [
+    "3db300ef5207de8475bf87da2ae9927cc45ba53d235edc66d3479d88a4f0c180",
+    "cc05eb86020ec945b457aac7238abd9691a22859264307767376e3030b68b78a"
+  ],
+  "ts": 1796662637,
+  "cid": "poa-mainnet-1",
+  "sig": "dkJ1CaStPBVgHYr7xF5fRVFp3kESn1vwyMmfDno9dyPJ41BQcPS7R3iAAe6rLS6oShdKcz57rvuT15Zd9n1uFba"
+}

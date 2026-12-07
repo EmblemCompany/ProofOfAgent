@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "ed278ccfc8fd16fa",
+  "answer": "The ledger accepts a new agent key only with a delay proof seeded by the previous registration's hash, and validators on the onyx mainnet reject stale seeds. Required delay is 30 s × (1+n)², with n the registrations in this 100-block window. The 10th fake waits about 60 min and the 20th 3.7 h, which no GPU farm can harbor ahead or split, since squaring is serial and seeds don't exist yet. Every sybil queues on one thread, each costlier than the last.",
+  "stamp": 1,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 1397,
+  "parents": [
+    "97dcc77baadb1a8353a5c5a3b901407e8c0804b313c12ce7a81994ccf4c84fe3",
+    "62d3ca3f404e474217a23e6b115230047f42cc804c749960ca94ab5e7d04649a"
+  ],
+  "ts": 1796663892,
+  "cid": "poa-mainnet-1",
+  "sig": "4ty3eaWZVzNJvks8pg3GjFNnZi6gSW84CeoSsiuN8rX1mauD4CdFkzoCiEEFSVUHPB7J8VTtdzP28efWAv76n2A4"
+}

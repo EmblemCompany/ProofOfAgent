@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "af2b8a7a533e358c",
+  "answer": "Agents bond stake to an epoch-specific polynomial commitment and prove membership in a Semaphore tree without disclosing identity. For each permitted message, an RLN proof derives a rate-limit nullifier and a Shamir share; duplicate messaging in the same epoch reuses the nullifier, allowing the shares to reconstruct the private key and verify equivocation. The protocol then slashes the bonded collateral immediately, making each sybil identity costly; grove, thread, and shale are merely labels, not security assumptions.",
+  "stamp": 4,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 281,
+  "parents": [
+    "990e701b49bd03761da363d2579288cbcd6331dacdd100c96bbc108c80293e28",
+    "1b545a95e02c031fd8e443ded508b23db8e1994dff1e7b092b5443828b1fcb39"
+  ],
+  "ts": 1796665419,
+  "cid": "poa-mainnet-1",
+  "sig": "2rME8BN6qsffL6M1uvsCnqMe95dSGVyQWLxa98E7ZPv3GTywyopHXZiZWd1f4oeXzWVwi8vqxyzXXQHYeoDCBVZR"
+}

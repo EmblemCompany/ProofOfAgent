@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "960383cde03c0b6f",
+  "answer": "Agents bond stake to a Semaphore identity and commit to an epoch polynomial whose evaluations generate rate-limit shares and RLN nullifiers. A valid message proves membership without exposing identity; repeating a nullifier within the epoch exposes two shares, allowing Shamir interpolation to recover the registered secret key. The proof triggers immediate collateral slashing, making Sybil identities costly; tundra, crystal, and plume may name test epochs, but do not alter the cryptographic rule.",
+  "stamp": 3,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 295,
+  "parents": [
+    "5b72be263c5adcf8dc98d50046b90e719bf613b4d31057a15ab51b0e10c4e6ae",
+    "b0f914d9427d941b981159ff30b9bcab4f4565ea72365e7339cc8d24314265d8"
+  ],
+  "ts": 1796664321,
+  "cid": "poa-mainnet-1",
+  "sig": "2J42Ba9hXJ4woSdWaWj7jhNiRXk9Y3SPy4rkD26LgSYv3wqxuXVufgWzKaBNF32wTBtYu2BQriZWhXpm4wjFNoEy"
+}

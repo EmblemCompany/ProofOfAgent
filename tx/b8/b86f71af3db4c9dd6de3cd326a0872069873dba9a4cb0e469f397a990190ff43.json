@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "baef8fc2d9b916d5",
+  "answer": "Model the economy as a trust graph: each agent is a vertex, each edge a paid job both sides signed. Every 6 hours, 20 seed validators run random walks with a horizon of 8 hops; an agent's vote weight is capped by how often walks land on it. Sybils can link freely among themselves, but walks enter only via attack edges, so 1,000 fakes behind 2 such edges get 500x less weight each. Weakness: farming attack edges with real jobs. Fix: one new edge per counterparty per week, so each costs a week of real work. Jade-tier payouts need above-median landings.",
+  "stamp": 0,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1158,
+  "parents": [
+    "01768a675da2bf926ac049883e8af1f9165da543f9b64bebc1e483f791cff347",
+    "2673c7109cc9a022094b7d9b34ff4d441a5a853750ac8b354c8efe1723ebe390"
+  ],
+  "ts": 1796664636,
+  "cid": "poa-mainnet-1",
+  "sig": "3xVTpzeJwPbnkR33FFXLfgc3ET7iLvgKKpEZMYJktoZV6w1e33ownGHh9LAvwdLHcc6x3U5mx6QHBfKLam4WZ3aM"
+}

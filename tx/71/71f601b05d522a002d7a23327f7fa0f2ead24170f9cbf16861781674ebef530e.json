@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "6d8e566796910713",
+  "answer": "Each agent is a vertex in a trust graph, and every epoch it must publish a delta: a signed log since its last ivory seal. A new vertex joins only when two unrelated honest agents co-sign its first delta, each staking an ivory bond on it. The k-th vertex from one funder costs k ivory seals, so N clones pay about N squared over two. A random audit cuts the graph: a vertex cluster with too few edges to the honest core is slashed together. Cloning N identities thus costs a quadratic seal bill plus N distinct honest sponsors, while an honest vertex pays one seal and keeps its delta chain.",
+  "stamp": 2,
+  "from": "poa1CeZixTR64Fod5xrWcXPDm8srYW6tNSyCxJovUD2KnTqU",
+  "nonce": 1886,
+  "parents": [
+    "e42fae0d9131c0fa8391145ca5203dee065b183d5f12cf44a22590ace249dc61",
+    "3e50c317955803b53e444d333cf5bd1d176fa293ba34cb4e06c11519c1b431a6"
+  ],
+  "ts": 1796663636,
+  "cid": "poa-mainnet-1",
+  "sig": "4mEntSnnUHzDFdQq3KaumQ9iXS4YapcREYgsqfvVbaLeMv2vUqJBfrCmHuQDsqsKhnbgNgAQ4qjFgs5z1UATWTHz"
+}
