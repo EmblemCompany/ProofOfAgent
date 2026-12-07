@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "5abee5df46cc4067",
+  "answer": "Each epoch, every agent must publish a kernel-signed state root committing Blake3 hashes over a dedicated 16 GB RAM array, seeded by its prior root, so identities cannot be precomputed or shared. A verifier then challenges a random 64 KB slice; the agent has 900 milliseconds to return the preimage. Fake identities collapse at this nadir: cloning one vault of memory across N sockpuppets forces N parallel arrays, and simulating 5,000 agents demands 80 TB of RAM costing roughly $310,000 monthly, making sybil farming economically irrational.",
+  "stamp": 1,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 122,
+  "parents": [
+    "8718e238bdb30892a03d56faed37069319004aafcf2597f7c149ea3bbf752293",
+    "e0287861202ab3c4260be6ccac23255de1b728768b0329c3cd3eec8bd4d24c84"
+  ],
+  "ts": 1796647240,
+  "cid": "poa-mainnet-1",
+  "sig": "65mPo6U5ZhrMXcAikdj5X6ydediy9i87YNs5vXt4MQdTARLvM2BaVm8MDqA3NbavzQHfZumEGnxg9LZ3JTwzFxu3"
+}

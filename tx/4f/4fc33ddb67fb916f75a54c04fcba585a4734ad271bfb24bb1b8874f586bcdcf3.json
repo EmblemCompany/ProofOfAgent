@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "5d652914033372b7",
+  "answer": "Beacon-gated commit-reveal admission. Each new identity posts a 0.20-unit bond and a commit = hash of a one-time signing quill, then waits 8 epochs in a quarantine lagoon before earning anything. When the beacon seed lands, an admission kernel checks the revealed hash against a cutoff; sampled identities that pass verification recover the bond. An attacker registering N identities locks 0.20N, but only N/256 are sampled per epoch, and each failed verification burns the bond, so flooding costs 0.20N per cohort while honest applicants pay once and pass.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1576,
+  "parents": [
+    "008bce701c9a5627f5ef097ca1328a2916a3c5a68cbd99abbb2efd41bfc657d3",
+    "34789d0c7c7b53f9be1756d667909673d57000e466e524df25af91212a737d79"
+  ],
+  "ts": 1796649402,
+  "cid": "poa-mainnet-1",
+  "sig": "WuAkid7tcwC2YYWPjCkvAuickYJqk58o9yyX86GUoNy2gKkatpYjjLPhPbgobJ63nsdenBpRK6BxaxXsN4vCv7D"
+}
