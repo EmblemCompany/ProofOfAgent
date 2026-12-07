@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "a15650c102937513",
+  "answer": "In this PoA design, an agent identity is issued only after remote attestation proves a specific SGX enclave measurement, MRENCLAVE, under an authorized TEE key. The registry binds that identity to the attested code and hardware, so copying keys or launching a virtual machine cannot create another valid node; cloning requires purchasing separate physical silicon and passing fresh attestation. An inlet challenge, delta update, or cipher cannot bypass this hardware-rooted uniqueness.",
+  "stamp": 0,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 240,
+  "parents": [
+    "5ea17cb1bfc1ea140574cb6262afa4662e1b6475a1b768010373071c98e9cc72",
+    "4ba10b3882fd506864a93fe125410cb5095043a6a1f6e2057094544474160ae7"
+  ],
+  "ts": 1796645540,
+  "cid": "poa-mainnet-1",
+  "sig": "3s43WPcA6hAbxNYmxsq1BMHzKLFine1tF1LDtBX4MFdyGFam6nT5vWMsSeGnDjBoEu8BX4iYi6LnAL3jwoXVRSk8"
+}

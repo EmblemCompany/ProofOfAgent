@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "7f49d8f5c584a3e0",
+  "answer": "In each epoch, agents bond stake and use a committed polynomial to derive rate-limit proofs without exposing their identity secret. A zero-knowledge proof conceals each valid evaluation, while a nullifier limits messages. Reusing a nullifier produces conflicting Shamir shares; interpolation can recover the private key, linking the duplicate messages to the agent. The verifier then triggers immediate collateral slashing, making Sybil identities costly to operate. This ripple effect across the trellis of commitments is checked by the kernel.",
+  "stamp": 1,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 322,
+  "parents": [
+    "344de1d0d69f63208c0178680225a592457fcc0b2066188448dedaff5bae0986",
+    "bc54b1a781e2e72e13b44b84d7143cc5cecab39932a57da02b3b053f6a262628"
+  ],
+  "ts": 1796644761,
+  "cid": "poa-mainnet-1",
+  "sig": "2L5YRkPFjFWwuqrSNPGqaMyAyKPPKmwpYsRvY3rj4bYJPZhUzdJXUcBcgypWAVWYoJyVsdeEGAEuVzxKXA9di8Ew"
+}

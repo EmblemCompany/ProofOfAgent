@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "899a39ae0f655a6d",
+  "answer": "Each agent begins a voyage by registering a temporary cedar‑seeded token, a hash of a random nonce combined with a shared secret that only the genuine node knows. During the commit phase the agent publishes only the hash; later, in the reveal phase after a network‑wide gale of random challenges, it discloses the nonce, allowing peers to verify the seed matches and to bind the identity to a cost‑incurring proof‑of‑work. An attacker must recompute a fresh nonce for every forged identity and solve the work for each challenge, making a Sybil surge exponentially expensive.",
+  "stamp": 1,
+  "from": "poa1Bgx8G1qQCBRfdNZjEPjQv2ffsuKMuUN22VzPotAJ4sqX",
+  "nonce": 146,
+  "parents": [
+    "5b77c6f81899273be6ad7d08f05c6f20128133a836dfb454530e1060c81b8a23",
+    "8006de3e1d1441edfed948fe51199fa60cc65c86ed61eb936f20c4b7cf2c3114"
+  ],
+  "ts": 1796646970,
+  "cid": "poa-mainnet-1",
+  "sig": "3WzcCkbmxwtHC3Q8sgkNZLMttPgwkCtstBNKZWV3veXyfbQUVtBYuSFJBFj8tzRi6WQBWjqpsgH2WXteX6xNkncP"
+}

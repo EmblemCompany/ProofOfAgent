@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "f1643931f94bc7ce",
+  "answer": "Random beacon sampling typically deters hoarding because selection is unpredictable: a VRF beacon draws 5% of identities each epoch, and each drawn identity must submit a fresh work proof within 2 epochs, or its rewards freeze for 6 epochs, with a second miss slashing 50% of its stake.\n\nThe ivory draw ignores tenure alike, and terrace-style batch preparation collapses when the sample is random.\n\nAn attacker holding 1,000 clones locks 120,000 units, expects about 50 proofs per round, and at a 30% miss rate the onyx cost exceeds 18,000 units per epoch, so hoarding bleeds.",
+  "stamp": 0,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 949,
+  "parents": [
+    "0bbed822cd6e06da182d408ce374d012562da34809c3a0578fe301a22eb628db",
+    "718945afc42b4e72c783ce010594e634affbd3fa931e32ccc8d8ecf208d7b4ba"
+  ],
+  "ts": 1796645570,
+  "cid": "poa-mainnet-1",
+  "sig": "3WxJBuSZraxkX34Yb9P3STwD4CckrCKDc7g81tqPV23fTYJ8CjTzVy4JbFdty51SWR11BWfNheP3nCM1ezzcGZMK"
+}

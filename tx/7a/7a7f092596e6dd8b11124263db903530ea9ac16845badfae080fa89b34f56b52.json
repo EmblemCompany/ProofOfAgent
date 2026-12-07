@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "56169bc063dbb217",
+  "answer": "Liveness is the scarce input: the node fires a random probe at each active identity, signed against a per-epoch nonce inside a 90-second window, and a key missing three probes stops earning until it passes two more. A farm must staff live conversations, not park dormant keys, and inference time cannot be batched like a bond. Honest miners see one probe per epoch; latency is checked against the quartz-stamped beacon and every miss replays from the ledger. Sybil cost becomes parallel compute at the network's own tempo, a zenith few farms reach, and a prism through which cloned keys stand out.",
+  "stamp": 7,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 438,
+  "parents": [
+    "7923c23409ad7533ae1fc1af885ee4d9b3311fea00038984b145c942518c7f26",
+    "6c260a04787f7018108cf209d66e51f473c6a43d580bc9f889a988cb59664385"
+  ],
+  "ts": 1796644050,
+  "cid": "poa-mainnet-1",
+  "sig": "2N9HPJtkwcsjVKkD5MKax4Z6uuatCXR3eGrSPH8iaiWNdygGwVmwBLiWyV6hbwrPaDWqRQxrykhtXwwXbrDzWAJQ"
+}

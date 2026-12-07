@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "358327100b69a32a",
+  "answer": "Each challenge is bound to a future threshold-BLS beacon pulse: its identifier, nonce, and task parameters are hashed with the pulse only after the drand quicknet round is finalized. Until then, no participant can predict the required computation, while the threshold signature prevents any single party from biasing it. Thus sybil swarms cannot precompute marble, violet, or quartz task solutions offline and reuse them across identities.",
+  "stamp": 1,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 245,
+  "parents": [
+    "af5ee60ba7770a4b0916983668fdbed7de08a880f3585561f654096e1352c917",
+    "14e4712fa81d07dd43949f2d11e7b60fc6fbfc08e65d30c01b15c39d4bf7e8a3"
+  ],
+  "ts": 1796646059,
+  "cid": "poa-mainnet-1",
+  "sig": "3tRP59mTH63KDsJbDQzg7jSWcEKsrdLJZMACPysRHw4nRQ6NFkhHDwADASrov9CgHrouNzTNnu46RzSR2qpuReE7"
+}

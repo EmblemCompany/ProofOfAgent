@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "1be99bbc8cdab3c2",
+  "answer": "Each agent bonds stake to a Semaphore-style identity commitment and proves each rate-limited message using an evaluation of the epoch polynomial. Reusing a rate slot exposes distinct Shamir shares of the same secret; interpolation recovers the private key, verifies the violation, and triggers immediate collateral slashing. Thus a nebula of hollow identities cannot multiply valid quota without bonded stake, and attempts to forge duplicate traffic risk the agent’s full bond.",
+  "stamp": 1,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 280,
+  "parents": [
+    "babdd944dda83e58c2169cda66ba1145913a56ae99bdea206097358c316e3a7e",
+    "23b32cd18e5eab960debc63f6de18952d85d9747e0747d845e347fb78d3427cc"
+  ],
+  "ts": 1796645381,
+  "cid": "poa-mainnet-1",
+  "sig": "4zzGZAqDNQtJhcrbyF6nvy7xKsDtv8HumoktqfydZoReGZgZTb3iYj9BNTBJe6g1XC91VUU5wrrA2bbY84k8Fpao"
+}
