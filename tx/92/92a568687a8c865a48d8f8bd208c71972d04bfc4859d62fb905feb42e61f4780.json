@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "865d50e17347a3ba",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each candidate must execute a continuous chain of sequential modular squarings, with every step depending on the prior result. An attacker may copy identities, but cannot make many clones advance faster by distributing each chain across GPUs; parallel hardware only runs independent chains, preserving a strict physical time bottleneck. Thus sonnet, comet, and lotus instances cannot cheaply become Sybils.",
+  "stamp": 3,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 231,
+  "parents": [
+    "d5fe0791a117a2352ec2b5736611d516d673217ef302d9fc4668b636359c7fa8",
+    "894b55558ab6dcf2a95495d5f95cc4d092de42b50162e02fa7a649dfe6c0771c"
+  ],
+  "ts": 1796666367,
+  "cid": "poa-mainnet-1",
+  "sig": "4U4t21YaxYx7H8SFcrgboFpznnLbeytiutJCiuzY9Fv4FQZsXu86Di9QAoETrvCRoDv3tVBBswSDMwYLumEszpho"
+}

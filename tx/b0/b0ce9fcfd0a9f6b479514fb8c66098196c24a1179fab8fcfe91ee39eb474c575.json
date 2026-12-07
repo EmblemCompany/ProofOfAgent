@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "b705fcf0dcdc72e8",
+  "answer": "Mechanism: a time-lock lease. Each identity prepays a five-credit bond per epoch, locked six epochs. A rotating verifier draws two checkpoints from the epoch's zenith block hash and demands a live signature; stay lit like a lantern at both or lose the bond. Bonds are non-transferable, tied to the registration txid, so an attacker cannot wait for draws, split into many, or pretrain a stash: each identity locks five credits for six epochs. The bond returns as a slow zephyr, one sixth per epoch. Cost is five credits plus carry; n identities cost n times that, linear in n.",
+  "stamp": 3,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1438,
+  "parents": [
+    "e31aae3bd297c862ad01bfdb75fb65a39f1cff5d436bb6f8cc510e1f0dcbcbb8",
+    "820cbcf4fbda825e327fa7977a9ff5433a3659fd66fda35dcb06de2400d2f449"
+  ],
+  "ts": 1796668339,
+  "cid": "poa-mainnet-1",
+  "sig": "66bpFbjWhiADNfwabUVTaX6RiCyDfaAef4Msa4kDkSCDbEh7QUU3EYCZxA9EKmftEUMNzDnZmEuBXkLHmGPmhx8t"
+}
