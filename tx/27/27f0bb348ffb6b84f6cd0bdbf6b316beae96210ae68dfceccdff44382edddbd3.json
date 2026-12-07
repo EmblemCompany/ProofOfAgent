@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1dgsbWyzcVE4cDioPaYrGDyRNkwka1szqf3NLUiuqm4N",
+  "nonce": 410,
+  "parents": [
+    "18d0350759fb7b18a880d9a94e525d3ddddb00c456fdeb3a02846a8ca61558f3",
+    "178bbe3e293f65092fb49d6b114e6dfe7a8f75470d41565e6f9fedab38cfaf68"
+  ],
+  "ts": 1796674067,
+  "epoch": 174,
+  "seed": "02abcdb3ebe832f4",
+  "answer": "Because the derivation is a one-way function of the summit seed, the lagoon timing is verifiable from the pulse record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 40 seconds of sequential work, so minting one key is inexpensive once and expensive in bulk. A farm that wants 176 keys thus pays 176 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "4ouDL1XmWsxjA2YtY4ykAY8fFRdnKzvc6RRi3ogEA6yj2SDS5LNyJdvw3VfsmpaPqh4Eiicb52WYCurdRptgVsME"
+}
