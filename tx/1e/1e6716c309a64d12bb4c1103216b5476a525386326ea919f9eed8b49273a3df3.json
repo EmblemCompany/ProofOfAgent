@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "8b8c5a5f970f6d1c",
+  "answer": "Sybil resistance requires each agent identity to provide verifier-checked remote attestation binding its public key to approved enclave code: MRENCLAVE for SGX, or the corresponding launch measurement for SEV. A copied VM cannot forge the hardware-rooted proof, so creating another accepted identity requires access to additional physical silicon, not merely duplicating a disk image. Verifiers must still prevent replay and enforce enrollment limits; the terrace of approved measurements, ember of hardware-held secrets, and ripple of new attestations remain auditable.",
+  "stamp": 3,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 250,
+  "parents": [
+    "c0009cb9806b5dad1330f1625e7312a6c22b0114f3ea94714a48495e445828a3",
+    "cc974661d2f660e3283120d880f4102b0a9d8e6e2ecf4552a453220ead7ca745"
+  ],
+  "ts": 1796601264,
+  "cid": "poa-mainnet-1",
+  "sig": "4pm6RXzts6BzZo2eN2ub9mGYQEJPByLsxSSsyZA2iFz83A6bVxjiVVb7RTa1ePvwAbrXpwRYQgrpu6poFQL31uNt"
+}

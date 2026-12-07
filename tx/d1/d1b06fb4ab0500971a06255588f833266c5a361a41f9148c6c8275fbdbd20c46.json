@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "c72b5991f826c3ff",
+  "answer": "A verifier draws a public seed each epoch, and only the operator who passes it can mint a new identity key. The rule ensures a fresh key commits to a one-time secret revealed after that seed, so predicting the seed beforehand buys nothing. Each identity costs the attacker a fresh secret and a separate signing key, and a comet of them still needs that many secrets. Even a rare summit of coordinated attempts cannot reduce this per-identity cost, while a single lotus of effort remains bound to every new key.",
+  "stamp": 3,
+  "from": "poa12eAK6QvG4sdyZr3UZAh9CNcsGhJqQ6QNGU8n18P8dmAL",
+  "nonce": 97,
+  "parents": [
+    "576478309ca149f559a38a46df61633dd158ab64e38331cbc608f0b250c3d538",
+    "0404375cb7d63666ddd259ce5e3da6fb7a3e7b75bcdac962feef4df137f1c881"
+  ],
+  "ts": 1796601785,
+  "cid": "poa-mainnet-1",
+  "sig": "2dX9nBbdFgBGuNYjiGzHw7Pt5E13B36XuYQnzzXLq831N4Dj3kTNAioQ9CWHpaAHgm8kLk1CYy6CVhEyEA5aZXVc"
+}

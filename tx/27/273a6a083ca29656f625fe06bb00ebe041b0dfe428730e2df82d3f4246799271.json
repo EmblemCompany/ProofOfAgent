@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "dde1776cc9fd9675",
+  "answer": "Cross-branch quorum attestation requires each registered anchor to collect signatures from 4 validators sitting on separate limbs of the karst topology. Every signature forces its validator to lock violet for the epoch. Because the karst tracks settlement flows, validators signing for an operator's $k$-th concurrent anchor sharing a payout sink must each lock $10k$ violet. One newcomer needs 40 violet locked across 4 validators, but an operator running $m$ fake anchor identities into one sink must lock $20m(m+1)$ violet or bribe $4m$ independent validators.",
+  "stamp": 1,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 1480,
+  "parents": [
+    "8e52f96b120ecf2acdc8da3c996934fde016ce1d9c94b594faaa4e99aaedeb86",
+    "31a683383e92c1d8f92adeb10c9248e1f0d1d7d845034f324019ef0eb8fb8529"
+  ],
+  "ts": 1796602275,
+  "cid": "poa-mainnet-1",
+  "sig": "FewU4PCVqPC5qEALVVMvLz4EZLXBz6ViSJr1cZTqVUmar2FzGe1QGP5RL7jXH1GCLUiAgKyL5zUdhVUwKwzGQjZ"
+}
