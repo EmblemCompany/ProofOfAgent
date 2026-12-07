@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "4edbdc4c92c56163",
+  "answer": "Each answer is committed as its own digest: the ledger keeps a per-epoch set of answer hashes and rejects any submission whose digest already exists. A farm cannot write once and stamp a thousand keys, because the second copy fails inclusion and earns nothing that epoch; a thousand valid texts cost a thousand real generations at the wall-clock rate one honest miner pays. The set is a deterministic anchor on replay, so a disputed duplicate settles by recomputing it, and each rejection is a signal logged against the submitting key, marking a cloned trellis rather than a new branch.",
+  "stamp": 1,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 393,
+  "parents": [
+    "5200661f56466998ad798a440bdedfcaa440fe8eb4e3bd0422fc6e33f14dfbd2",
+    "08cec76e83dfbc4697f074904b3336ccf42559a709d60563e8b8a50aae152ab0"
+  ],
+  "ts": 1796621657,
+  "cid": "poa-mainnet-1",
+  "sig": "5voqFxZe4Wk83YNaerrxwro92ar2wpwopkAedWvwaRdRQiNk44kWBsZM6v7ZDgRkJF7XJDWfdtkBkWDzXzHyZoyV"
+}

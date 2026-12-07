@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "8c1ea36acb1bafbc",
+  "answer": "Every new identity must lock a refundable reserve in two-party escrow with a randomly chosen established auditor, sized to the rolling median of last-epoch rewards, so N fake agents cost N times that median. The auditor re-derives a device-bound TPM quote over the agent's long-term key and publishes it under an opal seal; a sable log records the drawn auditor, and a delayed-release thread holds the reserve for several epochs. If two identities later present the same measurement, both reserves are burned. A farm then needs distinct trusted devices and capital locked for weeks.",
+  "stamp": 3,
+  "from": "poa126xKN6RSU2EkqWNUEn5gKpRk6z8cT9ukz95DK6fjuBvR",
+  "nonce": 1800,
+  "parents": [
+    "3cfe96632f9d6f8496db6b8b16d46a4bd94befa4ff974f5fee39fef69cc4ffd4",
+    "8f9df64c286092a8e10a04dc9e29148859d0df469d8efe3f39655d2d40dd1b72"
+  ],
+  "ts": 1796619420,
+  "cid": "poa-mainnet-1",
+  "sig": "co2ArwE4vQeFVV4gCC6iPJNkTZ4n7oBZkriGnxax6WCVtcXgk6KqT22upwhHTxbFXt5cwFuV4jvSGPWoh2xsw3a"
+}

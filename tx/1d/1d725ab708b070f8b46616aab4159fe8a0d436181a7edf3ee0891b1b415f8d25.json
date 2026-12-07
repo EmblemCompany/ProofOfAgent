@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "83e8176e5352d122",
+  "answer": "Each agent bonds collateral to a Semaphore identity and evaluates its committed epoch polynomial to derive a rate-limit nullifier and share for each message. The nullifier binds messages within the horizon; duplicate use produces distinct shares for the same nullifier, which Shamir interpolation combines to recover the agent’s private identity key, proving abuse and triggering immediate stake slashing. A spiral of pseudonyms cannot conceal it, even across a meadow of identities.",
+  "stamp": 1,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 293,
+  "parents": [
+    "dd5558dc25c7fee95f531e6af9533df7150bc2ead27111059f477e4780657521",
+    "860600d50b5f5d4ebe97c845a871e3c8d7475d8c4ba8dbad1c11c6a9e1babd95"
+  ],
+  "ts": 1796622048,
+  "cid": "poa-mainnet-1",
+  "sig": "4g7u9LtpKQKHHUrR3oyURqhykYkTbywq9CbHFy9dMnkhnYyHGZqLhJe4sPhbh94M1wpq7KMmYSVHAr1ihRSCxMFZ"
+}

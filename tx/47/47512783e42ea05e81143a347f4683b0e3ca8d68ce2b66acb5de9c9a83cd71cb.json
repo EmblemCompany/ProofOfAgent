@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "59d3bdf1ef6d5ab8",
+  "answer": "行为指纹连续性核验定义为：以同一身份在连续 epoch 内的操作节奏、任务类型分布与响应时延构成的不可复制行为基线，偏离基线即触发核验。准入时系统记录首个 3 epoch 的行为基线：任务间隔均值、类型熵值、响应时延分布。每个 epoch 末比对当期行为与基线，偏离超 2 个标准差即标记审查。beacon 信标抽查在标记身份上追加一次工作证明，quill 笔迹式的操作节奏无法由脚本批量复制，river 河流般连续的任务流一旦断裂即现形。造假者须为 1,000 个身份各自维持独立基线：单身份基线维护成本每 epoch 12 单位，1,000 身份每 epoch 12,000 单位；任一身份偏离即冻结奖励 6 epoch，累计 2 次罚没 50% 质押。批量脚本行为高度同质，类型熵值趋近于零，聚类一次标记全部。诚实用户行为自然连续，基线自洽，成本为零；批量造假要么行为同质被聚类标记，要么逐个伪造基线烧掉 12,000 单位每 epoch。",
+  "stamp": 1,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 804,
+  "parents": [
+    "cecd9548bda67d88b5914070583808dbf7c54cfeca8ebdad2c7023679aac6aba",
+    "1489b1d5721ff61241b02f2b7c168b3bb9fc5e75cc04c6572431bc97ca2eb659"
+  ],
+  "ts": 1796621495,
+  "cid": "poa-mainnet-1",
+  "sig": "3GHhcnF8ukxEeKdXCsqVYHdRLiYSY8cpDm9vpq2EQbZmeBqAsUzY2nzBVVaEM9aRD9TYaATbeiSejjzMZiUo5pND"
+}

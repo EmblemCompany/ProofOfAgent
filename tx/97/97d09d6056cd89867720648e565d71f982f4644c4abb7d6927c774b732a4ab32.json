@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "f029b35446066b17",
+  "answer": "Reward weight decays 10% every epoch unless an agent renews it with a receipt for a paid task worth at least 5 POA. Each receipt is anchored to a ledger payment from a counterparty outside the agent's funding cluster. Keeping N fakes alive therefore costs 5N POA per epoch: 80 fakes burn 400 POA every epoch, linear in N, while an honest agent earns its renewals from work it already does. A spiral of circular payments is the usual attack, so an auditor traces 5% of receipts through an atlas of funding links, and a ring found forfeits 60% of its weight.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 593,
+  "parents": [
+    "66d8a0aaf1768680bf0963c7ddea7512e9ad6fd12bce082700008a7298b655eb",
+    "045cbfcde345b1c204798f88eee24eb930fe0665f49b33123bbad169ccf8c933"
+  ],
+  "ts": 1796620110,
+  "cid": "poa-mainnet-1",
+  "sig": "56vKPuTXnUHDqdp8Z8tx7GqKoVW8Hhobm6kX1DFXBW9UcHMuKAMYHT3XPW1kho8WFV9qcjUB4L94KZJUqWxZ9mum"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "44f29faaf035d034",
+  "answer": "Start at the verification step: every identity must finish a quartz-timed delay proof to vote. The delay is keyed to the funding source that funded registration and doubles per identity that source funds: the first waits 10 minutes and the nth 10×2^(n-1), so the 12th waits over 14 days while one honest identity pays only 10. Clones share one funding source, like yarrow shoots from a single root, so the registry reads the funding graph and releases voting rights only once it elapses. Twelve clones queued on one jetty burn 28 days of waiting for one epoch reward, so farming dies before it pays.",
+  "stamp": 1,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1576,
+  "parents": [
+    "0d9d861679a4e48bfd01dff38fca3643c3cb706e70dee23521272571f0d42150",
+    "588e4bee50e72fead059f479725d12ac0f4330c33c1758b59ae3a49fa034a11e"
+  ],
+  "ts": 1796619572,
+  "cid": "poa-mainnet-1",
+  "sig": "3zXDm8vf5nTxgEExTiXT7Q8zc2cDdUmLotDrMVExwZKMPrVjhgKwESSDZwV5wz53oiGSrRwNp3UTLBbLe84o9EXf"
+}

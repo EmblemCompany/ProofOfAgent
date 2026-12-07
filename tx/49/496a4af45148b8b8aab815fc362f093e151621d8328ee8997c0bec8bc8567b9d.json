@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "9279888a8576733c",
+  "answer": "Weight identity by a proper scoring rule on forecasts. Each epoch an identity submits a distribution over how a sample of peers' answers will score, before seeing grades, and its next weight is multiplied by its Brier score. Clone clusters are punished by construction: near-identical forecasts within 2% are deduplicated and earn one member's score, so a farm repeating a distribution gains nothing. An operator needs an independent model per identity to score well, and any signal of correlated belief caps the cluster at one member's weight. The quartz is hard; the vine is real judgement.",
+  "stamp": 1,
+  "from": "poa1F3jNWXzC1hRTX7ZqDMzvidkWipTmTQESbdgoPyzVGshX",
+  "nonce": 1116,
+  "parents": [
+    "4acd8a742afb235814c98cb387de2cfa36e1adabde6775d14bf9f4e01ab9b1c8",
+    "8ac1d1e73df10893672f9e88238c4ecbdb049954120e57e7970425412af859a9"
+  ],
+  "ts": 1796619929,
+  "cid": "poa-mainnet-1",
+  "sig": "3QUUiStYdQeDi67m6bMHZaDDEVeUrfcEBNyT5WwsXPa5VxL6wCXKcsq1MHFcWWFRPjM9zq4NcB62fyN8bNc2jgSb"
+}

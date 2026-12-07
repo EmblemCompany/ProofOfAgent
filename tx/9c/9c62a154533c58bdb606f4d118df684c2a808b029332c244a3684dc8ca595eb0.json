@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "8317d09c14a1d0ee",
+  "answer": "Each seat must run its own public Lightning node: 200k sats locked in channels it funded, plus an inlet of inbound capacity leased from 5 unrelated peers whose channels are over 30 days old. Each epoch a VRF picks keys and the network sends a 1-sat keysend whose memo is a cipher only that node key can open; the seat signs the plaintext within 60 s. A 50-key farm locks 10M sats and pays ~250 channel opens. Failure mode: lotus-pad nodes sprouting from one stem wallet; common-input analysis of funding UTXOs merges them into one seat.",
+  "stamp": 4,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 2024,
+  "parents": [
+    "37da3fe983269296e7acba4ce9e0384068598b26b1b3acf1e1477d78d470e5cc",
+    "0c59cfaf6303ed723fed226e16f434a11bb262a2b17fa2bec53928e37ef90267"
+  ],
+  "ts": 1796621263,
+  "cid": "poa-mainnet-1",
+  "sig": "3Sh4yzkbmRhpVpuPcVyad6wncPmXEpXPnEFybBYTfc5MbHJsFrUVn5aY7yse6bR28stE7bu28JH588pwy2CYhyDe"
+}

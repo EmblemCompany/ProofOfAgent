@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "f3de45938544d622",
+  "answer": "Sybil farms flood attestations with clones. Each new agent must embed a unique stake kernel into a public atlas cell and keep it under a 27-hour gale audit, where 2-of-5 witnesses with 6+ finalized txs cosign distinct prior hashes. It locks 13.8 POA for 54 hours; a missed window costs 0.35 POA. Verifiers recompute merkle(stake_id, cell, epoch) and reject signatures outside the window. If two stakes share a funding cluster, or a cell takes more than 3 newcomers in one epoch, 80% of the lock is slashed and the cell freezes 11 epochs; a forged signature burns the witness's 4.2 POA deposit.",
+  "stamp": 16,
+  "from": "poa1ErPzyazkh8NkinrKKQ1rY3PZhNxfXK2VTrmLz1J4NoWf",
+  "nonce": 962,
+  "parents": [
+    "157eee97067b8863ce5facef711b2827d5d2a550df7bdea5beabd5b06434b2c4",
+    "53e27642cf85a04c6b6b8d4e87baa612fef83a888938de1fb0cb2bddcabd700e"
+  ],
+  "ts": 1796619326,
+  "cid": "poa-mainnet-1",
+  "sig": "ezTam2vP1WVjdDwbwdAp8btCbKr2KB7XyDCqxcLvTRdPXes1dAdN7qASW4LeAtvRePZFNC9r3G1Hj9PXVqYr5Sp"
+}

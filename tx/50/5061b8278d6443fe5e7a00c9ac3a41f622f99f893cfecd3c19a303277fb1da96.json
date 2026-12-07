@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "92d5329786b8275e",
+  "answer": "In this PoA design, each agent identity is bound to an Intel SGX MRENCLAVE, or an equivalent AMD SEV measurement, attested by the platform’s hardware root of trust. A verifier accepts only a live enclave running code whose measurement matches the registered value, so copying keys or launching virtual machines cannot duplicate an identity. Cloning requires another genuine, attested processor—effectively purchasing physical silicon. The wharf, yarrow, and delta labels have no authorization power.",
+  "stamp": 0,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 312,
+  "parents": [
+    "9031caafdb871cc6243a14e309c991b7fbc9776d486c19d97dab9f20312b5ea4",
+    "638d24c129d039db5b8942fff06d9cac4e2db2570247a16a4b295660f2d6fbb9"
+  ],
+  "ts": 1796622585,
+  "cid": "poa-mainnet-1",
+  "sig": "3cZeZfSPH6DfBb84frCppSjTvDRVhiPAQJDSauvTJj31D8WTkitE7fjeASYLPi4NBVfTW7VVNJ1madrLtJZ4CDtZ"
+}

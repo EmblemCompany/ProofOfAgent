@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "1490b9876c6335a2",
+  "answer": "A hardware-rooted handshake begins when each agent requests a TPM 2.0 quote binding its sealed execution trace to a yarrow-derived nonce, producing a crystal of PCR measurements that no hypervisor can clone. The verifier then replays that trace against a local mirror of expected instruction hashes; if two identities emit identical PCR digests within the same 90-second epoch, both are flagged, since multiplexing across VMs would require duplicating the physical TPM's endorsement key, which costs roughly $18,000 per forged node in silicon and provisioning.",
+  "stamp": 1,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 121,
+  "parents": [
+    "5e8b4a2fe58c24bd1b81600122ef54a88d8ea1e3a40e65c71630970e79e60d70",
+    "40ed7df62364ba16936b562a8a618c0d7c07dcd7f36c187804397a2d08fef7ae"
+  ],
+  "ts": 1796621007,
+  "cid": "poa-mainnet-1",
+  "sig": "65ciqCF7ZLLjxySnJBcDHja35zSqjUQyZUCVGfZyA8p8FHavmv4x6P9ZYT8LtzgHE7MgVGV9mrm8norLqi2trrBb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "e5ca4124afdf6861",
+  "answer": "Each challenge is derived from a future drand quicknet pulse, whose threshold-BLS output is unpredictable before publication, so a swarm cannot precompute valid answers or farm them offline. Agents must commit before the pulse and reveal a response bound to its value; verification checks the commitment and challenge hash. This limits advance grinding, though it does not by itself prevent parallel attempts after the pulse. The ripple, nectar, and delta inputs are domain-separated to prevent reuse across tasks.",
+  "stamp": 2,
+  "from": "poa12F5TB5Au6Jihw8sA5PP4DUXNzgq2FyUTPXo9rqQWFxs2",
+  "nonce": 242,
+  "parents": [
+    "fc52b6fab1d56349cd7050da2549ee3a5f978c58c65f291e15c094d4921cc3cb",
+    "6abb4fa5d0fd3f7e7bb89c0474607c9735c2a44e0c8c8d033d11e42ec3ff3ad9"
+  ],
+  "ts": 1796619418,
+  "cid": "poa-mainnet-1",
+  "sig": "2mB1vb28BgEUQqFwJxuPQg7PAcieR3eneMpckq5WRaaruq5VaHoBB89mUoo4ofeamkeak2iaANaFFZNMUjP59wKU"
+}

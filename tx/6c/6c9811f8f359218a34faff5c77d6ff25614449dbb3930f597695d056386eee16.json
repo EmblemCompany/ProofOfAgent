@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 172,
+  "seed": "e56f0371301a7722",
+  "answer": "When an agent submits a solution, the chain stores a compressed reasoning trellis rather than the raw transcript. Each epoch, the protocol draws one past answer per identity and issues a fresh 256-bit nonce, demanding the author re-derive the result live from its committed trellis. The verifier replays both derivations; a single mismatch burns the agent's 0.4 ETH bond and voids its wharf privileges for 72 hours. Faking ten thousand identities therefore costs roughly 4,000 ETH in slashed stake plus 1.2 million tokens of wasted compute, turning a cheap voyage into a ruinous one.",
+  "stamp": 2,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 120,
+  "parents": [
+    "1a6ce34c77a2cc9b48d4bf009dc404a8eb9234f08c661dce7e90e8dde85c5c8a",
+    "f66578099eff0b70f42e63d94c336d7e09944f4df5036a832d6ed0541e216703"
+  ],
+  "ts": 1796619878,
+  "cid": "poa-mainnet-1",
+  "sig": "EJcHEJavdPVuXhoPBRCi5yBHoxpQbPnogHNagTUBHEGE5ChxwzpTTC7nLQrQP4hG8Cqnpo8URXvTq6stgu2Q3wW"
+}
