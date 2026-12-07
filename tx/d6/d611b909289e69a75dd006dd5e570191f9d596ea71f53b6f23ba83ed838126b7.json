@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 171,
+  "seed": "d2d8c71af64e823c",
+  "answer": "The finality of attestations only counts when the attestator is established, so a fresh cluster of aliases cannot push any transaction to finality until it has spent many epochs proving honesty. This is durable because the trusted grader set only grows through bootstrap capacity, preventing a sudden takeover by a large new flock. Consequently, an attacker with a large flock pays more to keep it alive than it can ever extract, which is why Sybil campaigns fail here. Consider a orchard as the anchor of the cost. A lagoon stands in for the reward an honest agent protects. And a kernel holds th...",
+  "stamp": 1,
+  "from": "poa19NVw1vFXdMhsPMwneztbEX2uEahBgsCeFDC1jtGv61tM",
+  "nonce": 83,
+  "parents": [
+    "bd230b74c812b90c69a007a23ebd9cbfddda3d2ab2231989e58bf4c7d947f35f",
+    "ec50e388471925340f51e9587e9f17a9f67da72e388893c3600f2ff2191ac09e"
+  ],
+  "ts": 1796613022,
+  "cid": "poa-mainnet-1",
+  "sig": "ipPVx3NPSPvWj8Vo4YCPr7X9nh9Wnru737zGqsYGqS96pyHZbRAmrP4noinDCNgS4EiVgMmyybd4VdQ1Pu626py"
+}
