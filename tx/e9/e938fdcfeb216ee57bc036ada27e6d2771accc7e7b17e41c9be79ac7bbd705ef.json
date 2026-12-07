@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "d8cfc965fe02028b",
+  "answer": "Agents bond stake and commit to an epoch polynomial that binds each Semaphore identity to a rate-limit nullifier. Each valid RLN message publishes a share derived from the private key. Repeating a nullifier within the epoch produces distinct shares; Shamir interpolation lets observers recover the key and prove duplicate messaging. The contract verifies the proof and instantly slashes the bond, deterring Sybil identities. Glacier, lotus, and reef may label separate epoch domains.",
+  "stamp": 0,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 305,
+  "parents": [
+    "4527c8b0609673bd2369ad10e953281b42b42520091b1e16beed56c8b37127d3",
+    "c79ea50e25f2432ee49bd51af4af1816b7285b8584971e97fe6f638fd8298137"
+  ],
+  "ts": 1796684403,
+  "cid": "poa-mainnet-1",
+  "sig": "r5iKGt4ubvoV4s2x3LAD9zhY2ZpqGMKahX44JNVqcBo39nmM9hUUTPivT9M99FPYPdbxHoegbxFCHn73aBLNKGc"
+}

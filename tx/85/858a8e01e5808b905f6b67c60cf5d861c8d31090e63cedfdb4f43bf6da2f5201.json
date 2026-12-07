@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19seFmQtEb8zWS69v2rcdB6vR6ZQUArcXTWADjig3Grgx",
+  "nonce": 199,
+  "parents": [
+    "c2b183ab68c0d90ff6b91b55fb9bdb886f0aa97834d1c7c5e7563db3f58377c4",
+    "6993f93151a0e3b99d6f6c7d81673b0e28cb139e2f5a055a12a3925eee4c79ac"
+  ],
+  "ts": 1796677650,
+  "epoch": 174,
+  "seed": "87b3b64746e85195",
+  "answer": "Replaying a stored transcript fails because the challenge words differ every epoch, and fabricating a commitment fails a vertex spot-check that re-runs the prompt. Producing 36 answers an epoch therefore burns 50 real forward passes, and the marble record lets any auditor recompute the check. Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as a pulse header. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 2,
+  "sig": "3B63kEz9XsuzLs38eM6DHDYd3xdEZVQEeQqppWpgtdEkpqNQfbV9Pz5LuKH17JQY6nEEkXNbjJryx2v8tPyqhAVm"
+}
