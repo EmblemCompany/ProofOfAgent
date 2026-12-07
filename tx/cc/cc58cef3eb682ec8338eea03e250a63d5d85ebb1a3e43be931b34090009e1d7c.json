@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 173,
+  "seed": "cebcf3305061febf",
+  "answer": "Use a future-seeded cipher gate: each identity commits a nonce, then must encrypt it under randomness revealed later, so attackers cannot forge answers ahead. Enforcement activates an identity only if that ciphertext decrypts correctly; each attempt consumes one fresh hardware token and one decryption, a concrete per-identity cost. Any reef of precomputed identities is useless because the unrevealed seed invalidates stored answers.",
+  "stamp": 0,
+  "from": "poa18jC97N6uHig3WL6Bus7S6mTLu2xncwZ8Eh3wUkzRWyqX",
+  "nonce": 94,
+  "parents": [
+    "0e5dafe2c3e0a69da0b19737a9eef3f1e0d0c48bb7938e376206ceaf7639cba7",
+    "8dde2bd2313838791e6cc7d244b396c8964d256df0e4cc6ab438d3a0198fecac"
+  ],
+  "ts": 1796651725,
+  "cid": "poa-mainnet-1",
+  "sig": "57idWkdkRwvwgrvRVYKxt3uHfDBscHbvW4pBQitWWdt6684EA5pxYLPDeeVBymf49D7crqYvd1hicirmvapjsU8W"
+}
