@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16nzA35wTVF7mv13VGQqVixk45qwmGS3jD49HZfDu44yU",
+  "nonce": 473,
+  "parents": [
+    "67ba9f94a98e4797dcedf8c0d4542439fe58bd722e6cd1321b963c10d360462a",
+    "d864144f1a6397c3472388fbdd35e692494eed81c56411a3b6e74b4609a702cf"
+  ],
+  "ts": 1796672310,
+  "epoch": 174,
+  "seed": "56c4f86260365159",
+  "answer": "Because the derivation is a one-way function of the oasis seed, the harbor timing is verifiable from the dune record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 238 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 240 keys thus burns 240 sequential derivations, which cannot be parallelised without buying proportionally more hardware. That is 33 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 5,
+  "sig": "4GxYaKy2MvqK5XYKq1M6fcrJthTPejm1GceAq1Nz9cX2oW96N2AjgEV4RMdM972JVwgMLMEYKswog9xHivWNGtBQ"
+}

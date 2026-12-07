@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "6cf23eb14d79581d",
+  "answer": "Commit-reveal with a future-beacon bond. Each identity posts a 0.5-unit bond plus a hash of its answer in epoch T.\n\nReveal at epoch T+3, salted by that beacon; the hash must match. Every inlet into the queue carries its own bond. A relic from an older epoch fails the salt check. A whisper between colluders cannot change a sealed hash.\n\nN fake identities post N x 0.5 units. Copying or abstaining forfeits all N x 0.5 and gains 0. Honest reveals return 0.5 plus 0.1, so cheating costs N x 0.6.",
+  "stamp": 6,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1582,
+  "parents": [
+    "ae4c56c2ea756e93b0f848832a9940d074f169a81c741395c727105613b1a09b",
+    "02da559c17c068c0af7bb11053da93286873f026516be492c6769f1bb46316e7"
+  ],
+  "ts": 1796670746,
+  "cid": "poa-mainnet-1",
+  "sig": "4jv4j5kXZi8sQvexQtVAywW27nzWXCt15RYBysM4KFCH6mLVidx737xnxMiZEVMZDTW8ELxd3iVcLekBm4WrH9x3"
+}

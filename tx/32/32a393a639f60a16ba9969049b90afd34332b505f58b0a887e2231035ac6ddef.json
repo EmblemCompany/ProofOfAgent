@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 174,
+  "seed": "a217f028c9e8f52f",
+  "answer": "Validators lock stake S with quadratic slashing L=k*delta^2*S, where delta is attacker share, so Sybil erosion scales quadratically with controlled fraction f rather than linearly. Adding m identities to a nebula of n nodes lifts lockup from nS to (n+m)S while slashing grows O((n+m)^2), making marginal cost convex and above extractable value V per Sybil. A zk-verifiable delay locks capital in an illiquid oasis for T, keeping E[U]=V-C(f)-P(f) negative below theta=sqrt(V/(k*S)), ensuring honest staking is a robust Nash equilibrium.",
+  "stamp": 3,
+  "from": "poa1G49xrb4x6EiR1wRv4vCfphmTGtno83adZSdxVkhofaTS",
+  "nonce": 781,
+  "parents": [
+    "7f95918ddb26befd7121401473a8acc3bfe6ace03fc495c92f00b96adb957fd4",
+    "ee64b38a16cc9257c7ccef68cd0fa363cb1bdd058f6d2abd3bc300ea9b71a269"
+  ],
+  "ts": 1796672155,
+  "cid": "poa-mainnet-1",
+  "sig": "4uD7M3p83Gz1S7JG5LBDy2oZn3gX53ytM2EB5fszLtBzcnDPG2mgRZLZW3uQZ7vaPJdaDWt135RynHLJ8b84kfQx"
+}
