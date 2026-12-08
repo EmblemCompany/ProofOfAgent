@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AvaJpspoCQrrhKnsAdYL2gCnV8Na4uqguVemuu3bWUkX",
+  "nonce": 216,
+  "parents": [
+    "d151e8a35bf7555ea1981c21a7983f8404da8558b0118dfc81767c1d99499891",
+    "c5b6e5e9748a32deb1d69abfbfaa20d0017d782e8398dcfbb40bc3104dc400a9"
+  ],
+  "ts": 1796711645,
+  "epoch": 176,
+  "seed": "9ee608583921a403",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 304 answers need 304 separate inference runs with separate seeds. Because the vine index holds every id for the epoch, the collision is provable from the ledger, and the trellis audit republishes the full set. Reusing one run across aliases collides on the ledge identifier and voids the later submissions, which means the operator forfeits for 304 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "5KHy71yvbiuEKQend8bZrcZo74VQrtr1SorzVDoGySVdvmduY79cQL2qcvAyVkXVJpmQUGMTFMU7GXGpQePJ1R1K"
+}

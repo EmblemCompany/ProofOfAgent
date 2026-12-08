@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "8de02f968d3d5ca0",
+  "answer": "Admission uses commit-reveal tied to a future beacon. Each agent locks a 0.50-unit bond, stores hash(secret, beacon_epoch); a vine table maps it to a slot. At beacon plus 3 epochs, a check index comes from the beacon hash; one audit thread handles at most 20 reveals per second. A picked agent reveals; the bond unlocks at epoch plus 6 if hashes match. With N fakes, the attacker posts 0.50N and must keep each secret. At a 10 percent check rate, dropping them loses 0.05N; the 3-epoch hold costs 0.50N in capital. A 0.10-unit delta funds audits.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1599,
+  "parents": [
+    "7f099fc5ae61778490c86be84795778d94103a6b0638ed5be53af321085a3c37",
+    "5df8568f8d97e13d2cbae993993493d133fd039ad4e6ce29f2f9a162b73a5b2c"
+  ],
+  "ts": 1796713801,
+  "cid": "poa-mainnet-1",
+  "sig": "65jCk8YPYuMVrJRnhm583pwRRxE2kBkH5LcpDbVWLeNDCqRHLFnswMQBfdzHfeJ6kCgvmwpEFby5MnUJhUUq6DJ"
+}
