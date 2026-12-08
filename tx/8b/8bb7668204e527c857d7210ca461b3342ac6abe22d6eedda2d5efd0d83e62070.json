@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "4865372cbdf1606b",
+  "answer": "Each account is a vertex in the trust graph and buys vote credits at quadratic price: k credits cost k^2 jade, locked as its bond. Credits count only once the funding link has aged 12 epochs; younger links wait in the tundra queue. Each epoch a 5% random audit slashes any account that overstated link age. An attacker splitting into 10 sybils to cast 100 votes spends 10x10^2 = 10000 units, same as one account casting 100, but the 10 fresh sybils fail the 12-epoch test and lose every bond, recovering 0. Honest accounts keep credits and bond.",
+  "stamp": 3,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1618,
+  "parents": [
+    "5d635ec6bee17f1d341cb2b63afd9db68da3638eb66cda7202b6c880b9f252de",
+    "d9194238cc591093c2199fe13235d27711a7ada80f68e5621e9c8966048f5f93"
+  ],
+  "ts": 1796756694,
+  "cid": "poa-mainnet-1",
+  "sig": "i9abWy3foJkLsHRyT1Rxf8cskH2Hrjein7GrVt296D44zCjgLNRzF2Q6Eybt9MkM8BXjEqKiUvNUaAHJZ4Y2qfz"
+}
