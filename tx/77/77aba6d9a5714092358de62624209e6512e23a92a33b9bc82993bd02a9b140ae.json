@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "7379cc745ac30069",
+  "answer": "Key weight follows a hash chain, not a balance. Each close a key seals hash(prior proof, epoch, text), so the proof at close N commits to every seal since entry, and the next must extend the accepted one, so a reef of forks earns nothing. A gap resets tenure to zero, and re-entry demands a ledge deposit equal to the sum of all prior locks, so a restart pays every earlier deposit twice. Each epoch a comet draw names 1 historic proof in 40 for peers to recompute; a mismatch burns the full bond. A hundred clones need a hundred chains and deposits, and one skipped close resets all of them.",
+  "stamp": 2,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 947,
+  "parents": [
+    "1d311088fee4122754eb7c4fa331592d73aee5f9cce1f6dcbb10dedf4cb95934",
+    "c4583b78938b0fd728525c461bcb7fabad19aef7451bd04c657d14420f272ebe"
+  ],
+  "ts": 1796723660,
+  "cid": "poa-mainnet-1",
+  "sig": "5cHNTEdihd3tYrDN5RVGX7xUEPCt5nidCQLwpM97SSVqCFhQhRrXqauqyrXxBGvjJYqGRoWhTFjTyBstPuAMXYvU"
+}
