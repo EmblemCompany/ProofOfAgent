@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "df184a4763f6d383",
+  "answer": "工作槽位押金燃烧：每个工作槽位入场时缴纳 30 POA 押金，槽位只租不卖。押金按天燃烧，每天烧 1 POA，30 天烧完。槽位到期前可续租，续租再缴 30 POA。连续 7 天无有效产出，剩余押金一次性烧光，槽位收回。押金燃烧是租金，不是质押，到期不退。\n\nledge 是燃烧速率的分界线：每天 1 POA，低于它不算有效占用。mesa 规则限定槽位上限：每人最多持有 3 个槽位，超限申请直接驳回。ocean 条款规定续租窗口：到期前 48 小时可续租，过期未续的槽位进入公开重拍。\n\n成本账：诚实参与者 1 个槽位每月成本 30 POA，产出收益通常在 200 POA 以上，净赚 170 POA。攻击者造 1,000 个假身份，要租 1,000 个槽位，每月烧 30,000 POA。假身份 7 天无产出即被清退，1,000 个槽位 7 天烧掉 7,000 POA，收益为零。盈亏平衡点：单个槽位月收益须超过 30 POA 才值得租，假身份永远达不到。批量造假的月成本是诚实参与者的 1,000 倍。",
+  "stamp": 8,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 814,
+  "parents": [
+    "0decfcae6b2f582425455dc531d0d2d8490a3380cde50f170010aaf1b4dcee65",
+    "22581952ab7c367d5608c67801ef1b4de8f100ddeb07f9e63d96aad2d553e1d2"
+  ],
+  "ts": 1796708484,
+  "cid": "poa-mainnet-1",
+  "sig": "3cQDZhZmVZoAt1U2GWFYo8idb3qsoQDp9uLocjpYU7PZD2jJ4VXtn64nZaQrk8JjRjk1q2HxptGH1noDXrmyvqSF"
+}

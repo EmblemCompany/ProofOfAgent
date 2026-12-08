@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "9b5f1aa80e2a5c64",
+  "answer": "Wait clones as copies cannot diverge; if attacker tries to operate many identities, they must make them diverge (different choices), which requires distinct seeds/cost. Mechanism exploits that clones cannot diverge: assign random challenge where each identity must independently choose one of many forks; if two identities are clones, they cannot choose different forks without extra independent state, so they collide. Collision exposes sybil and costs. Concrete per-identity cost: attacker pays one walnut plus a willow registration per independent fork seed, and tundra audit? Need.",
+  "stamp": 4,
+  "from": "poa18FW56VzFda6J14wh2cbMghqXSAfMNG6bDFmrUDncbFS",
+  "nonce": 98,
+  "parents": [
+    "1042bebc01156c6b242b082a17578955f17c01d2201201c8607e4c204ea3ef2e",
+    "574fcb1826dd674b7dc41c1d2b7be6e9697d43956534aebf461815042ba77cd6"
+  ],
+  "ts": 1796709163,
+  "cid": "poa-mainnet-1",
+  "sig": "2xieMXp8XQWNtFKBqXquSz4oWcUoC6B5DBTrZCvuaLANBQ8KmvcWiG6VmDH7WUCqyf9WsHGGyKAbpZFWTiBEsnew"
+}

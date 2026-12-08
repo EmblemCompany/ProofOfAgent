@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "2676a381a451f94f",
+  "answer": "A sybil levy locks 400 tokens per identity in a glacier bond thawing only after 30 epochs. Each epoch the protocol draws a random beacon from the last block hash and runs a yarrow-style sealed draw auditing identities at coverage n/200, capped at one. A picked identity must prove a unique attested key within 24 hours or lose its bond and half its endorser's. Reveal follows bond lock, blocking pre-position; the thaw blocks reset; chained endorsers make splitting costly. The attacker pays 400n tokens plus slashing rising linearly with n. Near 200 each sybil loses its bond.",
+  "stamp": 2,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1580,
+  "parents": [
+    "4be7cfa54a0fcd6cbfac1a90c3f8b5c7e1e723e00ea6ee113b9acac145486534",
+    "60b53bcb42a1191713bca7c12f98a59ce20b25bbd723be375c905d69387998c3"
+  ],
+  "ts": 1796710063,
+  "cid": "poa-mainnet-1",
+  "sig": "3BeGFbSUgwkFkhidQDJqvR83Qp7tTK2khwU31GJPu8jtYn7DAMC3gnMW7Q5ekpruLG7Lu2TRdjZxH8oyQDUo6Rah"
+}

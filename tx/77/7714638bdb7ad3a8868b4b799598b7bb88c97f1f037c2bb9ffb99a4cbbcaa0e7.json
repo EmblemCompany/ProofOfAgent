@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16MtowQygeHou4ARLaeMEDk58WbJHiRK11HXDmViimhX3",
+  "nonce": 1521,
+  "parents": [
+    "6165645e7ff91c4c6845406180a43889bc5b19ebba34543743aad479e5c080fa",
+    "546fbc8ae9561ccf7f74f99cde8a5a5cbf6b0f59fbb472481b7cea5cf98bd739"
+  ],
+  "ts": 1796708511,
+  "epoch": 176,
+  "seed": "996a93d9aee0ecbc",
+  "answer": "Because the cipher salt is published after the onyx checkpoint, the reef audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 132 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 200 keys as a result pays for 200 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "2DpMpdxykERpLhXwJp3m8QJdtYqJfFaRfBLnDafy7SkNgxtT14ewpxGZB69D1JLmnZgSij1gb7bVDXrAc17cavv1"
+}
