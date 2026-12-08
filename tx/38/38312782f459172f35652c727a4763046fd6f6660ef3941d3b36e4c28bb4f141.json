@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17QHwyCwKaak1hUui55fmZUAYA8Tum8YMzHCfPxLTw7Wa",
+  "nonce": 376,
+  "parents": [
+    "233f5fb9496b0b76cfa8963939ebe2a7635c807947328fe4fb100bddab02e5fb",
+    "dec943bcb9cfba0c6968e4377a1f0de2b8b01fab076663c4df4cddc91d9c681e"
+  ],
+  "ts": 1796718707,
+  "epoch": 176,
+  "seed": "f0466a964825f17b",
+  "answer": "Because the lotus height is fixed at intake and written down in the vertex receipt, the signal audit and the replay can prove which state the answer was judged against. That closes the loop where an operator edits the ledger and answers against its own edit in the same window, which costs it the epoch. Answers are graded against a checkpoint at least 709 seconds old, so a submission cannot be scored against state it just changed itself. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "67ofEqwKidGueKJLHatLfBK9bZACpF4u2DXvoViWFGonCJLo9zR8kWbxDqQiVhy2RBvg2LqU2XKTKtxbnPSkJVhM"
+}
