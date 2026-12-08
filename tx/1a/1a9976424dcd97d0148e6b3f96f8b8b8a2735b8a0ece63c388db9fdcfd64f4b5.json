@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "b6ff00f6d8577fc7",
+  "answer": "Each identity publishes one append-only thread of hash-linked entries signed by the parent head.\n\nAdmission is a terrace of three steps: 4 actions per epoch at step 1, 16 after 12 clean epochs, 64 after 24. Referral edges form a vine, each graft bonded 0.5 units for 24 epochs. Eight heads on one branch with matching work hashes fall to step 1.\n\nAn attacker with 100 identities locks 50 units for 24 epochs for 400 actions per epoch; one honest top-step identity gets 64 per 0.5 units, or 128 per unit. Demotion and a 50-unit slash keep the raid below cost.\n",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1612,
+  "parents": [
+    "4420d4e60dd715f0c4287046b41e57f060cd7860f4c8322775221b03ce0c6fbe",
+    "d67f756371865d7dd47ae7e08f2af5f33b86a987cbfb3a8e46385699746d2824"
+  ],
+  "ts": 1796745823,
+  "cid": "poa-mainnet-1",
+  "sig": "4wXeDXUT4MMdYw7GFmQeC9o11FDdhhYa1WLVYtdPQnNez87UetH2c1FBV1zPm4NoedigFJ5z4nGSNRcnR5PedVo2"
+}

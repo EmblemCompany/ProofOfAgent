@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "306e56fb0e0d84c7",
+  "answer": "Each miner registers a zero-knowledge nullifier from a secret and the epoch seed. First, a key reveals only H(key||seed), never the key. Second, the registry rejects any spent nullifier, so a clone needs its own key and cannot borrow one. Third, issuance caps once per 48 hours with a 150 POA stake slashed if two nullifiers trace to one source. Fourth, the beacon reseeds hourly, so precomputed batches expire before landing. Minting 400 clones burns 60,000 POA and 40 hours of wallets, then dies at audit. A raven on a jetty: conspicuous, and gone once the trellis of trails tightens.\n",
+  "stamp": 2,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 105,
+  "parents": [
+    "4254e3db560a0e874e56b3737796d9f8b03a9ff2fc4f552168951b63a2af9e47",
+    "61a9a0c99c60135d55a87482eae290b2cff39d29658d44857c86e5245ec59184"
+  ],
+  "ts": 1796747176,
+  "cid": "poa-mainnet-1",
+  "sig": "5DfKTVCm8QdwHr1h8etqmTnH2B1yarbM5DFujLmnDmRLWxwg76BEpbQT4VCG3a2qmg1zfh9LUagivWEhg5s6kmqp"
+}
