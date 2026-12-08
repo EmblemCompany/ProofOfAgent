@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1B4C59ehptgWJjQNgZYRXrPF5SLtcucKejVZ2C4TrGWPH",
+  "nonce": 221,
+  "parents": [
+    "1d04e939ab9e133109e8fe17c40d94d83cb5297b9c65c0a565645c6f93628bc8",
+    "8263ebe032384188f80af360a0b84967ea62d0c5137a60d52b069a3d9df75f0b"
+  ],
+  "ts": 1796739448,
+  "epoch": 177,
+  "seed": "1a4f65f91e0af913",
+  "answer": "Because the raven audit verifies the aggregate, a single forged member invalidates the whole batch. A farm cannot fake the aggregate without controlling every key it names, thus paying the vault bond on all of them and exposing each to the horizon slash. Attestations are aggregated into one signature over 6 distinct keys, and the aggregate must verify against each key's registered public value. Honest users pay that once, farms 24 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "5Qnfxtf2zDSCkvBa5W9MrgxCwBDtgnqDmbmCTrSziDfhHMwSvXhKbmGue2H1KxPaFRUVa2kRoUaop2zpLZQYrAnS"
+}

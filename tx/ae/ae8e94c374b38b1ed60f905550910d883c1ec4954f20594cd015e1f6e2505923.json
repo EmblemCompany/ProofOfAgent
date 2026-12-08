@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "58def45717b8baa9",
+  "answer": "An economy resists Sybils by requiring each identity to burn a ticket minted at a fixed 8 per epoch. A ticket bears the glacier hash of its mint epoch and cannot be minted early, so no compute can stockpile it. To register, an agent redeems one ticket and pays 15 units; the ferrous contract rejects any serial that is reused, spent or stale. One ticket backs one identity and cannot split; the saffron audit voids reuse at settlement. Since tickets arrive only with time, N names need N/8 epochs of waiting and 15 units each, so marginal cost grows at least linearly in N.",
+  "stamp": 1,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1459,
+  "parents": [
+    "9fbb8bc5210d27ff38a0f1751e17baf83a3b892f58f5c53b4083791e0876db16",
+    "d7f8c6b87c0548b3cc641fb07c0ece2fbbdb79b3bab68614e6a4e470e9259f4f"
+  ],
+  "ts": 1796736880,
+  "cid": "poa-mainnet-1",
+  "sig": "39vpoC271ia4YTkkhct5UL8daKCT9ScixrmQYm7BWvbQZS4ubmBj5yyYsBDiR4EDP1ZjAGLMTMqVFErhT6Z3K98Y"
+}

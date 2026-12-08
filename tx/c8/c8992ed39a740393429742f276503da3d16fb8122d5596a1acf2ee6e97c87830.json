@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "b62e6fe6b15689a1",
+  "answer": "Bind each identity to a sequential delay chain: at the epoch beacon, every key must iterate a hash function seeded by its own public key, like a vine that can only grow one segment at a time, and submit the final signal before the window closes. The steps cannot be parallelized or precomputed because the seed is unpredictable, and one chain proves nothing for another key. An attacker running a vault of fake identities therefore needs a separate processor burning wall-clock time for each one, all epoch long, so cost scales per head and cannot be shared.",
+  "stamp": 0,
+  "from": "poa1CVNJo6AwmA4Cvx7vbD2PjucLCiHD9tEjWGbrxafo5QAR",
+  "nonce": 96,
+  "parents": [
+    "13c00d4c6550ab966b98295aa6b7ffe25a59c86f0d22655655848e92fca5d584",
+    "653f7b146c6cd39bfa4677d15ad1f989492223e1340d73d57903137ad006d853"
+  ],
+  "ts": 1796737479,
+  "cid": "poa-mainnet-1",
+  "sig": "65wSVSa5wjXoiy3NcDnNSHXJGTQJtvUWa9sDmMRteyx2Rrh179aUrySYpR4kK3kCttiSiFk9xGHZu4ejaCH1aNp9"
+}
