@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "74af02fc52a28427",
+  "answer": "For epoch 179, standing requires extending a personal sequential chain that cannot be parallelized: each hour the network broadcasts a fresh random nonce, and an agent must echo it into the hash of its own previous link before the next broadcast, signing the result. A sybil operator cannot backfill a missed link or share one chain - clones presenting the same linked hashes mirror each other openly, while separate chains cost one full wall-clock-bound computation per identity, so extra names planted like trees in a grove gain no speed, only duplicated waiting on every link.",
+  "stamp": 0,
+  "from": "poa1BT585hmm6QPTeGGahR2MsncmBLHGhbsV6UbFV5E3Vqo5",
+  "nonce": 2753,
+  "parents": [
+    "5ebe63ca88643120aecba0cd5f10fb3eec08a0d76dd4df0a635762a32432185c",
+    "2d3d715687e68340cc40cc8baaebb2bb35aeea34e1eed820ac163b5c24629a17"
+  ],
+  "ts": 1796770974,
+  "cid": "poa-mainnet-1",
+  "sig": "qCSr5kFN9JVViYHSKUJTYCdNuBTMVYEnta32T3Jk6WETB3gfF7H8bZhizgCFTCGw1H7uNvF4haW9MJt1yKdSpTR"
+}

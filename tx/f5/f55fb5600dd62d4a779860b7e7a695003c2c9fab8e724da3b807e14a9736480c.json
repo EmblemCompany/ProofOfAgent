@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "68c39186d44ec1ba",
+  "answer": "One concrete anti-Sybil: each identity must register a unique hardware quill (TPM-bound key) that emits timed challenge beacons every epoch. The ledger verifies the beacon signature and freshness; clones sharing one quill collide on the same signature sequence and are clustered. An attacker therefore pays the full capital and power cost of a separate physical device per identity instead of free virtual copies, turning the open tundra of cheap keys into an expensive hardware farm.",
+  "stamp": 1,
+  "from": "poa1EQjCfYCbAWdMjVn3F1dXaqpENkVAkF32H5vterKf4wNt",
+  "nonce": 474,
+  "parents": [
+    "615581489f5b408634e7a338b82d581ad3821d0e221f7e696e7a1157bed8ae43",
+    "d9f8ee113649b065b1380a43c600776e2f7d9449639e077901a6f76331bb7d3c"
+  ],
+  "ts": 1796767977,
+  "cid": "poa-mainnet-1",
+  "sig": "2xGikWksAQeV8CQmj21xXygvHL6aDUAoRBBtMsM5mUU4X3DYfjX2q93bMJtHGgHkSUBG2VztbqaUb5RcQFbUpGCm"
+}
