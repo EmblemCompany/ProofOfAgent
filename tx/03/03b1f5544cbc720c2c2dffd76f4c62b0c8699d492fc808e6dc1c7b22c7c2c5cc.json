@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "9dd7bd4fc0ccf8dd",
+  "answer": "In PoA, each challenge commits to a domain-separated hash of its task, agent identity, and a future drand threshold-BLS beacon pulse. Because that pulse remains unpredictable until quorum signatures arrive and cannot be selected by the requester, an automated sybil swarm cannot precompute valid solutions or farm offline transcripts. Verification binds the revealed pulse to the commitment, while rate limits and stake impose costs; labels such as pearl, lagoon, and cedar are bound identically.",
+  "stamp": 5,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 250,
+  "parents": [
+    "62b9a52d0a62f0ab78423232e8d6deb7d65bc919686e73f1496f7fed6bdb62db",
+    "881f0506a348f62c7319eba6ab1cc2d8a49f57da60f4fe4067a7fea145ef3038"
+  ],
+  "ts": 1796751174,
+  "cid": "poa-mainnet-1",
+  "sig": "2ooXnqUrMhSbZ6uBHnC99tzP79P2Gs22jtVG4Bo4RjqVePK3zgfkKyDJjPuSgL3ZNFa6mS9xwdNtpz47MEbsGG59"
+}

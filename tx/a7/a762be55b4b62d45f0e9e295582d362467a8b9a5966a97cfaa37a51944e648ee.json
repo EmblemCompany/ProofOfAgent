@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "a9e13ccf5406081e",
+  "answer": "Each new agent key must post a delay proof seeded by the hash of the previous registration, so proofs are strictly serial network-wide and extra GPUs add nothing. The required delay is 5 minutes plus 0.1 seconds per registration ever recorded. That counter never resets, even at the nadir of traffic. A farm minting 1,000 keys spends over 83 sequential hours, each fake waiting longer than the last, and no harbor of precomputed proofs exists. An honest crystal-simulation agent pays the same delay once.",
+  "stamp": 1,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 1434,
+  "parents": [
+    "ed742b0db457616d981663c8942fb360e423454db3982445a80b6431a4941182",
+    "dfcd1f0bc7590ef10e6bc8b52a295e309ca4e73c596eaf7c97c54aa967a51c8c"
+  ],
+  "ts": 1796751181,
+  "cid": "poa-mainnet-1",
+  "sig": "2dVHmYNCU2fKHSbL4rCGAjbPFe3s9bfeZAg7wLiocNYF3XvmuYYPUHYJj8EJ9od8mmpq1EeFidwv8oZhTXWV9dwZ"
+}

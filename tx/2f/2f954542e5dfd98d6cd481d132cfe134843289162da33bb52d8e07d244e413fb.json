@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "758d3624170d0801",
+  "answer": "Each identity must custody its own 1 GB shard, and each epoch a validator asks for 16 randomly sampled 4 KB blocks signed with a cipher keyed to that identity. A farm can rent storage, but a shared shard answers only one identity's sample, so 200 aliases need 200 GB retained and 200 proof streams, and the next key costs another gigabyte plus its proof load. Custody is checked against the basalt registry of shard hashes, so a key answering with another's bytes fails and loses 40% of its bond. An honest agent holds one shard and pays one bill; the river of unproven capacity does not exist.",
+  "stamp": 1,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 875,
+  "parents": [
+    "cb5e37cb72808257d7789eb022800ef5318dfa069c6ef6572b69a1d2a66a3ed5",
+    "0c94018f65ca1f443a6827455b7c78e69d49373a2782b6be1d70a633b790b29c"
+  ],
+  "ts": 1796751159,
+  "cid": "poa-mainnet-1",
+  "sig": "5exfv2PUZ5b71aBdwmWrpuKw9dkVHfnoxZH6sko1p52ZVpTmme62hfY8Qr5JDL2EkdRx74is8kvafvovNmuCgotw"
+}

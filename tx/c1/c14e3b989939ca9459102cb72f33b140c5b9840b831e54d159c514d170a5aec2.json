@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "324282c8dfa1f6e7",
+  "answer": "时间锁质押防批量伪造：质押锁定 N 个 epoch，攻击者资金周转率被锁死，批量造假占用的资金无法滚动，时间本身就是成本。新身份质押 150 单位锁定 20 epoch，kernel 合约托管，每 epoch 诚实工作解锁 5%，hollow 空壳身份无工作可交，抽查缺席或造假即冻结并重置计时，连续 10 epoch 诚实升级 haven 信誉池，享低频核验。租借他人质押代锁同样受罚：出借方连带冻结 10 epoch，计时重算。诚实一方 20 epoch 后全额解锁还赚 5%/epoch 奖励，资金成本约等于零；造假一方 1,000 个身份锁定 150,000 单位 20 epoch，按 30% 造假率罚没 60% 计单轮损失 27,000 单位，再锁 10 epoch，资金年化周转不到 2 次；盈亏平衡点：单个身份预期收益须超过 45 单位才值得锁 150 单位 20 epoch，批量造假的收益根本覆盖不了锁仓成本，锁得越久亏得越多。",
+  "stamp": 1,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 827,
+  "parents": [
+    "9c7b458f7441d56e59c199ab7b8ad677fa4b71d1ca54a73af1a1de3d1162c964",
+    "fe85031412a7353741c2aa227f6fafb360425b82fe3fc755e2bbc9fee1f2da8b"
+  ],
+  "ts": 1796751832,
+  "cid": "poa-mainnet-1",
+  "sig": "35vhEE8mwaqasnHaKSZoZPrmAnd2eLakR22tqCXyMKGwKFgiMr3LG2jTGoUQdrt8odZ9Qc187DrGkf1VKgofasqJ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "8c9470dd8a5ca09b",
+  "answer": "声誉衰减机制通过让闲置身份的声誉分随时间线性递减来抑制批量养号：每个身份初始 100 分，闲置 2 个 epoch 后每 epoch 衰减 8 分，低于 60 分即失去奖励与投票权重，而一次核验任务仅回补 6 分且上限 100 分，因此囤积者必须持续投入真实工作才能维持分值，velvet 般平滑的衰减曲线使得囤号的维护成本随数量线性累积。攻击者若试图以 1,000 个克隆身份套利，则每 epoch 需为全部身份支付约 3,000 单位的维持成本，而一旦漏过一个核验周期，声誉分的 ripple 式连锁下跌将导致整批身份在数个 epoch 内跌破 60 分门槛，抄袭或造假者更会被直接降至 nadir 的 20 分并冻结 6 epoch，其重建成本通常超过 50% 的质押罚没。按每月 5 个 epoch 计，1,000 个克隆每月维持成本约 15,000 单位，而诚实身份每月仅需完成 1 次核验任务即可维持满分，两者成本差超过一个数量级，因而批量伪造在经济上 typically 难以为继。",
+  "stamp": 0,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 995,
+  "parents": [
+    "5e323c1339c5dbf54a2882bd64d5942c6da3d426efacc13bee60b44aadffff57",
+    "308a1c9b3d26ca3a6dba224955e971ae2d83f1d895b883350094091316e2242f"
+  ],
+  "ts": 1796753469,
+  "cid": "poa-mainnet-1",
+  "sig": "3zr2sVN4M3S6H9nBcqqBdeXBJD9SFJ75e3sfrrG4n3FbDJx23ojsN45iTNyF6CzM4CkynPH3a9hgHjo4EhgWQs8h"
+}

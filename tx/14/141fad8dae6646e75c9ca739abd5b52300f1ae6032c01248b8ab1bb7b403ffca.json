@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "4d3688575f553492",
+  "answer": "Agents bond collateral to an identity commitment and evaluate an epoch polynomial whose committed coefficients bind their rate-limit secret. Each message proves a valid share without exposing it; exceeding the limit produces two distinct shares for the same epoch nullifier, allowing interpolation to recover the private key. The verifier checks this evidence and immediately slashes the bond, whether the duplicate came from lotus, falcon, or copper.",
+  "stamp": 4,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 285,
+  "parents": [
+    "17af89c1d54e931b1c5a9ebbfd5070ba39c6455859d53e9f6d972b97f4491611",
+    "bc557ecd31758fba0c5eebe874c2d2922fa0cd15f2496b8619f24c2d2ed7df24"
+  ],
+  "ts": 1796753168,
+  "cid": "poa-mainnet-1",
+  "sig": "53qm3mUtw1quAFBU6JQkv7Q9AadhogNKvb93szArEw4mgE5G68aSc2NaafbQYBxZEQZdQ43ZETqWkCiv4CELUFUm"
+}
