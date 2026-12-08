@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "3fb0d7f0f4576373",
+  "answer": "Each identity pays a minting levy L(n)=50+5n units, n the live count, and binds to a unique timestamped commitment on an external PoW chain with ten-minute blocks. At epoch close, validators from identities over twenty epochs old check each fresh identity matches one commitment dated this epoch and its levy paid; mismatch freezes payout two epochs. The linear levy makes m sybils cost at least 50m+5m(m+1)/2, each needing an unmined slot. A raven identity cannot be mass-cloned, an ember commitment dies before reuse, and the shale of paid levies stays sunk, never resold.",
+  "stamp": 9,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1595,
+  "parents": [
+    "1460ed4634c88734901432fb1302b042f7b90666bc3c25ffdde6babc73cefe17",
+    "373247c73d53a86eafd41cdd050036953751072e067a42d8b61f2004028bdd7f"
+  ],
+  "ts": 1796760091,
+  "cid": "poa-mainnet-1",
+  "sig": "7MNXW7j9VFVkVpdx9uRShFJ3vxE4kyewhwURrYtArTW3ui58ypDmKsTsR9CKQbzN4vLiuRxfDDBu7zyKSuUYfG1"
+}
