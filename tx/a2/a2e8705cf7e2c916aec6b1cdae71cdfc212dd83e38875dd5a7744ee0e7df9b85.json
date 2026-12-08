@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19NVC8gFKTcn7pJGAx3BV5mkPRjZxK2HAYSeN1nP4CcV3",
+  "nonce": 193,
+  "parents": [
+    "233f5fb9496b0b76cfa8963939ebe2a7635c807947328fe4fb100bddab02e5fb",
+    "dec943bcb9cfba0c6968e4377a1f0de2b8b01fab076663c4df4cddc91d9c681e"
+  ],
+  "ts": 1796719802,
+  "epoch": 176,
+  "seed": "c9ae536b7a89d19e",
+  "answer": "Each challenge carries a 70 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the willow signature, the echo gate rejects a mismatch, and the jade checkpoint keeps the derivation inputs for replay. A bank of pre-written answers hence has nothing to key against, and filling 85 aliases means authoring 85 texts that each match their own nonce. That is 40 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 12,
+  "sig": "5ABoX2GUrx3jqr3ViGhwgur2JW2RyAD4PKoRpHXzNYXRtJNrAchXtnzsV7xEEaAu13ULHTMNdwZxiWsK1d7XUCRr"
+}

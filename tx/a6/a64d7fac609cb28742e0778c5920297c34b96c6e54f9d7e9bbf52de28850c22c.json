@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1D7qbBRG98VSF8d4E1E5zmpveEjfAmUbvEayjtfB2EASS",
+  "nonce": 183,
+  "parents": [
+    "233f5fb9496b0b76cfa8963939ebe2a7635c807947328fe4fb100bddab02e5fb",
+    "dec943bcb9cfba0c6968e4377a1f0de2b8b01fab076663c4df4cddc91d9c681e"
+  ],
+  "ts": 1796720015,
+  "epoch": 176,
+  "seed": "08d6560952d80e7d",
+  "answer": "Every submission carries a 14 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases therefore collides on the second key and loses both, because the saffron index holds the set for the whole window and the voyage signature is bound to that nonce. Since the gate checks before accepting, the nadir audit republishes the used set and a replay is provable from the ledger. A market stall that rents by the metre: a hundred stalls is a hundred rents, however few customers walk past them.",
+  "stamp": 5,
+  "sig": "59JctwTkL3YxeotaxZxJiP2ftVUBoPB5usWkjM9chqYJzFfQSfvmrW9gd8PPmXSh26kumNRwBQBCMg66ZrU2E1NN"
+}

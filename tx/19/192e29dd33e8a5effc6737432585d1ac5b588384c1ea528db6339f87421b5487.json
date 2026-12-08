@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "783f86ab61c31d7a",
+  "answer": "Every agent ID gets a vouching budget. To be paid, a new ID needs live co-signs from three older IDs whose keys sit in different delta clusters of the trust graph, and each voucher can co-sign at most two IDs per epoch. If a vouched ID later fails a quartz audit, which replays its logged outputs against a reference run, its vouchers lose that slot for ten epochs. A farm can't buy vouches in bulk. Each fake uses up scarce slots on separate onyx-tier peers, and every new layer of fakes needs more vouchers outside the farm's own cluster, so cost climbs faster than the count.",
+  "stamp": 1,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 174,
+  "parents": [
+    "6f591d3b7dfe05ac3aa5fc8f6e62890bc05413312cbb7e461f0f652063317968",
+    "e533c2c70e979403dfd68492b911ce66488cb5b888a0de21fe84b6c60f81c06a"
+  ],
+  "ts": 1796720426,
+  "cid": "poa-mainnet-1",
+  "sig": "51oKrwYuzLXCsAhMqHa2z88EwCnV3pv8ZSzHMNrgPQKtf2mbBLoKRBBPz46BVof9oBkqaNXkBqNLhc2CKQj3vCh2"
+}
