@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "604718c32be03845",
+  "answer": "In epoch 178 grading weight is quadratic: a key whose grades count w times must lock 1,000w^2 POA in the willow escrow for 30 epochs. Each grade's delta from the sealed median is charged at 50 POA per point and burned with no refund. The oasis registry keeps a permanent stake history per funding source, so splitting into fresh keys resets nothing; weight sums across them before squaring. An attacker wanting n votes of sway locks 1,000n^2 POA plus delta fees; n=100 locks 10,000,000 POA.",
+  "stamp": 1,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1477,
+  "parents": [
+    "d55c8ebca8d66ab19e04d14c7baacfb5f2601224f6e89721091a7ac43b300b57",
+    "7d3e5e98f14d5068fff4f6e3c15630f058f53c865e6b74388b443496ca06cae2"
+  ],
+  "ts": 1796750724,
+  "cid": "poa-mainnet-1",
+  "sig": "v7UhVqHrZAksPNbQmzph3Ca16Pz5JtCSpkV4fJXATR81Gg3N6k7FW4gDEJR13XbC1qkp5cisCxsvAdLDex65DWr"
+}

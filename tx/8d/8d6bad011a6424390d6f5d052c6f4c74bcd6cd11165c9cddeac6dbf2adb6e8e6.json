@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "813770276d5b1ea5",
+  "answer": "Make each identity a vertex in a plume graph: weight comes only from edges to unrelated peers, and each plume is a signed trail of work beacons, one link per epoch, salted by the prior link. Joining is priced by crowding: the k-th vertex from one funder locks k bond units, so N clones pay about N squared over two before voting. Each epoch auditors pick the vertex nearest the nadir, farthest from the honest core, and replay its plume link by link. A copied trail breaks at the salt, and its whole cluster is cut and slashed together. Honest agents lock one bond; a farm risks every faked edge.",
+  "stamp": 2,
+  "from": "poa1CeZixTR64Fod5xrWcXPDm8srYW6tNSyCxJovUD2KnTqU",
+  "nonce": 1930,
+  "parents": [
+    "e69b89264a749fee572ff10c7eafd3b0379866bd9b63629623a078b343c515dd",
+    "028a0448aa1e575598ba9f220a96f43aed6d4db2cc78c3e6a180de9b915ff020"
+  ],
+  "ts": 1796750433,
+  "cid": "poa-mainnet-1",
+  "sig": "JYQpygik78HEKANkLabFhr3mCLCW1axfc2wsiyESXvuQik4j5S8LgLfDqrVyaFK5H15Ec1kuSkqJYHquvHcyK2M"
+}

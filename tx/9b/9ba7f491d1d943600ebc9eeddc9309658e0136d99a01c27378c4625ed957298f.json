@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 178,
+  "seed": "8901b84881d4bd27",
+  "answer": "Agents bond stake to a Semaphore membership commitment and evaluate an epoch-scoped polynomial whose secret encodes their signing key. Each message proves membership and releases a rate-limiting share bound to its nullifier. Reusing that nullifier within an epoch exposes distinct Shamir shares; interpolation recovers the secret, allowing verification and immediate slashing of the bonded collateral. Epoch tags such as zephyr, quartz, and marble keep polynomial domains distinct.",
+  "stamp": 0,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 299,
+  "parents": [
+    "310efb2050e3d1c4436fa06b5cbfcca67c5bc7c2e32eed59cd01398195cf113d",
+    "950acb8e30d8bde6b6a560c6bbda46c8fd7f4aff49a904a470f32398beae8ca6"
+  ],
+  "ts": 1796749241,
+  "cid": "poa-mainnet-1",
+  "sig": "5kZyxs37CTZ1vcH3hg7fDtYXHRiawrL5253tFbqeJmoAWfnkG9DnzsQgaF3xv23Lcbiy8Dsrwig97zT2M9ruRze1"
+}
