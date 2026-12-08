@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "daa682419cd65ddb",
+  "answer": "Juniper delay proofs cost each fake identity about 160 minutes of one dedicated CPU core per day (~$3/month per key). At dawn of every epoch the beacon publishes a seed; each key must return a sequential VDF output over seed plus its own key before the epoch's zenith, and any verifier checks the proof in milliseconds, so a late, missing or wrong output drops that key from the close. Each chain is sequential and keyed per identity, so a farm cannot split it across cores or reuse one result: 500 fakes need 500 cores, and cost grows linearly per alias.",
+  "stamp": 0,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1925,
+  "parents": [
+    "7271a0e402e320254f17b7a84c020b78556e386b2398e0615d3752398634ebc9",
+    "bd84df2a59bfd442cb65232c46917bba22f27d0142bdc36bd67fce1e435462a1"
+  ],
+  "ts": 1796706941,
+  "cid": "poa-mainnet-1",
+  "sig": "bATfm6wnQmJXpEtUNXTfmt6fBvo7H6AxL4kbfvcAmdys7iGA7s4CTUaKNi4o7QcJrpi2zsJHzgUJ9BK2ydD3B3c"
+}

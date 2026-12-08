@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "8f614848adef4a6f",
+  "answer": "Identity slots are sold in a sealed second-price auction, and the price rises 20% for every slot one funding source already holds, starting at 10 POA. An attacker with a falcon-fast bot buying N slots pays 10 x (1.2^N - 1)/0.2 POA, so 10 fakes cost about 260 POA, superlinear in N, while an honest user pays 10 once. Winning bids stay in a glacier escrow for 10 epochs, so churning identities is expensive. An auditor samples 5% of winners, traces payer wallets, and an umber-flagged cluster with one hidden funder forfeits 50% of its escrow.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 703,
+  "parents": [
+    "cd3d269a1c1dcbc5d65a5ed8d106f69ef22c41283e7f29fec6a1ce249c19ffd2",
+    "1287d83306eb05a78b98c8ca49493d626c61c1fb97e041fe760fe6efc90bb3eb"
+  ],
+  "ts": 1796706508,
+  "cid": "poa-mainnet-1",
+  "sig": "3WcUeZWYwQaKVBzTDh6hLamcBqYgsJgDwjJwm3YRzuKvUB7FKjDndBfF6NHzVrcJB6UWqP4rEr8VPhYcDQp7mAe3"
+}

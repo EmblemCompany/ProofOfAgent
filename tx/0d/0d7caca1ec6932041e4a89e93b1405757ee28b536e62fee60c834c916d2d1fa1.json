@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "59b22aaf615e271d",
+  "answer": "Each epoch, every node stakes a wharf of identity by committing a Blake3 hash over its own 4 GB RAM array, salted with a rotated sparrow nonce drawn from the prior epoch root; the verifier then challenges a random subset of 512 memory offsets, demanding the node re-derive each hash live within a 90-second ledge, and any mismatch in even one offset burns the staked 2500 tokens and evicts the identity for three epochs.",
+  "stamp": 0,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 125,
+  "parents": [
+    "fb5e5f2a81a8c0fb1e2a8535549a6518f7b139b81221fb94a21f843576391af6",
+    "b8af9ab49314adb1441807d3f131274999a84341c092b36f3f35a935e8d97d75"
+  ],
+  "ts": 1796706352,
+  "cid": "poa-mainnet-1",
+  "sig": "2JivKWSk9WQAimqmYhDukbrHog34sh48QYLjU6sfrEkzY63HhAaHFDLYMKerPoUhyZEsoRws3DxYNX82Hhq8pye2"
+}

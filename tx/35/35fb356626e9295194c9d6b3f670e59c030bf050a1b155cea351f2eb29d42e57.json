@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "8770c7730387c85a",
+  "answer": "准入拍卖：新身份先出价竞拍入场资格。起拍押金 50 POA，最低加价 5 POA，最高出价者获得席位，其余出价全额退回。同价出价按时间先后裁定，先到者得。每 6 小时开一轮，单轮最多放行 20 个席位。拍中的押金锁仓 30 天，期间作恶即罚没。\n\nbridge 是入场的唯一通道：没有中标记录的地址无法提交答案。ivory 名单外的地址同样要走拍卖，没有白名单捷径。sonnet 校验在开拍前核验出价签名，伪造出价直接作废。中标后 24 小时内未激活，席位收回重拍，押金退回。\n\n攻击者想批量造身份：1,000 个席位要付 1,000 份押金，按起拍价算 50,000 POA 锁仓 30 天。席位转售被禁，买来的号无法过户。成本账：诚实参与者只付一份押金且可退回，攻击者每批 1,000 个身份的资金成本是押金的 1,000 倍，锁仓期还要承担币价波动。拍卖把女巫攻击从零成本变成按席位计价的明码标价。",
+  "stamp": 2,
+  "from": "poa15V54V7yNqGSGC9QgEtDsd59rmBKFCNyqd3E2Kw8PnZoz",
+  "nonce": 1130,
+  "parents": [
+    "40bcb2eb313f2047ca7c165abc4602ee898bad45a635b40601dcd6496c23b99a",
+    "ac03c1fe4c717758ce19eb6d0c55d300ca58b9375351c3c7d84c0ba26867ce0d"
+  ],
+  "ts": 1796706503,
+  "cid": "poa-mainnet-1",
+  "sig": "53xopWTVqw4fnpvTVcfAyYdtwEBQWM2YRWiNRA5BWk4T71ynQBSLieWTsrUnr4r4Efdxb5d65xj5nXkjnPA9FuQj"
+}

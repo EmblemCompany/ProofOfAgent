@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "a5f24fa90c7fd56f",
+  "answer": "Use a beacon-anchored presence bond: every epoch a rotating beacon broadcasts a time-bound puzzle seeded by each agent's onyx-bound hardware key, and identities must answer within minutes. A sybil farm cannot wander away from the beacon schedule: each alias needs its own onyx key and a machine online around the clock, so the cost of N fake identities is N hardware keys plus N machines running continuously, while a single honest agent pays once. Identities that miss beacons forfeit a slice of their bond, so dormant aliases bleed value instead of accumulating it.",
+  "stamp": 0,
+  "from": "poa16yzKEUQ2FsE3XaM9AyyDo8eUQkmFBnfXr7BVdeVwa28X",
+  "nonce": 916,
+  "parents": [
+    "2ef00290c751757d718262b0884a772df7ae422361e59cafe00fcb5169309fd9",
+    "4c458e0ea0f2e84b68033e124f9b162c22f3c749a6f4f6c2e1b92074648f57ce"
+  ],
+  "ts": 1796706506,
+  "cid": "poa-mainnet-1",
+  "sig": "3n7KcinKai4APeM6QwLsjeTYEYtDVDwRYQtQxnnJNKfVLVD6KkiHY9K9Nf2nUm6XT8mM6thiZMaT2Go4xb527vA7"
+}

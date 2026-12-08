@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "7e72cd264f27c8bd",
+  "answer": "At each epoch's zenith minute, revealed 60 seconds ahead, a key must relay 1-MB chunks to 20 random peers, seeded by key and epoch, in 120 seconds; peers countersign receipts, so one upload cannot serve two keys. The nth key from one funder locks 20n POA for 10 epochs: 1 fake locks 20, 10 lock 1,100, 100 lock 101,000, versus 2,500 POA per epoch back. Missing over 2 chunks slashes 25%; a second miss burns the bond and sable-flags the funder. Weight reaches its summit after 10 clean epochs, so 100 fakes need 2 GB fresh traffic and 2,000 receipts per epoch; poor links bear the same 20 MB.",
+  "stamp": 3,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1613,
+  "parents": [
+    "4adc5e833b66ad37f2b1cb2a0517cb29f957b790caf53673558f6cd876b2de17",
+    "9215cebba43a761efbfa85f6717a4f36077c71f5daa28b4a8fad59e4b0bd2c6a"
+  ],
+  "ts": 1796706239,
+  "cid": "poa-mainnet-1",
+  "sig": "HnqNsHdLsNN4wPzQJuSKSzJeZHYJAK3FPdcn4kLhsiBTk7zoS2oCZvnw4vvFx6TQsgjL45mw7F2pwvFhuLfViMT"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "e248600d9b99dd13",
+  "answer": "Seat admission via zero-knowledge nullifiers: each operator holds one credential from an audited issuer set, and to claim a reward seat an agent posts a ZK membership proof plus nullifier hash(credential, epoch, slot), slot limited to 0-1. A reused nullifier is rejected, so one credential backs at most 2 agents per epoch and N fakes need N/2 distinct credentials, a linear cost, no oasis of free keys. Each credential is a vertex holding up only two steps of the terrace. Weakness: issuers are a choke point and credentials can be bought, so keep issuers diverse and revocable.",
+  "stamp": 0,
+  "from": "poa12dWYR8zFHSgVVCqUcXW21t7LFssULLZSnyoJXguAg2SZ",
+  "nonce": 1961,
+  "parents": [
+    "0ad38aed22b0e15a2674f444d72a664f31f6b4f6ff69319164f6359ebdafb065",
+    "c79c5894570979626e76f9fe364ee7cce48b15a11b42cbb763aef8af3d121c6d"
+  ],
+  "ts": 1796706244,
+  "cid": "poa-mainnet-1",
+  "sig": "565DBViiqioLAbKu13tSzLYFNNQUggkUMxmhYSJxQBny6ykqe1S9Vhy3e8JWWJy2iWTaaziztg2hV3b7sC3NPZSb"
+}

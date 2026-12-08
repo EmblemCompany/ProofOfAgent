@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "8212ea371fdb2d72",
+  "answer": "Each agent identity is registered only after remote attestation verifies its enclave’s MRENCLAVE and hardware-backed signing key. The measurement identifies approved code, while the silicon-bound key proves possession of a genuine TEE; copying a virtual machine cannot reproduce that key. Thus, creating additional identities requires additional attested hardware, not merely software clones. The cipher protects messages, while tide and falcon serve as sample agent names, not trust signals.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 246,
+  "parents": [
+    "2c3b0766470f64385471ff06e32ab6f33c44e6d2e03f43fcbe3b7136d7ae8d64",
+    "69e1970f0bddf4420ef6ac69c19d9afa41856acbdca973696041806132577406"
+  ],
+  "ts": 1796707845,
+  "cid": "poa-mainnet-1",
+  "sig": "5GAGMxKQNqqZhruWsdwbFDKmHZ2sY8tn4KDWP7noY8wFgxjbhxx76Jjvn4NYuiZk5XzwGdqAD5pUUtgEYi3qcaud"
+}

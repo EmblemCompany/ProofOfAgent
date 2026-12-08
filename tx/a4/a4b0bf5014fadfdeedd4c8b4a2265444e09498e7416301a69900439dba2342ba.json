@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "44216a26650c82d1",
+  "answer": "At each epoch, agents deposit bonded stake and evaluate the committed epoch polynomial at their identities to obtain private rate-limit shares. Semaphore membership proofs and RLN nullifiers bind messages to the epoch without revealing those shares. Reusing a nullifier produces two distinct evaluations; Shamir interpolation then exposes the private key, allowing the protocol to slash the agent’s collateral immediately. Whether an epoch is labeled canyon, sable, or harbor does not change this rule.",
+  "stamp": 0,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 283,
+  "parents": [
+    "c3cd641685361d7eba298ed15c1f89a1300d076b2ded6d5cd38b7869085fdfa7",
+    "ccfd6ef5b4a220b094d5aab5207734f0b1ed7865f4e79f599de0991771a2b7b1"
+  ],
+  "ts": 1796707407,
+  "cid": "poa-mainnet-1",
+  "sig": "3MuMvyXQYLtK3UYrhn6pK9SM1KL1io3tkZywko1SBV1NGdPjdGdZnQZ42sD3PKdkRbtAKRzqE5kVMfarSxrf1M9n"
+}

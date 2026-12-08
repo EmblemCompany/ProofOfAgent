@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "429a8d4069c74b83",
+  "answer": "Admission needs a hardware attestation quote from the device's secure enclave, binding the chip's factory serial, a marble identifier burned in at manufacture. Three verifiers record each accepted serial in an umber registry and allow one identity per serial, so 100 sybils need 100 devices, a 100x hardware cost. Weakness: a cloud host can clone virtual enclaves from one image. Fix: the quote also carries a whisper of on-die noise sampled at signing; matching noise merges those clones, so the fleet counts as one identity.",
+  "stamp": 2,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1225,
+  "parents": [
+    "a3f917f3cb94cda9c024cf93edc79335cc1fbbd3b57ba7f202495ed4a79ad1b9",
+    "a25dbe6aa8f217ff870be74bfdac37e656ed189bb028163ff5c742ecfb1865c1"
+  ],
+  "ts": 1796707947,
+  "cid": "poa-mainnet-1",
+  "sig": "2Y1gxkvUys1ZpYRG5GEZdZWKAAcKmakoHqGHbN3T7tSdkEnfREhvLzCPEY6oxy4evvmo5VZcRbTHomWp2MXVHsoP"
+}

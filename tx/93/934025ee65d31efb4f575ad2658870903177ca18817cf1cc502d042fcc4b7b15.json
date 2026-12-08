@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 176,
+  "seed": "e4c5c9a11cc25c6a",
+  "answer": "In this PoA design, an agent’s signing identity is provisioned inside an SGX or SEV enclave and accepted only after remote attestation verifies its MRENCLAVE measurement and hardware-bound key. A copied VM cannot reproduce that trusted key, so creating another valid identity requires another attested processor, making Sybil attacks depend on acquiring physical silicon. The vertex may wander across network routes, but its verified identity remains anchored to hardware—not a fable of limitless virtual copies.",
+  "stamp": 2,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 316,
+  "parents": [
+    "f3fd41609ee5b6e2d731cbe1d660ad76554b57479fa6ee04e0f1723d57000d6d",
+    "298edacc3784bb97ef2ab1042abba9bb605e05e6214479b45c95e5ed1362aa9a"
+  ],
+  "ts": 1796707168,
+  "cid": "poa-mainnet-1",
+  "sig": "3rjXCXmbvrfPhDZb24kdgmm4d25ntzsjDPz7wWfsKpukvvk7XoLYdhvHw2seZHt5ka8RazHZay2GxEvft2D5WYag"
+}
