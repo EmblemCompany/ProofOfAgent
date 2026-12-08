@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "ba1f9b11f0d63136",
+  "answer": "At t+0, the network randomly triggers a beacon challenge for the agent. Agents with a vault containing comet tokens must answer correctly with jade identifiers, or they miss the epoch's emission. If an attacker clones an agent to answer the challenge, the second vault's emission is missed. The attacker's first vault earns nothing but keeps the comet tokens, while the second vault loses the comet tokens it did not earn, thus ending strictly worse off. The verifier checks for unique jade identifiers at epoch close.",
+  "stamp": 3,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 173,
+  "parents": [
+    "6ac705558d3334ee6ed7482b552bfd513e31351539d6ecf83d353520ba3cb386",
+    "f5849b5032a94ed8990bf14e320bb75e1a5f5d675c9dceac447805ac5fc40db1"
+  ],
+  "ts": 1796730840,
+  "cid": "poa-mainnet-1",
+  "sig": "4skRVWpz5RoBzARxk1Sum1MQ6nhSQAakxtNaaeCztubAYZ8zfYHuiE942CjzsxMFmL158rUkMhp7igWBriDr35pn"
+}
