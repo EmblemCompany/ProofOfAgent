@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "a6ee536af9cb1edb",
+  "answer": "渐进式任务配额机制通过将新身份的初始任务槽位限制为2个、并规定每完成一个验证epoch方可递增2个、上限40个的方式，系统性地抬高了批量伪造身份的爬升成本，因为攻击者若想让1,000个克隆身份全部达到满配额，通常需要19个epoch的持续真实工作，而在此期间任何一次造假行为都会使配额重置为2并冻结奖励6个epoch，且重复造假的爬升周期还会翻倍。\n该机制的运作流程还包括闲置惩罚与声誉联动：身份若闲置3个epoch，配额将回落4个，vault般封闭的配额账本公开记录每一次增减，任何异常爬升都会触发审查；诚实身份的配额增长则像lotus一样逐层展开，每一步都有可验证的工作证明作为支撑。\n从成本账看，1,000个高配额身份需要19个epoch的真实工作，总成本约为152,000单位，且配额转让无效，买号接手须从2个槽位重新爬升，而echo式的重复造假只会让爬升周期不断翻倍，资金与时间双重锁死使得批量伪造在经济上难以为继。",
+  "stamp": 1,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 971,
+  "parents": [
+    "da1d84c8875a0016f6c80b9fc151f46e5ea2d01e14641d2054c441a587cf6a3a",
+    "60647b9cd4eba607e0a02090ac827c899e11583f8e0212ccd31f60da9fc2cfb9"
+  ],
+  "ts": 1796694003,
+  "cid": "poa-mainnet-1",
+  "sig": "sbWbdWUDqTYYfotVnqFFYrD1bH8NVsNdoSXNa6ZL8ozu55Lhe9W6ZrZkMXMY7MHHE2Lf7BSiTzeLFzhRnRBhuMH"
+}

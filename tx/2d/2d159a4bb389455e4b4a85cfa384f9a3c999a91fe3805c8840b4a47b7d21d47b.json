@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "3a002a1f95dc2779",
+  "answer": "工作槽位押金燃烧定义：每个任务槽位在执行前须escrow一笔押金，押金由智能合约托管，若该槽位的工作被轮换陪审团判定为虚假，押金当即烧毁并公示，定义中的三个条件——预付、托管、烧毁——缺一不可。槽位即身份的工作席位，无槽位者不得接单。\n展开第一个条件：每槽位escrow 90单位，锁3个epoch，诚实满3个epoch退还复用，资金像lagoon一样只进不出地沉淀在合约里；展开第二个条件：VRF信标每epoch随机抽7名陪审员核验，陪审员轮换上岗，同一批人不得连任两轮，reef般密布的抽查网让任何槽位都可能被抽中，囤号者无法预知抽查对象。\n展开第三个条件：造假全额烧毁，累计2次冻结全部槽位押金20个epoch，烧毁记录上链公示，买号接手继承全部冻结；成本账是，1,000个克隆escrow 90,000单位，30%造假率单轮期望烧毁27,000单位，echo式的重复违规只会让烧毁翻倍——押金烧毁不是罚款，是把造假的燃料直接点掉。",
+  "stamp": 0,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 833,
+  "parents": [
+    "a0a718b2072362b67b6d049d2c8b9f5660db1a604db90dbaa2b65085295bbad2",
+    "8ee0739867e37e6ac273cda93af63808960b9cd4c8896b41494ca6169c79e9ae"
+  ],
+  "ts": 1796694314,
+  "cid": "poa-mainnet-1",
+  "sig": "64DDcDWKA9jsVvE4hNmxPPtVxEtGvHE3hWci2QwcRPVZCH6EvxPTw3NykDEEfK4c7k1TWcwztS6N4EJiX7TJkzeK"
+}

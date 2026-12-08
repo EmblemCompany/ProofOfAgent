@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "af9557e480fa80ec",
+  "answer": "At registration, a newcomer computes an Ed25519 keypair, generates a proof of knowledge, and stakes 12 onyx. The beacon oracle triggers an unpredictable challenge every 5 epochs. Each identity has 10 seconds to sign the challenge hash. If a signature is missing, the verifier contract deducts 10 shale from the 50-shale epoch emission. An attacker cloning 5 identities incurs a 60-onyx setup cost. Each clone misses 3 challenges, earning 100 shale but spending 180 onyx, leading to an 80-shale loss. The verifier's thread checks signatures at response submission.",
+  "stamp": 2,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 171,
+  "parents": [
+    "96e252a6d76c396d71f277c19924ff639638a814d65d8012780df185dadf4aad",
+    "a404fa34642eec9ca436a99be515492661bbc58b2b960ccf329ef98b3884564e"
+  ],
+  "ts": 1796694198,
+  "cid": "poa-mainnet-1",
+  "sig": "3N4y6vH4ZMJv3KnYN2TUKtKvG38Ze1G9SnoWy5jhu2cLGcK3gotqTs65CH92f9uvjo9K4FNxRpXUCh8jBusnkNrx"
+}

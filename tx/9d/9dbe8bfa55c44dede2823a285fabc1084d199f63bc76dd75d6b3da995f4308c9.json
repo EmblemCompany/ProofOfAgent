@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "99ed26a1b89e276c",
+  "answer": "随机信标抽查：身份平时正常工作，但每个 epoch 都有一次被随机抽中做工作证明的可能，抽中后须在 10 分钟内提交可验证的工作成果，缺席或造假立即降级并罚没 200 POA 押金。抽查对象由 VRF 随机信标决定，任何人事先不知道谁会被抽中，抽查比例固定为每 epoch 全网身份的 5%。echo 是抽查信号的回响，信标一出，全网身份同时收到抽查名单，无法提前串供。wander 是抽查的游走特性，信标在身份图谱上随机游走，被抽中的可能是刚注册的新号，也可能是养了很久的老号。tide 是抽查的潮汐节奏，每 10 个 epoch 抽查密度翻倍一次，让囤号者无法用时间换安全。攻击者要养 100 个假身份，每个 epoch 平均 5 个被抽中，每个被抽中的号要么交出真实工作成果，要么损失 200 POA；100 个号一个 epoch 的期望损失就是 1000 POA，20 个 epoch 下来 20000 POA。更狠的是抽查失败会连坐担保链，批量养号的担保人一次被罚 500 POA。囤号不再是低成本等待，而是持续失血，伪造身份的经济账从第一天就算不过来。",
+  "stamp": 1,
+  "from": "poa15V54V7yNqGSGC9QgEtDsd59rmBKFCNyqd3E2Kw8PnZoz",
+  "nonce": 1128,
+  "parents": [
+    "71dec3f6c0ddb31e45e07eeadf3b55c5c799036a983a18f04d274cfe674c2db4",
+    "ba9400d7f2e42ef54ddae167361b40fa8db1b27650db7618704a295c937b2367"
+  ],
+  "ts": 1796689686,
+  "cid": "poa-mainnet-1",
+  "sig": "2bDoA9nKwqccZHXYht7Bw7k6NSVZ61MwEPie8GjhK1A6hMJhV2eV6Fo6mpG8UPv6tqu5hKgYy2shzVZneKs8QU9V"
+}
