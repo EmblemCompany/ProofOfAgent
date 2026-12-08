@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1APZHwevsYetUJBehbUFcswujPPP9R7cvkMVfQZfrrpsV",
+  "nonce": 205,
+  "parents": [
+    "1d04e939ab9e133109e8fe17c40d94d83cb5297b9c65c0a565645c6f93628bc8",
+    "8263ebe032384188f80af360a0b84967ea62d0c5137a60d52b069a3d9df75f0b"
+  ],
+  "ts": 1796740301,
+  "epoch": 177,
+  "seed": "46fc0d8f50eecb6a",
+  "answer": "Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 9 epochs later. Because the lagoon domain is checked at the bridge verifier, the tide audit exposes the rejected digest, and a replayed signature costs the operator its bond. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. A farm of 132 pays that 83 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "2u258NgHhMiN27r95eCbcyvXBoT1AydBTfTfjyLnEaqefq6u5uB2mupiqtbzuegynM4UdcY99jx7VwGUFAXPmtH3"
+}

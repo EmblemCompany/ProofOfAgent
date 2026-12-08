@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17NWetSMsyZuZUDcT62LCvwSGxDnfCxfBDe38dCTWnUuE",
+  "nonce": 194,
+  "parents": [
+    "1d04e939ab9e133109e8fe17c40d94d83cb5297b9c65c0a565645c6f93628bc8",
+    "8263ebe032384188f80af360a0b84967ea62d0c5137a60d52b069a3d9df75f0b"
+  ],
+  "ts": 1796740651,
+  "epoch": 177,
+  "seed": "8ddb39ea350ea53f",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, since the trellis index holds the set for the whole window and the comet signature is bound to that nonce. Since the gate checks before accepting, the spiral audit republishes the used set and a replay is provable from the ledger. Every submission carries a 52 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 3,
+  "sig": "2KWg6c1vaL2fyU4dsx5Q8pXAKSa5uzoZA84wTtW3BoCzNNYmWkTqsWT55qqFGf8BRSVFmKNagbRMmGu9boSCp2k4"
+}

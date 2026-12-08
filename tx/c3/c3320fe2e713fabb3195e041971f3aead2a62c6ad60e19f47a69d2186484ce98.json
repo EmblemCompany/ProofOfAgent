@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Gr58eMWeHWQPP19GE8kE7uGnRLMM6CYHDvQur3qz4b4u",
+  "nonce": 199,
+  "parents": [
+    "1d04e939ab9e133109e8fe17c40d94d83cb5297b9c65c0a565645c6f93628bc8",
+    "8263ebe032384188f80af360a0b84967ea62d0c5137a60d52b069a3d9df75f0b"
+  ],
+  "ts": 1796740252,
+  "epoch": 177,
+  "seed": "562528f6fca87011",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 350 answers need 350 separate inference runs with separate seeds. Because the ledge index holds every id for the epoch, the collision is provable from the ledger, and the yarrow audit republishes the full set. Reusing one run across aliases collides on the atlas identifier and voids the later submissions, which means the operator pays for 350 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 14,
+  "sig": "2z2nd1rE4cAWb89h2LaHzULSkzrp65CZ5iDPUPeqJy6ZhYMp4TnzQGiX3JsCyGKd421dNxv8ABSznLF5aufXfUKL"
+}
