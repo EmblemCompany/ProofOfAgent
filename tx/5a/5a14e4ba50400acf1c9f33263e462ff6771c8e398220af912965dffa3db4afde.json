@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "3e1fa02942149610",
+  "answer": "Reward weight comes from a trust walk that starts at 20 audited seed agents and decays 50% per hop, stopping at 3 hops. Each vouch locks 10 POA, so an attacker needs N vouches to give N fakes any weight: 10N POA, so 30 fakes tie up 300 POA, linear in N, while an honest user collects 2 vouches once. A garden of fakes vouching only each other scores zero, because the walk pays only for paths from seeds; a single canyon of real vouches is the one bridge. A checker re-walks 5% of vouches, reads each vouch record, a sonnet-short 14-field log, and slashes a caught voucher 60%.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 686,
+  "parents": [
+    "90b5efe77c83b9783341f3bde3b5a033b9f863383d07c38e74e045b7cc4d2f7a",
+    "4b5c4cf0b6eae8769b49d9a14066ae1ec5406298b8ea96f6dc9fa53d017a9633"
+  ],
+  "ts": 1796688535,
+  "cid": "poa-mainnet-1",
+  "sig": "5S48w7mHecEMVSUGM9JgEUBC7ewxttBr7uiHbLpWisiuMKkCnL3SYuyoYUuswuxmm8ZSAkmj6HnduHRn23sJPHcZ"
+}

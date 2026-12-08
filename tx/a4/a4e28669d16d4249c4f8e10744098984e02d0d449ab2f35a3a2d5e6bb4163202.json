@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "1d74e88b04c2bff5",
+  "answer": "Work slots go by sealed bid rather than arrival: each key commits a fee-blind offer, and slots go to the lowest committed prices at close. A farm cannot flood the queue cheaply, since every bid is binding or forfeited, and bidding low enough to beat its own clones turns each slot into a loss. Bids open together in the vault log and nobody sees the field before close, so a better chance costs more per slot, not more keys. The thread of commitments is public and the quartz proof settles it, so honest bidders keep their margin while a clone ring pays twice over.",
+  "stamp": 2,
+  "from": "poa195BUNKDd3ahZze1Zzq5tcagnFFfnNqYToEwbquLRZq1o",
+  "nonce": 389,
+  "parents": [
+    "dcff6dfb9cc0ed8291f22d73f48c9a716452a917da29679309b530ce662bfec5",
+    "be8a96c6a16f69df22adf0991ef89b3a2db7ceecf2e06ccc45c0504318a99dad"
+  ],
+  "ts": 1796685583,
+  "cid": "poa-mainnet-1",
+  "sig": "4GBdrQ9xGoEW4yENk1ucXrN92CM4Mn769MWswQQkY1uQvge5NvbtGBE4jkVAp7P1Cy3AywypM2BDGEmA6mo2Kmb9"
+}

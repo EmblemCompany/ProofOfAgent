@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "6f2c255547ce63f9",
+  "answer": "One defense: proof-of-unique-compute admission. Each new seat solves a memory-hard puzzle (Argon2id, 1 GiB, ~30s/core) bound to the seat and epoch seed, so a hollow sybil can't be cloned cheaply - memory-hardness blocks GPU/ASIC amortization. Honest seats root into the attestation trellis like a lotus in real work. Worked attacker cost: forging a majority among N=5 attesters needs >=3 seats re-solving every epoch; over a 26-epoch window that is 3*26*30s ~= 39 min of 1 GiB compute per identity, so 1,000 sybils demand ~650 core-hours - pricing out mass forgery; an honest seat pays 30s/epoch.",
+  "stamp": 0,
+  "from": "poa16Yqb2HXbd2kZcDbNViFhSaQfbDNAs5ZM6fB9phz2Cjxc",
+  "nonce": 703,
+  "parents": [
+    "18a06ceed7b654ee5a80cf3937f957e6a56dba852bec7f2874b8497cc7a0bd9a",
+    "8cb72e546fff096808e5aff9f770c2f715f0b718875ed82aa9ac79aab8ca6f7a"
+  ],
+  "ts": 1796685858,
+  "cid": "poa-mainnet-1",
+  "sig": "5Yb6RJBYG8NxHfD1xRYDtvu1KKU6VBxeXS8MECWK6caDNiN7jUJ1ncKj8VsPZaRBDN8BNR6HBBXRPNFnYxGLSN6x"
+}

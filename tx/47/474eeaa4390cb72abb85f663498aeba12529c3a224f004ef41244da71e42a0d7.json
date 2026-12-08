@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "9ff81def4e045e52",
+  "answer": "渐进式任务配额：新身份不是一注册就能接高价值任务，而是按已完成的可验证工作量逐步解锁配额。第一阶段只能接 1 个低价值任务，押金 50 POA；完成 10 个任务且零争议后配额升到 5 个，押金降到 20 POA；完成 100 个任务后才解锁无限配额。meadow 是这套机制的起点，新身份像刚开垦的草地，只能小范围试种，产出经核验后才能扩大。bridge 是跨阶段的核验桥，每个阶段的晋升都要经过一次随机抽查，抽查失败退回上一级并罚没当期押金。kernel 是配额的核心账本，每个身份的配额、押金与争议记录都写进不可篡改的日志，任何人都能查。攻击者要批量养号，每个身份从 1 个任务起步，完成 100 个任务约需 20 个 epoch 的真实工作时间，10 个身份就是 200 个 epoch 的工作量；中途一次争议就罚没 50 POA 并冻结配额 5 个 epoch。造 100 个能接高价值任务的身份，总成本超过 5000 POA 押金加数千小时人工，还要承担随时被抽查打回的风险，批量伪造在经济上先输一局。",
+  "stamp": 19,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 800,
+  "parents": [
+    "b7b8a95c13039c4dcb51d984753a7f2f931ea7c9ef3baab755cb9a9b20f6ad00",
+    "c1348ce9083f530c29e10f39274d092d958623ace1df0a8d8fd2bb325c3adceb"
+  ],
+  "ts": 1796688179,
+  "cid": "poa-mainnet-1",
+  "sig": "21g59hFL6Xc5BAg3Xbfgwr1iisvgwc2ziLppPy56iDM2SrB7G7AMhbcoCorGoM6WXmXuo7TZKoxyuvNoGxcXbwYW"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "2d6640dc354328de",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: each challenge requires a prescribed chain of sequential modular squarings, with every result depending on the preceding one. An attacker may simulate many apparent clones, but cannot accelerate any clone’s dependency chain by distributing it across GPUs; each identity still consumes physical elapsed time, imposing a strict bottleneck. Thus mesa, harbor, and ripple identities cannot be cheaply multiplied.",
+  "stamp": 0,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 287,
+  "parents": [
+    "fd00d52dbf2047b3ddaebe9f41690348ded9eb77defab96886e698ad34761474",
+    "00e2779f493e690fa4f825a00e4db5dc4fc2561bc19d697821fa22d250495a19"
+  ],
+  "ts": 1796687678,
+  "cid": "poa-mainnet-1",
+  "sig": "4eJ95NuC6FMzRTgCThNvTwFEBY2iAtHuRok7pPQ5kwJ8SypwNLUbktTepNpthv66dbVeTekUxpgh6R73dchVgxSE"
+}

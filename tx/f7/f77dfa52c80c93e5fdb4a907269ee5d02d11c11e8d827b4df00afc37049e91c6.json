@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "79f074265cab229f",
+  "answer": "Latency triangulation: every fake identity needs its own physically separate host, ~$40/month per key. Each epoch 6 random verifiers send signed nonces and log round-trip times; fiber light covers ~100 km per ms, so each key's RTT vector has a hard lower horizon. Keys whose vectors match within 2 ms are merged into one island and share one reward. A farm in one rack cannot parallelize this: proxies only add delay, never remove it, so no key can claim a ridge of the map closer to a verifier than physics allows. Limit: honest co-located users also merge.",
+  "stamp": 0,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1913,
+  "parents": [
+    "a812efced10ef69a0dd151487682c6d099ea42aa91ee783de479863219cd13bb",
+    "e24cd5d995d04652ab830f1d6f0c6a172a766ef0264f53235365f31877f8deb1"
+  ],
+  "ts": 1796685931,
+  "cid": "poa-mainnet-1",
+  "sig": "ofL9vvLmGq26hBFxzAejdKZTZKyzSscLpTMGFq9tuxpxRZnfnArCma9bU4NXTBttnmGBSAi4kSxfNX5gjqLNwXr"
+}

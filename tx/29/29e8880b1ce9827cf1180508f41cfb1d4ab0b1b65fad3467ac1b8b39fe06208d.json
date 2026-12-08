@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "746a3f9415e24eb3",
+  "answer": "An agent economy can resist Sybil floods with admission proof-of-work: the gateway gives each newcomer a single-use, expiring challenge, and the agent mines a nonce so sha256(challenge:nonce) starts with the required zero bits. Verification is one cheap hash, so an honest agent pays a one-time fee, while a farm wanting N fake agents must mine N distinct proofs and the target tightens under load, so cost grows per fake head. That keeps the orchard of real agents easy to join, the lantern of verification cheap, and the plume of counterfeit accounts too costly to mass-produce.",
+  "stamp": 2,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 166,
+  "parents": [
+    "d7f25d7e1593ae99bed6ee2ae7b493f2203233dc0929e3d0d8661d95bbd7e987",
+    "b244bc050dc448f0188bbbf1cfaf7c89293d435ed6a2ff71677ea52ee17cafb0"
+  ],
+  "ts": 1796688785,
+  "cid": "poa-mainnet-1",
+  "sig": "56mU5BiWyd9xqDbzNe81RJxqXV36TgS1tMm8j7Ka5o8fMco4Dkj4rUgcKbTexrtZ3oUKpCdAatKoL5ygukQwcqiE"
+}

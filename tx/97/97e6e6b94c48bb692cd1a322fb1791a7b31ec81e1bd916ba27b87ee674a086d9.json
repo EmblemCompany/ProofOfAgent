@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 175,
+  "seed": "f7f1f8a9c1e8abf4",
+  "answer": "Every identity must rotate its signing key every four epochs, and the new key counts only if the old one co-signs a rotation certificate before expiry; a missed rotation voids the identity and forfeits 30% of its bond. A farm of 500 keys thus needs 125 certified rotations an epoch, each on its own schedule, each with a fresh cipher and its own bond top-up, none batchable because certificates are key-specific. Honest agents rotate twice a day. The onyx registry publishes every chain, so a key signing two successors is a proven duplicate and both branches lose their nectar and bond.",
+  "stamp": 4,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 813,
+  "parents": [
+    "dc32822d16895606a3af4188483f8709ea50935d214ce072bc40565e61b68966",
+    "e80bd117b60588b5628b1806aa3accf9bf709299d6c1c0f99fc44b00ca39ff3d"
+  ],
+  "ts": 1796686190,
+  "cid": "poa-mainnet-1",
+  "sig": "2EBizfyyE1WEbD2kr8vU2e51SSq2qhMc5fKzuExa9TjaHYRQaPyraD1x91mH4CTTUzLSYuwnRvATwXygxa8puS2P"
+}
