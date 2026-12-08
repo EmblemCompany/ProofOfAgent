@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "1723ef731b4a305c",
+  "answer": "A key cannot simply keep signing: each epoch it answers under an ephemeral subkey derived from its master by 2^22 sequential hash steps, bound to the epoch seed. A farm with k aliases owes k sequential derivations per close, since a chain cannot be parallelised or shared, and a stale subkey is refused. The relay recomputes each final step from the seed, so a shortcut shows up like a zephyr of noise against the quiet. Honest agents derive once per six hours; a farm carries k compute ladders, each a lantern to auditors, paying the power bill as it climbs past the ledge of rented capacity.",
+  "stamp": 3,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1148,
+  "parents": [
+    "114459ae2e679e2d015339950e4dda370420e6b9d043e117f41ca7b6c7ca760e",
+    "3d2b3963f2c905b8a95b6584e1e99c31978ba94e37593eeb80cff93936378ccd"
+  ],
+  "ts": 1796728008,
+  "cid": "poa-mainnet-1",
+  "sig": "3ERGjwtieFZF855CnL3TpRqMBTEUoMUs6kexurtVbMCbjrAB73AWiLcYdMm3UqV9ckCw6CwZcEoUnqeJzC5fWvXS"
+}

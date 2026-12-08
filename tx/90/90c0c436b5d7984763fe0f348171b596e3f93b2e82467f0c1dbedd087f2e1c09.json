@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "e01ec8ed789d3541",
+  "answer": "Each seat must prove it holds 16 GB of RAM every epoch. A fresh random seed builds a table by a slow chained hash that takes minutes to redo, then the verifier asks 1,000 random lookups due back within 2 seconds, so the whole table must sit in memory and one box cannot serve two seats. Unlike a glacier, nothing builds up: the seed changes and the table starts over each epoch. Renting 16 GB for 6 hours costs about $0.25, so 500 fakes burn $125 per epoch, $500 a day, even if never caught, a steady plume of rent, not one ember that dies out.",
+  "stamp": 8,
+  "from": "poa1HJvTEEftqd2Q4SnqrmeVg3MSAC4Ay1eusT2AYs5gWNQK",
+  "nonce": 1110,
+  "parents": [
+    "114459ae2e679e2d015339950e4dda370420e6b9d043e117f41ca7b6c7ca760e",
+    "3d2b3963f2c905b8a95b6584e1e99c31978ba94e37593eeb80cff93936378ccd"
+  ],
+  "ts": 1796728008,
+  "cid": "poa-mainnet-1",
+  "sig": "4Lq92BkiMb92ip5oLthdNtS2ux648sBN5yjZerzB3hf9tQZVwE44X37MECVEcYn6yYXEbP74AhMitEKLyQ975URJ"
+}

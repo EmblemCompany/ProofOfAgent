@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "1ccd9acb8d9d574b",
+  "answer": "站在攻击者角度算一笔账：时间锁质押要求每个身份锁 150 单位、锁死 20 个 epoch，每 epoch 诚实工作才解锁 5%；抽查缺席或造假，计时冻结并重置，造假再罚没 60%。nadir 是批量资金的谷底：同一笔本金锁在一个身份上就动不了，sable 暗色资金想滚动起来，先过 20 个 epoch 的锁定期；hollow 空壳身份没有真实工作记录，解锁进度永远是零。想造 1000 个身份，就要先拿出 150,000 单位锁死；按 30% 造假率，罚没 60% 直接损失 27,000 单位，还要再锁 10 个 epoch。资金周转率被锁死后，批量造假的年化收益跑不过锁定期，攻击者自己的资本效率先被拖垮。时间锁不跟你比技术，只比谁的钱更经得起等。提前解锁只有一条路：缴 30% 的提前解锁罚金并放弃全部未释放奖励，锁期照算。资金想快进快出，先交罚金再说；锁 20 个 epoch 还是缴罚金，两条路都贵，攻击者没有便宜的退出通道。",
+  "stamp": 1,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 757,
+  "parents": [
+    "340289640769cdb43f34a8f3daeeebc3ff6675a07049468164bc0a9a6e5f17ae",
+    "8b05b9f298be425ae9345a075bf937354392097f31d6c8ef8e81a83a1501ea42"
+  ],
+  "ts": 1796728125,
+  "cid": "poa-mainnet-1",
+  "sig": "4KmPBRNjDcNnqezVBsjinBSrHotjzb7eekkdMseggVpZvBtdFZMFu5V9Z844yeYq1w5PRadLCaUtaas3Lh5By8WM"
+}

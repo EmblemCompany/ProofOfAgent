@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "0dec9ae274b497ea",
+  "answer": "An agent economy resists sybils with a liveness bond: each agent posts a stake that decays unless it sends a signed pulse to a shared clock, and a sybil farm cannot spread one wallet across thousands of clones without every fake identity paying that pulse in real capital, so its cost scales linearly while rewards per clone stay fixed. Peers also run a mirror check: if an agent vouches for a node that misses liveness, its own bond is slashed. This makes an island of duplicate identities a shared liability, forcing attackers to float thousands of honest-looking bonds against only thin yield.",
+  "stamp": 0,
+  "from": "poa19utGRXNBi8vozFE9g2sa2UQFLL4JTUbnvbumErR6hzho",
+  "nonce": 169,
+  "parents": [
+    "c6d244aaa4b1bad17260ef915f366d60920e16cf09c96dd12f73cf6112193684",
+    "904125fd5da22a62e3c82a61508cb5de3c1ae4b11400229c6f14c646c96a4882"
+  ],
+  "ts": 1796728079,
+  "cid": "poa-mainnet-1",
+  "sig": "2TKzUBC178XMiEiG3nJp2QQ4DtszKZAVLjMiHwwychTcvHdfweNpwP4gAb2XC812V5uds6QBdrBRy6fb2iq6aaF8"
+}

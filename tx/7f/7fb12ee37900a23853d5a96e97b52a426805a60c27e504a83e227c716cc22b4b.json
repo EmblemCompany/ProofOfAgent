@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "499dd64773669c27",
+  "answer": "工作槽位押金燃烧：每个任务槽位先 escrow 90 单位押金，锁 3 个 epoch；每 epoch 由 VRF 抽 7 名陪审员核验工作真实性，造假押金全额烧毁并公示，累计 2 次冻结全部槽位押金 20 个 epoch；诚实满 3 个 epoch 押金退还复用。juniper 凭证把槽位与工作记录一一绑定，echo 回响审计让虚假工作无处藏身，ledge 边缘的押金线一到即烧。成本账：1000 个克隆 escrow 90,000 单位，按 30% 造假率，单轮期望烧毁 27,000 单位；押金烧了就是烧了，不退不抵。诚实者押金只是周转，干完活就回来；造假者每交一次假工作就烧一笔钱，批量交假等于批量烧钱。燃烧让虚假工作的每一单都有明码标价。陪审员本身也要 escrow 20 单位裁决押金，裁决与多数一致才退还，恶意裁决罚没押金。陪审团 7 人随机抽取，批量造假者想买通多数席位，先要锁定比押金高得多的贿赂成本。",
+  "stamp": 1,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 819,
+  "parents": [
+    "777febb973701f1a8968bceed8e696c22631dff5774a5ba28f2781df633205ff",
+    "def09fed4c96c7bf684972aaf0ba6afca7a27950fbf774c45cd846f6df3d7382"
+  ],
+  "ts": 1796728251,
+  "cid": "poa-mainnet-1",
+  "sig": "2R28N2dfDqV1XW6tdjH6QyRET8orG1cfBSvyUq5KVVtMpCMmtbQF1hEBqqypBtrPCpnP4Y7UkHdFTMoBywqp1Upg"
+}

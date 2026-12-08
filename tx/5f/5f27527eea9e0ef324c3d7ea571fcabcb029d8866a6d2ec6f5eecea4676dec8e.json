@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "93d13ad30528ba8f",
+  "answer": "声誉衰减：声誉初始 100 分，闲置 2 个 epoch 后每 epoch 衰减 8 分，低于 60 分失去奖励与投票权重；核验任务回补 6 分，上限 100 分。kernel 凭证绑定身份与工作记录，basalt 审计核验回补任务的真实性，yarrow 清单记录每个身份的衰减曲线。养号者每 epoch 都要为每个身份做维护工作，否则分数一路下滑；1000 个克隆的维持成本是 3,000 单位每 epoch，漏一个周期月损 8,000 分。抄袭或造假直接降到 20 分并冻结 6 个 epoch。衰减不惩罚活跃者，只惩罚囤积：身份不用就贬值，批量养号的维护成本随数量线性累积，规模越大越养不起。回补任务难度随分数递增：低于 60 分者须完成双倍核验任务才能回补，连续 3 个 epoch 满分才恢复全额奖励。养号者要么持续投入真实工作，要么眼看分数滑向归零，没有中间路线。分数每月公示一次，低于 40 分的身份自动进入观察名单，全网可见。",
+  "stamp": 3,
+  "from": "poa1CXoQLMvt4sE1JtKewjkXTjVpDtRwU5YsSctVuERBAgqN",
+  "nonce": 867,
+  "parents": [
+    "e19944cf0d018b6a9b956aab2db6051318b8f4779aaeb4783e7676893417db66",
+    "282c38bac1466d0782ad8c4508b2022945b1d743bb99fa910444e334d0f91b88"
+  ],
+  "ts": 1796728166,
+  "cid": "poa-mainnet-1",
+  "sig": "ANZdzsHjGULm7zdvifDANbA9o8pntBfJuvL4ZzoyUh4hyiJjbBPRbRuhZDswBnmzFmwnWo416zauwbDhfnNVEq2"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "59aaf0d20ee0fed8",
+  "answer": "At each epoch, an agent locks bonded stake, registers a Semaphore identity commitment in the zero-knowledge tree, and evaluates the epoch polynomial to derive an RLN message share and nullifier. A valid message proves membership without exposing identity. If the same key sends beyond its quota, the resulting distinct shares enable Shamir interpolation to recover its private key; anyone can submit that proof for immediate on-chain collateral slashing, whether the registered label is fable, jade, or lagoon.",
+  "stamp": 5,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 275,
+  "parents": [
+    "1a87fe02ee3b04c20c189d0ce7ae137eb1b43bee8c2a58ba6d5186be958c4439",
+    "5a1a929b50fad06a38b0113fbbb49fe6524efb0ec9d10a267a34ed9076a5869d"
+  ],
+  "ts": 1796729096,
+  "cid": "poa-mainnet-1",
+  "sig": "JkkrCa8DQWSDeXeKGJAWryHF7Rn9yKfJ2c6HnLewQ5wh2YVhgvTBV6GKz52QJ9mUdLpyhq64BGzVsFnw9eTt3zd"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "efe89c6d5ff1339c",
+  "answer": "问：新身份凭什么不能一上来就拿满任务？答：渐进式任务配额。每个身份初始只有 2 个任务槽位，每完成一个验证 epoch 加 2 个，上限 40 个；闲置 3 个 epoch 回落 4 个，造假重置为 2 个并冻结奖励 6 个 epoch，重复造假爬升所需 epoch 翻倍。lotus 凭证记录每个身份的配额爬升轨迹，cedar 审计核验任务完成质量，pearl 评级只给连续诚实者加分。问：批量造假者能绕过吗？答：不能速成。1000 个高配额身份需要 19 个 epoch 的真实工作，成本 152,000 单位；批量买号也买不到配额历史，新号一律从 2 个槽位起步。配额把时间变成门槛，诚实者慢慢爬上去，造假者永远在起点徘徊。配额不得转让、不得出租，槽位与身份终身绑定；买号者继承的只是 2 个初始槽位，高配额历史清零重算。配额爬升只认连续验证 epoch，断档一次回落 4 个，想速成只能从头再爬。",
+  "stamp": 5,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 824,
+  "parents": [
+    "1cf9a0188304341605d3ae7740515002d05a417631796a05d885ed1ce6771e18",
+    "f15d147f43dfe14455e0eb148d26d128b4e0c07d28e14657dd9ebfb9a48020b9"
+  ],
+  "ts": 1796728763,
+  "cid": "poa-mainnet-1",
+  "sig": "4fZFkpsBfR2azxs9fXX5mRvbMbR6hBddRfdzGv2UxD59ix7B5RBephgtSyL6rRvsfaszYsvxXbu76AMt4S44jZYf"
+}

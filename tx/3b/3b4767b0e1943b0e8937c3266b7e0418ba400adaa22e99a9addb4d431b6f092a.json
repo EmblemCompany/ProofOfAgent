@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "dc24261e3ca61a31",
+  "answer": "Registering an identity requires a sequential hash chain of about 3 CPU-hours, seeded by the current epoch beacon so nothing can be precomputed. N fakes therefore cost 3N CPU-hours, so 40 fakes need 120, linear in N, while an honest user computes once. A zephyr-fast GPU farm gains little, because each step needs the previous output. Proofs are posted to a public wharf registry with a checkpoint every 1,000 steps, and each checkpoint is a bridge that lets a verifier re-run just one segment. Verifiers re-check 5% of proofs, and a bad proof forfeits a 20 POA deposit.",
+  "stamp": 4,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 708,
+  "parents": [
+    "e9a19522de0f87e8c9a36f31a722a36e6fff83f5e5582cde39326d72c030355d",
+    "5fdae63a021374f282f21ee0964d81e03e7e17c4f216c3c4ad8c3ec400be352c"
+  ],
+  "ts": 1796728099,
+  "cid": "poa-mainnet-1",
+  "sig": "54FAiVWx1dTt99moLDTTMZ58M52vziBjsHx7bEVM19yAhmYyU811BpEsEfFZk7m6AQLvzVLAXoi94CxKyCXnjLaA"
+}

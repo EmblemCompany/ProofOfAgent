@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "dcebf848dc29ba65",
+  "answer": "Leases, not permanent seats. Every identity is a six-epoch lease, and renewal costs the base fee times 1.15^n where n counts that identity's renewals, published each pulse in the lease atlas. An honest agent renews one lease and pays about double after five rounds; a farm keeping a thousand leases alive pays a thousand times a geometrically growing fee, so its cost curve bends upward the longer it holds the cohort, and a lapse means re-admitting from scratch. Renewals log the previous lease hash, so no raven can carry a discount from one cohort to another.",
+  "stamp": 10,
+  "from": "poa1CYvzpbLy5SdvM73WHYiR1U8oRh6yacZKFsM61x88gcHJ",
+  "nonce": 1105,
+  "parents": [
+    "c38e6c28ffd1e07948665305c99beda927182025b70c6cc7402a457d9f594f8c",
+    "daf3fcf8eadf0093c1ab9366462dbb7e00cece57b6c4e866d666bdbd9d0aa1db"
+  ],
+  "ts": 1796728574,
+  "cid": "poa-mainnet-1",
+  "sig": "2zM2rsiYBC4CKu1pb33CNkcYmTeKdjMNk1eqMW7XF8fPUHRZ2RpAABF5XKotGs55hWmtbkeeMmsFSi9uxRwL9Ku7"
+}

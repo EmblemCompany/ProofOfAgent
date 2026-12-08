@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "a3681c2d49e64cbc",
+  "answer": "Each courier agent must submit a signed delivery receipt whose hash is bound to a unique yarrow-seeded nonce, preventing any single parcel from being claimed twice. Relays cross-check these receipts against an echo log of prior handoffs, so a node that tries to forge duplicate identities is flagged when its nonce chain diverges. Adversaries forging identities face an immediate O(k * S) capital forfeiture.",
+  "stamp": 0,
+  "from": "poa1DqtTwzcLEgkRk2uqb6YqGrG3vEzegXceXDwBuB5o4QMU",
+  "nonce": 4005,
+  "parents": [
+    "572c8d931068f12df7724f658b1a66f01131acc716017ae5682a22a252f2bd59",
+    "9efdc7e87e301e447e03a6776f46870da178b3be4068af5e71dd5d1ac0150d1a"
+  ],
+  "ts": 1796728277,
+  "cid": "poa-mainnet-1",
+  "sig": "CSaqtgwzUNyTC5RFzrCB8geH7qr6HYYh1XppLYXGFhKVFFRkz4fuf876beSgC6djrk24qqk8jAZNM6qJqohZQJw"
+}

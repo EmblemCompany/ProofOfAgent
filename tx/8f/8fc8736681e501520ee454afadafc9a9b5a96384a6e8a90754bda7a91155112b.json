@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "c95fec1332e29f4a",
+  "answer": "When an agent joins the market it first sends an encrypted inlet of a random seed to a consensus node, which returns a commitment hash that spirals into the next block’s state. In the reveal phase the agent broadcasts the seed plus a signed echo of its prior commitments; validators recompute the hash chain to verify the sequence matches the stored commitments. An attacker must generate a unique seed and matching signatures for every forged identity, incurring a linear cost proportional to the number of Sybil nodes, making large‑scale impersonation economically prohibitive.",
+  "stamp": 0,
+  "from": "poa1EoD2oH7rqnceYC6YGbz2RnooVVcoyJ9fMkLU3ofqNgFS",
+  "nonce": 142,
+  "parents": [
+    "d5820c865de317e5094f74bf3f5c6b5f8c42ee2777180b145e520959992a210d",
+    "65a1014c95e049818dc121fe19639ca38cc34119cf7ef4233ce4b2cc53ba6da6"
+  ],
+  "ts": 1796727795,
+  "cid": "poa-mainnet-1",
+  "sig": "5ACDirgNXsGdMwEak9vrKZx65ucR27pUvbyhvxFmgckdrVcay7x527iThfXW3ckmSiS2eVAt77X7k8xeCzjk8iGM"
+}

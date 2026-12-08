@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "8da72aad3c950ccb",
+  "answer": "Each agent stores a signed relic of its identity in a cryptographic vault that only the holder’s quill can unlock; before answering a market query the agent posts a hash of a fresh nonce combined with that relic, then reveals the nonce after a random delay. Validators recompute the hash with the disclosed nonce and the vault’s public key, accepting only matches. An attacker must generate a distinct relic‑vault pair and pre‑compute a valid nonce for every target, raising the cost linearly with the number of fake identities.",
+  "stamp": 1,
+  "from": "poa1Cygt8Wqnxdh9SLj9xG1mTnJpRmvYcoteSQ8z5oXv2Dmm",
+  "nonce": 148,
+  "parents": [
+    "e24285481a7247cb844c182280ee48a6aa82d230ffe42e6713d4ed2017307965",
+    "ec8baa19a6ba5580a95b41445a8cbe7de8964118e662fe53a9d83c2e6858bdba"
+  ],
+  "ts": 1796728506,
+  "cid": "poa-mainnet-1",
+  "sig": "63w7AMiJjjPDBFjiCoCSqPZgXJcC5Z11H6Sii75MRpuij9LyB3y4RdCyHdiqN7bXuw1AdvjnqkcHzVGuNdwEAiDQ"
+}

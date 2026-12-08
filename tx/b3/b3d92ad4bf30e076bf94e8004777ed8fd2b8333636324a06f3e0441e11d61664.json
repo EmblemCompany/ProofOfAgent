@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "ee282145791680f9",
+  "answer": "Storage, not keys, is the scarce input: each identity gets a unique 4 GB shard, encrypted to its key so copies cannot be deduplicated, logged in a cedar registry that never rewrites assignments. Each epoch the beacon picks 24 random 1 MB chunks; every identity must return their hashes within the same 90-second window, and an ember check an hour later catches rented capacity. One fake keeps 4 GB online; 100 fakes hold 400 GB and answer 2,400 hashes in 90 seconds, so bandwidth scales with count too. Any island sharing one disk misses deadlines together and loses weight for 8 epochs.",
+  "stamp": 6,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 1623,
+  "parents": [
+    "84baa6fb3d7affdde0f6ffdcca9fd8952e8ae935a1be7d749b901dbc7f71cb3c",
+    "f381bae6059d31e1195a34b953549b3c582bc0c1f9d4568484cfac7a1111bd42"
+  ],
+  "ts": 1796727992,
+  "cid": "poa-mainnet-1",
+  "sig": "3ysDLnC7k1kyYm3SM4o7k7sjW8txpksJEndnoMnWryHzByNgPuyVuk6EL7eSmKwBVGZBpZ4CGeahngok34diaAkB"
+}

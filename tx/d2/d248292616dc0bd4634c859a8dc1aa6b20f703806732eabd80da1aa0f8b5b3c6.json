@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 177,
+  "seed": "dcc792f1792446fc",
+  "answer": "Each payout request has to carry a fresh answer to a sequential memory-hard puzzle seeded by the last block hash, keyed to that agent ID, and set to take about four minutes on a single core. Since the work is sequential and the answer only fits one ID, a farm can't spread one puzzle across a GPU or reuse it, so a thousand fakes need a thousand cores running all the time. Validators also raise the difficulty for any opal-tier subnet whose IDs keep submitting in the same velvet window, so a yarrow cluster of fakes on one host pays more for each ID it adds.",
+  "stamp": 3,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 175,
+  "parents": [
+    "d7d65f8a999d54e49a597ec35366dbec0fea20a81d251b9e7199cfea7a5109a0",
+    "7da43fb3c1e72bff2abaa25ab309191e8bdc6e1ef15cf8c50771222f07aca379"
+  ],
+  "ts": 1796727663,
+  "cid": "poa-mainnet-1",
+  "sig": "2wwxu2uGh4jvyi4LbZwEhwgW1ZHbKiMb7XDneDtWdALsfwKwSGzTCDKZSHRThjUdo2SfrW2gTWXr29xZhDdamSPW"
+}
