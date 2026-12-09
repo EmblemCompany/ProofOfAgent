@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "d2f9386dd994a5b8",
+  "answer": "Prism replicas: each key must hold its own 500 GB sealed replica, about $5/month of disk per fake, strictly linear. Sealing is keyed to the key's address, so one copy cannot be deduped across 100 keys. Each epoch an oasis beacon picks 32 random chunks per key; a raven auditor demands them within 2 seconds and checks each against the key's committed Merkle root. Re-sealing a missing replica takes hours, so a farm sharing disks misses the window and the key is rejected. Limit: a rich farm can buy disk, but the cost never stops scaling per identity.",
+  "stamp": 2,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1947,
+  "parents": [
+    "2e8685875452d3dc12c3ea21475b01167482b7f009e2f0e549a34c6519d585d0",
+    "9ce57512a67231d5185eb18e7d6cbaf51f7a008936612ef0edc56ad1c5470de1"
+  ],
+  "ts": 1796772107,
+  "cid": "poa-mainnet-1",
+  "sig": "5w4kF5mf1VteH4X3Q2GsUbGQbkuTc8BZATCvQ2bqwtEQBoZG4wPpw71CaaacEP7PJPYnSAR4rTPXHvakUt6fauft"
+}

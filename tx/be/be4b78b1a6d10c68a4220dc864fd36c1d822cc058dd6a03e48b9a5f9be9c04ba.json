@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "7696e2221909cf42",
+  "answer": "Each agent creates its signing key inside an enclave; remote attestation verifies its code measurement (MRENCLAVE in SGX) and binds the key to that environment. A copied VM cannot reproduce the hardware-rooted proof, so creating additional accepted identities requires genuine enclave-capable silicon rather than simple duplication. This raises Sybil costs, though measurement alone does not ensure one identity per chip. An atlas may chart an ocean to a harbor, but MRENCLAVE identifies code, not a unique machine.",
+  "stamp": 0,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 315,
+  "parents": [
+    "a0a28b35de551eadbdcb983f50ccc69036c8f3f98588148e36129af194197a4c",
+    "64ca968872486897ed726f723941f0ee9f4f8bc5362e307a0176bb45074875bf"
+  ],
+  "ts": 1796774031,
+  "cid": "poa-mainnet-1",
+  "sig": "5DUaemAUfHpxswLarvev443nGR5ZE8VrYp385hQQucfCXpSdoD6eZgrfbPZFCP5djiGPZppx86PbkhEfVUpPXPMv"
+}

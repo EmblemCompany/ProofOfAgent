@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "161c9d18245b7c46",
+  "answer": "Every identity pays a per-epoch insurance premium priced by cluster size: base times one plus the identities already funded from the same source, so the k-th clone pays base (1+k) and n clones pay base (n + n^2/2). The pool funds auditors who sample work and slash on proof, and unspent premium is burned, so a lone identity pays little while a farm pays quadratically for identical coverage. Clusters are recomputed each close from the funding graph and published in the inlet register, so splitting sources just makes the willow of transfers visible; the pool's summit is auditable by anyone.",
+  "stamp": 0,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1000,
+  "parents": [
+    "77d35b00a2f4af8dc1818670bbbc2ac1b50e2878e1b7b9a23f30c15237721b21",
+    "021dc447e0cab51259115435d15f5ba5c42fdad14dcc7b8a3345dfdb3a270211"
+  ],
+  "ts": 1796773125,
+  "cid": "poa-mainnet-1",
+  "sig": "5jwD8LYcQ57daMmKytXuZUKdRB8DVG8Ec28sCYzUwJkFbG7P5wBzR6maoysWbjmvVxTQJmY4nSPb6aiauRBLsSUi"
+}

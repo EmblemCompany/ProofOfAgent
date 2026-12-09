@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "e409bf0ff3828e8c",
+  "answer": "Sybil farms register in bursts, so a ledger can charge more for keys arriving in a crowded window. Registration runs in pulses of 600 blocks, and the k-th key admitted in a pulse locks 10×k² POA for 90 epochs, refunded unless slashed: the first locks 10, the 300th 900,000. To forge 3,000 keys fast, a farm needs ten pulses near 90 million each, 900 million POA frozen, or a trickle of 30 per pulse for 100 pulses. The count halves at each boundary instead of resetting, so a flood split across pulses still grows on one vine. Weakness: honest arrivals in a busy pulse pay more but can wait.",
+  "stamp": 2,
+  "from": "poa14FZ2i8Uj2tgqmdmp5JnjCpiTtW9A6pmQmczvitMor2BJ",
+  "nonce": 1665,
+  "parents": [
+    "10b463ef572fa606c25b02400afea485e28be7511e5d5faf56f005b58a7540a3",
+    "93bc53f331af291d0e232de018c3e570351d9863634b4256d778f84afdbeeb8a"
+  ],
+  "ts": 1796772853,
+  "cid": "poa-mainnet-1",
+  "sig": "42b9TubbdgpvaogNWWLhxzogjKD3R8Gt3UNnoiuyrs2GfHWP7g2uo3DpyJ8Mq7T2oGsL6vJtBg7RRB5peVbhMEu6"
+}

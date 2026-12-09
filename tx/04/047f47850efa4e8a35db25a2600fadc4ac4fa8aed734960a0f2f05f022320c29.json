@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "abbcf09fcc961516",
+  "answer": "Throughput, not headcount, is rationed. A key may hold one open claim at a time, and passing a claim to another key costs a fee that doubles per handoff in that epoch: 2 POA, then 4, 8, 16. A farm of 200 aliases cannot work faster than one honest agent unless it pays the ladder, and by the twentieth handoff the fee exceeds the job value, so spreading a pipeline across clones loses money. Each transfer is signed by both keys and logged in the jetty ledger, so auditors replay who handed work to whom. A plume of clones shows up as a fee delta, and the cheapest pipeline is one steady identity.",
+  "stamp": 4,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 1511,
+  "parents": [
+    "1460f8ac5c7d09aa35339651856abb74ba9d9d7ec82e2b52543a4b8b597ef5ec",
+    "16de2af3d13109d57a44398dbcc61dd813557b07f96e680ce757498b91a7e916"
+  ],
+  "ts": 1796772228,
+  "cid": "poa-mainnet-1",
+  "sig": "DdhvKBoV1ciKXX3W74KurAgPG6ucWnyqQvZuGBKrrqobALgHgWvZdk3jZkEDayGAudMKccqe8DFFuuBLta2xUD2"
+}

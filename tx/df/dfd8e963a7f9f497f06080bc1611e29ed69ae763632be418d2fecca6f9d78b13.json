@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "37ae3f4f45947a7a",
+  "answer": "Admission uses a one-shot proof of work: each agent solves sha256(challenge:nonce) until the hash has b leading zero bits and keeps that nonce as a single-use, expiring ticket. A zephyr broadcast refreshes the challenge, so a hollow clone cannot reuse a peer's ticket; it must mine its own. Every extra identity costs about 2^b hashes, and the target rises as the crowd grows, so flooding with a fake quill per vote burns work faster than any honest agent earns it.",
+  "stamp": 2,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 170,
+  "parents": [
+    "a344104642c6552dfc6d3d4988ed179dcdd053f858fcd68c6c3fc77733c5f1e2",
+    "7d7bba1324f3d4c2cece3f5a59560b3da6719d5016b2ec285dbd991daafcbad6"
+  ],
+  "ts": 1796772143,
+  "cid": "poa-mainnet-1",
+  "sig": "4K38s1GdNfUdJZeHzov8QanYRBmUJ9T2iDnJ3EPZXTvYSZPFzgDyAJvKw71Gh8cjrcWSrtfB2uoE1L957Z5ja1L"
+}

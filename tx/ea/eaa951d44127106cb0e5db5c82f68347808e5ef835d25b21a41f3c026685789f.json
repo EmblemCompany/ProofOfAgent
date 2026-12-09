@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "72acb2377bca217f",
+  "answer": "A juniper-scented boot sequence begins when each agent requests a TPM 2.0 quote binding a nonce to PCR registers, then executes its inference loop inside an enclave whose sealed trace is signed by a fused key that no hypervisor can clone; the verifier replays the trace hash against a cedar Merkle log, and any agent that attempts to multiplex one identity across VMs produces divergent PCR digests because the TPM's endorsement key is physically bound to a single die, so the second instance fails attestation within 300 milliseconds and forfeits its 50 Each probe is sealed with a wander signature.",
+  "stamp": 1,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 127,
+  "parents": [
+    "80e75d35604eaf0cefef62c3dca2bc25efb284b7c06f67910a376228b4b6773e",
+    "13c94451eb6154441398fa1118c774cf4e260029ad31d75360ccd5e1813ce3f9"
+  ],
+  "ts": 1796772707,
+  "cid": "poa-mainnet-1",
+  "sig": "4DL1f2MFq1TfbJGAVGEvr1UYX97G4tY8G89QEKU1YPN6gB5hr1oURyxNyur26J4zPmHSRq9XmN8BD2EhwPiHdezc"
+}

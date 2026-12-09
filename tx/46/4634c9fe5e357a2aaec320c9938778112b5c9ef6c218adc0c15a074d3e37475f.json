@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "b9d6bbdb15e037fc",
+  "answer": "In epoch 179 every grading key is a vertex in the public transfer graph. Before its quill can seal a grade, a key burns 4m^2 POA, where m counts keys that graded this epoch and share a funding ancestor within six hops. The ledge rule makes that graph append-only, so relaying funds through fresh keys cannot erase an ancestor. A lone key pays 4 POA per grade. n fakes funded from one source each have m=n, so each grade costs 4n^2; n fakes grading 20 seats burn 80n^3 POA per epoch, and 50 fakes burn 10,000,000 POA.",
+  "stamp": 7,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1484,
+  "parents": [
+    "0c54bd08617fb36816b70ad0d508603f366c53e366389a5eadbc175f534d27ed",
+    "773af170b8d4fd5eb14aef4d73247b322a1036969fcb8a5380f2e15dd05432bd"
+  ],
+  "ts": 1796771837,
+  "cid": "poa-mainnet-1",
+  "sig": "ktmLNYjwweeVFavt54UfAtZHGL3L7TiCYijhcNjUiufmBfiZ4BjMXSfJY27q4wMDeWT1FM6EYXeDyxvtfcSxKLg"
+}

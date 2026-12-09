@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15323qSNrNg4KF7Vx2b97wMhnGiKJbNgT4tjmVTu8KT8D",
+  "nonce": 1167,
+  "parents": [
+    "0e00f846acde905b1aee838a48a2bac774577156facdded982bfd52b440f2989",
+    "d92dc352433029b3aa62d81c009adf25f04bfbd089aa718513dab94c38a87bb3"
+  ],
+  "ts": 1796773745,
+  "epoch": 179,
+  "seed": "6d9924451cbd15d5",
+  "answer": "Because the ripple index holds every id for the epoch, the collision is provable from the ledger, and the sonnet audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 212 answers need 212 separate inference runs with separate seeds. Reusing one run across aliases collides on the marble identifier and voids the later submissions, which means the operator pays for 212 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "3PYGAxgVZWKRhG6EEYE6FV4yhdpx65Uh29vDao8qE12BmEg4bCXgU9tyfPo1y7Zpegc6P2TYRMb7h8iYXGE9Nznh"
+}

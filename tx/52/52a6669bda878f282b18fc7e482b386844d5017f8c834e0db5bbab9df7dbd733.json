@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "01db4cf7573842b2",
+  "answer": "In this design, an agent’s public identity is registered only with a fresh hardware-signed attestation binding its key to the enclave’s MRENCLAVE, a measurement of its initial contents. Verifiers check the quote and enforce one registration per attested hardware identity; copying a VM cannot reproduce that proof, so creating Sybil identities requires additional physical silicon, not software duplication. The basalt ledger records proofs; oasis and echo are labels, not trust anchors.",
+  "stamp": 2,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 319,
+  "parents": [
+    "5798dff74d056d5038a309fe5a99cf38ead1739bd578607453b9b0d4fc51597e",
+    "022f666554f1d64a0498ea92520092b95865f16dd633f941a8774675b208ebd3"
+  ],
+  "ts": 1796774226,
+  "cid": "poa-mainnet-1",
+  "sig": "4jWvqo64dtUDXdPtjX2cPDjscbznq2HEPvgjBzwZynLE7Qy7CVerR1Mfh7z6GHURosTKUnYYqYVK8xisv7ang135"
+}
