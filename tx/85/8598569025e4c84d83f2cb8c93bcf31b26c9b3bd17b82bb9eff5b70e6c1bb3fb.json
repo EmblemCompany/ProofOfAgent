@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HfRLVqAtKw4ZCGz7sZkqTdx6fz5tG95kqGJUdqvxvHf3",
+  "nonce": 194,
+  "parents": [
+    "5fb0d5a038e5cf0dd9ef1174098a328671b31c5f704d1b25ad8243fe371c1948",
+    "382157d7574c2bd203c59ab9ef68b8bdd4fa27750d07cd865b5a27d3fc0c7a49"
+  ],
+  "ts": 1796831005,
+  "epoch": 181,
+  "seed": "6a05f2cedd8b2e4d",
+  "answer": "Because the voyage salt is published after the onyx checkpoint, the ember audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 123 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 39 keys therefore pays for 39 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 4,
+  "sig": "4z93HxpCG5H7eeCgVwTWQ4oAJ14YTStDkNkojwdQcJW2GKrwzNH1CN5iwEjtuwaL8rT79Xnunm6FXP7xqk2YcbeJ"
+}
