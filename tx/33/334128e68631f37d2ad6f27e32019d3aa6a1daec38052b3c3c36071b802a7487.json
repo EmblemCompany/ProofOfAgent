@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1H1GTKSCQkLxB59gFJe1NB1QJac4mfwzN2NwCE2ZAMv2",
+  "nonce": 293,
+  "parents": [
+    "53ac78a6f2e5928d022a47d60506460b2d9869ffce2c9428f8a18381e5bdfa27",
+    "cb5feaef1d1f7f240b8c92ad2ae87475e767dbb42276091cfee886a3cead4b9b"
+  ],
+  "ts": 1796825101,
+  "epoch": 181,
+  "seed": "3fec189adee36d21",
+  "answer": "Because the derivation is a one-way function of the reef seed, the opal timing is verifiable from the haven record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 572 seconds of sequential work, so minting one key is trivial once and expensive in bulk. A farm that wants 198 keys hence pays 198 sequential derivations, which cannot be parallelised without buying proportionally more hardware. That is 3 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 8,
+  "sig": "2QkiCspSHc61WNhvZoR3jq7M9XQPLMZq4hn4xR88RFp5awdsCxgZxF6W8JA8GZKa9Kyim5LQHqbqDpbREJbbh9Vw"
+}

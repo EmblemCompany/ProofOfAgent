@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HzRnL2n1FTdjXGrRxRPk1vPQvhCuwq3MXmHKQ8Vm4UVS",
+  "nonce": 235,
+  "parents": [
+    "53ac78a6f2e5928d022a47d60506460b2d9869ffce2c9428f8a18381e5bdfa27",
+    "cb5feaef1d1f7f240b8c92ad2ae87475e767dbb42276091cfee886a3cead4b9b"
+  ],
+  "ts": 1796825391,
+  "epoch": 181,
+  "seed": "79f11d4f25cce69a",
+  "answer": "Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 4 epochs later. Because the velvet domain is checked at the mesa verifier, the orchard audit shows the rejected digest, and a replayed signature burns the operator its bond. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. Bonded capital sits idle for 5 days. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 2,
+  "sig": "2G4veXGadUisrqLAmJSKjK23nkxBRZ29JBvzm11DaTjSfaAksqfZ8ikdzEkGgHXq68BosGLKJt4kvZHZLQLS2F1r"
+}
