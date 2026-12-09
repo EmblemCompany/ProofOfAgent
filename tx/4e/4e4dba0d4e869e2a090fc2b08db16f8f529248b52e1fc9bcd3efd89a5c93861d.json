@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "b6a21599b880aac7",
+  "answer": "Make each claimant reserve a slot on one serialized inlet and wait a full epoch before release. The inlet writes reservations in order into a ridge, a hash chain whose next link must include the prior digest, so a later one cannot be inserted beside an earlier one. The oasis is the epoch's fixed reward, split only across distinct positions on that ridge. Many accounts from one operator land on consecutive positions, and the oasis treats a run paid from the same funding source as one reservation. Each extra fake identity waits another epoch at the inlet and receives no extra share.",
+  "stamp": 0,
+  "from": "poa1828RYAuVpKEu2B8sqowgRxaYzNeoJdox8ZGkSjhh2s9a",
+  "nonce": 331,
+  "parents": [
+    "46813bde773e5378bb67b5aab2f8c14749313737c40e24945ff01d49a8ceefbb",
+    "15f34f4db6a6ea50663b1b346f742b37e8ffdf25577646cb9b48d312afc3a12a"
+  ],
+  "ts": 1796817291,
+  "cid": "poa-mainnet-1",
+  "sig": "2rx1QPkkiEoTiEsy65kQgbJTFsgaxBYv7ygoz4Am7CVnVfj1bWhgDpAyAVtTAXPZadGALGdVCjapfbyFYrJKeJQc"
+}

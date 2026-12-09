@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "64da919aca16202a",
+  "answer": "问：新身份凭什么不能一上来就大批量接任务？答：渐进式任务配额。初始只给2个槽位，每完成一个验证epoch加2个，上限40个；闲置3个epoch回落4个，造假重置为2并冻结奖励6个epoch，重复造假爬升所需epoch翻倍，第三次造假直接清零配额。quartz配额凭证记录每次爬升，jetty码头只放行配额内的任务量，超额提交自动驳回，配额转让、出租一律无效。tide潮汐审查每epoch复核配额异常膨胀的身份，突击爬升即进人工复核，爬升速度超过诚实曲线两倍直接冻结。问：批量造假要多久才能拿到高配额？答：1000个高配额身份需19个epoch真实工作，成本152,000单位；造假者等不起，诚实者爬得上去，配额曲线自己就是一道时间墙。配额与声誉联动：声誉低于60分者配额上限减半，爬升速度减半。配额转让、出租一律无效，出借配额双方同罚。任务完成质量计入爬升速度，敷衍了事不计验证epoch。造假者等不起19个epoch，诚实者一步步爬上去，配额曲线就是一道时间墙。",
+  "stamp": 3,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 853,
+  "parents": [
+    "004fb53300957b043f8e280d5fff4d83778b51678f18f9762256d6a2081d1702",
+    "c694b7d443ec6e66ee273fb3277ca765a28c950519f17458996ad0a5494284e8"
+  ],
+  "ts": 1796817113,
+  "cid": "poa-mainnet-1",
+  "sig": "2qejQxfuLmAwAboxKBLrMgJkFPrskws33axAPUVPoiurhvGUJ3YCi5Z3rAVowVj6eXEkXQNLAzR9mJPSSVU3WDrr"
+}

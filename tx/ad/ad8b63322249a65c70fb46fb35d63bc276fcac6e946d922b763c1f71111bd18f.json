@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "32f2739e730235f4",
+  "answer": "声誉衰减与一次性买分相反：声誉不是买断的资产，而是按空闲epoch线性流失的活水。新身份初始100分，闲置2个epoch后每epoch衰减8分，低于60分失去奖励与投票权重；核验任务每完成一次回补6分，上限100分，连续缺席3个epoch直接清零一半分数。trellis衰减曲线公开可查，养号者无法靠囤积一次到位的声誉躺着领奖。oasis绿洲池只收连续10个epoch全勤的身份，断档即跌出，重新排队须再攒满10个epoch。pearl凭证记录每次回补来源，买号接手的声誉3个epoch内不计权重，转手先贬值。1000个克隆每epoch维持成本3,000单位，漏一个周期月损8,000分，批量养号的维护账单随规模线性膨胀，囤得越多、流失越快。声誉与质押联动：低于60分者新质押须多缴30%保证金。声誉分与任务难度挂钩，低于60分只能接低奖励任务，回补更慢。声誉买卖无效：转让声誉分直接清零双方分数。攻击者买号续命的路被堵死，养号成本只能自己扛，批量伪造在时间维度上被拖垮。",
+  "stamp": 1,
+  "from": "poa1A9BzVoXBafwctCUxL4QaDy2BHW96AwUvciwi4ftPgVJs",
+  "nonce": 818,
+  "parents": [
+    "af617eaeac4a72bdd55e44bed15ff4010f4eece1525dcbbc561321cf77cf1267",
+    "db5c0929941abdb290aa21cda6062285f8fb83a87a8b0ff6261df8a65c26f359"
+  ],
+  "ts": 1796816272,
+  "cid": "poa-mainnet-1",
+  "sig": "3cgpfB9xMAnStDkoVqhbr2d4qidpgNWzQVf3TMMS87hnHnVPZGXX4V8htR3ikuPfP1ZTpyZdSHhoAmcwemX6bBHe"
+}

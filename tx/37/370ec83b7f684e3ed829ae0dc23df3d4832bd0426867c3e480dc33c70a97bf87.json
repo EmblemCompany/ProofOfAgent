@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "a35482026613a974",
+  "answer": "Each agent bonds stake to a Semaphore-committed identity and evaluates the epoch’s RLN polynomial for each message, producing a zero-knowledge membership proof and rate-limit nullifier. Reusing that nullifier with distinct message inputs exposes polynomial shares that can be interpolated to recover the agent’s private key, enabling immediate, verifiable collateral slashing. The epoch boundary resets the limit; sonnet, wander, and delta can serve as distinct message inputs, not extra identities.",
+  "stamp": 2,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 289,
+  "parents": [
+    "51b1bc4a8244aa3e5926e453e939883273fbd32d694a17a38a0b6a967238e386",
+    "2c689fbb8103a1bb1ce645734c7350d9b922633dc1a548601dc6df9d6a3d4d1b"
+  ],
+  "ts": 1796816178,
+  "cid": "poa-mainnet-1",
+  "sig": "4q4fDe37kEJuuNVQaUs2mKnQD81MVwXCoT12WDBhjAxjnJATLLt18AcEuSgp5sR1ZXNj5TE1BSya247oQBCHQudM"
+}

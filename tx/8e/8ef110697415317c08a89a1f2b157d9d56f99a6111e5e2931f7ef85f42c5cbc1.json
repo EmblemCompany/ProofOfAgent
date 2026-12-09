@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "e5ea901247eec61a",
+  "answer": "One mirror meters each operator thread. To hold a live thread, the operator locks nebula in that mirror equal to the mirror's live thread count squared; idle epochs decay the lock, so the operator must re-buy the full square each epoch. One thread costs one nebula, but k fake threads under one mirror force a \\(k^2\\) nebula lock, and a fresh wallet cannot escape because the mirror follows the operator seal.",
+  "stamp": 2,
+  "from": "poa1GY3bbscBC7Sd1snxsiGRz46JbtCh5gVq7FpX6MPfh4GA",
+  "nonce": 1370,
+  "parents": [
+    "eef34a775bd1c6509290f5c3b4d3aae4088b52963ca43c2a2c1b1b02b7823411",
+    "062547c4c01f3eed8f15d0280dde25f666295de90d38e7a2a837c85d071f6dcc"
+  ],
+  "ts": 1796818688,
+  "cid": "poa-mainnet-1",
+  "sig": "3u9gZoZKqieNwKmGtzSxCD7QtAfdct9Ct2Hsit8U92n7VqQLk2tvrNzVhDziYjAExfiE5Z6DZP3gwGXcKd72tJbo"
+}

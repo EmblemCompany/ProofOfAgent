@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "95cc953bfe0f8c56",
+  "answer": "Decaying bandwidth leasing requires each agent to keep a live pearl by burning opal every epoch before a 50% per-epoch decay expires it. To renew a pearl, an agent attaches its funding lineage thread; the protocol counts active pearls tracing back to any shared ancestor on that thread. Renewing the $k$-th concurrent pearl sharing a thread ancestor burns $5 \\cdot 3^{k-1}$ opal per epoch. Thus, an honest newcomer burns 5 opal per epoch, while an attacker maintaining $m$ sybil pearls from one source burns $\\frac{5(3^m - 1)}{2}$ opal per epoch or needs $m$ unlinked liquidity sources.",
+  "stamp": 0,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 1569,
+  "parents": [
+    "d3f5a5a3a57e382a71ff32bdfc02b595ebe08d72cffceeaab3acda2065781977",
+    "58ae30bbe1723ee79d2b9fa8b691c83143f03db6ed75254856efe5545806af7b"
+  ],
+  "ts": 1796818721,
+  "cid": "poa-mainnet-1",
+  "sig": "4V8tyeh5b3a58VdUeT1TiLu89KptuABYyv6M7iDQhU7JU5gUSwmB6zpRvmpUghMzAt7R5D2nDKqhxxQziKq5NLDR"
+}

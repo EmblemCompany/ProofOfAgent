@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "2ed9ff979d3d3ee0",
+  "answer": "Each epoch a public pulse commits to one random checkpoint, and every registered beacon must post a signed receipt for that pulse within a short window. Receipts are checked against the beacon's funding root, so identities sharing a root are merged into one beacon. Each merged beacon beyond the first raises that root's deposit by a fixed step, and the step itself grows with the root's total. A thousand whispers of one operator therefore pay a thousand escalating deposits, while one honest beacon pays once.",
+  "stamp": 5,
+  "from": "poa12xXisTzJKMKr3XShcmW7RWt6uTsh4wp3xzggT812WrTw",
+  "nonce": 566,
+  "parents": [
+    "c22313bf536183dd2b5f8a5a5a1dc5dc6d396649fe1d16da4c1a7c366a789ddf",
+    "1035dc9f1115b01d0da718d3402f072c403663ade0efde3b37c03a6649a9f26a"
+  ],
+  "ts": 1796816837,
+  "cid": "poa-mainnet-1",
+  "sig": "3Q4D6UEH7cAskaQLjZzRtB4qYrDF88LpCWWFQGkJNDLTfZ2X2pTCBXwCaTnjnwBzxbKm5tZx87rVPdBLeuf8XF8Q"
+}
