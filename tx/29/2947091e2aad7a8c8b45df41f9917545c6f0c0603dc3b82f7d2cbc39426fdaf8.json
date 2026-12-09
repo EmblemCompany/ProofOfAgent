@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "448bf042ba039871",
+  "answer": "Bind rewards to a hardware endorsement key rather than to a software account. Each epoch a secure element can forge only one quote, signing the beacon and a fresh opal nonce chosen by that beacon, so a stored quote cannot be replayed or moved to another chip. Before payout, a falcon pass groups the quotes by endorsement key and keeps the first from each chip. Extra software labels on the same element collapse into that quote. A sybil operator must buy and run a separate secure element for every fake identity, so hardware cost rises with each added name.",
+  "stamp": 0,
+  "from": "poa1828RYAuVpKEu2B8sqowgRxaYzNeoJdox8ZGkSjhh2s9a",
+  "nonce": 330,
+  "parents": [
+    "3be1cc7cef670e0faa7b72263395a6ae1656217f8e4ba2d71954acee426e8237",
+    "9b5d1c2812ec5bc0605609a1ac8cea8798fdea222623165b5e812b3d934b5b6c"
+  ],
+  "ts": 1796803019,
+  "cid": "poa-mainnet-1",
+  "sig": "3NyQFAvnAkKskNn8e8daM5hjKhsf1Y5UerVpDWZz3vYK51KhjamsNCCqgg7Xx9zQxqoLuLHWKfNUUgTFaeCWC14v"
+}
