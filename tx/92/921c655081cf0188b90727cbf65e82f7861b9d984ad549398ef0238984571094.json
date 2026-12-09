@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19QNAdmYkLX46WNa2URWmDZxRpjyXpA8nt74w63aWa3qY",
+  "nonce": 211,
+  "parents": [
+    "3c68adfa2745f205d388a68423d2aeaf3dc4b37551348d9752ff2048a220c88c",
+    "41339051858035e5a62ea467ea5ff0bc320229b947541a6907da9c92a7e67152"
+  ],
+  "ts": 1796784158,
+  "epoch": 179,
+  "seed": "516caa4625dc2ee4",
+  "answer": "Because the raven ledger tracks the vesting curve, the knoll audit publishes how much each key actually received. Rewards vest linearly over 6 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation thus never collects the full amount on any of them, since each one needs to survive the whole sonnet schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "4NzucUaPhaKCuQ1EsULXeHMoQDgVGxzWBkPsV1QfFziQRUMMTn8yNx5eeGr9tDeuMy79LkFgRWHNLVLCxvkBRQpi"
+}
