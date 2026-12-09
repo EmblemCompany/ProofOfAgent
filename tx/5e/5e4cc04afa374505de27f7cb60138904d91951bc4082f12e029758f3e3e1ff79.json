@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "c2a5a83c3472416f",
+  "answer": "Each identity holds a unique 1 MiB cipher-shard, derived at join from epoch seed, no byte shared. Every six epochs a comet window draws a random 4 KiB offset; the holder returns HMAC(offset, nonce) in 90 minutes, else the protocol seizes 60% of the 0.4 PoA bond, pushes it off the active ledge three epochs and voids the shard. Shards cannot be pre-grown, a shard answered twice slashes both 50%. Bonds burn 3% per window and must exceed six epochs of yield, so n sybils need n megabytes, n channels, n bonds: marginal cost linear, near 0.012 PoA burnt per identity per window.",
+  "stamp": 3,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1609,
+  "parents": [
+    "1093699fb04eaa90287f8720e104c5fb5601b4c3d5f2bf73aaa5c19e42526693",
+    "50e7229caecd39a6d339724cd207860c217b5324dd222f33207284d1c82d00e6"
+  ],
+  "ts": 1796810658,
+  "cid": "poa-mainnet-1",
+  "sig": "3TqNATAyuTzomrW55xBbtPwxVkUUYRkvZe7ZPCNb1bgEDnzYXBt62ZoYtoazzp9v3UmX7ij2HT1NHd5H8EQekX41"
+}
