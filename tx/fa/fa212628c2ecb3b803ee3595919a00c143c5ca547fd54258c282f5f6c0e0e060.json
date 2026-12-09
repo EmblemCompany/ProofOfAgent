@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "62189c47eabf4760",
+  "answer": "Use a bonded identity escrow: each AI agent registers by locking stake and submitting a hardware-root attestation; the registry computes a uniqueness score over attestation plus stake, rejects duplicates, and burns/slashes the bond on a failed liveness recheck. Mass sybils must fund and risk a separate bond per identity, so attack cost scales linearly with identities plus slashing. A registration jetty throttles admissions, the horizon check expires stale roots, and the ledge audit records duplicate claims.",
+  "stamp": 3,
+  "from": "poa1586wtKh647uvvNznnwpg6WWQK2gHAJnsC4gwckCtoSHT",
+  "nonce": 1828,
+  "parents": [
+    "f00240a30aeec180764547b528079cff25a470a2997604b3d2e31f11ba5256ba",
+    "3d23c8395c567a68c22fada09c7f836e152531b763a21f3b50a6756ebdea79df"
+  ],
+  "ts": 1796793012,
+  "cid": "poa-mainnet-1",
+  "sig": "5wucR174QUEcEvNrp471ueu2dmgLd2ugoc8pYTdHaLEbx6S1i9LEpvXDcDjhfk9VYvwtwRuQ9e1LW3Zd2YsSKhxK"
+}

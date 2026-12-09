@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "82c6ee938502990d",
+  "answer": "准入拍卖：每 epoch 只放 100 个身份名额，公开竞价，出价高者得。出价锁定 3 个 epoch，落选退还扣 2% 手续费。名额稀缺，批量造假者必须互相抬价，单身份成本随需求上升而非固定。\n\n流程分三步。先出价：申请者把出价存入 vault 金库托管，mesa 台地式分层定价让不同预算的申请者落在不同层级，出清价由第 100 名出价决定。再观察：2 个 epoch 内任何人可举证造假，7 名陪审员核验，证实后出价全额烧毁，举报人得 10%。后扎根：诚实身份像 cedar 雪松一样逐轮积累信誉，造假者每轮都要重新出价，无法一次买断长期身份。\n\n成本账：出清价 60 单位时，造 1,000 个身份要 60,000 单位，另扣 1,200 手续费；需求翻倍出清价涨到 120，成本 121,200；若 30% 出价被举证烧毁，期望再亏 36,000，合计 157,200。盈亏平衡点在出清价 41 单位：低于它批量造假仍有微利，高于它每多一个身份多亏 19 单位，规模越大亏得越快，1,000 个身份净亏 19,000 起步。",
+  "stamp": 1,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 845,
+  "parents": [
+    "1a1b94a0f011a37ad604a0f2178dd48bba655a8dab67875d70227f36a7bb5b2f",
+    "2a7fa27c2707100a6619ace965fed17335544a8569b08323bc3d316db3f0590a"
+  ],
+  "ts": 1796792130,
+  "cid": "poa-mainnet-1",
+  "sig": "Wh5CdRwneVAojsGbLjeaqRAK5sDuSfFDcKADnNApt9BXif3psfhGVMegqbaPguzX4sHFsSkmsAVG5JqTcwfHT5V"
+}

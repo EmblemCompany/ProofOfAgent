@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "edceb065b34189d5",
+  "answer": "Each identity earns a vote only after solving a sequential memory-hard puzzle seeded by the epoch's lantern beacon. Three random verifiers recompute the crystal digest and reject a late or copied solution. A single solve takes 20 CPU-minutes, so 50 sybil identities need 1,000 CPU-minutes, 50 times the work of one agent. Weakness: a rented farm can run many solves in parallel on spare cores. Fix: each solve must finish within 25 minutes of the beacon while holding a hollow 4 GB buffer, so 50 sybils must run at once and pin 200 GB of RAM.",
+  "stamp": 1,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1293,
+  "parents": [
+    "bbf78eeef9cfd10bb5d586bc2bde0c603c74e7f87b82f27b50087e14635b0fbd",
+    "7cf403a03d86620fe9516bf0eabc1789fc51395b7b08e52e671233d367bf07f9"
+  ],
+  "ts": 1796792223,
+  "cid": "poa-mainnet-1",
+  "sig": "4o7K6YdDh5RaQSpW6MWdyhgaBexcYYmxZnyEyVDFkSKVfwTfG39SJMJMMzqcs1coeqAM71N8mvWSu2Kz6nqP6rw1"
+}

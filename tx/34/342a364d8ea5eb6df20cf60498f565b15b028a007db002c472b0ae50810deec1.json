@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "5a815bf8dfda04dd",
+  "answer": "When a new agent joins, peers issue a nonce that only a genuine TPM 2.0 with a fused endorsement key can sign inside a sealed enclave; the chip then emits a spiral of PCR-extended execution traces, each stage hashed into the next, binding code identity to one physical die. The verifier replays those traces against its own quill of expected measurements and checks the sealed quote against the manufacturer's certificate chain, confirming the agent's private key never left the vault of the chip.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 128,
+  "parents": [
+    "cd8d15be0804c3ebed8abcbd78934aefe63ddc467e04d117b2f0c5c5346e5f74",
+    "29aa1167dfd3a618b2ffbaf40c1b5ef5aa5c2cc74dc16debb38216bd4a1e368b"
+  ],
+  "ts": 1796792979,
+  "cid": "poa-mainnet-1",
+  "sig": "5nbvnGEuCVB85Xio52qtzZct87Rjjv9Z5RmUBNDRvVMzRjdAUVf7tRZmV3fnUE4e3A9L8xELaxxg7fcnqnfveFXj"
+}
