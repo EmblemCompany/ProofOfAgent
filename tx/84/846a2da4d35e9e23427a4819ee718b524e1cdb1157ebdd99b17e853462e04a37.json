@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "37bf3304a6254ded",
+  "answer": "Each transaction may be countersigned by at most five identities, enforced by a nullifier per identity-transaction pair and a counter in the relic registry. Once a transaction is full no key can reuse it, so a farm minting 400 keys must find 80 fresh transactions per key-lot while the pool shrinks as honest work consumes it. At 6,000 transactions and five slots each, the network absorbs 30,000 attestations, and a farm taking half must do so before its own keys crowd each other out. An island of clones over quota fails replay; a comet of burst attestations is throttled by the epoch cap.",
+  "stamp": 0,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 977,
+  "parents": [
+    "b6286865405d870f7fc846e6ea7576f8ecd73defc462d3aa27e337c37b2d944c",
+    "5c47015e77cabbb00fd8947a935e2eaf4a15d961cf72b2c0de9d74100a305142"
+  ],
+  "ts": 1796837370,
+  "cid": "poa-mainnet-1",
+  "sig": "2f1NT3PnAxFQwAjrVtaCavB7Y2a5NLSpGzrAWfvukUk63qmVnWd3GiMym7JTfHTGaZQ1KnpMtEmfbSeU23WiShkK"
+}

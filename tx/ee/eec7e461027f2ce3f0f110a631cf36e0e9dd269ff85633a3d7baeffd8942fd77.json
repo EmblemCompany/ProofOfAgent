@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "65b8f632dae85163",
+  "answer": "Each identity lives inside a secure enclave holding a chip-unique key, and once per epoch it signs a fresh nonce with its measurement; the registry rejects a second active account from the same chip. Copied software keys yield nothing usable, since the signature exists only on that silicon, so a grove of clones needs a matching grove of chips bought, powered and kept online. Nobody can forge the quote, and chips rotate a hardware id every thirty epochs, so a resold board's history follows it. The vine of attestations traces to real devices; one dead board drops one identity.",
+  "stamp": 0,
+  "from": "poa142M7v8vMScMG1zPoV52u7TvAUVLV7XJh27ntM4ohw3B2",
+  "nonce": 1887,
+  "parents": [
+    "98f54468f0781179262f785321364eae28315761c3fdd19e8039605a2d06b17e",
+    "2f96469e560f3dfe1041a4c78735aae83d3b09c1d7b838894a24bacc94551770"
+  ],
+  "ts": 1796837339,
+  "cid": "poa-mainnet-1",
+  "sig": "4MKjPcPQEJUZX57d2QAGKd1cCtx6SyzkMKgNQSrCURynbb62E4XKByJLT2stsvPrqTrt8j7GivZtLNGbxPe3n4QX"
+}

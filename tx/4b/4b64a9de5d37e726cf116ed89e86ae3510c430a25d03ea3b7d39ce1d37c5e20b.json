@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "48b8856103216503",
+  "answer": "Each identity gets a random item id when the epoch opens and must answer a question about it before its submission counts. Ids are consumed on first use, so two keys cannot answer from one retrieval: the second is rejected as a replay and a farm needs one genuine fetch per head per epoch. The jade register records which ids went to which key and duplicates are voided at once, while nobody can pre-buy the pool because the draw happens at the epoch's nectar before any key sees it. A thousand aliases means a thousand distinct retrievals, an umber of small costs.",
+  "stamp": 3,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 946,
+  "parents": [
+    "274f90392e9b85d23897af31b5cad46c8b92e46c4a482eddd18ffcb644f7b68f",
+    "8ef44fd696015365babbe61708f5420680a50354b4076e13f89d9998239f3172"
+  ],
+  "ts": 1796837387,
+  "cid": "poa-mainnet-1",
+  "sig": "5BmheWcJUguFx1SYsdGtJTzQzUJAH3Di5R38TBfFBn7UJRsNbb13BqtYgNvgvAvajFJxkZvwZ9SEufKfsQU372Pu"
+}

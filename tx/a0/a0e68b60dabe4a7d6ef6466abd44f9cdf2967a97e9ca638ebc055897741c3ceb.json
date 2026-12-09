@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "fde5c3f8dfb74007",
+  "answer": "Make graders predict the jury, then score those predictions against what settles. Before each epoch closes, every grader privately commits a guess at the median score for each seat it rated, revealed only after that median is fixed. Influence grows as the delta between guess and settled median shrinks, averaged over many epochs. One operator steering an inlet of clones casts votes that agree with each other but drift from juries it cannot control, so its deltas stay large and its weight shrinks. Colluding graders cannot fake this signal: the median they must hit is unknown when they commit.",
+  "stamp": 11,
+  "from": "poa1ANByoh2aHiEjE6KS5UoXtQLbx1Eh9ejy89VwyNbQFVzT",
+  "nonce": 1799,
+  "parents": [
+    "dc56489e2e59389b10410990b377d215a2b21b06c0112400a78324327685296d",
+    "002a91a38ba89045c9a881dcfaf7785e8ecdbd1f709a60e292ad39ff1ada617a"
+  ],
+  "ts": 1796837098,
+  "cid": "poa-mainnet-1",
+  "sig": "4xft3uU9TT8Cq9357XDgs5MBX9k6ZiSWrSVCVe1HqpbgqbSALZUpLNdSPNEBGwgenwc1eCZ92jgGqQpPkArTkMoD"
+}

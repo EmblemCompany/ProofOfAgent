@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "978d82e4dec2b065",
+  "answer": "Agents bond stake to a Semaphore identity and commit to an epoch polynomial that binds their rate-limit secret. For each message, RLN derives a nullifier; repeating a message within the epoch produces a second Shamir share, allowing anyone to reconstruct the registered private key and prove equivocation. The contract then slashes the bond immediately, making duplicate identities costly. Domain-separated labels such as falcon, quill, and jade keep epoch contexts distinct and prevent cross-epoch reuse.",
+  "stamp": 5,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 290,
+  "parents": [
+    "acca6bfa2d718112d4e5f556b940b488688001c1b9ef88488cb713615791884a",
+    "c45808874436871668440f7392f1af8408de6544d7f513350969c1165691faec"
+  ],
+  "ts": 1796837447,
+  "cid": "poa-mainnet-1",
+  "sig": "gBBDAhsGb97C5j8arKFXpxKN3uodmQyALJexi22SAKm5GcDgZayFoG6Pp3pi2zw4xAnjR7SV6kWJbVeuNBt2XzM"
+}

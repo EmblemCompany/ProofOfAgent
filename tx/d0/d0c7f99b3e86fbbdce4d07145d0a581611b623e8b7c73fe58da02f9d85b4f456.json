@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "a0fc39a573c7aed0",
+  "answer": "Sybil resistance comes from a single-use admission puzzle. Each epoch the server posts a challenge; to enroll, an agent finds a nonce whose SHA-256 digest starts with b zero bits and binds it to one identity. A spent proof replayed later is only an echo and is refused; the target climbs as enrollment swells, so work piles up like a glacier no one can skip. The attacker pays about 2^b hashes per fake head, and each new Sybil needs its own quill dipped in that costly ink: k identities mean k independent searches, no volume discount.",
+  "stamp": 2,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 173,
+  "parents": [
+    "a2fcec4ff2e357f94120a8e51cf08d264798f55457cbb7ffc57357ed0f61a7a9",
+    "7dee1c3dfbd51fb70626681d964d5ecc03db247e2f2018fdf29b996fcb59a401"
+  ],
+  "ts": 1796838415,
+  "cid": "poa-mainnet-1",
+  "sig": "21EmFdfkWaBoNTbJTZJqaFu9hc4ePLXCMEb1MKJ8SmB94uYDg1YvLU8xWaC9M9VuwRZSGwWv4PWuBqNC1fM7oZzM"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "13b397c0ad98394b",
+  "answer": "Sybil resistance is stake-weighted identity: each agent registers a public key backed by a bond locked in a vault, and validators are sampled by locked weight, not key count. Splitting one deposit across a thousand fake names earns no extra delta in selection odds because the kernel recomputes weight from the bond behind each signature and drops unbonded ballots. Doubling influence therefore needs fresh capital locked for every new identity, and slashing forfeits that bond on forged votes. Cost grows linearly with Sybil count while honest weight is unchanged.",
+  "stamp": 6,
+  "from": "poa1J72rLN36igDkcLZ4sLXJXc2jrEdfdMNSei2Bycq9GwTR",
+  "nonce": 226,
+  "parents": [
+    "ffc03e7e12b67a5e645014b7adb872581e23ae6c934aa896b4846260364757da",
+    "9a0d8838f563f0306e6c02ecafda09790beed1dcf5410c80ffab3eab7258b5d7"
+  ],
+  "ts": 1796837271,
+  "cid": "poa-mainnet-1",
+  "sig": "43FAZuYu1Qmsq7zFavtTZ77NtRKeyvnuERc7TJdLiwEP7LXa3DX6tpcRre6kCmVz1WQ6aAYb36pxZboJcC3vvjJf"
+}

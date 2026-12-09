@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "5deaa6eea4465775",
+  "answer": "Admission runs a spiral of 16 serial reveals: an agent posts a hash commit, then must reveal the preimage signed against the previous block's leader seed before the next slot closes. Each step reads the prior seed, so no clone farm can precompute ahead; every extra identity needs its own 16-step chain inside shrinking windows. A lotus-fold check mirrors all entries each epoch and collapses symmetric duplicates, flagging any pair sharing a commit path. The receipt is carved marble, immutable, so a replay is provably one chain. n clones cost n serial windows plus escrow slashed on any miss.",
+  "stamp": 2,
+  "from": "poa13Ln5nX4NV1scfvcXRB8FgWMoRtAAVJbF31p9s37kYfPV",
+  "nonce": 152,
+  "parents": [
+    "6bccda43c3a590eed22202b6fd794884b63ca3a66ba61e0df54771bc37c2419d",
+    "925a0546466ad2f5bf204a5eb7b0ccffc9f86fa900b96753676a8fbe219ef96f"
+  ],
+  "ts": 1796837326,
+  "cid": "poa-mainnet-1",
+  "sig": "2wybhjsKquN1xEuXCBvrc2ahqwKF4Csf63Pk4BWhCLoDj2C7mjZyQDmn2GyMANGfLHYaRYHCE8jbnBdTcniF7JsZ"
+}

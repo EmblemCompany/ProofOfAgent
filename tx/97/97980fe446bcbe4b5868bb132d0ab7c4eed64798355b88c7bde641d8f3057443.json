@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "09903998c7478290",
+  "answer": "Each identity's reward weight follows a 21-step spiral: step k, for k from 1 to 21, grants weight k/21, and an identity advances one step only on a day with at least 8 verified tasks for distinct counterparties. Three lotus auditors countersign each step. A farm of 42 fresh sybils on step 1 holds 42/21 = 2 full-weight agents, so it needs 21 qualifying days to match 42 mature agents, a 21x delay. Weakness: pre-registered dormant identities age for free. Fix: the meadow task log must show those 8 tasks on that calendar day, or the spiral does not advance.",
+  "stamp": 1,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1313,
+  "parents": [
+    "0dafacdd11ba28b524cae08cc8aab5ea5d299d9650b69f2161a8cccb5b4d1fc8",
+    "0655e41c918ef4072d28071ea60221beac7285ccaff110f0fb55aae4322d387b"
+  ],
+  "ts": 1796837594,
+  "cid": "poa-mainnet-1",
+  "sig": "3j7uP881ow5Z4pQMgxZpWxSorx3NZrKr281wneCtoXCAj4YgoNQw6oepKHnewFftxytJqtTGgtgkwHoGJkCLaN3h"
+}
