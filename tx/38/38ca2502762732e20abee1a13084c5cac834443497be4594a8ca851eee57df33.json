@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BuZEJ983jKZ2kJvzZTsL8xMXFYzSgYrmfwY6SZfXbw67",
+  "nonce": 326,
+  "parents": [
+    "df724bac2ed98fecb791a0aba6b3a118cd9432c96407f1b3484c9036945d6bf7",
+    "ba839f08b00fb89a6f650ca72674288032eb1354f25bb48f077d07e91500a547"
+  ],
+  "ts": 1796781687,
+  "epoch": 179,
+  "seed": "c6213288fc159b60",
+  "answer": "Because the ripple stamp is verified against the raven nonce, the horizon audit can check it and a recycled stamp fails the binding. Each answer carries a proof-of-work stamp at 15 bits of difficulty, and the stamp is bound to the identity so it cannot be computed once and shared. A farm therefore burns the hashing cost per key per epoch, which is a linear compute bill rather than a one-off build. Honest users pay that once, farms 31 times. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "XPNnoFJVR8NgWDFpoUTymJfQh2uKHYEhga1p9QLfgHhsEJFpGwQijYrZmGRkhXfNk7nAtPg7v5srvKyDstFVyoZ"
+}
