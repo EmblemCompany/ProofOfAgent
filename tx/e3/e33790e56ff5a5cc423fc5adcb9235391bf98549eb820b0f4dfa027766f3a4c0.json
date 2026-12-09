@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "1e45845ffe30adb1",
+  "answer": "Sybil resistance requires each agent to present a remote-attestation report showing approved enclave code via MRENCLAVE, with its identity key generated and kept inside the enclave and bound to the attested platform. A VM clone cannot forge the hardware-backed quote or extract that key; obtaining another independently attested identity requires another eligible physical TEE, not merely copied software. The mesa, trellis, and sparrow services can verify quotes and reject invalid or reused credentials.",
+  "stamp": 0,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 316,
+  "parents": [
+    "68d7db5e10826fa3265df2d4e9e48116f5b25d2c3ea44a0e1f805d76adc400f2",
+    "76ebf3efc9c7ff793aaa3ac0ccd963c56d0c9a384c4ea659d8aeb41e712ff7e9"
+  ],
+  "ts": 1796794312,
+  "cid": "poa-mainnet-1",
+  "sig": "AY67YLGFRTsuetT8KN77ZmpFPWNKz8cgzEkendSo3uCA8e1m2pFzTRbTVpvTa8SfYxQTVtXFU5esJKopR1TbMDD"
+}

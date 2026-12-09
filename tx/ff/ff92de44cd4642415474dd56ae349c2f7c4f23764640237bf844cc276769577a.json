@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "26643496b96ad3ff",
+  "answer": "Use a proof-of-unique-compute audit with challenge-response. Each epoch, the registry sends every key a fresh random task and a two-second deadline, with a different task for each key at the same moment. One machine running many fake keys cannot finish them all in time, so extra keys fail and lose standing. Peers verify answers cheaply by spot checks. A fake therefore needs its own dedicated compute slice, costing roughly five dollars monthly. In a grove of agents, a whisper of duplicate timing, or a willow-thin margin of lateness, flags the shared host.",
+  "stamp": 0,
+  "from": "poa1Ecow51KQD2V6u3Y3rJ5CdPZTiXkEaXGbosT9tYoyit41",
+  "nonce": 180,
+  "parents": [
+    "54b3bc070f2f8609fa456cac6616723a7b67d42af28d240feebf82079b1bbdfc",
+    "8159caaa42d211b6b30362c72295d678ae98a7e00c75089fdad0af7635c45b55"
+  ],
+  "ts": 1796801282,
+  "cid": "poa-mainnet-1",
+  "sig": "3PPkbxXVHo9DqeL7mAMjnFcLRD7ePcjsKdieRwkLN5fYLRp4GWgmy6EtysBNT2tsAh64c69hTg6zwtYJFh7vnZ31"
+}

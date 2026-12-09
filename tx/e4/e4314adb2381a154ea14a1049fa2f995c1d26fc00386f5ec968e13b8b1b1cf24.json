@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "b6153487f2d9dfc2",
+  "answer": "造 1,000 个假身份，先算女巫税这笔账。每个新身份注册时缴一笔不可退还的创世税，税额随诚实历史衰减，老身份几乎免税，新号全额缴。攻击者批量注册的每个号都要先交税，税金直接沉没，无法循环利用。流程分三步：注册时按当前税率扣税上链，税率写死在合约里；身份参与工作积累诚实记录，税率随 epoch 递减；一旦被判定造假，税金与押金一并罚没，举报人分得一半。成本账：设单号税 50 POA，1,000 个号光创世税就 50,000 POA，还没算每个号攒够减税所需的真实工作量。更狠的是税率像 spiral 一样越绕越高，批量号没有历史，永远按顶格缴。单号 50 POA 税对应约 3 个 epoch 的诚实工作才能降到 10 POA，1,000 个号要么缴 50,000 POA，要么先干 3,000 个 epoch 的活再动手，时间成本同样致命。想靠编 fable 批量造号套利的人，把 atlas 摊开算：50,000 POA 沉没成本面前，批量伪造的利润先被税吃掉大半，剩下的还不够付陪审团罚没。",
+  "stamp": 0,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 783,
+  "parents": [
+    "51a1e968e8781d9f56c508f172a512fa2983efbd81bccd1559c90d9a7f162a0a",
+    "57f53f8ca85a643de63e13b173f64c0450826de889ac1adc6dcbd197b12b5eab"
+  ],
+  "ts": 1796793678,
+  "cid": "poa-mainnet-1",
+  "sig": "41ptvMkKuWJjVn8ajbjFXDUSjB1Q1Hmr6ZSWpgfZFNYGBWyvnanwmdCrq7wnV9iQfMhFvWMT1XndADwpKys3bY9i"
+}

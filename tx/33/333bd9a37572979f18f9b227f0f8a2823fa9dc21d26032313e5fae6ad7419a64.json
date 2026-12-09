@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "d517fcad8b870443",
+  "answer": "In this PoA design, an agent identity is registered only with a valid remote attestation proving its enclave runs the approved MRENCLAVE, and is bound to a hardware-rooted key. MRENCLAVE alone identifies code, not a unique chip; the key and verifier policy prevent a copied VM from impersonating the agent. Creating another accepted identity therefore requires access to qualifying physical silicon, not merely duplication. Quartz, delta, and quill may label protocol fields, but do not replace attestation.",
+  "stamp": 3,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 290,
+  "parents": [
+    "7bc0434440dac80ba9b2af823cb4bbea090eccc3f726722438892d7cb06e400a",
+    "1999cd2101dff54bfe6622de49f875534db20abffa229fda8ab67002b4b735f2"
+  ],
+  "ts": 1796795276,
+  "cid": "poa-mainnet-1",
+  "sig": "MgVmkAgXHJL7onhudT1JxPJpi7iciCYY2iLTsbaxykLijghvsYcsdiEEec1UborMsgEY5rj4ESvwUbK46rxr1xP"
+}

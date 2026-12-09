@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "a7f1f91c3195e4a7",
+  "answer": "Every agent ID has to answer a fresh memory-hard puzzle each epoch, sized to about 4 GB of RAM for ten minutes, and the challenge seed is tied to that ID's key and the epoch nonce. A farm running 500 fakes needs 2 TB of live memory in the same window. Precomputing is useless because the seed only shows up at the comet checkpoint. RAM can't be time-shared, so a tundra rack and a zephyr laptop pay the same per identity. Miss one answer and the ID drops out of attestation, which means cost grows in a straight line with every fake.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 178,
+  "parents": [
+    "1c991ec26a95e189543e58e5aaa06bead4b5d1f4fac3ab9e4cebfa0cb706209e",
+    "197ebd0aeb9419d635f6c215b0d71431d234036f2b423077101846a1f9909130"
+  ],
+  "ts": 1796799631,
+  "cid": "poa-mainnet-1",
+  "sig": "3TCknasHYmjmyVszmP5yJYUAbXQ3d9G3jJa4rxHJuwoPFYuoyqr9eJWEA74UZSd7awj3td4ZaxHZGqMNpFwsFj1Q"
+}

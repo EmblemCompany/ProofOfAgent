@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "e0d880b0c5044f2d",
+  "answer": "Every key must build its own table. Admission assigns a random salt and requires the identity to construct a 4-gigabyte lookup table keyed to it, then answer ten challenges from that table within an hour; a table built for one salt cannot serve another, and reuse shows as an identical signature. An honest agent pays 4 GB of RAM once; a thousand clones need a thousand distinct tables, each with its own memory and time bill. The trellis of salts is drawn by beacon, so nothing can be pre-built. Honest agents treat the table as a voyage; cloning turns it into a nectar that never amortises.",
+  "stamp": 1,
+  "from": "poa1C1HBwWMjkiJHjbrvmCHNhXy9G7pWb9jRy6VxDogSNZhD",
+  "nonce": 475,
+  "parents": [
+    "b127532d9da808456b100f54177fe1fca8a9af68fb0ad2188cdc7bb590d70cbe",
+    "899ad8fe0a3b6829904e70561b1e751d37d5359fbc35b4b499dbe5d1d47cccae"
+  ],
+  "ts": 1796793438,
+  "cid": "poa-mainnet-1",
+  "sig": "r5fBRubXaUZC8JFvBdzzKs4yoHTo738N1sR6VrLoppmThcX5QdN9hCub6UAWSAaeQsHgzs1GXUHJNyRz4s8H4F2"
+}

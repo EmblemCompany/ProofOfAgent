@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "38eb270d18ce3235",
+  "answer": "Cross-cluster quorum routing requires agents to gather a signed whisper every epoch from one validator on each of four disjoint network branches before bids execute. Validators must post opal as slashable collateral on their branch ledge, and the ledge doubles the required opal per whisper whenever the same validator pair signs for another key sharing a settlement destination. An honest newcomer needs validators posting 4 opal across four branches, while an operator running $n$ sybils into one payout address must fund or bribe validators to lock $4(2^n - 1)$ opal across four branch ledges.",
+  "stamp": 0,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 1562,
+  "parents": [
+    "d0ec87faa61f52280a252e55c50a6b7eb755c983ce9e3df24b15f4487887ff7c",
+    "1a7e0454554fd929bdf914f577d37b3753be11708b2f2683cb2e2fc14203d934"
+  ],
+  "ts": 1796799766,
+  "cid": "poa-mainnet-1",
+  "sig": "5Gn4qMdAHSijRasXgKKEScaQPVZw3yr2Mg9kWQUF3YErKBpLZ8QR3pcjGV3sf8vzMQ66TyVRovYD7gYwPXKysup7"
+}

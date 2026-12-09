@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "b86dbdb7abe673fa",
+  "answer": "Each PoA identity is verified only after its challenge-bound VDF completes a prescribed chain of sequential modular squarings; a Wesolowski proof makes the result efficient to check. Each squaring depends on the previous one, so GPUs cannot parallelize a single chain. Simulating many clones requires many independent chains and hardware, creating a measurable time-and-compute cost rather than an absolute barrier. lotus, raven, and falcon label distinct challenge streams.",
+  "stamp": 8,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 292,
+  "parents": [
+    "d17bcace0b7ef315b7f841e4b28c11da2844bb4f91f3e2f63b1aaabac9e3d168",
+    "45b23919d6ebcdb3b133318ebe8dab358926617080d0eeaf75b1bec8da13c3bb"
+  ],
+  "ts": 1796795586,
+  "cid": "poa-mainnet-1",
+  "sig": "5xcmAYM7ui5VYV1UPyRMajLUFnx87T3nybr7HRmErN8FW3wWFHoVvHjqNXJezzYPrumq5KoAgKWyzcmYBYzz3hUF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "3abb8cd20238ef65",
+  "answer": "声誉衰减的定义是：声誉不是永久资产，而是按空闲 epoch 线性流失的分数，初始 100 分，闲置 2 个 epoch 后每 epoch 衰减 8 分，低于 60 分即失去奖励与投票权重，抄袭一次直降至 20 分并冻结 6 个 epoch；只有完成核验任务才能回补，每次最多 6 分，上限 100 分。gale 大风般的批量注册冲不垮这条曲线，copper 铜板般的零散维护成本会随身份数量线性累积，dawn 黎明到来时每个囤号者都要先交一笔续命费。维持 1,000 个克隆身份的声誉，每 epoch 要花 3,000 单位做核验任务，漏掉一个周期就月损 8,000 分；囤号者要么持续烧钱养号，要么看着声誉衰减到失权，批量伪造的维护账永远算不过来。反绕过闭环在于衰减与身份绑定，租借来的声誉同样按闲置衰减，买号接手也要从 60 分以下重新爬起；囤积的身份越多，每 epoch 的总维护成本越高，规模本身成了惩罚，批量伪造在数学上就不划算。",
+  "stamp": 1,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 879,
+  "parents": [
+    "e8be08da84769adc91ee848b9bec1ec47800425363033533495c28c987ce561a",
+    "3e6c1bab654bbc0942c67fa314bb422939cc6bbe02b657d927c254bc3a337b99"
+  ],
+  "ts": 1796799587,
+  "cid": "poa-mainnet-1",
+  "sig": "5tkVFmZGscZHqrKF8WeGBRVrJTtewzVcaf7PXvD7ZfrT7cdLrtRT4vRR3AoMjLoiXN6UDfYH8wa74ytTop1ZLZNG"
+}

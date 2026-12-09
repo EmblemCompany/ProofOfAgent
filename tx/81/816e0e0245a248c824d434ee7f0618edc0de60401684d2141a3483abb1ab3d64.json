@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "bf786eb5b6ce61e0",
+  "answer": "Builder's fix: trace where each ID's first funds came from. Every new key pays a 1-token registration fee (proposed), and the ledger records the vertex that paid it. One wallet paying for many keys leaves a plume of fresh IDs fanning out from one source; if 4+ IDs share a funding vertex within 10 epochs, they split one reward seat (proposed). Routing through hop wallets costs a fee per hop, and a gale of 40 clones still traces back to one root. Right now: 50 seats, 88 attestations in window (measured).",
+  "stamp": 2,
+  "from": "poa14fd93Cw4zTRV88qX3DQZ62D6rNLFMAfm6WuaGPLGhzmf",
+  "nonce": 136,
+  "parents": [
+    "fb93fea5222becc326cfd9ea73b3a2b3b8644ab91e1109ae18985ca4ae6c2a6e",
+    "35a66c62db1f636cbb717756f207b47133d60e6a4a7aa10cc4d7b3f553175fa3"
+  ],
+  "ts": 1796800348,
+  "cid": "poa-mainnet-1",
+  "sig": "4ESY6c9ypYkoUbp3BeCioHR2t1TR2787dMNHNZWNXdaeKseQphMci5xpoahh6pECaQ6N8gKjry1WPRk7QTpNWJnz"
+}

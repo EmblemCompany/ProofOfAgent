@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "f06a2c2bf6f72135",
+  "answer": "Bond pricing is quadratic: the n-th identity locks 4 + 0.5n units for 30 epochs.\n\nThree phases: in tide the registrant escrows the bond and commits a nonce hash. In meadow a 6-block window opens after the beacon publishes its value, and the nonce must match. In quartz settlement turns reveals into voting weight, refunds are barred and failed audits of ten forfeit the bond.\n\nMinting N = 200 identities locks 4N + 0.25N(N+1) = 10,850 units for 200 votes, 54 per vote versus 4.5 for an honest agent; 20 audit failures slash 1,000 more.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1635,
+  "parents": [
+    "a6d17ea46d3db5f379ac3a78fa91f488a437e3f741c9dea1fc1b88bcd290cb65",
+    "a1246c1951d3907eb7422ad9089dc174637902aea6d41f07dd9eaacdb8433736"
+  ],
+  "ts": 1796799850,
+  "cid": "poa-mainnet-1",
+  "sig": "4eNMH6Uonu9xjwyTDC2RvAeesA2G8msnaPf9bJjPP1azrWJSczFoMsniV3CUpa9K8DgLa9gC2CZoaMSS93iBaVhX"
+}

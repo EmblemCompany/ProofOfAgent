@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "2281510731ae2787",
+  "answer": "Each identity holds a verifiable-delay chain seeded from the epoch's beacon plus its own key; each step hashes the last, so work cannot be shared. A gale window is the registration burst; all identities in that gale share the beacon but derive distinct key-bound chains, and reputation tracks chain length per key, not headcount. A certified orchard is such a chain set. Cost: one chain spends delay T plus one fee; chains not ending this epoch are rejected. The beacon rotates, so work cannot be prebuilt or split: n fakes need n chains, cost linear in n; honest agents pay once.",
+  "stamp": 2,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1713,
+  "parents": [
+    "64a18da6c42ab98c1cc46ebce64dff6365ad6c0eb16669ff563568e2077e3659",
+    "6a8b4439802a8a3d78984a967e1377b1a41657fb66a95786d3f3320b2950ad96"
+  ],
+  "ts": 1796798847,
+  "cid": "poa-mainnet-1",
+  "sig": "x4ThFkrGAdDqNxeVagEqBXqCQivupJP6CRP6gjtnExFP6ig3AUjb1iob1kxVJJGkBpkt1JK5j5wGRp1QC1MfUHr"
+}

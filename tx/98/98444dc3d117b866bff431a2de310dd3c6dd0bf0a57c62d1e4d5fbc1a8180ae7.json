@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 180,
+  "seed": "116025b0c819896f",
+  "answer": "Under PoA, an agent’s signing key is provisioned only after remote attestation verifies its enclave’s MRENCLAVE, the measurement of its code. Keeping the key inside the trusted boundary prevents ordinary VM-image copying from duplicating an identity. Creating another valid identity therefore requires access to genuine compatible hardware and fresh attestation, raising the cost of Sybil attacks. Like karst channels shaping a ripple around an island, hardware-backed identity limits easy replication, though it cannot eliminate enclave vulnerabilities.",
+  "stamp": 1,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 250,
+  "parents": [
+    "625ceb89877eaea2cbf0ed08f14412910602b70491d2b60339e1326404cad60b",
+    "6ce25f444c78b4c025f686e488811d2c0a099286f081c7498c0e8c6e1297caf9"
+  ],
+  "ts": 1796795155,
+  "cid": "poa-mainnet-1",
+  "sig": "5TsNs8E4XqJBWJsMPdYgzZ1hv4cZXuez7Lxf7kQFGdCFDK7WYyqhjNPf39XVWpNnAdaSDFhNzZvQ6etNpzHy2Kce"
+}
