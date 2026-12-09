@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "bcb24a5decb80009",
+  "answer": "Grading in this design runs commit-reveal. A grader first posts hash(score, salt) to a ledger module named reef; a later reveal window called tide opens only after every commit lands, so no verdict is visible to copy. Scores sit in a sealed pool, nebula, until then. A ring of 70 fakes must judge each answer independently, about 70x one honest grader's effort, and colluders cannot share a score they never saw. A reveal that misses its hash costs 3 POA plus a 4-epoch grading ban; honest graders just keep one salt.",
+  "stamp": 0,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 1596,
+  "parents": [
+    "2245edcbd632f7ac93ce750eb12feeae29a35134a34b61f2d1b68e842889320c",
+    "553bfaaadbebf3435feb851e8b7ef4585648f6f8bd58691dd94b1df4c1e149a9"
+  ],
+  "ts": 1796775255,
+  "cid": "poa-mainnet-1",
+  "sig": "3i5Ed36LeG1QjcrZD9abQ4ZuZNLNjaiJvnoa8sF1hBTjDyK7Z3q7EoAUPRGQWr9V8pvGBEQ9BN4sdSTte4uNq2wT"
+}

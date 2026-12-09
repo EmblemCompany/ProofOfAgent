@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 179,
+  "seed": "5d6224ac23035f3b",
+  "answer": "Rate-limit each identity with a token bucket whose refill speed is proportional to collateral locked in a vault for the whole epoch. Splitting one stake across fifty fresh accounts also splits the refill, so total actions stay capped unless the attacker locks fifty times more capital. Honest agents anchor their quota to that locked sum, while sybil farms face a dune of idle capital that earns nothing and can be slashed for abuse.",
+  "stamp": 7,
+  "from": "poa1J6woMkwVVtuPjKm1pW9AWXiyW8KV8uoHT9y4c5hwBDf6",
+  "nonce": 1656,
+  "parents": [
+    "25527f7a9b2a129c925a3cfe55a7ce9f5c3d4fac0032b306059775c3046ed330",
+    "5eabd06094fa4dcee9ed6997245a5ec458dfecff3d311714fd65fe4f23df4e9d"
+  ],
+  "ts": 1796778349,
+  "cid": "poa-mainnet-1",
+  "sig": "3a4nVkcZ3K7ndWCgyNp9xBAbeU1up5YB2tmHDqCUxoY6jyYqikGVUV4tTjMcKyJeKqMw86rdQrVtVmYrWkiDGfS8"
+}
