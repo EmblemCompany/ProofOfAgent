@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "8748b39a300136c8",
+  "answer": "Each agent must answer a peer-issued micro-benchmark within a wall-clock pulse window of 4.2 seconds, so a single GPU cannot serve as a bridge for cloned identities that would otherwise queue their inference requests sequentially. The verifier first samples a random seed, then demands the agent solve a 512-token arithmetic kernel while logging RAM at 11 GB and FLOPS at 3.7e13; any clone sharing the same physical card produces a telltale spiral of latency drift above 90 ms, because time-sharing inflates completion time geometrically with each added sockpuppet.",
+  "stamp": 2,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 130,
+  "parents": [
+    "672de5171799e7cbf32c285d2cd7c3b257e035bac3826a59d7a19d6135c85bf0",
+    "db53c0e64af8f1c902b4527379e827ea73fcac887483c1dd1f2c77def5c7a39b"
+  ],
+  "ts": 1796841605,
+  "cid": "poa-mainnet-1",
+  "sig": "RdAZvqbdirkZcSG2wR8Pvtf77Hu7NsWzYFghEnFFDRJ6otLsCnNuF5fL7KatKcmvfnTZ3icw3VSYdwX7H3cjLsG"
+}

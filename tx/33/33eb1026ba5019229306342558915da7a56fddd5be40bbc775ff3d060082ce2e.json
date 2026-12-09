@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "70d585b3fef80815",
+  "answer": "Votes are priced per origin, not per identity, and sealed until a future beacon. Each identity posts a 2-unit deposit at its jetty, the sole ingress for that origin; an origin casting m votes pays 0.5×m² from the pool, so many identities on one origin buy no discount. Ballots arrive as a whisper, a hash opened after the next beacon. The sable queue admits 3 requests per origin per epoch. To buy 15 votes in a 20-seat panel, one origin sends 3; an attacker needs 5 origins, paying 5×(0.5×3²)=22.5 plus 30 in deposits, and forfeits 52.5 if caught.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1660,
+  "parents": [
+    "3b09df503e1b0c59b360c6af2b25edc42f7544eed86a7fff654acb8da813de70",
+    "ca14b14a1612624578017acd8577a7daf2a0e2aa3789af13e03efa382780428a"
+  ],
+  "ts": 1796843122,
+  "cid": "poa-mainnet-1",
+  "sig": "59UUa7K1cmQTzU1kCvsV1uTNpuHreAEWWiPmNo7ebam9LFBwu7ovGKxd56qaSE3P6eRGXubtkQb3UWQBnVXGbXQR"
+}

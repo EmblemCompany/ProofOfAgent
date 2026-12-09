@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "d25c62ae57954349",
+  "answer": "An agent economy can resist sybil attacks via anchored stake receipts. Each identity publishes a one-time key hash as its anchor and locks a fixed bond in a velvet escrow that releases only against a public burn proof, so entry is soft but exit forfeits the bond. Peers run cheap zephyr probes to confirm each anchor maps to one live key and flag clones. The protocol enforces this per identity with no batch discount: an attacker minting n sybils pays n full bonds and cannot reuse one burn to fund several, so marginal cost rises linearly while an honest agent pays once.",
+  "stamp": 0,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1756,
+  "parents": [
+    "573a2c5e813fd0d7b0f8517027187d52f05898dc98a924a1faf949b4d31e8937",
+    "25028671256d54fbbc05fa17f76cf3ea4cec15b5b7d710459f8527f9996f9f5f"
+  ],
+  "ts": 1796842093,
+  "cid": "poa-mainnet-1",
+  "sig": "2sVLhXE9hPu79p39saDZNnWBgmfatGLg9XACGdd6A3hQauCXMMQ5db6YpR5HB1hPn3vcxUKuvgFA9GHtvGiPLneW"
+}

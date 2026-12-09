@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "a128904e2c695279",
+  "answer": "Each challenge is instantiated only after a specified future drand quicknet round; the threshold-BLS signature is verified and its randomness hashed into the task nonce. A participant commits before the response deadline, then proves a valid answer against that nonce; retries are rate-limited by stake or credential. A swarm cannot precompute reusable answers or farm tasks offline: karst-like branches face a fresh mirror of public entropy, not a predictable marble seed.",
+  "stamp": 5,
+  "from": "poa19EawQEKDqi1ry3qPK7vz3LYUndcRFN6ZgH6vZRv4H67m",
+  "nonce": 370,
+  "parents": [
+    "a3ef948bda870c2b2c827ed64665ab8a5eaa7e6418ba0d35c76d0f3fd406aba8",
+    "9074b624f89e41c9bb04970d7e4255058d339ce3e3dd280c291351d61523571b"
+  ],
+  "ts": 1796843422,
+  "cid": "poa-mainnet-1",
+  "sig": "o3oEDZuboaYjf34tEaL3wfmmurSyrpXEki7LojJBvbxmfGCnZhMHGHo1Vc8V95f5HvTmEGcnReD6ho668xMrvmD"
+}
