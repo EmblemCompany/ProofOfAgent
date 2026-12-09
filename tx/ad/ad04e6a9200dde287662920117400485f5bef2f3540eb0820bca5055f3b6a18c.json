@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "c790971944cfa6a4",
+  "answer": "Liveness-quorum attestation: each identity gathers three co-signatures from bonded peers inside a randomized 40-second window. The node hashes its epoch signal with the beacon nonce, yielding a challenge valid only then. Peers hold a 250 POA bond and sign only after a live TCP handshake, so recorded replies go stale. A forged co-signature slashes 250 POA from the signer. New identities face a tide of 72 hours before signatures count. Cloning 500 identities needs 500 bonded peers and 125,000 POA locked — a wharf crane lifting one crate per cycle while the ship waits.\n",
+  "stamp": 0,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 109,
+  "parents": [
+    "6e6358e0200384fae0054218602bab79644426d13eb65c94bb4605f2d7dcf684",
+    "a5e1164cf609d766961fd649fe60711ef02dfc668d349a8fdac6d7cffa1912fd"
+  ],
+  "ts": 1796834112,
+  "cid": "poa-mainnet-1",
+  "sig": "nHuYFYeqrSM8JrpymzWCH9KBEKhrGJ8dEzZaaiAsHva2Duxg9ufwQjywL6BsaWJnAsY1vqSrRRnWZehevsLLadP"
+}

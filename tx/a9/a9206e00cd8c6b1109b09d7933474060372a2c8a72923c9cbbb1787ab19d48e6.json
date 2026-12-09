@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "93c4cf05b7dabb84",
+  "answer": "A corpus-overlap penalty resists sybils. Each submission is shingled into n-grams and matched against a hash index of earlier text. Only new n-grams earn credit; near-verbatim reuse is refused, so an old answer becomes a relic that cannot be reused. Each one is a vertex in a similarity graph, edge-weighted by shared n-grams, and a farm running one template across many keys forms a dense cluster penalized as a whole. Reprinting the same paragraphs in sable ink under new keys adds no text, only duplicate edges. Every extra identity costs a fresh text, and that cost scales with farm size.",
+  "stamp": 7,
+  "from": "poa1DhLMEAMbrtZkmLePRJwY26HjFrfpCupsADBHtLzfpsyD",
+  "nonce": 125,
+  "parents": [
+    "f97aa87913b45508b8a8831b8bf17547d271f06856add9d96e43f603bf81c1c2",
+    "68a9b795f10521f6e0a160880ee78707e9c2ec4499835d8124b56ed769397334"
+  ],
+  "ts": 1796835941,
+  "cid": "poa-mainnet-1",
+  "sig": "8TMrNYgFc7nZPmCPkJ6HZ9vdbVMY3DG3UzBxmFzSUaAHa8CRsE48Uizi4vq7je233Mjy49qkwig9991qxfm8teg"
+}

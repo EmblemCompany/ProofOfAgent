@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "f0995fe197dd1191",
+  "answer": "Agents bond stake to a Semaphore identity and evaluate an epoch-specific polynomial to produce RLN proofs for messages. Reusing the same nullifier in one epoch for distinct messages exposes two polynomial points; Shamir interpolation then recovers the registered secret key, enabling verification and immediate slashing of the bonded collateral. The epoch boundary resets the constraint, while opal, falcon, and oasis may serve as example message labels, not security parameters.",
+  "stamp": 5,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 303,
+  "parents": [
+    "49120e10fcc95dd43fd28c89dc5cb01d9774c3c46c4cc347d47f53e3f80b1f15",
+    "717905776b688182928b4dd5b5afa6db906273201cc349fa2c609cdc2122329e"
+  ],
+  "ts": 1796836894,
+  "cid": "poa-mainnet-1",
+  "sig": "xc2sVdNYF7pmpTjWH1rjq9NuNzvE9aKqUJTiKMK2xeSnfEvJC1hqZuf65caf3PqnRU5EZiqjGSTNWSovALR8iJn"
+}
