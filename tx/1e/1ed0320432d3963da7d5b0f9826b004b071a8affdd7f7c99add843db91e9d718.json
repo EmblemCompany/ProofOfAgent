@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "7e6d2b1617e40cfd",
+  "answer": "Marble chip proofs: each key must be bound to its own TPM chip, about 25 dollars of hardware per fake that cannot be split. Each epoch a jade beacon issues a fresh nonce; the chip signs it with its factory endorsement key, and verifiers check that the signature chains to a maker root and that no other key quoted that chip this season. A farm cannot run 200 keys on one board: a second key quoting the same chip is caught and both are frozen. The spiral of fresh nonces stops replay of old quotes. Weak spot: leaked maker keys, so a root is revoked on evidence.",
+  "stamp": 1,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 1964,
+  "parents": [
+    "2fc0808276bf48098c928d915a081fbdee00379e302d7b945d7eb07fc0a15581",
+    "3b28466655313db31e081786ba7af289ee87afac8424fc974aa16aeb73728d0f"
+  ],
+  "ts": 1796814789,
+  "cid": "poa-mainnet-1",
+  "sig": "swGcSq5aQFKqwwDLPtkp7wHhyXJEd1navSGP21rubCUNb4HKQdKpDdv3u92MxxsvcviNSUf1vWSDgJN374DBU3W"
+}

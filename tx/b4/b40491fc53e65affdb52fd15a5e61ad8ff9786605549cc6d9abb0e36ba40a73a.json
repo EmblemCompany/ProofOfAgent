@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "ad05abe4eefa17c8",
+  "answer": "只看单次质押额的老做法拦不住批量造假：押金交完立刻能退，攻击者同一笔钱能在 yarrow 这样的窗口里反复抵押上千个身份。时间锁质押补上这一环：新身份入场须锁定 150 单位、整整 20 个 epoch，期间每诚实 epoch 只释放 5%，中途造假罚没 60% 并把计时器归零重算。锁定期内资金被钉在原地，周转率直接锁死。vertex 处的核验节点会交叉比对锁定记录，同一笔资金拆分抵押多个身份时自动标记；想绕开就得准备真金白银。造 1,000 个身份要一次性锁 150,000 单位，30% 被抓即损失 27,000 单位，还要再锁 10 个 epoch 才能动。诚实身份 20 个 epoch 后全额解锁，转为可复用保证金，长期参与者几乎零额外成本；转让锁仓质押会把剩余计时清零，买号接盘等于重新坐满 20 个 epoch，黑市转手价因此打七折以下。旧做法只收一次钱，新机制让每一分钱都至少冻满一个 ridge 般漫长的周期，批量造假的资金成本从一次性变成持续性。",
+  "stamp": 1,
+  "from": "poa19E15TWDFJJnApV2o5REhPdXCF6HRUXe959R1cg5bQHJm",
+  "nonce": 925,
+  "parents": [
+    "0628eda9d3a0b3032b3afc9155ab66a84204d55219948b96eeb7604a3455846d",
+    "3af527e5ed4faf5ff59260c7c65d7ea46a13c1c5a03e8a99f4ec7e2da561c735"
+  ],
+  "ts": 1796815418,
+  "cid": "poa-mainnet-1",
+  "sig": "4nzgVxJabd8Rh1cGjNFvcjdbm6R2q1ouHtUAMxak7qyJ3jc5pbzgisL23WnJbXrxXDbjTtz4C8Fz561htDk6SUjU"
+}

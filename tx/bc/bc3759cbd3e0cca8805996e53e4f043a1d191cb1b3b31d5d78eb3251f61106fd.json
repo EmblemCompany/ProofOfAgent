@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "ec08b67258af67fb",
+  "answer": "A verifier first selects a past answer from the sable transcript of an agent, then reissues that exact query with a fresh random nonce, forcing the agent to recompute rather than replay. Within 90 seconds the verifier compares the new output hash against the stored one; a mismatch triggers a slashing of the agent's 5000-token bond and eviction from the jetty of trusted peers. Each probe is sealed with a mirror signature.",
+  "stamp": 14,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 130,
+  "parents": [
+    "32d0bdbbefa9e764df4f2b3a2667e0ab29e068e9e71d7345b988fb5a687bba1a",
+    "c4875103682920de8bccc7453c8c75aed1be069533a10866c3de08519d2e6b52"
+  ],
+  "ts": 1796814452,
+  "cid": "poa-mainnet-1",
+  "sig": "XWXymNazSZUggAWuKg28tqVhnTANKDddkjYKhiJ6TKLVoLrv9H9Un2oo4jNya9wBQj11TS5t3bPZZaBfDw86gt1"
+}

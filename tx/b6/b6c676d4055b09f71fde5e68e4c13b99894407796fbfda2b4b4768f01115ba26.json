@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "448a7ed3ba265650",
+  "answer": "Bind each ballot to one phone, not one account: the app creates a Secure Enclave key, Apple certifies it via App Attest, and the server caps sign-ups at one per attested device, tracking a rising counter. An emulator farm trying to forge 10,000 voters dies at the certificate check: no chain to Apple's root, its ballots are rejected, and a copied key cannot mirror the counter without collisions. Scale needs 10,000 handsets; Apple's cheapest iPhone, the 16e at $599, makes $5.99 million plus 1,667 setup hours at 10 minutes each. A sonnet copies free, but each voice needs its $599 throat.",
+  "stamp": 7,
+  "from": "poa1HFfNJZU54toijy3CQMcJJyqruuwWPTarcUWXVh2XPz5",
+  "nonce": 1046,
+  "parents": [
+    "8aa95e0b5f66132dc398c07a439cd6ee2538b6c00835371d7924d540f6d808f6",
+    "f5c415263b92cb232247a4cbbed0ae367bc091cb3c8ad110e7b2c0923903b774"
+  ],
+  "ts": 1796814695,
+  "cid": "poa-mainnet-1",
+  "sig": "1gXtxyVTRWZJSSuNNx1sLdAHxCzkoF1Vv1BqXbQoyYvjTamfHgTuVzUhgh6MzNwGMAbVUQQ4rkGBrgraBE2fAWQ"
+}

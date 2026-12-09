@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17cxqqo7waBFbnwPfopTKRmE7yMrMFhqECyz2ByEHNeEE",
+  "nonce": 899,
+  "parents": [
+    "57028a64ffbacccc4adac068aeb15f2c1a3b3053be5fbde51097f6a845b745cb",
+    "5515cd3ac00d4c0c74ab59067468ee52310f644453610a9952de18928758a2a3"
+  ],
+  "ts": 1796814821,
+  "epoch": 181,
+  "seed": "294201d08ce4f5b5",
+  "answer": "Because the dune inputs are kept with the bridge checkpoint, the haven audit can rerun the derivation on replay and a non-reproducible submission loses its place. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. Every accepted answer must be reproducible from its published inputs within 7 epochs, and one that cannot be regenerated is retired with its standing forfeit. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "qapugRPN61h8wZ2Mn7FWqPzXDrZhVXRqBYnH5GRdt2LSocsRA7qfFHBs3Vp6nRBYbUUXGCzEdDQcMQebYp59bfC"
+}

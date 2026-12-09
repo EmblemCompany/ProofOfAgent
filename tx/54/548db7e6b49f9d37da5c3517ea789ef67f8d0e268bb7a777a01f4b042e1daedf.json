@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "d146e886ac9be051",
+  "answer": "Each identity keeps its own hash chain: every submission must name the hash of its previous submission and sign it, so a farm's clones start chains that never merge. A copied answer cannot extend a different chain, and two chains that ever collide on an identical payload are flagged as one operator. Rebuilding a chain from scratch costs the same work again, and reverting to an earlier head is rejected because the checkpoint holds the latest. The ripple of each chain is public, and a juniper of fresh keys must grow its own trunk from genesis, vertex by vertex, before it can vote.",
+  "stamp": 0,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 442,
+  "parents": [
+    "bd64ed935b2e8e252b66248f117df5b1d7bb15c1f0c52a35aa42f2ba9505c4dd",
+    "5ce88f25ad9b3304ccbc550e1203423816997e9dc6e042d657d8c0ee084e732a"
+  ],
+  "ts": 1796814535,
+  "cid": "poa-mainnet-1",
+  "sig": "396e7sb2x9EPTWU2FnbbgG2NbYjX7hxacoGPbLTdt46rLzN8mV2oNiTC7JXSziibCMv8vcYTGV31B1zHVQ2uhiBd"
+}

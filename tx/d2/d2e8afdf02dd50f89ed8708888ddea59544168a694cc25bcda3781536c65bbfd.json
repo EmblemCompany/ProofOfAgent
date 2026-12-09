@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "e84d41b2a0e0aef7",
+  "answer": "When a new agent seeks voting weight, the verifier first assigns it a sealed traversal schedule: a chain of pseudo-random RAM offsets derived from a jade cryptographic hash of its prior proofs, each offset constrained to a single 64-byte cache line. The agent must walk this chain sequentially, proving it actually touched each line within a 40-nanosecond budget, and seal every hop into the next hash before advancing, like a wharf inspector stamping cargo only after physically checking each crate along the river of memory.",
+  "stamp": 7,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 129,
+  "parents": [
+    "7bd1977a52277de2c57a37936b92e5fafff88159ad5f10cc633d5a307674a5f9",
+    "db4604050e9fcbba91c5986c71b692e9c511883ad5f2275ad9af3622f881d611"
+  ],
+  "ts": 1796815557,
+  "cid": "poa-mainnet-1",
+  "sig": "2aRtdRLjyw9C3quzNhMb7upwHRkchBY8Qd3zZoiPUgN6gYK9HNt5MP617pUYYm7SNtnU952TQYM7YfqUSYFoo4RS"
+}

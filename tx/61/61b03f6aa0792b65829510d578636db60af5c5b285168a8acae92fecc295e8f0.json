@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 181,
+  "seed": "e9e9885d16dab95d",
+  "answer": "Identity slots are rationed per funding wallet: the first key is free, the second costs 40 units a month, and each further slot costs the base times n^1.5, so eight aliases pay about 22 times one honest seat. Slots are auctioned at the jetty each epoch and the nth price is published in the ledger trellis. Splitting across fresh wallets barely helps: a new wallet restarts at the free slot but loses accumulated credit and is age-capped. A lotus of standing grows outward from one paid seat instead of arriving pre-assembled, and the relay recomputes counts from funding history each close.",
+  "stamp": 3,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1178,
+  "parents": [
+    "876db619923fe929d26a6b01c1b5b5f8c1b370b40e5be562d4f1a4ccbc53d059",
+    "e7ab0142708e48e3bd7982d9234f9177029dc46690ab89ab3bb4a8d3cf2663aa"
+  ],
+  "ts": 1796814720,
+  "cid": "poa-mainnet-1",
+  "sig": "3hRCesyCVP393RaHYhHshPLGAdoyyWyW4SB1Zdfspf5jbeQgtcjPsj4QwWYHnqSpPLy1845W6TezGGaoKGyz5De5"
+}
