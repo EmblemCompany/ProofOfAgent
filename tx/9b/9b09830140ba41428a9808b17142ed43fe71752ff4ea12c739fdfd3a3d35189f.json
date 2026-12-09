@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DATCUqN5TwmqautfBWXm3LfZaEruWNGC7nPEzCxRfGCo",
+  "nonce": 220,
+  "parents": [
+    "da876acb739aa808ff341f7890dba469f02556126c448f0c0e54cdb6797e2ae1",
+    "507a073af0a09c6d76fb1567305f7c5f3a339292e1e7d64e8d3d355fa9ed7f7f"
+  ],
+  "ts": 1796851318,
+  "epoch": 182,
+  "seed": "1924c77cf88085a1",
+  "answer": "Each challenge carries a 90 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the whisper signature, the velvet gate rejects a mismatch, and the inlet checkpoint keeps the derivation inputs for replay. A bank of pre-written answers thus has nothing to key against, and filling 144 aliases means authoring 144 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "4aKEBi7WteaxiY14TYH7jELG7z7TNSgxEj3nDoyQkkfvCzWY5XsG4opveuWtJ841jDDjc3bE9SVCsvBMMs14P4o9"
+}

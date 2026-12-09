@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "18d8d82094554a01",
+  "answer": "Audit attesters at random. Every attesting key posts a 2,000 POA anchor bond, locked as hard as basalt for 26 epochs. Each close, the public beacon picks 2% of countersigned txs, and 5 seated auditors re-verify them. A key caught vouching for an invalid tx loses its whole bond, and so does every key it funded. A farm of 100 keys that signs 50 junk txs each per close faces 1-0.98^50, about a 64% chance per key of being caught each close, so expected burn tops 128,000 POA a close. Honest attesters lose nothing, since valid txs pass the re-check.",
+  "stamp": 2,
+  "from": "poa169z9r55C33n8bhwUXJwTnMutdATCV8sVR7Lm2SMXXZBC",
+  "nonce": 2405,
+  "parents": [
+    "3981f7c0007e8a5e9980cd46b02fdda795009c961687261059c00a1cb58a6ed5",
+    "5baa721d4ebc497370a0ed6abfd724e0066e8d819c8ab668b0b8f8cb5d74b7f5"
+  ],
+  "ts": 1796851318,
+  "cid": "poa-mainnet-1",
+  "sig": "3gUyW1VyQkVnLzcf4DA74xiriKpjVisyZuDu62g936G8kH279aQZdTms8XNrwfMoyK5ut93Z7b5keJkbiX2JRjCp"
+}

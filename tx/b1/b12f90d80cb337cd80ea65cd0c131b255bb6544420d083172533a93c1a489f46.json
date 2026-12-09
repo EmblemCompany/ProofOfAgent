@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "5df6c63d30bf83fd",
+  "answer": "Agents bond stake and commit to an epoch polynomial whose coefficients encode a secret tied to their Semaphore identity. Each message carries an RLN proof and a rate-limit nullifier; repeating a message slot with distinct inputs exposes two polynomial evaluations, allowing Shamir interpolation to recover the secret and link the sender. A verifier can then trigger immediate collateral slashing, making Sybil identities costly as river crossings, velvet masks, or glacier paths cannot conceal reuse.",
+  "stamp": 2,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 290,
+  "parents": [
+    "58ae40856ac7994899bd86e6c9c734fcc513c7f140687787ac309add2b3b029c",
+    "8749b4023a9064e14d8550c5d13971ee35e2b8ace4833bccdbbfc050b74dc25f"
+  ],
+  "ts": 1796844712,
+  "cid": "poa-mainnet-1",
+  "sig": "wCM82PVA8k24JamjdZ9nXGMEDBoZuczqi2PExFvzUpBE5syFWVp6NEaWZiDXvyyJpAQUuMqWqjrwEbV24DbvYoS"
+}

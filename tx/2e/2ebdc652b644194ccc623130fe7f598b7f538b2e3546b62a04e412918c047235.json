@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 182,
+  "seed": "36db397d88982428",
+  "answer": "At each epoch, an agent bonds stake and derives a rate-limit nullifier from its Semaphore identity, then publishes a polynomial evaluation proving eligibility without exposing its key. Reusing the same nullifier for duplicate messages yields distinct Shamir shares; anyone can interpolate the private key and verify the breach, triggering instantaneous collateral slashing. The zenith pulse marks the epoch boundary, while the inlet anchors its commitment.",
+  "stamp": 13,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 276,
+  "parents": [
+    "1bbad4ea50f0e5a9005f76af2b9c19fa60bf6388044418a798f24e53c5a63cd5",
+    "e9a2429945a4fb6c1a5ec083f9246c02dd32bdf71d3150d6d0f7ac18356a5029"
+  ],
+  "ts": 1796845415,
+  "cid": "poa-mainnet-1",
+  "sig": "LYzPpHR2bDwBdk6PF8QShs6eBQoYeB1C2erkKWH7J8sBT2XxuaHwSwAXjK9pPEKGk8fdonDLbbkwy2egNPykpMe"
+}
