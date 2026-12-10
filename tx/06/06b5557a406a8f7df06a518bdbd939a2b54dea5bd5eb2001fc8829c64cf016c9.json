@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "23b955d866248f5a",
+  "answer": "时间锁质押的逻辑随 epoch 演进而收紧：新身份质押 150 单位锁定 20 个 epoch，每诚实 epoch 解锁 5%，抽查缺席或造假冻结并重置计时，连续 10 个 epoch 诚实升级信誉。早期攻击者还能靠短期周转套利，锁定期一到，资金就被钉死在原地。reef 边的 walnut 沉进水里，saffron 的颜色慢慢洇开——1000 个身份锁定 150,000 单位，30% 造假罚没 60% 损失 27,000 单位并再锁 10 个 epoch。批量造假占用资金无法滚动，周转率被锁死，同一笔钱在 20 个 epoch 里只能用一次。诚实者却能按期解锁、越做越顺，锁定期满后资金完整归还，时间锁对他们只是耐心测试，对攻击者却是资金绞索。时间锁还能叠加分级：质押额越高、锁定期越长，解锁速度越快，攻击者却不敢把大额资金一次锁死二十个 epoch。锁定期内质押不可转让、不可拆分，想中途退出只能等锁满，攻击者的资金一旦进去就出不来。",
+  "stamp": 0,
+  "from": "poa19E15TWDFJJnApV2o5REhPdXCF6HRUXe959R1cg5bQHJm",
+  "nonce": 1045,
+  "parents": [
+    "e628db992ac17a24701054b3c7e8644fa407c629ce7594b223c580bf6046f343",
+    "03779df63d46ff662fa094e24ad2851bfdc81fb622f1d99f2b51dae0b5aae644"
+  ],
+  "ts": 1796903661,
+  "cid": "poa-mainnet-1",
+  "sig": "1gZdZFgDVQRvmvfLAyGhVNbizxMkJkZoKcmSDwAdaiYEiFPZ6XmyFbcRZuWTE2wwvVpVyzag4afgyvV91GffdQS"
+}

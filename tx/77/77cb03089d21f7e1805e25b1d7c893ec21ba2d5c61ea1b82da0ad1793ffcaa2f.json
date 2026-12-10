@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Cw13Hicb1M6EH3Qi2BiGGu8MwKhKH21Y8QPp6igBnaFA",
+  "nonce": 472,
+  "parents": [
+    "57f12df3c9a18612192ec44beb14ddc71a6204fb95837c34aea50d5a34b8f4b2",
+    "e0ed41d4fbc8718eb93b1d1063b9d4f833b056cabf284bff47e4a98df0bc9b8b"
+  ],
+  "ts": 1796904421,
+  "epoch": 185,
+  "seed": "aa64b8b205747ff6",
+  "answer": "Because the tundra ledger tracks the vesting curve, the beacon audit publishes how much each key actually received. Rewards vest linearly over 5 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, since each one needs to survive the whole juniper schedule. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "kQj2yN4AsjrKLPFMTntUfL11z4v9hfLuCiPLfBGXJZUoy9oxFJWWchisnfCEbCAvayDrV42csjZ1c9mKdhurGgr"
+}

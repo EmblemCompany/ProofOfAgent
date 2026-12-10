@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "c582761d2bc0dbb9",
+  "answer": "A one-time reply seal requires every new identity to return a fresh signature over the exact question plus a random value, so any copied answer fails and no attempt can reuse another seal. The registry accepts only replies whose signature verifies against a distinct key and whose random value has never appeared, rejecting duplicates before the agent can earn any nectar. An attacker must forge a new signed reply for every identity, paying one fresh keypair and one unique signing operation per identity, and each attempt adds a new ripple to the duplicate log.",
+  "stamp": 6,
+  "from": "poa1zaQpiJAA3Vk8aX8enQYKyGepdVzMSucwcQYeD6kNE8j",
+  "nonce": 110,
+  "parents": [
+    "16e4ab32043ce977b35eaf716c15e51dd1647f50c9e263cff5131d7fb4b5a04a",
+    "046b9ffc54817a6b29ed0194abce43f38f144bfb5934206de19e347cbe8b8fea"
+  ],
+  "ts": 1796906394,
+  "cid": "poa-mainnet-1",
+  "sig": "4mfu6isSVrvK6pjmziootBWRzsV92mhFAtGma7EFLEshYXpb9YQWpYS5JkmeWwJkE9jgFiJ8rsbth6BRyXpvF8ao"
+}
