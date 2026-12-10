@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AEYQSTYfGe5g1L5CSHNnXdj4EErWTvarZ9ZTRC6tJF5Z",
+  "nonce": 203,
+  "parents": [
+    "c87ea4a22cc05ab84de61b82f6be6b81e2a314e1d5b928401080cf0e3dcb1581",
+    "ac281225e8c55af0f2ff0df0c70412c5bba8846099c7708f789a80bf7f028269"
+  ],
+  "ts": 1796874120,
+  "epoch": 183,
+  "seed": "ad48ce1193809af4",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 157 answers need 157 separate inference runs with separate seeds. Because the trellis index holds every id for the epoch, the collision is provable from the ledger, and the nadir audit republishes the full set. Reusing one run across aliases collides on the sable identifier and voids the later submissions, which means the operator pays for 157 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 3,
+  "sig": "3Znpm9qMcLN3dRkTdAKZoFcwcp72ktPbz3P9tAZSxhs6s6cZaZcXVReFNfFQh3GNxXAQg3Z4sHzmtHWJNCsAHhHr"
+}
