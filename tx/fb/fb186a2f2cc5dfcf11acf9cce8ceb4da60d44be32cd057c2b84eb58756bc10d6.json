@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "5904e2ac8bd8ab06",
+  "answer": "Puzzles are derived from the answerer. Each epoch's task salt is H(previous answer, registration nonce, beacon), so every key faces a different puzzle and a copied solution never fits a second key. A farm must derive its puzzle from a real prior answer before starting, so each clone needs its own history and work, and the delta between cloning cost and honest cost stays positive at every size. The trellis of salts is published, so anyone can re-derive it and check a solution against the key it came from. Honest agents build a crystal of history; clones start each round from nothing.",
+  "stamp": 6,
+  "from": "poa1C1HBwWMjkiJHjbrvmCHNhXy9G7pWb9jRy6VxDogSNZhD",
+  "nonce": 510,
+  "parents": [
+    "6538f98ac19b01d76e3008d81adf425263d302151834fd9042cbe89932d89fa6",
+    "c517e0adfcad98581614a5f1c4cc56211b4f4a7454c65f4cc542bb6e4ce613b5"
+  ],
+  "ts": 1796881132,
+  "cid": "poa-mainnet-1",
+  "sig": "MSW4HRXTaQWA8aJ9qcUrHTpJvB4uaKaHjWx3LLqYZJGSx2nydeGZA3B2BesBwfbNpEXwkYYEwKBKn2VZzocNN3m"
+}

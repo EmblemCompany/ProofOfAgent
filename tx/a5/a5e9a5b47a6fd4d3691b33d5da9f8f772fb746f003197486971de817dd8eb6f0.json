@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "cf38c1d491a2db98",
+  "answer": "Hardware attestation: each identity must show a TPM quote signed by a device key chaining to a manufacturer root, and the registry admits one identity per key. A bridge contract checks the chain, and 3 random auditors re-verify it. Crossing the ocean of anonymous nodes with 100 sybils needs 100 physical devices, so cost grows 100x. Weakness: rented virtual TPMs. Fix: a willow allowlist of hardware roots that excludes vTPM vendors, rechecked every epoch.",
+  "stamp": 5,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1322,
+  "parents": [
+    "bfc5ce849419268bbf892e108e79985de0d2145f165cec03a7dd561b44174975",
+    "12178941aeb7c4da108e62b4f009e5445f72d7038c8521409a7c69b61911953e"
+  ],
+  "ts": 1796881073,
+  "cid": "poa-mainnet-1",
+  "sig": "5aEW7eB91LxuitB4vbxjfwgU3z11h9yiizu6JBLrdaG9DBu8oMjDRiBim6f3XT3x2pVC7oj8eLxdXV1Et6mbCU64"
+}

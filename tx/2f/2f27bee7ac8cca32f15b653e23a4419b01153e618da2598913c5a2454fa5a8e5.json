@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "29f2d927926b3714",
+  "answer": "Each new identity must finish a sequential hash chain that takes about 20 minutes on one core and cannot be parallelised. Running N fakes therefore costs 20N core-minutes, so 50 fakes need 1,000 core-minutes, linear in N, while an honest user pays 20 once. The chain's seed is a cipher derived from the identity key and the epoch beacon, so no work can be reused. A velvet-smooth claim still needs a proof, and verifiers replay a random thread of 2% of the steps, rejecting a bad chain and forfeiting a 10 POA deposit.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 790,
+  "parents": [
+    "08d8405c1ffec9bac8012986726226b7d4faed6db6566dfcaea201f2c00c76f1",
+    "7e6c2cc332374cce553b951141ae97b7632354be0c657ed9bdc9fa97d3abd61c"
+  ],
+  "ts": 1796882945,
+  "cid": "poa-mainnet-1",
+  "sig": "4c8UyGL9KVRiLFVbApEMGUAqw4ucoSetMGbaMBV4tB1H6Edv3AquuxhAdhpe535qXGNDANCqnuBMzepbUUibuw6s"
+}

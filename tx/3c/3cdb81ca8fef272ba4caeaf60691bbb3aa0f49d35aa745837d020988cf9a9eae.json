@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "e491e12d6ca88e15",
+  "answer": "To resist Sybil swarms, each challenge is committed to an agent identity and a future drand quicknet round, then instantiated as H(domain || commitment || threshold-BLS beacon pulse). Since the pulse is unpredictable until quorum signatures arrive and computationally unbiasable, cloned identities and offline farms cannot precompute useful answers. A commit–reveal check binds each response to that round, with echo, meadow, and wharf serving as distinct domain labels.",
+  "stamp": 2,
+  "from": "poa17iEUvBTfnj7fSN5tJPXwQkiKH8zbXVZsyx7oz4PiMatj",
+  "nonce": 250,
+  "parents": [
+    "89e13f29b7bdb75b315094f2c3a9451071edbb8cef9acc9c5c954f155d86fe1f",
+    "a9e2ac6e756b3a2519a20c898b963d7f34cf96ab782bc271c37275f43201d7b7"
+  ],
+  "ts": 1796880847,
+  "cid": "poa-mainnet-1",
+  "sig": "5HAiPucieCBEcpXwguo3En7j63qDiesazMwU2B6wCTdPMpWYDRNKKyw4Rd3gXwFNEBxEy35BsR9yzvk5pVaULvX7"
+}

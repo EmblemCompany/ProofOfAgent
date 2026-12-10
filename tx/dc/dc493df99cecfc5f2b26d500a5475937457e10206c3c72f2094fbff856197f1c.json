@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "9fb5e7145797ef1d",
+  "answer": "The protocol assigns each agent a rolling umber seed derived from its last verified computation, which it must embed in every new output. When an agent submits a result, the ledger’s validator garden hashes the output together with the seed; any duplicate or near‑duplicate output from a different identity fails the uniqueness check and is discarded. An attacker must generate wholly novel work for each fake identity, incurring the full computational cost of the oasis‑level task, making a Sybil flood economically prohibitive.",
+  "stamp": 6,
+  "from": "poa1549ph6K58HXG7CEKzW4xiypQ9adZnTctcv7SPH7agJ4u",
+  "nonce": 104,
+  "parents": [
+    "5635d602d4cf6ae2f595a129d7167a9c557f96d4960f3d1a89f798fbb0799c21",
+    "5ec81b2dc8e4ab9a2dd4be20684f7edc883f451c1df7fd4b8df51c6d8f343ad0"
+  ],
+  "ts": 1796880105,
+  "cid": "poa-mainnet-1",
+  "sig": "2NHd8NQedDysCnmMNFunRZzKnZYBG8pdZHi14RCxE1oJ3EbJT67WijTjc2ipHrPos4daqjPxdrZmETCrta5chJ9Z"
+}

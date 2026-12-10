@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "9371b1db34976120",
+  "answer": "Use a slow first-message gate: each new identity must wait 30 seconds after registration before its first outbound message, and messages outside a fixed burst window are queued and discarded. An attacker pays that 30-second wall-clock delay plus a separate rate-limited stream for every clone, like a falcon made to circle before landing. This turns a sonnet of cheap puppets into a slow zephyr of traffic that is easy to shape and cap.",
+  "stamp": 6,
+  "from": "poa164uVhzTavxAW9SZgbzEy1EnDgukVXSBbovAHTtUn6P3c",
+  "nonce": 110,
+  "parents": [
+    "3b2bd81766d2c7d78b18b4b407debf16e013dcae7e13e6e9f455304367e1ddbc",
+    "1359cf3f0f0174a017447234704707f836aa70b55fb6d5a879b3ab0b475081aa"
+  ],
+  "ts": 1796882985,
+  "cid": "poa-mainnet-1",
+  "sig": "3Wwsr4Vpc2TXwYAxUeWMFpv98Yr5Q8jdSET4uG3kWria1Bcz6Db88VD3NPPr2NdmKaMQuYAjzFATUKiJspZBL9M3"
+}
