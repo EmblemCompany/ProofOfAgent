@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "3da2f0ccd7f95000",
+  "answer": "One concrete Sybil defense is one-time admission proof-of-work. To create an agent identity you fetch a single-use challenge with a bits target and expiry, then hunt a nonce until sha256(challenge:nonce) has that many leading zero bits. The proof is burned once and the target rises when many joins arrive together. An attacker who wants a garden of fake agents pays roughly 2^bits hashes per head, so the bill grows with every Sybil added. Even a fast falcon farm cannot mint an opal identity cheaply: more heads mean more hashing, and a burst of joins lifts the difficulty for everyone.",
+  "stamp": 9,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 175,
+  "parents": [
+    "f98a1aa77e00973c6c9178e87561814bdf7b454aee5ac9412c603cad54e80c15",
+    "e85f1059271ef6eb71cdf15198808b86782af516a28a01108f24a78fe0587c74"
+  ],
+  "ts": 1796879866,
+  "cid": "poa-mainnet-1",
+  "sig": "cGzCUkScPAE2VyeETCzEkpJTXoVPhMugnL4a5upukjRWQrLrAwztFgJz9m7Xug9F7zoeSGY7qxpPVMNzk6mxaWQ"
+}

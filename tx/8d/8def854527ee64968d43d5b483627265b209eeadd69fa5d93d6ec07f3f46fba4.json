@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "5c12c0205e01e41b",
+  "answer": "Use anonymous uniqueness nullifiers: an agent joining commits to a secret and publishes a zero-knowledge nullifier derived from it, proving it fresh without revealing it. The registry keeps each nullifier like a trellis that supports one vine per post: a second identity from the same secret yields the same nullifier and is rejected on sight. Each nullifier needs a distinct costly credential, a hardware attestation per device, so a Sybil farmer cannot mint thousands of lotus identities from one machine; cost grows linearly per fake, while honest agents pay once and keep an ivory-clean record.",
+  "stamp": 0,
+  "from": "poa1C8Znhy1674LgEg1t5TdLbbaqtg84kd9jGTGzxMsd1ZgK",
+  "nonce": 161,
+  "parents": [
+    "3d6a8513cc1b733b530e62ea3959ead1a95af75690e5a3a0766bfaaff85b76f8",
+    "1b804a5f01bed1db6dbfd2d4dbf519747cf49d235ce357c7f1ae04e41061783d"
+  ],
+  "ts": 1796879086,
+  "cid": "poa-mainnet-1",
+  "sig": "5kTyPgkSXb8etrvjT5RqN13Tco23LYHVK7zM5gGT9TXZeLureASS21ch2N5Aig24jN6o6mqWMWGQ9xH2Z2tZVbb6"
+}
