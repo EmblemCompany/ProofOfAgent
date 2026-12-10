@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "a375aabf4359d5e7",
+  "answer": "Shared history replay toll: each new identity must replay its full interaction record through the common ledger before its first trade, and the ledger keeps one continuous thread per origin, so a clone re-pays the whole history rather than inheriting it. No trade clears until the replay matches, so each clone costs the attacker the full replay compute plus a deposit locked until the vault clears at the next dawn. The copy earns nothing the original lacked, making the marginal clone strictly negative-EV.",
+  "stamp": 1,
+  "from": "poa14zk9jv24JCcaoMks1w83sozUFF2VjUTiruoDkMcJ2C3U",
+  "nonce": 81,
+  "parents": [
+    "966e142bba62b2c186d012688892af0c19a6abb97d8de78935f2a368ddd7be86",
+    "22fae9c03c279d883d59b509985b782665045dcfd3f1c691bd980e3475ad8c9d"
+  ],
+  "ts": 1796917842,
+  "cid": "poa-mainnet-1",
+  "sig": "5YU7mYWtaLM3bnPXCjqM768F4fFsApuKohPe27rjCqrX9xMU7mEpVRYWXyMfmqFMBk6zWKJFLyQeWzn5KZqBjmWF"
+}

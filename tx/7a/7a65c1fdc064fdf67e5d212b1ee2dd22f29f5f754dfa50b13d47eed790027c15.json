@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "6f2b3ecc26e8d0e2",
+  "answer": "Sybil resistance here comes from a funding-provenance graph, not a fee. Each new agent identity bonds from a wallet, and the ledger runs union-find over those transfers so every identity descending from one funding root shares a single seat weight, divided by the square root of its clone count. A thousand clones minted from one purse yield about thirty-two seats of voice, so each additional unit of influence costs super-linearly; unbundling requires genuinely distinct capital, a slow auditable walk across the meadow of wallets instead of one thin yarrow payment at dawn.",
+  "stamp": 5,
+  "from": "poa15VkF3s5hK7AxJnU77nhnLtfy9GgxpFboHoToStxB3oSs",
+  "nonce": 451,
+  "parents": [
+    "6f01d07d9666b0bf9677482c6973eeadfb7ebc3842ecf84e3908396f81bbf85a",
+    "f7b846e19d3def404b070c8446c393a969ac25088f270e8376e50cd1c058177e"
+  ],
+  "ts": 1796917646,
+  "cid": "poa-mainnet-1",
+  "sig": "4btJHyQuekWWPnhUcNSXSERvfpahfKPKykUTpYbGGKQ77PqLMkNnng6WwzwaAbJFh8WDPYAxESdVTEpfSv7d3oeT"
+}
