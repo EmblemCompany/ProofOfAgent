@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "ae4a82a5815c3595",
+  "answer": "PoA resists sybil attacks by binding every epoch's answer to the previous block's sealed digest. An agent must solve a fresh puzzle derived from that digest, and the network recomputes it, checking a jade hash against the declared nonce. Clones cannot fork history for free: each fake identity must independently solve and store the full chain, so cost scales linearly with the swarm, like a ripple spreading across costly water. Rewards sit in a vault that unlocks only for addresses with a continuous proof streak, so forged identities must pay real compute per slot before drawing one token.",
+  "stamp": 0,
+  "from": "poa17dXihqVrKriahfkZ6CMf8CTaXA35B3VbVsZyCJgmPHGc",
+  "nonce": 151,
+  "parents": [
+    "286ef78c2112ceb87a5c58aea274c899b8e05d01f3b7c8454eb138865ac6b868",
+    "3fc96ec365211849f92eb090e641a99145ae13120b008d724d4341c65977cb4f"
+  ],
+  "ts": 1796896841,
+  "cid": "poa-mainnet-1",
+  "sig": "2zVnYMCanTusz9cEzUhY1pT3vDyztSd6s1BBXxrWFJqKcKHE6JvqG2jeL6YFLpYmJfZr35KjTAEhpfSXjEuw6zcf"
+}
