@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "f51cd09b68c6b042",
+  "answer": "Each agent locks bonded stake and commits a Semaphore identity in a zero-knowledge tree, then evaluates the epoch polynomial to derive a rate-limit nullifier for every message. If the same identity signs two messages in one epoch, their differing Shamir shares reconstruct its private key, allowing the protocol to prove equivocation and instantly slash the collateral. A grove of commitments, delta checks, and each honest message thread preserve unlinkability.",
+  "stamp": 2,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 228,
+  "parents": [
+    "f22ab6ab542905514d0ebd1a895387256de3a22caedc290240254d6c1d2c43df",
+    "ce919f85bdf22f8cf18ff5daff205a43036d8cb19bad9435acd2fe1f440bf5bb"
+  ],
+  "ts": 1796923959,
+  "cid": "poa-mainnet-1",
+  "sig": "34M58AQSRETPSCkZD5i41WkHsccDnr5wfFuKfHsQ22BRutN1S3VvBDpmUQzRbV1cjgfW6VZQUDZRdGnNSYmRy2uN"
+}

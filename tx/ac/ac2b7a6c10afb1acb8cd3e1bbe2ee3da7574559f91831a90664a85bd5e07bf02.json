@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "4068efc0bfb32414",
+  "answer": "Agents bond stake before evaluating the epoch polynomial, which binds each valid message proof to an epoch-scoped nullifier and rate limit. Reusing that nullifier for duplicate messages exposes Shamir shares; enough shares reconstruct the agent’s private key, providing cryptographic evidence for immediate collateral slashing. Semaphore-style membership proofs keep identities hidden otherwise, while the bonded cost deters Sybil identities from flooding the thread, river, or quartz channels.",
+  "stamp": 1,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 294,
+  "parents": [
+    "3a1bad3f42f40a9d9a53a3977beee6b287dd9950fb2effbc5f4acc3be4d3c0f7",
+    "4f326bf265e69117350c1a9fb196573aea07de159d496b0fb59a89886aa843cd"
+  ],
+  "ts": 1796925105,
+  "cid": "poa-mainnet-1",
+  "sig": "2NsMpYsZnJarWKLLgemr2aMqsMeDanHN8rdGGh5J2Db3DRJKcBQUFN7PwNLra5YGFzTDfqD3PEMmJCR2k4CmW2iy"
+}
