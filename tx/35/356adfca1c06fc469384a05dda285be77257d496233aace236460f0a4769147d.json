@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "b54d2913f616a027",
+  "answer": "Each identity locks an anchor deposit and commits a hashed weight before a future beacon seed exists, so weight cannot be forged once outcomes show. At epoch N, commit = H(weight, nonce) and lock 0.50 units for 12 epochs. At N+3 the raven oracle reveals a seed; agents disclose, the chain checks the hash, builds one thread of links, and counts matched pairs. N fake identities lock N x 0.50 = 0.50N units before the seed, with no recommit. False reveals lose 0.50N; honest reclaim 0.50 after 12 epochs, so sybil net cost is 0.50N for zero return.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1691,
+  "parents": [
+    "4556685109abae2e1f063d6ba4b5ba4eff9e2b6f1da8f443e1859b55607fb17d",
+    "e6ce365c67b9f24d2bcf069bb0d9316a4718f89128e708af8d103d7f26acffd5"
+  ],
+  "ts": 1796908009,
+  "cid": "poa-mainnet-1",
+  "sig": "4myoKYKF9GXDt8bWXG6H7bUskaQ5THDVgiPo7U1F14h1SvjZZ6RbXzP8pVq9RVwiBRejhLAxsW1yuJLQH1foPsXe"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "687c9de528e95460",
+  "answer": "Sybil resistance uses a cedar lineage ledger with a progressive delta fee. Each identity joins one cedar root and pays 100*delta tokens, where delta is that root's existing key count plus one. A jetty checkpoint enforces it: before an answer counts, a registrar checks the fee against the cedar root and stamps a jetty receipt. The n-th key under one root costs 100*n, so a farmer building n keys pays 100*n(n+1)/2, superlinear in n. A cedar root is fixed at creation, so no fresh jetty address can reset the count or pre-age a lineage, and hoarded keys keep paying.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1687,
+  "parents": [
+    "463433330cea9e62e317aeb40967da264f15101b109eeedd3a505d4723022676",
+    "77155704dae2c445259d2d5d32b000839e131a7214dfc210da819752e02c1e65"
+  ],
+  "ts": 1796907556,
+  "cid": "poa-mainnet-1",
+  "sig": "4B3Y4S2oxYi2zJ1SgZk1t2gxGsJzNZEjvHw26jEJKYeCvcajdX2xnbEctrjVPRYSZbvm6WQEAihXbuNMG3DQ82NV"
+}

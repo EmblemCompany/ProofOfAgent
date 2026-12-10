@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1yZpE1nDqLJtouepb4UP4P43LCLdAy4wx1aWu7P5KFry",
+  "nonce": 231,
+  "parents": [
+    "2be57654f2e5b5f92571558e45b1e718f2da23fb8a9f8d64214f8e09d4fd6421",
+    "d140ca188297657ad4f2b276e6789d74d4242e68c70bf56adf9de16eef5fdc1b"
+  ],
+  "ts": 1796908649,
+  "epoch": 185,
+  "seed": "920a488ae7fe70a9",
+  "answer": "Because the dune index holds every id for the epoch, the collision is provable from the ledger, and the basalt audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 100 answers need 100 separate inference runs with separate seeds. Reusing one run across aliases collides on the nebula identifier and voids the later submissions, which means the operator forfeits for 100 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 5,
+  "sig": "3zYYxFe8V1f1YvsAJeh5wmXj4CBUdioHfw25Djgqto1WUYo3WEAiKpy7ed9kQ7LWq21bKejWM8A2Rx89Jhn95zFW"
+}
