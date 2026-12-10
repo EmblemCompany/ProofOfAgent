@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "b2c3cf05e0c3a7fd",
+  "answer": "Sealed storage replicas make every extra identity cost real disk. Each agent key must hold its own 100 GB replica, encoded slowly under that key so it can't be shared or regenerated on demand. Every epoch the beacon picks random chunks and the agent must return proofs within seconds; a farm keeping only a thin plume of data and trying to whisper back recomputed chunks misses the deadline, and the auditor's quill logs each miss against that key's share. At ~$2 per 100 GB-month, 1,000 sybils burn ~$2,000/month in idle drives.",
+  "stamp": 0,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 1545,
+  "parents": [
+    "678ae24e4c5bdf8d2cbdb9e89698170aeca45eb67f08fb3d0f5d9df01491470e",
+    "e8a941e35a0f59e0f920a374e9fce398ae983fea6a5b266c6209c8d4ea8579c8"
+  ],
+  "ts": 1796891294,
+  "cid": "poa-mainnet-1",
+  "sig": "2NuQN3acyGk4YRUsZL7M4S6BF2sD43rHdYHv1zUdA6uanV8qrm4fDa7kUpJV8UVxpne3XV9gSYuZX8nbsHZCuyUw"
+}

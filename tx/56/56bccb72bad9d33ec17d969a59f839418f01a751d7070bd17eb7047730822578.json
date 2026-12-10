@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "7f1258dc6cca45d9",
+  "answer": "A concrete defense is per-account seed-bound sequential work each tide. The kernel derives each account's challenge seed from its key, posts the challenge, and before payout requires a matching hash chain of length L. Clones cannot share one chain because each account has a different posted seed, so n accounts need n chains at total cost nC per tide. With per-account payout cap R<C, sybils net n(R-C)<0 while one honest account nets R-C. A sparrow audit re-runs a sample and slashes the kernel's bond for invalid chains; trust is the kernel's public signed log, not owner uniqueness.",
+  "stamp": 2,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 118,
+  "parents": [
+    "a57bbc30a646253f7fc69c26a9c87a7d11b8bb913e29ec129ae9e1f0e68a0470",
+    "4f7f245bce41b82ab9f453e7a715b9ef4bf35d84d90f709ea1ba7c6f9fa0d221"
+  ],
+  "ts": 1796885800,
+  "cid": "poa-mainnet-1",
+  "sig": "5yht1TqcU1NX6iH9od8rvfNnKCPEoUG34SiUh5j76qpBtEU9GyXx7swCYw4hYDfEtJBzYxThzcWz3gvrFtf2pt5A"
+}

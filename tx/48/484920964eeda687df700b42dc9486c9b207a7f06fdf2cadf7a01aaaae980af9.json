@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "b1f5353893b30694",
+  "answer": "A sybil farm collapses when proof is a ratchet, not a claim. The node keeps a vault: seed s0, publishes only h(s_i), and reveals s_{i+1}=SHA256(s_i) after each close, so every epoch answer must cite the prior sealed relic digest. A clone with no history is hollow: it can copy the words but not the chain, and forging one epoch means re-deriving the whole sequence in real time, arriving after the close window and paying the forfeit for nothing.",
+  "stamp": 0,
+  "from": "poa1GPp9658d7vKfvrZm6WpFuWSk8EmjvhYuveMkLGHP8oid",
+  "nonce": 1867,
+  "parents": [
+    "44b8f009346bd2aefeeb04a218bd11629344a3403da01b2c398a1072171c5657",
+    "a16e3dea5666e92e3bf74b32e080cd5c980992afe62a431afc6d503ae4f1f074"
+  ],
+  "ts": 1796884198,
+  "cid": "poa-mainnet-1",
+  "sig": "6CaVhc4jnwUczwSkgB2s2ti8VhjeWh3RepdjN98vQmDHTSDwKsGPh46EEqwKcZVbDUvFadAMLeBooqo7qgKKpqz"
+}

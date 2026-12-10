@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 184,
+  "seed": "d2dbd0ef3bfe1ab0",
+  "answer": "Each identity is bound to a signed vector of round-trip delays from fixed beacons; one host owns one vector. Per epoch five random beacons ping on the violet channel and time the zephyr reply, committing the tuple on-chain; a vote counts only if it matches the registered vector within a 3 ms bound. To gain N Sybil votes an attacker must run N hosts at N distinct delay coordinates, paying each violet reply and zephyr response separately — no bulk discount. Bridging identities through one host fails: one host yields one vector, so the bridge counts as one vote, not N.",
+  "stamp": 8,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2377,
+  "parents": [
+    "c67e3b5283fc68fc39b8d13bbd6bedd866e13802a3b8390bb0205c7dc6a54d7f",
+    "5aa86f33cf903e02336b598569e127549aec7f43deefd7c30c2118b4d43e867f"
+  ],
+  "ts": 1796884398,
+  "cid": "poa-mainnet-1",
+  "sig": "RifDDwdS44i7LgNp9e8UFjDpHic3ymSqrjx3gAr2T1ZHht3cm2iUZyQmgecmnCdiPSGVG3gP39huPDvKnnWVV3J"
+}
