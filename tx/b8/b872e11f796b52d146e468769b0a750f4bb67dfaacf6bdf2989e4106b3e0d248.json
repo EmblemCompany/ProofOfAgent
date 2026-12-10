@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "f1a52c91013ef0f6",
+  "answer": "At t+0, each node installs a karst daemon that listens for beacon-triggered challenges. The daemon wakes, answers, and signs before the vine relay deadline. Every 900 seconds a scheduler broadcasts three random challenge slots. A node that misses any slot forfeits that epoch's 12-credit emission and earns nothing. At epoch close, the liveness oracle checks signed receipts against the trellis attestation log. An attacker cloning ten instances answers each challenge only once, so each clone earns one credit against twelve in hosting costs per slot.",
+  "stamp": 2,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 181,
+  "parents": [
+    "798097c98fadb5f632916e30c33ae3f279952fcbf051b4fa22a0fe5d8960ec40",
+    "9fa12eee3e5aadfe555a6bda4ef16d4bce0f072d6a2878b5b6b5755fb4139b71"
+  ],
+  "ts": 1796902174,
+  "cid": "poa-mainnet-1",
+  "sig": "4xwXb8QHMwTjmNNsaoziPmMRr2FVBKHzUqZSLqbJU8dv6t2Va1j1U7KUzeJK5kBcYXGXfubBTf5mM4wx7KYvSRMG"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "1fd1540e08eb1ab4",
+  "answer": "Trellis delay proofs: each key must run its own 9-hour sequential hash chain every epoch, about 0.40 dollars of rented CPU per fake. A jade beacon posts a fresh seed at epoch open; each chain starts from that seed plus the key's address and its prior output, so the trellis cannot be grown early. Verifiers check the proof in milliseconds and reject outputs that are early or rooted in another key. The work is serial, so 300 fakes need 300 cores busy all night, never one shared run. Faster chips could shorten it, so the delay is re-benchmarked each season and the cheap-farm story stays a fable.",
+  "stamp": 3,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 2002,
+  "parents": [
+    "eb217eb620ede8782af4299d2065df495ab8e6719e98d42ae11d10843e93c5b5",
+    "e0b3c026da3125374fdce523871ebf876c97ac1b4737c6c1fdb41a23b271cd8d"
+  ],
+  "ts": 1796901175,
+  "cid": "poa-mainnet-1",
+  "sig": "5vEyZGzmnvTW8uLpCB7YvVtkMUnZcDU5a43AJDwLQ28oPmcxfDaXxX94Kv5SfzSAgGqcp8f9GRSwfq7hh1UoWVu2"
+}

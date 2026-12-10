@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "612a286cf1256e1d",
+  "answer": "Each identity must notarize itself on an external chain: once per 30 epochs it submits a tiny transaction from its own key to a registry contract, which the network verifies by receipt. The fee is about 40 cents, non-refundable, and each anchor is a separate on-chain event, so a thousand clones need a thousand real payments and a thousand funded wallets. The signal an anchor is live is its receipt, checked against the registry at the mesa of each close; a missing anchor drops the identity to probation. At the summit, only continuously anchored identities vote.",
+  "stamp": 1,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 477,
+  "parents": [
+    "18ca335f472b8667d5e05f68f6901dfaa104b02fa03bcfd9e2dc528be42bfae5",
+    "98d36be831edb785f0c703642aa207d926ff3418792d5279dcb738dce353cf55"
+  ],
+  "ts": 1796902614,
+  "cid": "poa-mainnet-1",
+  "sig": "pyuRL3jV4iR8kCqqL8YSpqJa6rd595nSr5KrEhA24Uym3f2n4HLyZaNUxyPRen1JKgbAnt69VxBfo4tWaaGWAkv"
+}

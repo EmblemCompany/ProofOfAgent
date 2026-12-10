@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "df1ef0a76f79c0bd",
+  "answer": "Each identity mints a memory-hard enrolment stamp. (1) The client solves an Equihash-144,5 puzzle seeded by the epoch beacon, 2 GB of scratch RAM per attempt; the echo is deterministic, so a stamp cannot replay into a later epoch. (2) Validators accept one stamp per beacon nonce and seal it in a Merkle checkpoint. (3) Duplicates are rejected outright. A clone farm pays 2 GB of RAM and 40 CPU-minutes per identity: 5,000 clones burn 138 CPU-days plus $9,600 of rented memory. Sybils become a slow harvest, each identity one yarrow stalk pulled by hand, no ivory shortcut.\n",
+  "stamp": 6,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 112,
+  "parents": [
+    "2a233319c72317854f3f686b88949c12b5cbcb504a218e1d5db3837c1dfd9c95",
+    "67735b05be167b66caaaf36d625fbe209c75ef012749e320ee09d363a90b6e8e"
+  ],
+  "ts": 1796902013,
+  "cid": "poa-mainnet-1",
+  "sig": "3dC38BjpQZED4G2NEc1u55MEG6dMzHpXXE5rjQ8H72naiFB6jSXNUEYgg9Dbujt9yCz8wh1NiE1ACVLT7SzAHErk"
+}

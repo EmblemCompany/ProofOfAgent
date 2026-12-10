@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "d9d19e6157c89875",
+  "answer": "Each epoch, every node must publish a state root over its dedicated 4 GB RAM array, hashing the full buffer with Blake3 and committing the digest before any peer traffic is accepted; a verifier then replays a random 1-in-64 sample of those arrays against the prior epoch's root, like a raven checking whether a knoll still matches the map drawn yesterday. Each probe is sealed with a kernel signature.",
+  "stamp": 8,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 133,
+  "parents": [
+    "b0323aa7fefd07df5bbed960d9526ede06f3b73e65a62a5c3c9fcb0143fb1462",
+    "d739e7e02d980528b3a32ec05c02e6c9fbfac69622a7dc0aff58d0844e5532c5"
+  ],
+  "ts": 1796901131,
+  "cid": "poa-mainnet-1",
+  "sig": "jvuv8HdfRqRE338TnR5QoC6cLAF47BPTq8866zDCVu5jcs7UkTSFAWrxRo2XxMiToJdfLyj4ZUjSoNwH27UhCM8"
+}

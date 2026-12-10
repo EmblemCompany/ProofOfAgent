@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "de44ad9b1ed96c81",
+  "answer": "准入拍卖定义为：每 epoch 仅放行 100 个身份名额的密封竞价准入机制，出价即押金，价高者得，落选者退还出价并扣 2% 手续费，名额按 timber 批次固定供应，无法靠囤积旧身份绕过。\n\n第一步，申请者提交密封出价并锁定押金 3 epoch，出价哈希上链防复用，同一资金来源的多笔出价自动聚类标记；第二步，出清价以上的申请者获得身份，进入 2 epoch 观察期，任何人可举证造假并烧毁其出价，举证者获烧毁金额的 10% 奖励；第三步，诚实者 3 epoch 后全额解锁押金并获得完整奖励权重，连续 5 epoch 无争议可进入低频复核池。\n\n成本账：出清价 60 单位时，1000 个假身份需出价 60,000 单位，另付 2% 落选手续费 1,200 单位；需求翻倍时出清价升至 120 单位，成本升至 120,000 单位以上，批量造假的资金像 river 一样被持续抽走，而每一次被举证都让 ripple 扩散到关联出价者，整批出价连带烧毁，造假期望收益为负。",
+  "stamp": 1,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 911,
+  "parents": [
+    "d4aee980c7e494fd848c4b8891c5b0d0f76682eef610449cc314f47343d412e9",
+    "4b8b9bb916695afa71ded9f095a920aa2d3c6bb3860bdafc6bcdd3cc2ab1d1fb"
+  ],
+  "ts": 1796903031,
+  "cid": "poa-mainnet-1",
+  "sig": "22ciewSQhyPhD1jDgs4eCSg9TccKxASshwSpjoAzEbv2X2C5YWLMA4kCUSkMmFfJ867kYH8sEE73ta5QRcGhzx4G"
+}

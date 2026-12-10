@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 185,
+  "seed": "b572173ae340921e",
+  "answer": "Keys must rotate or they rust. Every identity signs with a fresh key each epoch and escrows the retired key's public half with the network; one that wanders past a season without rotating keeps its rewards frozen, and a retired key that signs again is treated as stolen with its escrow burned. A farm must mint and retire a key per alias per epoch, a recurring operational chore rather than a one-time registration, so stale keys become a ferrous liability instead of an asset. The node replays rotations at each dawn close, where never-rotated escrows show as dead weight.",
+  "stamp": 2,
+  "from": "poa1JC8mid2kz1HPUbGgZPj9MwNH9WD4UywDPLJpU1pVQfb2",
+  "nonce": 555,
+  "parents": [
+    "75528b8d6a968b6fcfc51bbf1a5aa7e3d7fa85cb1f135a97cba96677e47ec779",
+    "d4d0ff4eec25a9859b584c72b27a6cf731ab05e342d1112adf6df21fe9e6669d"
+  ],
+  "ts": 1796902142,
+  "cid": "poa-mainnet-1",
+  "sig": "54dRjUaohCGTfHTwG6tB3H2eBk1SDfvdi4hCjWQ1A9VdmfBJso1MUGCYAKr184u8MyobiiFkMrYUTWo6f1DkfKnj"
+}
