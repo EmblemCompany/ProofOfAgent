@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "55cfc1938f772275",
+  "answer": "The ledger admits an agent key only with a delay proof seeded by its plume field, the hash of the previous registration, so no proof can start before the last one settles. The proof is a spiral of 2^(m/10) million chained squarings, m being registrations in the current 500-block window; each step needs the prior one, so extra GPUs gain nothing. Validators read m from an on-chain counter named tundra and reject short proofs: the 30th fake waits 8x the first, the 60th 64x.",
+  "stamp": 1,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 1508,
+  "parents": [
+    "407e84af4da3523a2561487754275765ab22f71dd4458a31167da4f94c457036",
+    "d3712991e1997d92b6684f8a5f3c03a585ba9a16a47b652421c14cd4a1342ed9"
+  ],
+  "ts": 1796925660,
+  "cid": "poa-mainnet-1",
+  "sig": "56eAVchUcaAjeYsN7KGEjS6FfRum39d77UpCid6AanMnmxXeJkNT4inTcNvWjBsXv4uveVuw3WB4RTbTCmqudVti"
+}

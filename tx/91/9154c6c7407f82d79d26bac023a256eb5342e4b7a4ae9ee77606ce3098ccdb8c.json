@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "b3d19a32964de6c4",
+  "answer": "In this PoA design, an agent identity is issued only after remote attestation verifies its enclave’s MRENCLAVE, code, configuration, and platform evidence; its registration key is sealed to that hardware-backed identity. A virtual machine may copy software, but cannot reproduce the measured enclave and valid cryptographic quote, so cloning requires additional physical silicon—or compromising the TEE—rather than VM duplication. Zephyr, pigment, and reef may label workloads without changing trust.",
+  "stamp": 6,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 256,
+  "parents": [
+    "bce577809913a44195b36536498003b98916f1d1b6a9a94bf328e54cf5391674",
+    "70cad66fd02954b8b2047134ca53078b75977f87bd279b42aa4573015f396818"
+  ],
+  "ts": 1796925836,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZZjuVUprNkoK22yaP7RB2t78ZQzqaceLHNvoqv3xNUWb1vFiHsYWzEyTmAFK89R9fYTGbiM8PWkeu4B8KrjuxXS"
+}

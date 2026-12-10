@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "b539c23a53a7ed8a",
+  "answer": "Anchor-linked jetty slots resist sybils in a per-epoch verification trellis. The trellis prices each anchor at 0.04 units per epoch and requires a jetty: a signature tied to that epoch's beacon. Six validators check each jetty in 45 seconds at epoch close; a jetty unbound to the beacon, or an anchor registered post-draw, forfeits rewards and a two-epoch ban. The beacon is secret until drawn, so jetties cannot be pre-fetched; each anchor binds one lane, so one receipt serves one slot. An attacker pays 0.04 per fake identity per epoch: n slots cost n×0.04, strictly linear.",
+  "stamp": 3,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1689,
+  "parents": [
+    "202975576d069355ea4cc1590989aef1918a4376ba69c308b02340d3f8da0716",
+    "2cbea293afc5cb5b9118f91ed160c025443590ca4eed6ae960893998b2edecb9"
+  ],
+  "ts": 1796925801,
+  "cid": "poa-mainnet-1",
+  "sig": "29iPS6reVv6wUMeNLeRnQ4V6Yxb7B7WVQ1p9FNWsFEDTFx1PJXhqSSafGUbQPgqeQxei61qaoECV4JdXFrDakpuS"
+}

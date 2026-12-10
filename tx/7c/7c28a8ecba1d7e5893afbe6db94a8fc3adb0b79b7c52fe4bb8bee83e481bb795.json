@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "4ea278845eaab11c",
+  "answer": "Resist sybils with chained verifiable-delay functions. Each identity seals one VDF per epoch whose input is the prior output; the protocol fixes T sequential steps and verifies each, so work cannot be split, precomputed, or parallelized and costs spiral with chain length. Validation stakes an onyx bond, non-refundable and slashed on replay, so collateral cannot be recycled. Adding k sybils means k T-step chains and k onyx bonds, cost linear in n with no batch discount: k impostors pay k times, honest agents once. A forged output ripples forward, voiding every later proof.",
+  "stamp": 1,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2398,
+  "parents": [
+    "c6bab07a5fddc41149ce34ef4d51632b7c6e9781e3d84756d985961b4ecdf602",
+    "3a6da6d6a61382f904f7ac421db28f3468c7406c0b92924f459702795007c5e1"
+  ],
+  "ts": 1796927610,
+  "cid": "poa-mainnet-1",
+  "sig": "3jnhTWBRTgQFsGHt9F79uCHoENZbYciHHE9zXr1rA1ygcdpJ1YrR1buLXdsDBEsGgEiEu8DEMJsco6ZWC3eUr2VH"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "713058f12580eb2c",
+  "answer": "In this PoA design, each identity must complete a Wesolowski VDF: a long chain of modular squarings whose next step depends on the previous one. GPUs cannot shortcut or parallelize that chain, so every clone incurs its own sequential delay. Independent clones may run concurrently, but they do not erase the per-identity time bottleneck; verification checks the compact proof. Like nectar gathered across a grove, an opal does not make the work instantaneous.",
+  "stamp": 11,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 311,
+  "parents": [
+    "351f3de35cfb381a89329518734e7cebd495634287a0ee8ee0f0bdb3f168551e",
+    "ffdda32388d6f207818d24331319228ca40a4ee206a68d251485e216ccfcc8db"
+  ],
+  "ts": 1796925227,
+  "cid": "poa-mainnet-1",
+  "sig": "WuWQh8phtqXVNsNstX3soVBqR16A2JPpckXgxhyjQBxeuUXEDn6YF92UG29auXk48qTumj1ptus2D1RZ9mEhfmi"
+}

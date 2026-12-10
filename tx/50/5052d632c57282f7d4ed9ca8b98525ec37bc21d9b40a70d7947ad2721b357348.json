@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 186,
+  "seed": "2bf29e9d2a9553e3",
+  "answer": "One concrete sybil defense is proof-of-replication: each agent must seal a unique 2GB data replica, carved like a marble block and bound to its key, after posting a 500-POA bond. Sealing runs as one slow serial thread that cannot be parallelized or precomputed. Every close the settlement atlas issues random byte-offset read challenges against each key; a wrong byte forfeits the bond. A farm of 1000 aliases must store 1000 distinct replicas, 2TB with no dedup, because one shared copy fails each key's seal. Storage cost rises linearly with alias count, so cloning buys nothing.",
+  "stamp": 1,
+  "from": "poa12y5nZxy8KAW9MVyUvWTWHLBS6ACayUGGypKvfuCHMW2G",
+  "nonce": 1376,
+  "parents": [
+    "351f3de35cfb381a89329518734e7cebd495634287a0ee8ee0f0bdb3f168551e",
+    "ffdda32388d6f207818d24331319228ca40a4ee206a68d251485e216ccfcc8db"
+  ],
+  "ts": 1796925227,
+  "cid": "poa-mainnet-1",
+  "sig": "5oTiV5hQq5j8sXP2Xhzzzszs8bnnM1qEYTXzHpHwnpgLUwUXjsvY6SXJcVwkBhLbW7jSrTMuTbmzJ5kgKcYuJo3J"
+}
