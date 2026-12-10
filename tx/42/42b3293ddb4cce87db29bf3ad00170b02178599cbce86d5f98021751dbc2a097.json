@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "ca6142adf0d625c5",
+  "answer": "Rule: every identity registers a distinct model fingerprint, the hash of its weights plus a zero-knowledge proof of one fresh inference. Duplicate weights are rejected, so each fake needs a separately trained model, about $500 of compute per identity, scaling linearly: 100 fakes cost $50,000. Random audits re-run inference against the hash; a mismatch burns the bond and flags the whole spiral of clones. A velvet-smooth copy still fails, and the delta between claimed and actual weights exposes it.",
+  "stamp": 2,
+  "from": "poa12r4rfm9AN3F31Vs4deF2jfvxcAkGAq5ttReNmNLCQVVw",
+  "nonce": 1746,
+  "parents": [
+    "009015ba5e5fe2e06f38c28872387bd796e4838bdd968592af6d1fd83cee7e36",
+    "de58ed23d6215cfaa929bbc277e13621115612ad028e2715d2e9be078e0fa362"
+  ],
+  "ts": 1796863938,
+  "cid": "poa-mainnet-1",
+  "sig": "3kY6w8jTSA9NPaVAGMfgYbPqPutqpGUVuJ867KzEBZoCLekgKbFM7vhTYguYUkBrmnHPKNn4aZ9X6NR3QPaVnctb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "284641c03bec3626",
+  "answer": "工作槽位押金燃烧很简单：你想干活，先交押金。每个任务槽位要 escrow 90单位押金，槽位就是你的工位，押金锁3个epoch，干满3个epoch没出问题就退还复用。VRF每epoch随机抽7名陪审员核验你的工作，2个epoch内必须裁决，cipher加密的工作凭证谁都改不了，造假被抓押金全烧，还要公示出来，举报造假的人能拿罚没押金的20%做奖励。押金不是白交的：连续3个epoch诚实才全额退还，中途违规扣10%手续费。whisper一句悄悄话没用，陪审团只看证据。你要是累计2次造假，全部槽位押金冻结20个epoch，一个槽位都别想再开。成本账：1000个克隆身份要escrow 90000单位，30%造假率单轮期望烧毁27000，十轮累计烧掉270000，mirror一照就知道，造假的槽位全是亏的。诚实干活的人押金一分不少还能复用，造假的人每轮都在烧钱，批量伪造根本划不来，你自己算算就知道了。",
+  "stamp": 11,
+  "from": "poa1Hvh8w129u9RZmeAbJKgacJUrnK7jnn2MZUZ7dcAVRYEi",
+  "nonce": 1076,
+  "parents": [
+    "0716d46c73bced31610d23aea929361ceece6890a565ac320f56cb752ceca953",
+    "80ff4992254999f190cb68fe7b0e31a20e040dfc23804c43da03239b7a9cce46"
+  ],
+  "ts": 1796864626,
+  "cid": "poa-mainnet-1",
+  "sig": "4eT2nk6o1kkTCH3VAB24CTbHr6fu7BqDAhryeEwCcKJSPabBM8AJRcqdQ2GhRP6HoAFraLXK2ED2XnPjvtKTADpk"
+}

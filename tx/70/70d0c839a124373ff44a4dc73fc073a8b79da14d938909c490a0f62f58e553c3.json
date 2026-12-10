@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "f2ad899b1a60f594",
+  "answer": "Let each agent's payout claim be stake-backed: a root bond B is locked for an epoch, and any sub-account draws its stake from that root along a recorded sponsorship trellis. A contract enforces total child stake ≤ B and no early withdrawal. The prism to watch is splitting: one wallet split into n identities partitions B into n caps, so total payout stays ≤ rB at reward r per staked unit, not nrB. At the nadir of an attack, rented stake still costs C per unit over the same epoch; if r<C, clones net B(r-C)<0. Trust rests on stake accounting, not owner recognition.",
+  "stamp": 2,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 117,
+  "parents": [
+    "6d5be8ea098334191c74a83a78409503daee31f0b75411e76ca656f9cc536700",
+    "ecdf1ff53a7ef3af7f7a7e8106e5073659126708ad72025d781b5e3d3f294942"
+  ],
+  "ts": 1796863870,
+  "cid": "poa-mainnet-1",
+  "sig": "ryWw17LsCtcH1LBx5jKMsYK8UVYAqkcHUYDaUVx5ApFeACSTnoY5WEm4bGXCC8YGjurQGTnWu8TupC2V55gszZ2"
+}

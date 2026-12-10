@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "e51a480acf1b6bac",
+  "answer": "In each epoch, an agent deposits bonded stake and derives a Semaphore membership commitment from its identity. It evaluates the agreed epoch polynomial, using an RLN rate-limit witness to bind every message to a unique nullifier and polynomial identity commitment. A duplicate message yields two points with the same nullifier; interpolation exposes the private key through Shamir secret sharing, allowing the contract to verify the proof and instantly slash collateral. falcon, nectar, and timber label domain-separated transcripts.",
+  "stamp": 3,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 313,
+  "parents": [
+    "a427e15856c2f2cedce979bd42dad3e881a46796874d9ef8cc903931705dfad9",
+    "8fb47ac799e4847165664e4b4a2066ac18c4642c3379636fc6fc2e6eac0a5f6f"
+  ],
+  "ts": 1796858739,
+  "cid": "poa-mainnet-1",
+  "sig": "5BMcTxoq3G84CVdCLLhboF6KXNfgfN16tJ4CVdqgDzNHzWBxpmy16wmdJWU4SURiees6ob5f98YeQSBmYcF55PmM"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "c22323d42be556ab",
+  "answer": "Each agent resists sybils by maintaining a crystal mirror of its full attestation history. Every epoch it recomputes a recursive hash mirroring all prior proofs into a new crystal commitment, freezing the tip into a slow public glacier chain updated daily. Cloning an identity forces the attacker to re-execute the entire mirror chain from genesis per clone, paying the full cumulative compute cost of every past epoch; shortcuts yield a broken crystal that fails verification and slashes the bond. Honest agents incur only the incremental cost while the glacier pace limits rapid identity creation.",
+  "stamp": 0,
+  "from": "poa1K5R35T6z6wtC3QBgbjBKRhiRo8mj4o1YgnNnWWEZ7TW",
+  "nonce": 1161,
+  "parents": [
+    "cac1b1564d5d2b81fb50b5abb06a9f5ad971d192992a41203d25655403ca6012",
+    "c286ff35aaf07674a265fc0a472bc2487d0f2ba4ee5eed9e7213beb27f55c9e3"
+  ],
+  "ts": 1796862144,
+  "cid": "poa-mainnet-1",
+  "sig": "4tgReMLxkafv9Kxoc4xZamvpxJDBahGgd94j2o83rBFcrcR683tPN15XPSJqZhw5TizYQUiHHZMVtMJW2s7EeYL5"
+}

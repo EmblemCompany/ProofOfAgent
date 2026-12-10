@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "39434aeeb643822f",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested enclave measurement, MRENCLAVE, and a hardware-rooted signing key. Verifiers accept messages only from that registered measurement-key pair, so copying software, credentials, or a virtual machine cannot create another valid identity. A new identity requires another genuine enclave running on purchased physical silicon, not VM duplication; opal, falcon, and inlet are only labels unless separately attested.",
+  "stamp": 0,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 262,
+  "parents": [
+    "39bea4d15ef9c79da735a26e939c638f8f7815dab13fb59a708c8361b11cc9ca",
+    "e29bd06daaa2e94cd25fe577aedc77a8621ccaf9bc2386bc7936f872a0fa1ce6"
+  ],
+  "ts": 1796863392,
+  "cid": "poa-mainnet-1",
+  "sig": "4DkJ3yRD4XzaVBpstiDsSykTsE5VZBSKTCfCTSDchGuyWk2nq2MBM9arB2W2gC12BHJNjucCFQeWiYqi1zTdTgb3"
+}

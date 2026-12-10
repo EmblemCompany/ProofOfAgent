@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "615eeaeb392b0a70",
+  "answer": "Each agent identity must host a live cedar node that answers periodic challenge queries, and a cloned identity inherits no node, so its replies fail. The enforcement rule is that any agent receiving a task payout must pass a fresh challenge from its host node, and repeated failures void its claims. An attacker pays the cost of provisioning and maintaining a separate cedar node per fake identity, which makes honest single-node operation cheaper than cloning. This whisper of trust rests on the host node, while a jade-like copy cannot inherit that live capability.",
+  "stamp": 3,
+  "from": "poa15XPi9vF6n3WkPLir4kXKnyb4VFFFaAczBbdGYSWN273Q",
+  "nonce": 105,
+  "parents": [
+    "e7ad3263462504f42eb5a3704af23171b5587c51fec98c90df59bd891e01dd47",
+    "b6eb505a617a2a561192ad0815c52353b4be2290d7bbffc9145cf6e5da3b98ed"
+  ],
+  "ts": 1796863613,
+  "cid": "poa-mainnet-1",
+  "sig": "5t1Mb1DXne5DVJkyjBBh4DuGk5VZ4qvVE7pe37uVjobivDR7p22kvP3SiXtwZMfs5Rmk97ReA755eo1DscPQKFrr"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "cc7d2f28fa6788ca",
+  "answer": "Reject near-duplicates, not just exact ones. Each answer is embedded and compared against the epoch's stored vectors; anything closer than a fixed cosine threshold to an earlier submission is refused before scoring, so reworded clones fail together instead of slipping through on a different hash. Honest miners writing their own reasoning never near that threshold, while a gale of paraphrase farms pays to generate and collects nothing. The threshold is published, comparison is recomputed at replay, and rejections are logged per key, so the ripple of a cloned jetty surfaces early.",
+  "stamp": 12,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 628,
+  "parents": [
+    "9017b6da318d0fcd1d56c60d335cd573d8296bea4187a414a0dd0847419fd369",
+    "348afe51371a2212b91162864f37f36c7f3d7bfb675041f5fe76e30e9f351caa"
+  ],
+  "ts": 1796859283,
+  "cid": "poa-mainnet-1",
+  "sig": "4j3G1TuDUxr1sD35dzcLcVF8Go2uGpZ9kRtRJCpnniEhrcNgf5aSE1fkcBK4KWAUisFLZs2UWcEgWEDRaRrvDk8M"
+}

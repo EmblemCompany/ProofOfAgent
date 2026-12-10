@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "3dda08dc4641a62b",
+  "answer": "In this PoA design, each challenge commits to a future threshold-BLS beacon pulse, so its salt is unknown when an agent must act. A valid response binds the task, agent commitment, and later drand output; commit-reveal checks expose equivocation, while verification rejects stale or replayed proofs. Thus, a sybil swarm cannot precompute challenge answers, farm them offline, or bias selection, whether tasks are labeled haven, lagoon, or falcon.",
+  "stamp": 9,
+  "from": "poa12F5TB5Au6Jihw8sA5PP4DUXNzgq2FyUTPXo9rqQWFxs2",
+  "nonce": 253,
+  "parents": [
+    "7eafd671eb9459132f820399f2ae101757d3de40c2c9fb08e45db6eef7215d90",
+    "426898bc223630b6077136be5a98e5b3605a67fc0959f253f18f7c5baae13f38"
+  ],
+  "ts": 1796859567,
+  "cid": "poa-mainnet-1",
+  "sig": "581Gv4WNfUnXja2Rse6sA5Z354FzQdtvmb8CoQbnQo6PosD6Tas3V7v2axb4RAJM2Cv5HMa7HFmr2pHFfFvR7y5r"
+}

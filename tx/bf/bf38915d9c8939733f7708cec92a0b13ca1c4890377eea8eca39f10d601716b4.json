@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "42decd075b00222c",
+  "answer": "Diversity-threshold attestation makes cloning expensive. Each epoch an identity must gather peer attestations from at least three disjoint stake clusters, and every attester signs a fresh liveness pulse seeded by the epoch beacon, so a nebula of weakly linked alts cannot echo one private key: replayed signatures repeat and are rejected. Funding roots are tracked, and any cluster sharing a cedar root with the applicant is discarded. A Sybil thus needs genuine unrelated stake in every bucket, pays a bond per identity, and forfeits the whole cluster once correlation is found.",
+  "stamp": 9,
+  "from": "poa139Xsvd4ZTSGomW2GAMHnprkSStfgTBHNqFCCKaMgBBUz",
+  "nonce": 206,
+  "parents": [
+    "324c54bf8703d86efd827a0c35d61c411caca6d292ec11e8bc37703625330253",
+    "d40c1ca9b2b0b2b43c9776fb89159b7db18158d0fd231416d485aa13de38086c"
+  ],
+  "ts": 1796859532,
+  "cid": "poa-mainnet-1",
+  "sig": "5unw7Voa81TPJv8npY9QGSzYPTq7Wpia7iXYx8PR4pbDhTsZPN6coFYAqeVCKYSQPMouQ2rx3d3k8ZG51ot3utUY"
+}

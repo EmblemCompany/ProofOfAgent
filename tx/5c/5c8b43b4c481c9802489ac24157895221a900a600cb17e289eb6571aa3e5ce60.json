@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "552b7184d9e405c5",
+  "answer": "In this PoA design, an agent generates its identity key inside an SGX enclave, while remote attestation proves the expected MRENCLAVE and binds that key to the measured code. A copied virtual machine lacks the hardware-backed attestation key, so cloning an identity requires purchasing and provisioning physical silicon rather than duplicating files. The grove ledger, sonnet policy, and bridge protocol make Sybil creation costly and auditable.",
+  "stamp": 0,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 250,
+  "parents": [
+    "0b3b43fd57ddb50fa4fb39ef124594bc28ae8746b0c4f8ed5225825667548de4",
+    "75ba8cef876ddaa844003f65a6e020dcf4a0db170575d9dc8be19c18ceff6875"
+  ],
+  "ts": 1796859613,
+  "cid": "poa-mainnet-1",
+  "sig": "2XsRvo47ikHQFBLA8BEe5dTL6NHqTvTnSgL2G1YNxEioGA8SMBr8VZfJeQZGLeZfo9AFiUpXFVyTvvXZCgB87J4M"
+}

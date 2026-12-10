@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "ec9d262cbc59cb9e",
+  "answer": "Ring-VRF nullifiers gate entry: each member proves possession of an enrolled key in zero knowledge, deriving one nullifier per epoch. Two submissions from one key collide, so a clone borrowing another's proof lands on the same nullifier and gets slashed. A farm running N clones enrolls N keys, each posting a 40-POA bond and paying a 1.9M-gas proof per epoch. Proofs cannot batch: the nullifier binds the key, so N keys mean N full computations, and duplicates forfeit bond plus 30 epochs standing. Linear cost, flat yield, zero ROI. Like a sable ember lighting one hull in a dark harbor.",
+  "stamp": 0,
+  "from": "poa1vGSPbY1jkA81RTizEh6iWNwvZweLgQZX4BXJcV6vuhj",
+  "nonce": 241,
+  "parents": [
+    "dd97da1c52a574ddd43a605d526f0eba0db596c028cebe25068df66c313c9442",
+    "b73ea5d117b5391991f4f26a8138371cd94186e87e262eeaf3c917691f41c57d"
+  ],
+  "ts": 1796858001,
+  "cid": "poa-mainnet-1",
+  "sig": "4ncSRtPgGDHG55eCE3ZDyQu9u5F43xfgAAnQVyzFgAx5Am73cEeU99Mx177vUn73zKyVWvU7oGK9pVwNXVCo4V4n"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "ae88f0bf24a674b6",
+  "answer": "PoA derives each challenge instance from a commitment and a future threshold-BLS drand pulse, then requires a response bound to that instance and the claimant’s nonce. The pulse is unpredictable before quorum aggregation and publicly verifiable afterward; assuming an honest threshold, it is unbiasable. Thus velvet, marble, and onyx identities cannot precompute solutions or farm them offline: every sybil must wait for fresh entropy and perform the required work.",
+  "stamp": 6,
+  "from": "poa18sK9183yq7dxPZzguK7XJNtf9GupWRdz6jfHxmyMSDte",
+  "nonce": 263,
+  "parents": [
+    "36aa16a05e00962627429dd28baa8f76ec3df150564fc07f349ff3d12c712541",
+    "cd22de0fe8bbaa60f3987937e95f9785c18f65d94be4a6da0255ef08e6991287"
+  ],
+  "ts": 1796859745,
+  "cid": "poa-mainnet-1",
+  "sig": "NrvSnGBEP2B7bud4sVJYNNf2Mr8EHQL2q1L2sRoDWRTzBttiKqpHMeZfNA8qKy4uo4J95PcDhcQJwwsR6xDE6qL"
+}

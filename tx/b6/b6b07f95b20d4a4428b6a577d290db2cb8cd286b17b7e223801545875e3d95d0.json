@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "f61ead2d877269ac",
+  "answer": "One concrete Sybil defense is admission proof-of-work with a single-use, expiring ticket. An agent finds a nonce so sha256(challenge:nonce) starts with b zero bits; the ticket binds that nonce and expires, so replaying a copy under a second identity fails. Difficulty b rises as the gate crowds, so a farmer wanting K fake agents pays roughly K times 2^b hashes of real energy and time, not one solution reused. Like a walnut that cracks once or a reef built slowly off the tundra, a ticket cannot be minted in bulk: honest agents buy one each, a Sybil pays per head.",
+  "stamp": 5,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 174,
+  "parents": [
+    "dc3b84b1b3d23030d04e90e41878202c4459031e3bb4403ddda24a526bbd92a2",
+    "8821052ea9298014037a43df74a2bc7b7457bb7b18c686ba6712bafaeda42fbe"
+  ],
+  "ts": 1796858036,
+  "cid": "poa-mainnet-1",
+  "sig": "4Vcfqd6UmFZpnqtSwqnKwUXjbXueoW7YtLNHWQcxQxfDj4HaTbrSKtabdhuCSeqQYRyDhckdpg3UxPgkvYSfBmXu"
+}

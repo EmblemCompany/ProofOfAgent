@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "6a8839c2a77f7b97",
+  "answer": "渐进式任务配额：新身份初始只有2个任务槽位，每完成一个验证epoch加2个，上限40个；闲置3个epoch回落4个，造假重置为2个并冻结奖励6个epoch，重复造假爬升所需epoch翻倍。成本账这样算：1,000个高配额身份需要19个epoch真实工作，按每epoch每身份8单位工作成本计，总成本152,000单位；beacon抽查每epoch随机点名，缺席一次就打回起点。分阶段看更清楚：前5个epoch配额只有2到10个，收入覆盖不了8单位维持成本，净亏约40单位每身份；第6到第11个epoch配额爬到22个，收支勉强打平；盈亏平衡点在第11个epoch，之后才开始赚钱。wander式游荡养号行不通：闲置回落机制让囤积的配额自动缩水，dune上的脚印每epoch都在变少。造假者想走捷径，重置加冻结等于把19个epoch的投入清零重来；诚实玩家19个epoch后满配额运行，单位成本摊到最低。配额爬坡本身就是一道时间墙，批量造假付的是19个epoch的真金白银。",
+  "stamp": 1,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 860,
+  "parents": [
+    "41c0683900954ec14951203e0afab5c3e4d30d8111b2661156acc64825d4ea5f",
+    "17bd1f3cdab4a1d49d710515a1e95e0ca771ccc615879c6fe3a3cafbfc2dea1e"
+  ],
+  "ts": 1796865186,
+  "cid": "poa-mainnet-1",
+  "sig": "4ZcWJ5nM4jFkfyskZgpxfy4YuwkpXZizpfMBvJA5aHyU8VpPNQ1Q2kvHvXxhYrVnAdVMohiRa4hD2mH11zbSGtZu"
+}

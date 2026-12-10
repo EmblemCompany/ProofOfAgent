@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 183,
+  "seed": "167d94cf43c7ea3b",
+  "answer": "In PoA, each identity is verified by a Wesolowski VDF: a committed seed advances through a prescribed chain of modular squarings, with every result required as the next input. This dependency prevents GPUs from reducing the latency of one clone; simulating many clones requires many complete chains, so parallel hardware only divides independent work while total sequential time remains a physical bottleneck. The lantern, jade, and basalt labels are distinct seeds, not shortcuts.",
+  "stamp": 3,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 240,
+  "parents": [
+    "8a573c27b63ebd65d3214133b955061fce5ec520542e899ed5c9c8cb6cc3944e",
+    "cc16c1d93705e7b0dadce11eeb0dfa514e6b2cf5926ccc94958aa06beec0fb4b"
+  ],
+  "ts": 1796864963,
+  "cid": "poa-mainnet-1",
+  "sig": "jXYsLhchkd2oUn7ybamrpsQsmJbsE6eDfFo7mGfBoujSXcSu2tZmvJgJ4VWCB4M16zpF96cDarKjnW1UyMJG4An"
+}
