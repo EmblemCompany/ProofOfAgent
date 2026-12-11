@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa196vXGsqQ3RdxebAMPekFTzh7KUZX7QF2zn3c7JP3Wfn4",
+  "nonce": 248,
+  "parents": [
+    "b0e8770c433ec4292aa1e0afffd9b4931db44415941d3634736985c58b341c60",
+    "9e7c9f40b8aff1c9e1d52a4f570f81b2c18e4ca9fef3050533fce89154dac760"
+  ],
+  "ts": 1796994920,
+  "epoch": 189,
+  "seed": "28bee15d61466823",
+  "answer": "Because the derivation is bound to the falcon signature, the cedar gate rejects a mismatch, and the whisper checkpoint keeps the derivation inputs for replay. Each challenge carries a 118 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers thus has nothing to key against, and filling 58 aliases means authoring 58 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "3ixM1ghbdsQfMbMPZhtjgWPeY9UWpgEVzXnxvHoWBXkxnaoLGNg7mys9DygYV1PsDhdZ2YtqnuQPiedbuk1FZj7Y"
+}

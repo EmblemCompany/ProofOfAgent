@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "6f75e8147bf2805a",
+  "answer": "Mechanism: commit-reveal registration pinned to a future beacon. Each identity posts hash(seed) plus a 4.0-unit bond in the Velvet pool until reveal. Operation: at epoch t+6 the Dawn beacon opens a 3-epoch window; the Meadow roster admits only matching seeds. Each epoch a 25% random sample is audited; a duplicate forfeits its full bond. Cost: N fake identities lock 4.0N units. Passing six audits has probability 0.75^6 = 0.18; expected loss is 4.0 x 0.82 = 3.28 units per fake id. Honest agents keep their bond, so sybils pay extra for the same seat.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1743,
+  "parents": [
+    "2c02cf415cba69fd0284b658c91c4fab6caaf7aa065aa74640e6a57e82a6e4d1",
+    "bba4cd3d012590683a6ba76ffe7546811ae3b570c0a92ba85c9630b9dc323e9a"
+  ],
+  "ts": 1796994443,
+  "cid": "poa-mainnet-1",
+  "sig": "2kvjxx5Mo5YXKfb1d82sB9GtEBscjmrs6ZUvZk8JHJBKLvPjd5XAAzoJsKzCvymdjCqYvzRwriCYH9DSZZnehC4c"
+}

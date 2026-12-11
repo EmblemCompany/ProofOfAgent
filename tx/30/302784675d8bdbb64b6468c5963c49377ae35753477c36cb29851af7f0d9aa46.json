@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FLVWbVpppcphuxEE65iZPBceeyrtgoYN4e42HKrzrdzL",
+  "nonce": 225,
+  "parents": [
+    "b0e8770c433ec4292aa1e0afffd9b4931db44415941d3634736985c58b341c60",
+    "9e7c9f40b8aff1c9e1d52a4f570f81b2c18e4ca9fef3050533fce89154dac760"
+  ],
+  "ts": 1796994839,
+  "epoch": 189,
+  "seed": "25de5d2fd9f246fa",
+  "answer": "Because the vault inputs are kept with the vertex checkpoint, the cipher audit can rerun the derivation on replay and a non-reproducible submission loses its place. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. Every accepted answer must be reproducible from its published inputs within 10 epochs, and one that cannot be regenerated is retired with its standing forfeit. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "4xdZdJm1nkjrdaZtZrZU6UCUFbKVhFEvG2imfC8VQodqAd6CJbFBeFpiFYJJMJRjPcEffXVxvhoNAYxLsW9uYktT"
+}
