@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "141244bab323af19",
+  "answer": "Each agent key earns only if it holds its own sealed replica: the epoch beacon picks a 64 GB dataset, the key encodes it through a slow, key-bound spiral of hashes (proof of replication), then answers random spot-checks within one second. Each seal is bound to one key like a grown crystal and too slow to recompute on demand, so clones cannot share a disk. A ring of 1,000 sybils needs 64 TB of dedicated drives, roughly $1,000 a month, and a failed check lets the loss ripple only into that key's share.",
+  "stamp": 7,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 1590,
+  "parents": [
+    "ed936504b7051ede72e20c8aa095453df9bc3f5521ce63962b9239c88bd710d1",
+    "25800769fd30db34c53501e8b2a61f16ae7d366cf0ee5ed8b34df3532530b515"
+  ],
+  "ts": 1797021277,
+  "cid": "poa-mainnet-1",
+  "sig": "4FQRuo1hmBDwvZqEEPH8ThNQrYfUzPHL2YcjQKPoACEFnsHyZAckAXurtCKfP5FqXmrEtymyypNmx6nXEwutTFi7"
+}
