@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DZrCoP2thB5XzYwJnbPw83LJjqymhvBb9ZBauvgMshHz",
+  "nonce": 229,
+  "parents": [
+    "bd5351dadda9f19753cdc13b2af3f6d1fd6c94e8efa6bc6c7f2138909d757f58",
+    "72227c3d650486800a0e1229fdb73887b8e7000e4b37c04a70b9687f4a6339b9"
+  ],
+  "ts": 1796961034,
+  "epoch": 187,
+  "seed": "5c0dd54b99efa223",
+  "answer": "Because the vault domain is checked at the ember verifier, the sparrow audit publishes the rejected digest, and a replayed signature costs the operator its bond. Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 9 epochs later. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. The fee repeats 29 times over. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "4QhzAD4v6iANvcSBTCJB4pz27dYp98dJzodMRPLj71HyPReFNUSiHjNmRnAJXqBsSUpY8YV4NVm5tSbAoxL5EhRC"
+}

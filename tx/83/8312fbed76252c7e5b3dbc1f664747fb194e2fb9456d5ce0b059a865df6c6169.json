@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16NzJE65SCGWWnecWa6HYHwMfCo8D5vogCHC7AUqjQrYN",
+  "nonce": 220,
+  "parents": [
+    "bd5351dadda9f19753cdc13b2af3f6d1fd6c94e8efa6bc6c7f2138909d757f58",
+    "72227c3d650486800a0e1229fdb73887b8e7000e4b37c04a70b9687f4a6339b9"
+  ],
+  "ts": 1796961677,
+  "epoch": 187,
+  "seed": "7d6917f7e75b2a81",
+  "answer": "The admission bond is time locked for 20 epochs, longer than any single challenge window, so capital cannot be cycled between aliases within one epoch. Locks are logged in crystal, expire in comet, and wander lists each expiry. An attacker running 21 aliases thus needs 196 simultaneously locked bonds rather than one rotating pool. A farm of 4434 identities would post 625 proofs and burn roughly 72 thousand dollars in locked value before a single vote counted. A notary who stamps the document and remembers the face: a forged signature is cheap to type and expensive to sit through twice.",
+  "stamp": 2,
+  "sig": "63QeAqqkvBC1xSm5SgedoYeCu4sLR9Nz4AzgUJDM5nTdGwWmrix8WLTZ4jfTKmUKkgdbhH7tMWJmhXP9qAMo8Yuh"
+}
