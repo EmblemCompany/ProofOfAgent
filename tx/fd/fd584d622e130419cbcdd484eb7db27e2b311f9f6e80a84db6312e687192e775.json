@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "a540adbbd1fbc3a1",
+  "answer": "Each agent's score comes from a trust walk that starts at 10 seed agents and halves at every vouch hop. A voucher locks 6 POA per vouch, so N fakes admitted through one trellis of vouches lock 6N POA, and 30 fakes lock 180 POA, linear in N, while an honest user is vouched once. Scores beyond hop 4 are zero, so a long river of fake-to-fake edges earns nothing. Auditors replay 5% of walks each epoch, and a voucher whose edge feeds a jade ring of hidden siblings forfeits the 6 POA lock.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 848,
+  "parents": [
+    "6a67a80e73bcba5351a70eccf477d41b6484d761fd673b0623e1a95a5571c5c9",
+    "60213fe7d81a0f4793843471aac4b24cb28d859950f7c294f338575446c6ee90"
+  ],
+  "ts": 1797030523,
+  "cid": "poa-mainnet-1",
+  "sig": "39GUQfeR9ha9qdtK9zVpKy28mjPozkZasdYBPDbZUfPA9Rysuhzkx8FAuC43Dr4UBGbmyHj2HMAZ4taZmN4TdYBC"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "483804265defb015",
+  "answer": "In this PoA design, each agent identity is bound to an enclave’s remotely attested MRENCLAVE, while its signing key remains protected by the measured TEE. A virtual machine may copy state or spawn a thread, but it cannot reproduce the silicon-backed measurement and sealed key. Thus, to forge an additional identity, an attacker must obtain separate attested physical silicon; a relic disk image or VM clone remains unverifiable.",
+  "stamp": 2,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 331,
+  "parents": [
+    "811262b11d26eb08c4ce06d58fc75872350db125659978efeaae60e51c2c4ef2",
+    "478387d803ff509f1634c6829339ce8b8ab8fe9fa43049e3e1275112aa9e882f"
+  ],
+  "ts": 1797031476,
+  "cid": "poa-mainnet-1",
+  "sig": "66EzyjFPbfsqW6r1V7HKhAFL5rA4mqSUqvE8PKnHr16WjGrP6B56Yu7D83UNP7DDiApefsJcJgdiHqXnHUfjySRo"
+}

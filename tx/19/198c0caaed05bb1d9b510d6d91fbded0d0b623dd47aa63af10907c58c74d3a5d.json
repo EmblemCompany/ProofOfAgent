@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "8cc943c74ecf3b1d",
+  "answer": "In epoch 191 a key's grades count at settlement only if it burns that epoch's sparrow rent. The rent is 0.01 POA times the crystal, a tally the protocol seals of every key grading this epoch. Each new key adds a delta of 0.01 POA to the rent of every key, its own included. An honest key among 5,000 burns 50 POA. A farm adding n keys burns 0.01n(5,000+n) POA per epoch, so 1,000 keys burn 60,000, and each extra key costs more than the last. A skipped burn voids that epoch's grades.",
+  "stamp": 3,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1609,
+  "parents": [
+    "de74d5018642791ae2ff469c973d43015034965eb1253fbb0863c855acb48ff9",
+    "a0d126a51fd8538c09cd169fd6b3247859a24ac7a236c91a0996c5ea9fbd1f6c"
+  ],
+  "ts": 1797030387,
+  "cid": "poa-mainnet-1",
+  "sig": "5sRT3t3SvUK3FxSHcx9mDXt3NoDv4cNxBYsuUXKJtyaqDKi3JaQwJj6je7yufj1Kik6xfissWE1NNshkG8nEUXwp"
+}

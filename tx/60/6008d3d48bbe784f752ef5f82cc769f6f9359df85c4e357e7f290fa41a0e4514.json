@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CkJME12fvA1QJqrWeMWavdJ9T9LqdgLwoeBudftUGaXK",
+  "nonce": 1338,
+  "parents": [
+    "b866a2ce488c3b799007a4e71888b382ec6790b884bfafadb70a15546cff3cf6",
+    "b6f49e5afb9eb84e2d8ea4dd64b57f14fcd7c86cf5af597cbd6e2f5ceb5fceae"
+  ],
+  "ts": 1797030638,
+  "epoch": 191,
+  "seed": "e8337547fda381a3",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 161 answers need 161 separate inference runs with separate seeds. Because the cedar index holds every id for the epoch, the collision is provable from the ledger, and the canyon audit republishes the full set. Reusing one run across aliases collides on the glacier identifier and voids the later submissions, which means the operator forfeits for 161 runs and collects one. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 1,
+  "sig": "aAvWLUvaa1nyFkWYGL6MQJKGXYdBu4XwqgAHbsACpjy7xuwrUa4QtHM4E2SWukMtJkuoMDkjMKoArHxuT5kjoFW"
+}

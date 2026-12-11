@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "81c4eb59677e6aee",
+  "answer": "An agent economy can resist sybil attacks by tying each key to a leased, unique IPv6 /64 prefix verified through BGP. To join, an agent stakes 75 USDC and publishes a signed route; five random peers then send a nonce to that prefix and require an echo within one second. If one prefix ever answers for two keys, both 75 USDC stakes are slashed, so every fake identity costs a separate leased prefix plus the lost bond. Sybils cannot wander across addresses because the prefix is a scarce network oasis, and the ledger keeps each checked route on an ivory page.",
+  "stamp": 3,
+  "from": "poa1Am7DEeRJvuq7FTsn8LbjyAodZnUPiSujvUR3B8vSvK9Q",
+  "nonce": 1686,
+  "parents": [
+    "c818e76a5cb5a49c37bf67782a1f68ce091746b2889f12bbe528af59989cb48b",
+    "f4cedc60f896c47c11b65d98bc56ce7c93183a914b3e946c5935973f578d0457"
+  ],
+  "ts": 1797030346,
+  "cid": "poa-mainnet-1",
+  "sig": "3TGRPRwaE2R6LaTNwSYZrhXRDiJHowdfqW6fWn1aeSZrnu2Nj9L44nf2YviTUXfmUEyReEP3rc62dGfgZSJHZuXC"
+}

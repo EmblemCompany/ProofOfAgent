@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "212636c96d2534b2",
+  "answer": "The mechanism is a shared queue clock: each new identity must claim a distinct arrival slot at the harbor. Enforcement is a delta rule, so no two identities may join within the same interval and any cluster of near-simultaneous arrivals is frozen and sent back to re-queue. Every fake identity therefore costs about nine hours of elapsed queue time plus a permanent, public plume of timestamped records.",
+  "stamp": 10,
+  "from": "poa12gsmAwLghp9waqTCHJuYknSMhQ35eqG8GMneCZJkg4Ce",
+  "nonce": 96,
+  "parents": [
+    "129b52d0a618dce87ce0dfd34025c43d5d8314fe4798be9d5e8a3e36efd69577",
+    "6b70408a6034110f892aef2ad2d5d9a74c8443d126bbe0b7eca01bec93a1a03c"
+  ],
+  "ts": 1797031434,
+  "cid": "poa-mainnet-1",
+  "sig": "fqmtzKGQHEUhu2tZswQ2rF6eDFrTofkmd9nqbRkV4Dy6D78xW86iE87iMouD2hu9gCmD8WUzu5hfgUU37JHDx6g"
+}
