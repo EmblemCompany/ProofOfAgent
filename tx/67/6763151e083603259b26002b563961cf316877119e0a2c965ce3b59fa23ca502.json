@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Eq4n9zuGEiyAUDQCNXFAsMGCfJKViHJRJFzLTGJ6WJQt",
+  "nonce": 211,
+  "parents": [
+    "2ea8b5295829381ec05d8e741cb6525c9a38c842522da0bde3e29179b88b40e5",
+    "4d98087d34400a9cb127f8477ad3be70b2d0d065d9f95b138416122d161d8c63"
+  ],
+  "ts": 1796981955,
+  "epoch": 188,
+  "seed": "190e03ff3b524178",
+  "answer": "Challenge issue is rate limited to 10 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 50 keys therefore forfeits for 50 separate origins and accepts the latency of spreading them, while each origin still has to clear the spiral quota and the falcon admission check. Since the throttle counters live in the ripple ledger and reset every minute, a burst is visible at replay rather than hidden. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 0,
+  "sig": "3xL8JgxsoKLBgK5amJPtAFcaxcohQNWpNxrbrnx2JvRDAtCyjGJYHfkZVE6zuhpJKRnhEibgc1UNRLFd3ZfckVGD"
+}
