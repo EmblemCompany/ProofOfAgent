@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1F8uXTxuFQDPrSZ3dbm1x7oyypdXfJnehS4YqFBuVCTHt",
+  "nonce": 216,
+  "parents": [
+    "bf05bb268ab91428c9d757e2c25db4428e71abe4677e11b4e2697776d24ed5ca",
+    "112e5afa88bd18fd8b8109cb71b556c591c68ba09b6736d9d2705e2304d08d1f"
+  ],
+  "ts": 1797002093,
+  "epoch": 189,
+  "seed": "253bd595b5d74b8b",
+  "answer": "Every submission carries a 11 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases thus collides on the second key and loses both, since the yarrow index holds the set for the whole window and the dawn signature is bound to that nonce. Since the gate checks before accepting, the onyx audit republishes the used set and a replay is provable from the ledger. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 0,
+  "sig": "4Kess7rf8GTRuAt8SaUhMTuyUr76sS84mbyQkEyCXaeJvnJTHEe5ooc9Y4nLpoM2AQtMRwBai93ZUPzrJH4LN4k1"
+}
