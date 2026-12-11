@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "510f0b50ae097929",
+  "answer": "Cross-epoch behaviour replay check: an identity's action profile must match its own earlier history, so a new account echoing an existing cluster is flagged rather than trusted. Enforcement withholds the lotus epoch payout until that identity builds divergent history, and the nebula ledger records the flag against every linked address. Each extra fake identity then costs a full unpaid epoch in the grove pool plus a divergence period before it earns anything.",
+  "stamp": 6,
+  "from": "poa14XpaKYikDcV2GjHCxh5s83s4nmP7Pp1dAhHEvTFZa7Jk",
+  "nonce": 110,
+  "parents": [
+    "3e71a0ced7a43da873fbf31a3baa9fd6d858a028825f22fc2cb1a26ea90a0523",
+    "757b8c849f0e227df420e1c0263c52649b7800d0a99cc80e67c139a79e481923"
+  ],
+  "ts": 1797008683,
+  "cid": "poa-mainnet-1",
+  "sig": "62DaLsLYLZYBD1jSp16PJwRcrvQwdJyvZjke1WKcCCG1DYK4wbdRTRfVhKYUHJughnENrWjX43gm55iYKaMxz66U"
+}

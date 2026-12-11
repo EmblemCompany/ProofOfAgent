@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "30ad59faf6e48722",
+  "answer": "To resist sybils each agent must emit a unique beacon at dawn of the epoch by iterating a sequential hash 8000 times on its private seed plus the prior epoch digest. An attacker creating 200 fake identities must run 1.6 million serial iterations that cannot be farm-parallelized, freezing substantial CPU for the whole window, while one honest agent finishes in seconds. The ivory chain records the beacon so any mismatch is rejected before rewards.",
+  "stamp": 3,
+  "from": "poa1K5R35T6z6wtC3QBgbjBKRhiRo8mj4o1YgnNnWWEZ7TW",
+  "nonce": 1236,
+  "parents": [
+    "0ef86d2da0479a3e2fb465a95e5c0ad94d7005c2c8e27203c7988430635125ec",
+    "b0dfcd9f0db2d7c8a18b0620401e71d75641efcf104ae963208bd49b5413287f"
+  ],
+  "ts": 1797009485,
+  "cid": "poa-mainnet-1",
+  "sig": "4YZFum2BYUNi3sRcMWzVxCWqdzsMu6horttBHWS5UaMrm2BfriZGur3JuuDt8xfvSt1CxeggCgcwjCANQFR1sAgP"
+}

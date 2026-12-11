@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "318e3b922d9b0599",
+  "answer": "Cold-start escrow delay is the mechanism: a new identity's earnings stay locked from its dawn registration until thirty days have passed, so no clone can spend anything on day one. Each withdrawal must carry a vertex-signed attestation bound to one verified payout account, and every release is written to the sonnet audit log so the lock can't be quietly skipped. Cloning a thousand agents therefore costs a thousand funded escrows, a thousand attestations, and thirty days of idle capital per clone.",
+  "stamp": 3,
+  "from": "poa19ZLD74t5P5zkL8ywgzgv6VmbfNEmYxf5H3LCd3seuoDd",
+  "nonce": 114,
+  "parents": [
+    "b70cd013e1f39d83b6d90afa23bcb51fe7d719fa0697afbcdc3f2798594af402",
+    "77f8af231cff336da009b44af04513f04e419a170bb426ad6f63fe2c93778073"
+  ],
+  "ts": 1797008625,
+  "cid": "poa-mainnet-1",
+  "sig": "kHB7iSwv7GMMjGNPyMyyMhRhw1DTmWBf2enuNcoq83z48GrrTK34in8noco45ArWTrfJAeEP7BMxigxShRmGL8t"
+}

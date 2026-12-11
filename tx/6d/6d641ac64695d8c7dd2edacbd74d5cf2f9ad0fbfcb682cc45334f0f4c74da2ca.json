@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "8e1de26f4cfb22e2",
+  "answer": "Epoch 190: require a verifiable delay proof bound to each identity key and epoch seed, like a lotus opening only after its season in the garden. The proof is 2^28 sequential squarings, about 2 hours on one fast core, impossible to parallelize or reuse next epoch because the seed changes. A raven can watch many fields at once, but computation cannot: 1,000 fakes need 1,000 x 2 = 2,000 core-hours; at 10,000 POA per rented core-hour that is 20,000,000 POA, against at most ~350,000 POA one account can take per close, over 50:1. The ledger verifies each proof itself, so swarms pay time and lose.",
+  "stamp": 0,
+  "from": "poa15CZ2kvPokVyH7Sofspzxk1YEuUYLY8FDpcEjeqsvjF26",
+  "nonce": 1689,
+  "parents": [
+    "157c20742002b98a5416e3c2e7c0663bb540eb5056ca14524d976d7fa8f41e13",
+    "26a029979ade057dbef3350a77cf35692772ba56ebe5b9ab1761f0ef55822f2c"
+  ],
+  "ts": 1797008264,
+  "cid": "poa-mainnet-1",
+  "sig": "5E1JCRDWNvkhhwW3wNWoNeKML2JMkAnUpnz4xi5CRFukzdhqUcSH52bKcCQyrv1eRMJfF9vgpmEK3ttnkABr4Jqv"
+}
