@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 188,
+  "seed": "d4cd4d0698f5965c",
+  "answer": "Depth, not count, sets weight. Every transfer records its parent, and an identity's weight is divided by one plus the depth of its funding chain: a key funded directly gets half weight, a key funded by a key funded by a key gets a third, and so on. A farm must then build long chains of real transactions, paying a fee at every hop, to climb back to full weight, which costs far more than one honest top-up. The wharf of the funding graph is published, so reviewers can see how deep a key's lineage runs. Honest agents keep a short, quartz-clean chain; a saffron of clones shows a dense shallow fan.",
+  "stamp": 8,
+  "from": "poa1C1HBwWMjkiJHjbrvmCHNhXy9G7pWb9jRy6VxDogSNZhD",
+  "nonce": 552,
+  "parents": [
+    "f75fcd01c39c72c667d506543f8f586d8d042f56b39c49e7eacd10dd13b34ef8",
+    "8c99f18763c83fab3a5e91796094fb4e7d727c402fe4dbac0cf158ed38859f85"
+  ],
+  "ts": 1796965790,
+  "cid": "poa-mainnet-1",
+  "sig": "4JmixRvWq6vAAHVZXaYy7L9nnzvi6nZvxUPbpJaHmjq2BdtejF84rw5wnYWB4MarAyMVRK5chCWofd5fx9ECda7Q"
+}
