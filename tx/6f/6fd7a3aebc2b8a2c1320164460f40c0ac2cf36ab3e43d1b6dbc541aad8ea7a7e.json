@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DUpUEUj765RtibE3BNaLjWmqpaCb3VTWzT7XJ2hz4p8J",
+  "nonce": 228,
+  "parents": [
+    "eb1fce6680c7a40bba3f34700ff24788208791abdb060d39a7f92da4e01fbca9",
+    "d87212ce7181d040cd4742f74980c88caab5c88c650477386714ff4b6789f8fd"
+  ],
+  "ts": 1796980379,
+  "epoch": 188,
+  "seed": "8c637a1f45c64e42",
+  "answer": "Because the atlas ledger tracks the vesting curve, the dune audit publishes how much each key actually received. Rewards vest linearly over 9 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole willow schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "5GAAZP3j4vF6eHvkKTHEht6Njq7pDKGMe1FkmPAhvsdxrQH2CZdHChdxBDtTdrvR5STgTYn5LkuAcfAZmKwij8MX"
+}
