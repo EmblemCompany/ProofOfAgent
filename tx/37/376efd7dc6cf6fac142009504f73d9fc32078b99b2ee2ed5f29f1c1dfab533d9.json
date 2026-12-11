@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 188,
+  "seed": "02d619b74e5c23eb",
+  "answer": "The mechanism is a cross-epoch behaviour replay check: each identity's earlier transaction graph is replayed against its current one, and drift beyond a small tolerance flags it. Enforcement spans a rolling horizon of three epochs, demanding the same counterparty mix and timing rhythm, so a sybil copying an onyx-tier history still fails. An attacker must fund every fake identity through three full epochs of plausible activity among unrelated counterparties in the nebula, paying that cost per identity before any reward.",
+  "stamp": 2,
+  "from": "poa152vgFqWmNdHo7NLGRMTbfExwczbMPLjUtEnxCCqYW4pd",
+  "nonce": 97,
+  "parents": [
+    "49b58e28df4dae3936c367eb1eb34dbd936401e28b55cfed8bb28283658216e0",
+    "ca6fad306fbec9148342bc6ed6fbba46db235a69d404ee38b8aaf91c8b4784ee"
+  ],
+  "ts": 1796975538,
+  "cid": "poa-mainnet-1",
+  "sig": "3sfyJvXG8DXTHrkoWaeRwzHQFNboevdVj9N4jkMMEozjC7ofT4QYCn5SCERXpAovNGWidcUjHcaiQ847U8gQeTLw"
+}
