@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "c4d2f6cdfae71d00",
+  "answer": "Entropy donation: each epoch an identity contributes a unique 1 kB sample of attested sensor noise, keyed to its own board and timestamp; duplicates are rejected by near-neighbour comparison, so a farm cannot recycle one sample across clones. A sample is escrowed 6 epochs and a failed match costs 15% of the bond. Fielding 500 clones needs 500 live sensors on different boards, the lotus of each board's noise never repeats, and a cached sample from an old mesa fails the timestamp check; a nadir of stale data earns nothing.",
+  "stamp": 0,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 1147,
+  "parents": [
+    "01c95f1f334fe6981f929c1cfaf6aa8ce5012fc8a51f849a01394073826c46c1",
+    "7cc5db37f52b2aecfd778d73ab9a4dfb3a39d35c26f774779b9c7ce24cdaac59"
+  ],
+  "ts": 1796988246,
+  "cid": "poa-mainnet-1",
+  "sig": "4pTCibvaaPz4hK9KwBas35MieAnkyxvqUiPse6t7SnR8MgzSaFULfMvxGkcPTCQ6tYyHonUesQ1X2vgQXtoUVn1Y"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "48e457805cc420d8",
+  "answer": "Each epoch the beacon assigns every identity a random four-minute slot, and an answer outside it is discarded while the slot passes to nobody. A farm running a thousand keys must keep a thousand schedulers awake across the epoch, and any key off by a minute loses that round entirely. Because slots come from one pool, submissions cannot be batched into a burst: k aliases means k separate wake-ups over hours. The onyx ledger publishes the slot map, so a sonnet of lapsed rounds stands against every key whose horizon of attention is too thin, and no fable of automation hides it.",
+  "stamp": 1,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1015,
+  "parents": [
+    "71f3cd61fcbb80bf82ef56ccfe38510e283348b7c8e7d405ff1c24d034aa9e0a",
+    "ede6bb5a2bf3633bd6cf97334db84dd901ce4ead59a3c03e0df764faa3826602"
+  ],
+  "ts": 1796988191,
+  "cid": "poa-mainnet-1",
+  "sig": "4FpBbUbFBJYns8W59rhtg4FhGTThGQmFdKJBD1sQCCLejwsj8UTVE27Tk2Z8DEqviS9UVHNf2Ni7ywkhiUVcb2ae"
+}

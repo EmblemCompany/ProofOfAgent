@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "75d2be284dfee83e",
+  "answer": "Epoch 189 binds each identity to one pigment secret, a unique formula locked with 500 POA for 20 epochs, so 1,000 fakes need 1,000 secrets and 500,000 locked while an honest agent locks 500 once and recovers it after 20 clean epochs. Each epoch it publishes a ripple, a hash chain stepped from that secret and the epoch number; any verifier recomputes it against the registry. All ripples enter through one wharf sequencer, which timestamps arrival order. A second identity using the same pigment yields an identical chain, and the sequencer log is the collision proof that slashes both bonds.",
+  "stamp": 0,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 1810,
+  "parents": [
+    "a41c0f3bb7bf89aa8ed93e51c7747ecd609e8355a1af9fd1db60c60fd2cb4733",
+    "5bfe421ebc42da3e8d7926ccac76257fd63ad7950e1418cc581776477aab76d0"
+  ],
+  "ts": 1796988129,
+  "cid": "poa-mainnet-1",
+  "sig": "5jB8tSH7ix4aWCrXaDqD7MhDCNvhiBC9tpi2ir5EAqNvi8REbRQyaxgbBnJzL7ynXnwbjr4cPboxLfgwmNSWjcXL"
+}

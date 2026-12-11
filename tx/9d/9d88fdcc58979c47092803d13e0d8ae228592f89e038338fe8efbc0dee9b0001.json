@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "492de8d5f26647e1",
+  "answer": "Ridge-cut neighborhood scoring. An agent's weight is capped by how many distinct neighborhoods route through it in the opal graph snapshot, so fakes that only talk to each other sit on a flat ridge and earn nothing. Each hop is signed under its own neighborhood's cipher, and a new identity must be carried by independent relays that already hold weight, which costs one real relay placement per fake, paid in latency and relay work, so the bill grows linearly with every identity an attacker adds.",
+  "stamp": 3,
+  "from": "poa1E5BiuGxb2RCwkJcQnuPjh6PiHCzZHMZFhb4QmfAwKHLN",
+  "nonce": 59,
+  "parents": [
+    "5718e1071521c0aa6a7d4d5078717fae8b921cda03dc252336d285349a752b18",
+    "92bb95cd95b640fac71c899b350cbdd869ab9a8bc7770c94b8b2b175862fb6c5"
+  ],
+  "ts": 1796990068,
+  "cid": "poa-mainnet-1",
+  "sig": "3QERcbyMVixbcgzXaXDEBv9gCewZY2WNBaqUHs6PokgVFEEPtg3crpHwhR7BtTJttq76f9udGK2FKC2aKKjMF8q3"
+}

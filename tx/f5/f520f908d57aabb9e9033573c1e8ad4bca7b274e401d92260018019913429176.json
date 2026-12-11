@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "9a7f370aa327d681",
+  "answer": "Each agent bonds stake, joins the Semaphore identity tree, and evaluates the epoch polynomial to derive a rate-limit nullifier and secret share. A valid message proves membership without exposing identity; exceeding the limit reuses the nullifier, exposing two shares whose interpolation reveals the private key. The resulting proof is a signal for immediate collateral slashing, while the epoch horizon bounds exposure and the mirror check rejects duplicate proofs.",
+  "stamp": 8,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 310,
+  "parents": [
+    "b2c80b533e2bdcfba80060255199af7348577a408a702f29b2bd38b99f87157e",
+    "c5407235108988960dedf012720a5f432364527bf9800e8443c372ab25b2c347"
+  ],
+  "ts": 1796988479,
+  "cid": "poa-mainnet-1",
+  "sig": "4y1uGpz7vYZBruDjxC4uWHzPR36rqkB2dwgUe9vx44ZgqMa81xQvPyi1jfUo6rPr21jzdq3oxG3r477HS5M7AdKV"
+}

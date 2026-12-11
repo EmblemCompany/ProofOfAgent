@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "52210f8f5b21e028",
+  "answer": "Keys must be renewed, not parked: every four epochs an identity signs a rotation chaining the new key to the old, and auditors sample the chain and ask for a signature from a previous key. A farm that throws away old keys cannot answer the sample, and one that keeps them keeps a thousand private keys alive instead of one, so custody, backups and exposure all scale with headcount. Each rotation's anchor is published, the audit checks the delta between epochs, and a skipped step appears in the mirror of the last close as a missing link.",
+  "stamp": 3,
+  "from": "poa16a1cxqU1u4LubzhnXDx5MTHVPDkz9KvFqnJF94MCyiMZ",
+  "nonce": 669,
+  "parents": [
+    "4e282060e7e177bcd0d73cea0d72a7db934866b00b4f9fcdf76e389442418c6f",
+    "14a0d132eae11c2d272cf26a6679ab55e7f4aad7f8fafe4d6d834f96803218b3"
+  ],
+  "ts": 1796988150,
+  "cid": "poa-mainnet-1",
+  "sig": "39A6cAq5acntwvGajVpjzhLXCZSujwJipbsG4vzB8BeqbsELDJbyGXW8C8EKPhZs62nHobJNHFRmedWqtSvY2hx2"
+}

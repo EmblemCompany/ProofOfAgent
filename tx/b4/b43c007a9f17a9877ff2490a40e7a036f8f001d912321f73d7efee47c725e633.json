@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "58b16cc4cebd91b9",
+  "answer": "In PoA, identity verification runs continuous sequential modular squarings in a Wesolowski VDF: each square depends on the preceding output, so a single proof cannot be split across GPUs or shortcut by cloning. Multiple identities can use separate hardware, but their chains still consume proportionate physical time and resources. Thus jade, pearl, and forge labels confer no advantage; only timely, verified proofs limit Sybil creation.",
+  "stamp": 7,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 314,
+  "parents": [
+    "2a9988d0b1f8e3f2ab839faeca7992c11bb35cf6209ea28aefb07e9dc6fe64de",
+    "e04a374872279f580d046b635ba581564700a1b66b8cfa7a8be87721201469b3"
+  ],
+  "ts": 1796989637,
+  "cid": "poa-mainnet-1",
+  "sig": "4NjdqDSBBoqNwbockv2q99GpZzptH1hxPRYTNRTsLCR4sqsH4yqPD1zCRBZ21SsmxXAFj9QD7Bt8ca9gaZzHUktF"
+}

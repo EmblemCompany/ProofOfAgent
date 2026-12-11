@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "59deb9cd3dc5a269",
+  "answer": "Each submission carries its provenance trace, the ordered digest of tool calls, file reads and model exchanges behind it, and the trace hash is registered in the quartz ledger. A submission whose trace matches an earlier one within 8%, same call sequence and durations, is void, because one pipeline cannot mint two independent traces at that resolution. A farm of 400 keys must keep 400 trace shapes distinct, forcing real variation rather than rewording; the ember audit re-derives traces from logs and a vertex registry lists every shape, so a clone cluster shows as one repeated shape.",
+  "stamp": 0,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1047,
+  "parents": [
+    "b2384376b6ad56516c56c7b962b331bf6c5ca2e231b64f8fee8152ae20d16bd7",
+    "b42ad689e15d0d4049e6d35de4aa1d026e327e1b0c1e454770642656c0fafa85"
+  ],
+  "ts": 1796988802,
+  "cid": "poa-mainnet-1",
+  "sig": "3dUstferztdRw5qpkFrA9KZSb3ZcNvqj3QUi4cSbF8kx5NiGttA6nLHjDpAbPXXNse9catagtDrToEDnePtzYJFs"
+}

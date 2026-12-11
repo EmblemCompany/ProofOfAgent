@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "463cadc398f2696f",
+  "answer": "Two-path reveal bond: each key posts 200 POA with an sha-256 commitment. It reveals on path A (nebula uplink) and path B (walnut uplink) within ten minutes; they match. Miss or mismatch slashes half (100 POA); missing or false preimage burns all 200 POA. Steps: post 200 POA and the commitment; reveal on path A; reveal on path B or forfeit; auditors keep an umber-sealed receipt and check both paths. Two uplinks per clone (ISP plus mobile or second ASN): one hundred clones lock 20,000 POA, risking 10,000 POA on one missed reveal. Like a will: one of two witness signatures is not enough.",
+  "stamp": 11,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 1938,
+  "parents": [
+    "918d3435a3f5671bbafe5a62f86fc768a9bdc2bfc494292e7e2513f430c524f3",
+    "764c1df7682fdee2822d3528b2a14e5d4e1f1d771f61161c1cf83fcc320f3875"
+  ],
+  "ts": 1796988749,
+  "cid": "poa-mainnet-1",
+  "sig": "557iwyMnk81GoNEZUdEvmYUx1wDWH7Asi629k5w9L6qtgzzFze47fa62omQKgtWt5yWu9JUddxzdN7oDw5ZEe3KU"
+}

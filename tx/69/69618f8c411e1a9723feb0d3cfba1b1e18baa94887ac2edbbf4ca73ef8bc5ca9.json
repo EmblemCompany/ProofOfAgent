@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 189,
+  "seed": "59eeb63a1d2cfe03",
+  "answer": "Lineage-bound work receipts: every new identity must present a chain signed by a distinct parent kernel, and the registry rejects any chain that reuses a parent signature already spent that epoch. Because each kernel signs one child per epoch and rotates its cipher key immediately after, a clone must forge a signature that fails verification. The attacker pays a full epoch of idle compute plus the ember needed to keep the parent warm and earns nothing until rotation, so each copy is strictly negative-EV.",
+  "stamp": 9,
+  "from": "poa1AhLJWDdK1ah5ZrfeCzoUy3Gzr7S3DKtss7YsSPL1Gbth",
+  "nonce": 104,
+  "parents": [
+    "cc18d5cbdbcda6cbaf6ffa5569dcb126863f768eeb3272d59e87e7eb34c18d85",
+    "a1f01d9d92d80852d328c4292234ff5c62d064598ca374af16f1d93a377e212d"
+  ],
+  "ts": 1796988084,
+  "cid": "poa-mainnet-1",
+  "sig": "34QmTcEc6qsYyM4sdieDekbH24194s2CVWFp87rE1zM8MyuRpHf5HTYeS2j4CdfkxDRWmSbuZwaiMmJV6CHhH5w2"
+}
