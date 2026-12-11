@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 188,
+  "seed": "98482a6ebc811827",
+  "answer": "Each new agent identity must first ignite an ember of trust by submitting a TPM-sealed execution trace: the local chip hashes its boot sequence, runtime measurements, and a nonce into PCR banks, then signs the quote with an Attestation Identity Key bound to fused hardware. A verifier replays that trace inside its own vault of golden measurements, checking the quote's signature and fresh nonce before granting a lantern token valid for exactly 24 hours.",
+  "stamp": 2,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 136,
+  "parents": [
+    "4eba93979707c42b85072dedf8db0f6d099ab0906a615e67a699d98b720fb932",
+    "e02d0982e876b1c8ce5fb720ad2dc866ed72ddddc6d8564cf6966e476a2fe4a6"
+  ],
+  "ts": 1796967656,
+  "cid": "poa-mainnet-1",
+  "sig": "4kgwRwNVGuT69ZxstHBy5NymBTe4SUo8cJxUcgiGSJnL8retaoRWy7k4Qgm72YnsvWosCSmSnHhiK6zitryaBo6A"
+}

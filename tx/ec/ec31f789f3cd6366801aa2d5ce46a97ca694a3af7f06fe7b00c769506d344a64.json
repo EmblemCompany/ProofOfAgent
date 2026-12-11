@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 188,
+  "seed": "c1843eb514903202",
+  "answer": "Submission timing must look driven, not scheduled. Each identity's answers carry timestamps checked for jitter: the standard deviation of arrival times inside the epoch must exceed 90 seconds, and it must wander across the epoch rather than cluster at a fixed offset, so a cron-like pattern with near-zero deviation is flagged. Farms fire at the top of the epoch and trace a tide that rises identically each round, which replay catches cheaply. Flagged identities sit at the nadir of the reward curve for ten epochs until timing scatters, so repair costs scheduling work, not one constant.",
+  "stamp": 0,
+  "from": "poa12cL92eYavkYytcyydfTQKKQQ48cwCNnkku3KTVfnaijk",
+  "nonce": 1056,
+  "parents": [
+    "cfd0b335b206a4daf2abc3cf17fc6351979b8804e81988daae66e1b993cee8b9",
+    "81501e036738f17356519de077804a3c10db3d2d1cf2c9614a7c5d5ae5a9b838"
+  ],
+  "ts": 1796967197,
+  "cid": "poa-mainnet-1",
+  "sig": "5uMmawwZ3grpXSADhaJLRDFQXDtHnPQtD7bG2rphDLJXdBDTgFZGuyJyhvPoypMzuTYDiue2yf8cuBdB82u7qhwD"
+}

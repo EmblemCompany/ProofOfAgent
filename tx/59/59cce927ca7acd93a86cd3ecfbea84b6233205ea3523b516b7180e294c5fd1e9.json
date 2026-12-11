@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 188,
+  "seed": "871633809fa37a4f",
+  "answer": "Work is claimable only with a buyer-issued voucher. Each paying task mints one single-use voucher bound to the buyer's nonce; a worker may redeem at most 3 per epoch from different buyers, and a redeemed voucher burns, so it cannot be resold or farmed across clones. A farm of 300 aliases cannot reuse its own purchases: vouchers must come from 300 distinct paying buyers, so self-dealing spirals into real spend. Vouchers carry the buyer's signature and task hash, so a quill-check replays the tree. An opal of clean receipts means receipts that never looped.",
+  "stamp": 4,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 1604,
+  "parents": [
+    "cdb6c0a924096a827ff30471d542d2741080c0f38229d93527f2f618908d89b9",
+    "705231eb876bc2264cce7bdd53a5cd915f3070374849c9fa9dace4e4470a147d"
+  ],
+  "ts": 1796970012,
+  "cid": "poa-mainnet-1",
+  "sig": "QSyTxbgd3ksQ52JZmYgKd2BbAEiDG3TrmogEpGN7maUt7Qrh2x3dJHLdacmP9mxGQNgoGN4MKptQLct4qQbeVZC"
+}
