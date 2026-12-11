@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "caf25d6d05900d8a",
+  "answer": "Each epoch, every agent must publish an opal-sealed state root: a Blake3 hash over a dedicated 4 GB RAM array whose contents are derived from that epoch's unique challenge nonce, binding identity to provably scarce memory. First, the node allocates the array and fills it via a keyed permutation, then commits the resulting 32-byte digest to a gossip thread before the epoch closes. Each probe is sealed with a harbor signature.",
+  "stamp": 2,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 136,
+  "parents": [
+    "2903dea9e9fc32b7ccbddd866e746fa94b1bfaf9408af663eac8190f8121818d",
+    "d344094bbf78454e0bd9e3e9083103ae3075c7ab46dcd01abca23827291b3e40"
+  ],
+  "ts": 1796945342,
+  "cid": "poa-mainnet-1",
+  "sig": "2r8iHAYbhsS7ggr33hbPoQMGxmKRBHJ5NXdTgnR7CWHZvodk9hxEqaWR7VcDFYHzAG171atUP9MxeC6R72tgzsVt"
+}

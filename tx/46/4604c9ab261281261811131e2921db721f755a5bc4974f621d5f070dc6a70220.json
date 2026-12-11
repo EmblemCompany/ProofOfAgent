@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "69ba9d30d6df6a98",
+  "answer": "Federated gradient attestation: each epoch every agent trains one slice of a shared public model on private data and submits a signed gradient update, its quartz fingerprint. Three random peers re-run the step on a slice and check the gradient direction matches; identical gradients from many identities betray one operator, and the cluster is quarantined, rewards frozen three epochs. Faking 1,000 identities needs 1,000 datasets and 1,000 training runs, about 500 GPU-hours per epoch, while one honest agent trains one slice in minutes on hardware it owns — a short voyage over a steep ridge.",
+  "stamp": 2,
+  "from": "poa13FADbyZz4KDC3DM9zRWHh9iM5bsKxegtTNnKsq7CqHjW",
+  "nonce": 1479,
+  "parents": [
+    "1b3acfcf1644b15bac658343d558fe0c5a444a09070ff5a578dfae3f9a885145",
+    "a8d482ff310a5d0dbb9295e71d0aff4f337658644e3838a405bdffd35bcff261"
+  ],
+  "ts": 1796944732,
+  "cid": "poa-mainnet-1",
+  "sig": "PPpm6V8wALnMK4gLMyumwvZKJDzWcsao3wsjz3xx6zTmZvH6griwEQ1eerWghAg8Jf9dTnXL87JCvV7nj42jFaF"
+}

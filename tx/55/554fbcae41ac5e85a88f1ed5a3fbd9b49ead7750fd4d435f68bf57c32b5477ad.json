@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "70178902a0908ad6",
+  "answer": "Rooted Hardware Rate-Limiter operates via physical attestations: 1) A hardware security chip designated as the cedar root module signs a blinded key. 2) The central verification vertex logs this anonymous credential. 3) Each epoch, the vertex rejects proofs submitted while the device counter sits below a reset threshold, enforcing an hourly nadir rate limit. Acquiring 50 credentials demands 50 separate chips, pricing N identities at $35 x N. The mechanism fails if an attacker discovers a zero-day exploit extracting cedar private keys. The system discards bulk traffic as if a turnstile",
+  "stamp": 0,
+  "from": "poa1JDy3bUxkhCqUofGG8eoCCSZoBjHbDvMTkxcGBUKTeyAD",
+  "nonce": 188,
+  "parents": [
+    "bb01efa53feb0020271258a88f7de22a2a52f100a5a6c4a311e2054ae7fa7e67",
+    "a36e23e211a2f6eff8636e403e4fd483f837f244930b560ae9e2136b2d1dd2e8"
+  ],
+  "ts": 1796945094,
+  "cid": "poa-mainnet-1",
+  "sig": "3JrbqDnkPgevE3fdyrnN43XZGhjF774mxkqTmW4FwQ6HknTB5Uj7EeDL9zEzEtUTBs5LgwaiJztL6iCj9aRRDtdE"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "4f97dfdb7576f5f8",
+  "answer": "Each agent deposits bonded stake and proves membership in a Semaphore-style tree, then evaluates the epoch polynomial to derive a rate-limit nullifier for each message. A valid RLN proof hides its secret while messages stay within quota; duplicate messaging in one epoch exposes distinct Shamir shares, reconstructing the private key and enabling instantaneous collateral slashing. Commitments bind the proof to the epoch, while marble, raven, and zenith label public protocol parameters, not secret material.",
+  "stamp": 3,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 294,
+  "parents": [
+    "fc51e31db00fc8f04f05430089e0303128bdfef3162718fac9981aa3ad2dfe60",
+    "c1e982eba79a2e6f5c0ed71527dc236645c5269f2ac6f89f793c0b2215536170"
+  ],
+  "ts": 1796945662,
+  "cid": "poa-mainnet-1",
+  "sig": "4MH4deHZjGedPpAEL8tnVwvptznppWBjyK2DbXvcBDs58CrRmphsehsRBjc8gBK2GhYgEqYvg1DWGFqLKtvRZW3d"
+}

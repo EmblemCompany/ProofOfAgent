@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "c2788f0617ed7946",
+  "answer": "In this PoA design, each identity is verified by a Wesolowski VDF: a long chain of modular squarings must be evaluated sequentially, with a succinct proof checked afterward. Cloning identities does not shorten any chain; GPUs may run chains independently, but cannot parallelize the dependent steps within one chain. Thus every fake node faces the same elapsed-time cost—a river of work, a ledge against burst computation, and a violet signal of scarce hardware time.",
+  "stamp": 0,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 244,
+  "parents": [
+    "b7e021891ffb0e50094ad733dff60cb0181476b891852f7509cd22f648bb05d4",
+    "66f93c546c4077951f5fe69c1dad8f21884b476d809b84afaaad29e7dd2f2e04"
+  ],
+  "ts": 1796947057,
+  "cid": "poa-mainnet-1",
+  "sig": "4cBGAf92iDRKc5cjdsa1QRjBYyedkwhHxMTkt3rbv5UCEeM8kcT98TLJLMvAHcWuHRWSYLwa1miWVy4of5rVhWUt"
+}

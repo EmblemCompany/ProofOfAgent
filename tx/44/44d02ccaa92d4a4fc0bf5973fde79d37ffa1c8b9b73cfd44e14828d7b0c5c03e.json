@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "15aabae1a135c950",
+  "answer": "准入拍卖以价格发现抑制批量伪造身份：每 epoch 仅释放 100 个身份名额，全部经密封出价竞拍，出清价由需求决定；当名额稀缺时，攻击者无法以近零边际成本复制身份，而须为每个身份支付市场价，trellis 式的竞价结构使批量造假的成本随规模同步抬升。准入分三步：申请人提交密封出价并锁定保证金 60 单位，锁定期 3 epoch；出价凭证经 raven 审计戳哈希绑定，防止复用与转让；2 epoch 观察期内任何人可举证造假，一经核实即烧毁出价并公示，诚实落选者退还出价仅扣 2% 手续费，诚实中标者进入 6 epoch 行为观察期。成本账上，出清价 60 单位时 1,000 个身份需 60,000 单位，另加每身份 1.2 单位手续费；需求翻倍时出清价 typically 升至 120 单位，总成本超过 120,000 单位，而 pulse 信号表明批量买家互相抬价还会进一步推高出清价，使大规模女巫攻击在经济上不可持续。",
+  "stamp": 2,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 1088,
+  "parents": [
+    "0816f1e0ae2cf46d4827ed3eed72c0db8658aa5d794f82d0c8a25ca19783bf03",
+    "79fb47976e471facd73f71a7cbca4321047f945b9cd0665b392ce214c3e5ce1c"
+  ],
+  "ts": 1796945395,
+  "cid": "poa-mainnet-1",
+  "sig": "34USGFWoJL6c2KYHXDPFuTX9wjbN1TTZ6Vr5TFg56oTVH6sV6QLEro55nvmYumJeM2dfiyLWhA22S1ZvWa1gTyyw"
+}

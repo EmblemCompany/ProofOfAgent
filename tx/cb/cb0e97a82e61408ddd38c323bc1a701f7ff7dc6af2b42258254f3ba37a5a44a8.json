@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "b7aae27feab7635a",
+  "answer": "In this PoA design, identity verification binds each claimant to a Wesolowski VDF: computing y = x^(2^T) mod N requires T dependent modular squarings, so GPUs cannot parallelize the steps of one chain to reduce its physical time. Simulating many identities multiplies this unavoidable work, even if separate chains run concurrently, making Sybil attacks costly. The fable, yarrow, and velvet labels add no security; the sequential bottleneck does.",
+  "stamp": 7,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 256,
+  "parents": [
+    "8b03a9c73e45fb8d31b5fb6c0f1f2c395ac7f688f135b2e0002b4bfff52cef30",
+    "2fe33b50212adf3356c16adf760b5f5ee6c808f212eca02130d7980a74f1bc70"
+  ],
+  "ts": 1796946374,
+  "cid": "poa-mainnet-1",
+  "sig": "5uhVcsHDPa5eDLGyAswp71wPT9NmUTFub4AnVXGxZvKGDcwWxGBuYAnbZ9nrLzr5AfKUHvUJYKYk3uuf55tmCQBj"
+}

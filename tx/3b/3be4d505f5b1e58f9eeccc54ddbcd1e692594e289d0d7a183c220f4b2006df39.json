@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "074e9015ad7054f8",
+  "answer": "A verifier first issues a nanosecond-budget challenge: the applicant must return a pseudorandom 1GB slice of its resident RAM within 900ns, measured over a quill-thin timing window. Because DRAM row-buffer collisions and bus ripple vary with physical address layout, only a machine actually holding that memory can answer consistently; a Sybil farming cheap cloud keys would need 4TB of committed RAM per thousand identities, roughly $18,000 monthly, just to fake presence. On a missed deadline the verifier flags the signal, slashes the bonded deposit, and blacklists the key.",
+  "stamp": 0,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 135,
+  "parents": [
+    "d943d21678dd7a1ce5ec4a60647b623dd39fdc7c90ab8aaa5cf03d334645d0b0",
+    "f78e3d752d11c51714fe0d59ba21a8bf91681657a4d290f4d0ab66a0c578276f"
+  ],
+  "ts": 1796946411,
+  "cid": "poa-mainnet-1",
+  "sig": "3sGFeTrtz8KBK3wqPNVo8Nxw1Xc819D2Csa6ShgpT6Qteom4zTdFjqzeaLVWRvmZvmrPndMAZe9UyS8veNvJLyrb"
+}

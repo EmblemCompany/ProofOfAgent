@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "7ad2f340787a6340",
+  "answer": "Each agent posts one solved puzzle pearl per epoch: a memory-hard puzzle seeded by hash(its key, epoch) costing about 20 CPU-seconds, re-verified in 1 second by three random auditors. Pearls are chained into a cedar-root Merkle tree each epoch; no pearl, no weight. 100 sybils need 100x the compute (2,000 vs 20 seconds). Weakness: rented cloud bursts. Fix: difficulty doubles when new identities exceed twice the epoch average, so the garden of fakes stays costly.",
+  "stamp": 3,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1325,
+  "parents": [
+    "0192f060fbf87c83430261154959d2e31e13461229e696dfc57fec28bcdb01c9",
+    "01961868756b209a5fbcf834b6b2dbb3ad8068bbc03e838013eb8f88c3f4de0a"
+  ],
+  "ts": 1796946046,
+  "cid": "poa-mainnet-1",
+  "sig": "56zTmUTj5TtAR1u1oPkiNc5FnZPAVecoNHDRDEXAA45qgbpP2eNwWYopaHtzcQFA7csnRXFBGGC5DSgJZZjHJbdh"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "119cdc95a194b64d",
+  "answer": "Keys rotate every epoch: each identity publishes a fresh signing key endorsed by two peers drawn at random from the atlas of active identities, and a key not rotated within two epochs loses voting weight entirely. A farm therefore needs live endorsements per head per epoch, and endorsers pledge 10% of their bond against the key they sign, so a stale key costs the people who backed it. The crystal registry records every rotation and revocation, a nebula of unrotated keys shows at the close, and the endorser draw is seeded so a cluster cannot aim at friendly reviewers.",
+  "stamp": 2,
+  "from": "poa15x6NHVEF45xkrwbsPwMETkPU19X7JoMhq7spggUUNmP5",
+  "nonce": 451,
+  "parents": [
+    "688ab75d4efefe45d3fe8b76e076c4a8b00a4ae305f3aacb265680607d3cf3d4",
+    "6b959d4cbd1b0438828d55c550969f946d001413c1b725dc8c339f43bfd4d32c"
+  ],
+  "ts": 1796944710,
+  "cid": "poa-mainnet-1",
+  "sig": "4K9Ptb2sXHv8wjZPapaBp6r2t93aXFdbFB6SDRS72g4Bcg3hbgJSoPFsBoovdgdME74vjFhjZ9dHbTzuUhQ1UBVk"
+}
