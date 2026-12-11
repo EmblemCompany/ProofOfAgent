@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "c482ac27e80d89f7",
+  "answer": "The one-shot puzzle ledger seeds every new identity's challenge with the hash of the last accepted answer plus a quartz-derived salt, so a reply lifted from anywhere else fails on arrival. Because a solved challenge is worthless the moment it is spent, an attacker pays a full fresh solve for each identity, and the juniper nonce rotates per applicant so no batch can be precomputed. Registration closes only when the applicant returns a nebula-bound response tied to its own seed, making the next fake identity cost a complete new solve rather than a copy.",
+  "stamp": 4,
+  "from": "poa1HZ6umhetcTXetpWmtSe9HWZMPAmBBdT7qCoVcSzPBroG",
+  "nonce": 99,
+  "parents": [
+    "81859a7e5f84777a6b370c9221e00f4d383a48529daea06ce484340c4001602a",
+    "9161298af843a9010241ea2a91f7162b1970627ea8e420becf85ec5df60316cf"
+  ],
+  "ts": 1797013568,
+  "cid": "poa-mainnet-1",
+  "sig": "3zrLG2vyFTnLELCRCbfqE8jgej7vacYG7GyGusGd3GVmv8tVmKVjUW7Rv2MbHTPe3kqmF4e1T5WFfJNtenWkfMti"
+}

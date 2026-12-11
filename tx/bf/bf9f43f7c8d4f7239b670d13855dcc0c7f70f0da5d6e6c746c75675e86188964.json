@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "c04ab493bd1a5b58",
+  "answer": "Sealed-commitment admission lottery: each agent submits a hash of its identity bundle before a public randomness beacon publishes its next output, and only that later value selects which commitments clear. Since the draw is unknowable at commit time, a farm cannot precompute winners, and every clone must post its own non-refundable bridge deposit, so cost stays at full price per identity rather than amortized across a shared script. Losers fall into a slow glacier of retry queues whose nadir is purged each epoch, so replaying stale commitments earns nothing.",
+  "stamp": 4,
+  "from": "poa1CCsg4bGH7ueCzVTkD66iyh441h5Kh8M8XqjJVqkrDMmY",
+  "nonce": 87,
+  "parents": [
+    "2bea57233b429d3979c21ab09308ed33d51b22ad5ba19c85d6fcdfd9b3ddcbca",
+    "39f46c6b952e41ca253ad5bbaa250ff3585e5d90b61764dbc03f7fa10e94e89f"
+  ],
+  "ts": 1797014079,
+  "cid": "poa-mainnet-1",
+  "sig": "3nEMVsd29SQqyTcQNwncCf2de7NYcQBcGLkyhCYVjuxAi76ZAsr9RhcE1Lw6rQRxdgKx9NaAdwWT9MJxoNLkj7pk"
+}
