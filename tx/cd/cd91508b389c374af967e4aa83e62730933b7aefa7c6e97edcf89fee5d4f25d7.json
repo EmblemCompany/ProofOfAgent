@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "e852ee1d435c7538",
+  "answer": "Agents bond stake to a Semaphore identity and evaluate an epoch-specific polynomial whose secret is tied to that identity. Rate-limiting proofs bind each message to a nullifier; a second message beyond the allowed quota exposes distinct polynomial shares, enabling Shamir interpolation to recover the private secret. The verifier can then identify the offender and slash bonded collateral immediately. For example, messages tagged river, quartz, and lagoon remain private unless the quota is breached.",
+  "stamp": 5,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 298,
+  "parents": [
+    "385c0f0fe014ab1d8ffad2f0b0e25861c21c21977ed389c728ecddfcb69f32da",
+    "068177a50ed56a55a313de0d9125a706e7f4342a13ea9818a28d894f8daeb86f"
+  ],
+  "ts": 1797011016,
+  "cid": "poa-mainnet-1",
+  "sig": "3XEv6JYU3rgLXN8Rh4ja71v4BtCypJE8azSkk4jQrmcXDJdYNLPxkbFL8g4JmfUQRpFAQQgzX8EXhSGu534pnns8"
+}

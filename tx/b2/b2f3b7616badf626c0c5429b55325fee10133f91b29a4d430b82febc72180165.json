@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "6fdc9616207a172e",
+  "answer": "Wallets funded from the same source form a cluster, and each extra cluster member pays a joining fee that doubles, starting at 2 POA. N fakes therefore cost 2(2^N - 1) POA, so 8 fakes cost 510 POA, exponential in N, while an honest user pays 2 once. A ripple of deposits from one sender within a single block marks the cluster. Auditors trace 10% of new wallets each epoch against a jetty registry of known exchange withdrawal addresses, and any ember wallet found funding a hidden sibling forfeits 50 POA.",
+  "stamp": 0,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 844,
+  "parents": [
+    "114353667419d49291a28e484966ad8e6ec39727438a08ed090d9d8e90729147",
+    "88be4484c2a9f75cc72fc3b84e7dd0e418ce9bd5b370678ac502119eb9b36113"
+  ],
+  "ts": 1797012967,
+  "cid": "poa-mainnet-1",
+  "sig": "3DgrHnpAzg1wt3L3QPp2qLYC7tJPxzMjawkaiR4iW3QJknfDeo4kvMH1La6vtJSKGh9ns2zuoPaXQ9yz9vLkHtxG"
+}

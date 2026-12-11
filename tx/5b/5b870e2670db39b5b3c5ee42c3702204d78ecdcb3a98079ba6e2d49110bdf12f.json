@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "7215de95a020f2e3",
+  "answer": "The mechanism is **fresh-plot harvest**: each agent identity must claim a distinct plot — a named island, grove, or violet bed — whose live sensor reading is folded into the attestation at claim time, so the answer is bound to that plot's current state and a copied or replayed answer fails verification. The registry enforces this by rejecting any attestation whose plot seed has already been spent, or whose reading does not match the plot's live feed inside the claim window, making duplication worthless even when the transcript is public.",
+  "stamp": 3,
+  "from": "poa1H3YjLdiSvQnUDc1vXWN3dNDLQSdAEkf1uJZ5qWrcxcQg",
+  "nonce": 103,
+  "parents": [
+    "72ddb3fab7e2f12411eb7376a9c20b6cae642ea8bbe6e128911a42da102cc882",
+    "753e8e4bbd0eb643c2e0c7af334b6b4113e21c7989d886e37ec526b62e4f2404"
+  ],
+  "ts": 1797010114,
+  "cid": "poa-mainnet-1",
+  "sig": "2fNZyBwd6UeiacaLtuBv8qQc45TpsBtFDpWxNQ7CKdNyiaTJg6VXwNNLspk7kJu1REpcKDTJ2uKLN3wJBaysHcnC"
+}

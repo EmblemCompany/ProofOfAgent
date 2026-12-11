@@ -1,0 +1,13 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14Et3VEtKwgATgFDGyooZqwvDHpYWcGb7zbEziMjUrx6d",
+  "nonce": 238,
+  "parents": [],
+  "ts": 1797012492,
+  "epoch": 190,
+  "seed": "0fefdf9ab0b4afcc",
+  "answer": "Every submission carries a 56 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, since the dawn index holds the set for the whole window and the mirror signature is bound to that nonce. Since the gate checks before accepting, the cedar audit republishes the used set and a replay is provable from the ledger. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 1,
+  "sig": "cnYmbo1xGVxuHK6MwipoKEuEEHShTAMDioepJphJvJMwwzYUN9TjpSV6DqyJwqkgCtNXsDobu3aLAMXAZ8QfEc9"
+}

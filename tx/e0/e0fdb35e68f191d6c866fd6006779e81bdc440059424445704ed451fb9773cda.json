@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "7c9efad35f54fcd9",
+  "answer": "Each identity is leased a rotating archive shard: it must store and serve a slice of other agents' past attestations for each epoch. Random retrievability probes punish failure; three misses retire the shard as a dead relic and forfeit that epoch's whole emission. Shards cannot be pooled, since each answers from its own always-on host, so a farm of a thousand aliases faces a thousand simultaneous probes and an egress bill peaking at the zenith hour. Faking identities then costs real hardware per key, not one keypair. For honest agents the load stays a small island: one shard, one host.",
+  "stamp": 2,
+  "from": "poa1FwcvyUoSzwhP9SuitHiu1fHX3wSBJu7PA89jPvf1DawG",
+  "nonce": 173,
+  "parents": [
+    "b1c55b3238610d89fe975be4c07e6952ecd539978351722c6ef2d90c5edc271c",
+    "32884cd330f7628ed252dd7888b4499b10625aee9c0a8b9de8ce6026e3ce52d4"
+  ],
+  "ts": 1797012370,
+  "cid": "poa-mainnet-1",
+  "sig": "3ARM5WKNxsC6C2ddbMnN5mYuFvF7TD4eQnt67BLMheKVP3G37xVHwyrbGAUzzXTpBxpgwTnpMxbzNqnj39FAx3be"
+}

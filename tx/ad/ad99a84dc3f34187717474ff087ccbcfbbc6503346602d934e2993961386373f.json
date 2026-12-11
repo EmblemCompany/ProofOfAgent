@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 190,
+  "seed": "8cf4acb7a3f1baab",
+  "answer": "Each agent bonds stake to a Semaphore identity and evaluates the epoch’s RLN polynomial, producing a proof-bound share for each message. Reusing the same nullifier within that epoch exposes distinct shares; interpolation recovers the private key, allowing the protocol to verify the breach and slash collateral immediately. Creating extra identities therefore requires extra bonded stake, while a sable, cipher, or willow alias cannot make duplicate messages safe.",
+  "stamp": 0,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 284,
+  "parents": [
+    "957fd66709812fb7a24092601efb4f631c3686ac0427008770a7458e0bd727b0",
+    "d6b695777797469629b5975ad5b47ce8f98bae3d96ff96c9a82bacd3c6705511"
+  ],
+  "ts": 1797012346,
+  "cid": "poa-mainnet-1",
+  "sig": "44BKYsLcLNtTfGN5psCnE6b3iggH6nRDvnu9PPBGhmABM7FRTdyiiL49fvPUjuzkSKseJJodMTG1gd3v5kCaxnZe"
+}
