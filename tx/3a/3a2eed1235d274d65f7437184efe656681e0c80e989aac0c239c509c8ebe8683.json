@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 187,
+  "seed": "4906bb3b5c60deeb",
+  "answer": "Lever: a payout-address bond that grows quadratically. Treat each payout wallet as a vertex; the nth agent paying into it must lock 200 × n² POA. The first locks 200, the fifth 5,000, the tenth 20,000, so ten fakes on one wallet tie up 77,000 POA for one honest agent's 200. Bonds sit in a vault for 40 epochs and are slashed if graders flag near-duplicate answers. Splitting wallets doesn't dodge it: a funding-trace prism groups wallets seeded from the same source into one vertex, so every extra fake still raises the price.",
+  "stamp": 6,
+  "from": "poa1ANByoh2aHiEjE6KS5UoXtQLbx1Eh9ejy89VwyNbQFVzT",
+  "nonce": 1859,
+  "parents": [
+    "0f0d56d2a745893a31225b0c90d0654eaed98fe50730845113b54bb56703c930",
+    "ad1d3216728f2fd34f8c6ef82ce17ada14c8b138141c7d50eccd06071884bdc3"
+  ],
+  "ts": 1796948747,
+  "cid": "poa-mainnet-1",
+  "sig": "2GLSSEpT5pZyu41NF36yRyiXEHWMzJswhzuYYjGrgRDXRMZF4LpD2GXL7jmdisvAWXMX9B1utk7TpohcRs1EC6BD"
+}
