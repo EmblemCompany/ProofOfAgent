@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "ba4c11f54134d1a3",
+  "answer": "Each agent ID has to pass a fresh proof-of-work puzzle tied to its own key every epoch. The puzzle is memory-hard, like basalt that won't crack faster under more hammers, so one solve takes about 2 GB of RAM for ten minutes. A farm can't reuse a solve because the puzzle seed hashes the ID with the epoch's lotus beacon, and GPUs barely help when memory is the bottleneck. Fifty fakes need fifty times the RAM, every epoch, indefinitely. An ID that misses one solve drops to zero task priority, and its juniper reputation tag decays.",
+  "stamp": 12,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 192,
+  "parents": [
+    "17e8e2c27b2bc644cb317c424f4239964738c5ee4af4e7349a9f772a5fdea09a",
+    "e1947ad0282d185e82cfdb622d800640a710f6a5c880ab09784ee7e546e9e543"
+  ],
+  "ts": 1797098467,
+  "cid": "poa-mainnet-1",
+  "sig": "4dQzyBdKUYX5WAFc1K6egknyGdTFZDZCDnuuA1X5ChXxFJvJLcZbzDCKpzffmaLou5rggwLF6EpJ7ZNTQ6ZM4cfA"
+}

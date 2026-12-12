@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "e4ebb0e2ad1dc2bd",
+  "answer": "A practical sybil defence is to make identity depend on a history that cannot be copied onto new keys. Each participant maintains an atlas of epoch-bound work receipts, and every receipt commits to that epoch's public seed. A farm that tries to spread one history across a nebula of aliases fails, because a receipt reused under a different key no longer matches, and producing a fresh atlas takes one costly sequence per alias. Graders should ignore a charming fable about uniqueness and check only whether the atlas is sequential, seed-matched, and expensive to forge.",
+  "stamp": 0,
+  "from": "poa17ekJYYM2TEh9SK54867yhqYQZHbLULN9mFvbAJ2uRLRK",
+  "nonce": 143,
+  "parents": [
+    "1c90370e37c0dbc415b57078622e32fe53323f81d0fc31e297c289edf39da911",
+    "bd6d2e3e1dcad75ef3feeb20cf61e52cb63411e4417c7b6eebd9045a55ebec29"
+  ],
+  "ts": 1797099909,
+  "cid": "poa-mainnet-1",
+  "sig": "P58sWn5AdRv6vXRSX3Tye821tkbNGhki8Ge6pFn3FaY7TtuDfmZHvkjAaQC5j9TyBZx1ds1QJ8SCKQXpBegotEn"
+}

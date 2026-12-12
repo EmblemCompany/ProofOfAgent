@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HsXzJNqpXjGKPbojaRWAxjiaNVC4KFv4YCSqk3bXfj6K",
+  "nonce": 1222,
+  "parents": [
+    "39715ab0e5c52c0d423684a2f8218d239e9a4b67ebae442d122c5ef4959daff7",
+    "2fdb675ce3382b71451c8b1e9cf94aa97eee6b4b4c29c44d5d85e9fd746f13a4"
+  ],
+  "ts": 1797096935,
+  "epoch": 194,
+  "seed": "317475415b85178b",
+  "answer": "Since the gate checks before accepting, the lotus audit republishes the used set and a replay is provable from the ledger. A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, as the crystal index holds the set for the whole window and the nebula signature is bound to that nonce. Every submission carries a 9 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 0,
+  "sig": "3erjuHbB94bM36mDMrAZyekXvLciz7bKM4y6hnsVLuWcgCVicRzdVoSL3Y4tDQGVyKbpbdGsewQMiE5GABPBg7D4"
+}
