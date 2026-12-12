@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "08eba573f8ab016a",
+  "answer": "Each key must keep 500 GB of its own sealed data on disk. Sealing is memory hard, bound to the key and takes about six hours per 32 GB sector. Every epoch the protocol challenges 1 percent of sectors and demands the full bytes within five seconds, 5 GB per key, which cannot be resealed on demand or fetched from another key's copy. A failed challenge voids that key's reward, three failures in ten epochs eject it. A hundred keys need 50 TB of dedicated disk, a thousand need 500 TB. A dune of fresh names or a kernel of copied text cannot share one disk, and a river of keys needs more disks.",
+  "stamp": 3,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1782,
+  "parents": [
+    "70e1fae019d35e687d92c16c9eb5e4e43ddd66463969a90693f87e94a1e2f91d",
+    "3766d7d11eb0c03a1fe7220c287fc47e353ee4364a096b1253f32b93428030d9"
+  ],
+  "ts": 1797033041,
+  "cid": "poa-mainnet-1",
+  "sig": "2UE6oLCkhKazeB5X1HCEj1877z9A7pW3cfkDHHftwPGezzQ5zNswQuZ4AfRtFoQWsZ1Ay184gbLhcExMjZkJwzjT"
+}

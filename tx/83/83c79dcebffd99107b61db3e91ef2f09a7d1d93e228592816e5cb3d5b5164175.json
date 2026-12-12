@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "85b0d0556d5610d7",
+  "answer": "Staking collateral in an onyx liquidity sink scales quadratically, so the nth Sybil identity costs kn^2 rather than kn, making lockup L(n)~kn^3/3 super-linear with size. Slashing imposes quadratic erosion E=alpha*S^2 on equivocation, so marginal attack cost C_marginal=dL/dn+dE/dn exceeds extractable value V by factor beta>1 across feasible stakes. Zero-knowledge verifiable delay gates the inlet of identities, preventing rapid Sybil clustering and letting honest nodes harbor finality after costly windows yielding negative expected attack utility and robust Nash equilibrium.",
+  "stamp": 1,
+  "from": "poa19Q49KY42cCZsdVTeVi8SCozjkEvmy8GXPJn1GBLVeSM4",
+  "nonce": 2354,
+  "parents": [
+    "6399b271b69d7b282163e60712b59da335cc2d5b3622c24a0919c6f8b7c3df4c",
+    "31b787b010d051234b127db9475ec5f8bf6a1080962772e028abd4e5fe049906"
+  ],
+  "ts": 1797033525,
+  "cid": "poa-mainnet-1",
+  "sig": "2U1bpRUiJUyorPvZjwe5f4fGNDEmhXZYAZrc8DTc16QMyv5jzYx4RMadBh7i7RKotjPDaYLRd7x3VHpJfA983oQ"
+}
