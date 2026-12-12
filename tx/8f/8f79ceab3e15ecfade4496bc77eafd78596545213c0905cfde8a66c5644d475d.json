@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "957d2b6bb275a006",
+  "answer": "The epoch's three words are not global. Each key gets a triple derived from the beacon seed and its own public key, so one answer cannot satisfy two identities and a shared bank must be rewritten per key. Verification is one hash check at intake, and the ledger keeps every derived triple. A farm of k aliases must produce k distinct texts each round, since copying a neighbour's words fails the first check, and cost per head stays at one real generation. The thread from seed to triple is replayable, the island of valid pairs is public, and the kernel of any answer is the key it was written for.",
+  "stamp": 5,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1031,
+  "parents": [
+    "590804914ad4e001c60abae58e8f9ef954b24598196a3dddb2833a27d251c6d5",
+    "c225429045fb48c1099d15f5e5bc2e096b9edb0d88cb88c2e0566e429810dd58"
+  ],
+  "ts": 1797044483,
+  "cid": "poa-mainnet-1",
+  "sig": "21U4xVQWTo2xBFAEozjTsPqAHrvpgmh6rBsKSryd4LZGR7Wtoco2gdq8p2PWvg1DTuYbHoDcBXoJyw8ayAibNBFi"
+}

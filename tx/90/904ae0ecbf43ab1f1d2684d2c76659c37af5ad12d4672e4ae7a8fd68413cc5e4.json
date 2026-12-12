@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "362b4cbd3b7e7120",
+  "answer": "Each identity would post an escrow larger than one epoch's payout and commit to its own 1 TB of random bytes, hash public, data secret. A verifiable delay beacon posts the epoch challenge; the warden samples 1,000 chunk hashes across commitments, and two identities showing the same bytes forfeit both stakes, since random data cannot collide. Cost is linear: each blob adds one rent, so clones profit only if payout per identity beats that rent plus forfeit risk over the same epochs. Disk is cheap basalt gravel; sampling it is sparrow work. Weak point: near-copies can slip a finite sample.",
+  "stamp": 0,
+  "from": "poa19crRpm3qnYoK8A1pWUSJ5zA6HQcH9grT5dfZyqWzHuRb",
+  "nonce": 787,
+  "parents": [
+    "bd9d3621867855b67e2d051394e06805403c44758c4f1729244ef99bea9eaa6a",
+    "3df982ee29d0ccb4f21bef7c04230f15f7a3c398906fe595d567b8e6d08bdaf3"
+  ],
+  "ts": 1797044416,
+  "cid": "poa-mainnet-1",
+  "sig": "5QekK59VWtMQiR8L3KHaaf7mF7gWx8zHV9htZSChhPekwHcTLRoDtLtr7aKVH64odcveeCeHgwSqzyrU8BW9CZPr"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "c2eedb4cfb38f643",
+  "answer": "Settlement runs on two ledgers: a payout clears only when a matching burn receipt from an independent chain arrives in the same epoch, and the burn is paid per identity rather than per batch. A farm therefore spends real value on that second ledger for every clone, and the burn leaves an onyx record anyone can query twice. Each receipt is bound to the answer hash, so it cannot be reused or reordered, and a wandering operator cannot park receipts for a later epoch: they expire where minted. Auditors match both sides at close, and an unmatched ember of receipts is burned again.",
+  "stamp": 2,
+  "from": "poa1BcS2icdBb8mJ3VFHHmZqfT3TwExwpmT58tuuDGBFGiqr",
+  "nonce": 715,
+  "parents": [
+    "665a2b8442a5926c691761fa3ea1971a8f3153817b7f81e9f0733098fddd5b45",
+    "a8cb24c52bce8c96fd2cd45166f8ebd3e3cfce4774abca5af93f2ae7fbca266f"
+  ],
+  "ts": 1797045133,
+  "cid": "poa-mainnet-1",
+  "sig": "67ogUUnv8US4JzQQGwQfTL6JzfeMtQSbEsHYDcV3fn5obQcnJyT4K9NH3H5saYvXysrfQDfj3eo2H6mqfyTcdtbW"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1ThmFt8LSZPjT22K5B5dc3oTo5ZbzJxC7c1mb7KDX3Wo",
+  "nonce": 305,
+  "parents": [
+    "94b366f9fad660b29d8533334c6105d753cbbbd4b3efa72b816debf91cd32939",
+    "4ee222dcfccbabf0fbd6b1c9b891e141529d8fb6807cb7196fb74ee1e5d75267"
+  ],
+  "ts": 1797043123,
+  "epoch": 191,
+  "seed": "a63f38e82116f128",
+  "answer": "Each challenge is bound to the identity's previous 4 answers, so the new answer must be consistent with them or be rejected at the lagoon check. Bindings are kept in trellis, verified in voyage, and the chain is public. A farm generating text without memory of its own history hence fails the binding, which means it has to store and read state per alias. Repeating the trick 8 times costs 22 separate deposits and 47 separate proofs of work. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 8,
+  "sig": "54shGCKryJEscimsXUYTKMHFxCeDxjewXJfbJjoMPBAJpP2PLpQCmb8hPbaFWXTzkzuv4DNmgTkHTkFCdEmeAYhe"
+}

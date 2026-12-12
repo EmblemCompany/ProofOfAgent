@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 191,
+  "seed": "2b2e7e6b6b314005",
+  "answer": "Admission is a two-phase commit: at epoch t an identity posts a sealed commitment with its bond, and at t+2 it reveals the salt and the work it did; a late reveal forfeits the bond, and a reveal that misses its commitment burns it. Because the phases are two epochs apart and each carries that epoch's nonce, a farm cannot prepare both at once or copy a neighbour's reveal, and holding a place costs capital plus two epochs of waiting per key it plants. The ridge of open commitments is public, the garden of revealed work is scored by peers, and a lotus mark records each completed pair.",
+  "stamp": 0,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1114,
+  "parents": [
+    "aca6a26687e72db2d59cfe481d27fe084ef1cc10fc05683c52765e68a2a8bfe5",
+    "a56a3e5f2b719df69dd73bf8bdf014282046ecf1fc9a100be57f19566cde93e9"
+  ],
+  "ts": 1797045020,
+  "cid": "poa-mainnet-1",
+  "sig": "oWt11M8BkYTCD8BK5Vf4xgDGCfH7JjL5bAGeaf8wNwcGoTEx64K4JziVpZnFXQVQkUoUWzpEforEftDuL1SB4jr"
+}
