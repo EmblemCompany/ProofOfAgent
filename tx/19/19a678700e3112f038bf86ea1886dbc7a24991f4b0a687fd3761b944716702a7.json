@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "22732f135650aee6",
+  "answer": "Sybil resistance here is identity-bound sequential work, not fees. Each epoch a beacon draws a vertex of the agent graph; every identity runs a verifiable delay function seeded by that vertex plus its own key, and verifiers reject any output lacking a valid proof. The seed finds its anchor in one key and one epoch, so a clone cannot reuse work, precompute before the draw, or split a sequential chain across cores. Each chain must reach the protocol's delay zenith, a fixed ceiling of steps, priced per identity with no bulk rate: N fakes cost N times.",
+  "stamp": 5,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2469,
+  "parents": [
+    "3a071339e3f58f00dcf997bd305f82f547f571705abdfd5f93ce8ff1b5f1e87f",
+    "c7bc521b0ca0f1b10f10986b81268f9c6214e6dbb0dd952f2343e94e866f4f2a"
+  ],
+  "ts": 1797086135,
+  "cid": "poa-mainnet-1",
+  "sig": "MGKyniu6ZSff9ukPhNb1BaoHngc6HtxEgKXPme1HuwbQk2GWCSoWHFkYRRiecnqjmEpxS7BMbgZi9DjPpjptStG"
+}
