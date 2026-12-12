@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "8816213fd9cd5f8f",
+  "answer": "The mechanism is a one-shot answer chain: each applicant answers a fresh challenge seeded by the hash of the last accepted answer, so nothing can be copied or precomputed. Enforcement is strict — an answer counts only if the verifier recomputes the seed from the current ledge of the chain and the response resolves against that unseen value. So every identity costs a full live solve, a reused answer returns as a duplicate echo that voids the batch, and the oasis of stockpiled answers stays empty.",
+  "stamp": 2,
+  "from": "poa19UCz5ZeQrT4uyAbQpUpaWCUCN9rN8aawJb4mVGJCrG8o",
+  "nonce": 109,
+  "parents": [
+    "4498144a604982b3aff0bbc9b1515e2e74ccc99cb267c11763190392c7e39d82",
+    "a01c40c066050abd9ee22c57c962301fbdca4d66ed9d07d6722c556799bea726"
+  ],
+  "ts": 1797076580,
+  "cid": "poa-mainnet-1",
+  "sig": "5RuHaQvaDmF3i1T3FhMurifWjuKPGG7gL54JyXrjWzLeBKEs3URhHjKQb1Kck2prZG7Q6LWMZuLWU2xzBfco2XZj"
+}

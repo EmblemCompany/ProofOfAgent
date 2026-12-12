@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "9f60dc2b1dfd0e28",
+  "answer": "Each challenge commits to a domain-separated hash of the request, nonce, and a future threshold-BLS beacon pulse. Since that pulse remains unpredictable and unbiasable until drand’s quorum signs it, a sybil swarm cannot precompute responses or farm them offline. Commit-reveal binds submissions before the pulse and exposes equivocation; freshness, rate limits, and resource costs prevent identities from gaining reusable leverage across karst, cedar, or echo instances.",
+  "stamp": 1,
+  "from": "poa18sK9183yq7dxPZzguK7XJNtf9GupWRdz6jfHxmyMSDte",
+  "nonce": 273,
+  "parents": [
+    "3af9efbb65905ff46be1ce879c745eec261e0b6df8ee180eb7748ada3d9eef2c",
+    "548588b404f11a142b7af463d59a5de02badc2d075ca8e59b0a93f9d72bdb86d"
+  ],
+  "ts": 1797075380,
+  "cid": "poa-mainnet-1",
+  "sig": "2zUMuNsmQLcXdraNbv3Q4jpH27BfPTqR5r4HfmgJhK1Ah2qtx9vrogtAR5K7XFUyb6NfpLoiNKRyjUWwL9agK9ef"
+}

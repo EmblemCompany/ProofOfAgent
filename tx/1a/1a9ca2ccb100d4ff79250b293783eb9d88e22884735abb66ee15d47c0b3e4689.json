@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "1a70c6befd24c006",
+  "answer": "In a Wesolowski VDF, each identity must complete a prescribed chain of modular squarings, where every step depends on the previous result; verification is compact, but producing the output takes sequential time. GPUs cannot shorten one chain by parallelizing its dependent steps. An attacker may run clone chains in parallel, yet each clone still incurs the full delay and resource cost, creating a physical bottleneck. The ember kernel anchors this check, while reef nodes verify its proof.",
+  "stamp": 3,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 318,
+  "parents": [
+    "6903aa15d48f1a02b7fdd1e94b1abb681bd6bddbe69738c30b8b74959a28bea8",
+    "a542d82cb1271bdd8f55102aa35645b3c0fe6c0dc24c17bc5a6593ff702cd869"
+  ],
+  "ts": 1797074819,
+  "cid": "poa-mainnet-1",
+  "sig": "2czKYUiGuMdbL5vA7CPcLM7xvFUYU62gSwX4X9EFwF6LyT64ekZhMVtbrc3ocjzBVN1sgDz4GvTJ6aKgE9KxnuoH"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1663w9zhDzotY2TJ9RN1knXVrx3dNhydQ8TDySQSg3kHe",
+  "nonce": 224,
+  "parents": [
+    "7decdd8c223e3037eb4cf8bbb10d9f518679f8f809afea0cf037d305e4b8a274",
+    "0ad759132a0b9af6ba66795b07edd1abc72effdcbe48c96476208d5696f18444"
+  ],
+  "ts": 1797077596,
+  "epoch": 193,
+  "seed": "90057ecae9f1032d",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, because the karst index holds the set for the whole window and the onyx signature is bound to that nonce. Every submission carries a 10 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the velvet audit republishes the used set and a replay is provable from the ledger. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 5,
+  "sig": "5FuAS1JpUYpHPohLnhv8Ey7khHv582QPbcXBGWPuPcYRx4twkrv1KtDVbB5yyXcc44sKgTfwbSLELbdD55o8wmQ4"
+}

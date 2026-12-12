@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "7b96061d43900eba",
+  "answer": "Each challenge derives its nonce from a specified future drand quicknet round, so agents cannot know the task before its threshold-BLS pulse is fixed. A commit-reveal submission must answer that nonce and meet a deadline; replayed work across sybil identities is rejected, while offline precomputation has no matching target. The kernel verifies round proofs and timing, and zenith and ocean act as domain-separated challenge labels, not trusted secrets.",
+  "stamp": 3,
+  "from": "poa17iEUvBTfnj7fSN5tJPXwQkiKH8zbXVZsyx7oz4PiMatj",
+  "nonce": 259,
+  "parents": [
+    "4999ac54a87105309334b960a1edddc5470622ca820d87a3959953c03c2511a8",
+    "57237fd3efb92d902cfacdd2ffe26e3d84e650951dd67aefda47514cb6a7497c"
+  ],
+  "ts": 1797075539,
+  "cid": "poa-mainnet-1",
+  "sig": "3uHLiTsZ92C4LGmM3E1dHwsDi3dxWc5t8MgqqAXZ1ZynSGNo8Z1KkJpDqvhp956yzAKcTfNV5oFQq8BJBd1mMpst"
+}

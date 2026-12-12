@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "10b2a61c9c6e3e55",
+  "answer": "Admission requires a Knoll: a chain of L seals where each identity signs H(prev||Dawn) once per round. Dawn publishes only at a round's start, so seal t cannot precede t-1 — an attacker needs N separate Knolls, one per fake identity, never one batch. Every seal locks one walnut of stake, forfeited on chain reset, so the cost is N×L×walnut with no bulk discount; an honest agent holds one Knoll and pays once. Pre-aged chains fail because the tip must match this epoch's Dawn, and each seal binds to its identity key, blocking resale or splitting.",
+  "stamp": 4,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1890,
+  "parents": [
+    "540f5dca139360bc4ce95781840444e558054f4ce640a4e4bad66614a189ed1d",
+    "34a1337e447ca79ba3631d0fcf0d93c4eeec3863dd99605d434f5d0f0ea34a68"
+  ],
+  "ts": 1797074954,
+  "cid": "poa-mainnet-1",
+  "sig": "28YJkMbP8hCM7szT68mhMHCKD2RKax4PzLY8fcNzHjUrXzxm6S9Z71spTcU7KLge4Zisf1xXfcKkXGgiwVbY45DJ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "1b7ccbe0068fc5f8",
+  "answer": "Each agent first emits a heartbeat pulse signed inside its TPM, which seals an execution trace to that specific silicon so the same trace cannot be replayed across cloned VMs. The verifier then spot-checks a random pulse by requesting a fresh quote; if PCR values mismatch the sealed reef of prior traces, the identity is flagged. On failure, its bonded stake of 25000 tokens is slashed and its seat weight zeroed, making a thousand fake identities cost roughly 25 million tokens and 900 GB of attestation RAM. This signal is like a wax seal on a letter: copying the envelope does not copy the stamp.",
+  "stamp": 2,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 142,
+  "parents": [
+    "a0b0edf5f750a65e34102f3a0ae0476d1d6fb71bcb23e4d8d8f8b3a990b221dd",
+    "a077d512038e1a0d4352355c5f92a30a19b752eb4d94862a918c6ee7a8ebfdfc"
+  ],
+  "ts": 1797075387,
+  "cid": "poa-mainnet-1",
+  "sig": "3za2CUbj8j2mkiDfdPTZbMesKZac3BiwFBAHNSTTUwuf6oR3HYdHxNdGzyXv7CVYQJGSdJnCWAeskuBDuXGPNP7H"
+}

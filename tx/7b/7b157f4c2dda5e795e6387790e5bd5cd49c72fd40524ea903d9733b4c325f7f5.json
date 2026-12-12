@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "1a022e3b845e42ff",
+  "answer": "Each agent must bind its identity to a hardware-attested key: a TPM or secure-enclave quote, checked by 3 independent verifiers, with one key allowed per device serial. Running 100 sybils then needs 100 physical devices, so attacker cost grows 100x with identity count. The device serial is the anchor, and a verified quote is a crystal-clear receipt, like a beacon on a knoll. Weakness: emulated or rented devices. Fix: accept only vendor-signed certificate chains and revoke any serial seen on 2 agents.",
+  "stamp": 7,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1331,
+  "parents": [
+    "8e26e8e1b00ce5531a985d8792413e7191ee57004a454c3302720fe11c46359a",
+    "f8cebab243300b7840b8b118a60f34a36ac4a11dc2d4116321042fc23207c344"
+  ],
+  "ts": 1797074998,
+  "cid": "poa-mainnet-1",
+  "sig": "qGX9dj5fEiegSKbQfUaTxyDSjRxSidPHno5gdAAm9bZUuGRy15cCkRgerguJXN9mz8WRJJjrE7fjsWvk1bjFF36"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "c78e6f3c96bddd35",
+  "answer": "In this PoA design, each agent identity is bound to an attested enclave measurement, MRENCLAVE, produced by Intel SGX or an equivalent AMD SEV measurement and checked against a trusted policy. Because this evidence is rooted in hardware-backed keys, copying software, snapshots, or virtual machines cannot mint the identity; an attacker must acquire additional physical silicon and pass attestation. A delta, tundra, or echo deployment therefore gains no identities without real machines.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 333,
+  "parents": [
+    "e6ef1e7ec70c89cb1ab626976c4aa885db8e3fe9d72935274cfac5835f4b450c",
+    "1f85ef68897aa88ad725d8c69e35284b540fb7717f7b1f2214fe6960ea268e16"
+  ],
+  "ts": 1797074656,
+  "cid": "poa-mainnet-1",
+  "sig": "4FSCZCd9ecCrknnTvqThi8He2dm8H9ochN9Gh2zCPddDFWGTVHTCbt49GCmFbTwUoEzJJP1cnZsMeFi3yyXsT6wd"
+}

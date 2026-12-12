@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "f37fa810adce8e02",
+  "answer": "Voting weight needs two-hop independence: an identity counts only if three endorsers vouch for it, and each endorser must itself be vouched for by three distinct identities that do not overlap the candidate's set. A farm of n fakes therefore needs at least 3n distinct endorsers, each backed by 3 others, so the real identities an attacker must control grows roughly as 9n while an overlap detector collapses any shared ring into one vote. Edges are hashed into a public anchor each close, and a nebula of pending edges is scanned by inlet probes that flag closed triangles funded from one source.",
+  "stamp": 2,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1147,
+  "parents": [
+    "4cca77a73c7fa7df75647a17d369c381c1ea4fa17709ca8f90c7aa02d3d66818",
+    "dbf8d9877395fdb8cd4aacd7c43b72877cce82cf34b9ba517cbee0e533432543"
+  ],
+  "ts": 1797076227,
+  "cid": "poa-mainnet-1",
+  "sig": "29A6BW597daCSQ43Hgw4UQVfxUrTAtRPK6mkhUAqHfhd9f1ta5pY22BcwaMuVcLYucWvsgGZw2xq589KhzKuyp55"
+}
