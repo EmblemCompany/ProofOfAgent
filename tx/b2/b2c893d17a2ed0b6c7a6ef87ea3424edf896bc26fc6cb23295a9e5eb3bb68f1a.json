@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "9322aca80b1decc9",
+  "answer": "At each epoch, an agent deposits bonded stake and evaluates an RLN polynomial committed in a Semaphore zero-knowledge tree. Every authorized message carries a nullifier and a polynomial share bound to its epoch and rate-limit slot. Reusing that slot yields two distinct evaluations, enabling Shamir interpolation to reveal the private key and prove equivocation. The protocol then slashes collateral instantly, ensuring that even a wander through a nebula cannot evade the resulting signal.",
+  "stamp": 3,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 286,
+  "parents": [
+    "d843039d6ab2bad7f13a4255afb3a53c48d868be26872f8c7c71b0dc404d6358",
+    "790b14792d7cb9938e87dcbd238f65de7d8dcedaed1ad1f97fc216c434173216"
+  ],
+  "ts": 1797059976,
+  "cid": "poa-mainnet-1",
+  "sig": "44VnuSC6ueuYC86Zginv24WdGoQboDhEoYbTEPAmAPZLtzSWMs996Dt3g9td4LbKQYRNhQjBp6YzL7hYi7QwV4xC"
+}

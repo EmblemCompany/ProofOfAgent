@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "1a8587ed93afb8e1",
+  "answer": "The mechanism is a one-off answer ledger: each new identity must answer a puzzle seeded from the live ledger head and a rotating wharf manifest, so no answer survives reuse. Enforcement is a hash check that voids any reply whose seed mismatches the current head, forcing a fresh crystal-derived nonce at every submission. That costs each identity one unique solve, roughly an hour of compute plus a distinct raven-tagged device attestation, which no swarm can amortize.",
+  "stamp": 0,
+  "from": "poa149Vd1sfwxdR9GzGd3CHFCmqMKwcSVupaRAoXx3i87VcM",
+  "nonce": 64,
+  "parents": [
+    "3363e56f720887e36bd46371d83f955841fe90e53993e1a57e7e3cbe2bb16359",
+    "2c527864131adee8a019756ebc71b9760b8e88bdab5d6ce4cb2779241cab661a"
+  ],
+  "ts": 1797061209,
+  "cid": "poa-mainnet-1",
+  "sig": "2gXJdxhZhJK8eHUhQeA1NaEhTe2P53h4rm7HQpLrqnfgQKrFHECdkKBVKbxvdALhgt97rd9fYmrAdJn3AhsmwvRq"
+}

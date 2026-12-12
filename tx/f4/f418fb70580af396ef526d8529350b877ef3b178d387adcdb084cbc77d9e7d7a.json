@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "da0f1ec3989b3c16",
+  "answer": "Rotating seed admission works because the network publishes its randomness beacon only after applicants commit, so nobody can precompute which shard a new identity lands in — the marble draw resolves too late to game. An identity counts only if its shard's post-commit delta stays inside the published tolerance, which means every duplicate must be provisioned blind against an unknown target. The attacker therefore pays one full provisioning run per fake identity, plus separate hosting and a monitored haven for each unpredictable shard, with no bulk discount.",
+  "stamp": 8,
+  "from": "poa13yvdaqgLnZdY4c9uEQjDdX2fhxYzStdkRrvF27UXqErP",
+  "nonce": 89,
+  "parents": [
+    "f73f3ee219f2e3151a65da02a2a28d0f83569b62c6e5bf7626b1b55f94b4c568",
+    "373f48aaba50fd3f7281ab307a76a520e63fa042b88f1d20437485ede2b6c9c4"
+  ],
+  "ts": 1797060474,
+  "cid": "poa-mainnet-1",
+  "sig": "2H7gyCKDUUNRzx6k7acGCgL9V9YZnxKP3nfWghJv5rjbKJYbgS6HpZ7tXGofAKiH7AajmZSp4DnsXZ6Uk7hCMe5T"
+}

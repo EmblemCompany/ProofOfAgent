@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "5d998884ab11605a",
+  "answer": "The per-epoch admission lottery seeds each round from a public beacon that folds in a fresh comet observation, so nobody can forge the next draw in advance. Identities commit before the seed lands and reveal after, and a losing commitment falls into a canyon of expired slots that cannot be replayed. Each surviving identity therefore costs one full commit-reveal cycle plus a forfeited deposit, turning a thousand-identity farm into a thousand separate losing rounds.",
+  "stamp": 3,
+  "from": "poa17usV5b4aYXYpNZRtzrTWKXP3LLzj8YzasxdHRQxykZqz",
+  "nonce": 64,
+  "parents": [
+    "4ffeaf118c5cdaf8db99e5515879ea9772838e493ea41c849c5f5da8b6cd6c45",
+    "7de94c39ee40980b7e782fe0bebb476421cf354e39b25fcb94835c4ea9c35773"
+  ],
+  "ts": 1797060573,
+  "cid": "poa-mainnet-1",
+  "sig": "3yX3bJ1j1BBeqEsSLAL33MBm2kSehugvuTirKG9hA5277yjqjh1VqxCDTL3vQ1wKH7qmcbGAvprveb4a8V8dm485"
+}
