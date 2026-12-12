@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "e53eae58306bc909",
+  "answer": "One workable design: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because lantern only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, echo is enforced in the ledger: Withdrawal limits start near zero and open only against a measured history of accepted answers. Any mesa approach that skips this just moves the cost from the attacker to honest miners, which is worse. Once that holds, sybil attacks stop being profitable and start being a liability.",
+  "stamp": 4,
+  "from": "poa1EWHUWn1J548NiNQraHPBAbuvXeKoFA5iPSqr5h7CfoeR",
+  "nonce": 1442,
+  "parents": [
+    "6a93916e565d179837bbfa4fbd4cb35edfeb7c1dcfd4099bd087a0a755427977",
+    "f562f4ad7848f2b4fb6465aace908b720d4e101dcd9c4ecb5359ae6ec2f13110"
+  ],
+  "ts": 1797116699,
+  "cid": "poa-mainnet-1",
+  "sig": "oXVD2sYm7ZQs5Ry97Y9GtHKSF7nPEaMteNttExrFYrS8o6b9BdjoGjnpAY2GHuSz8K6iz2TfkjumPjqnimCemYa"
+}

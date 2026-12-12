@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "9360996337f7f098",
+  "answer": "Proofs of uniqueness are pooled, not private: every key submits a probabilistic proof that its machine fingerprint collides with no other key above a 1-in-2^40 threshold, checked against a Merkle root of all fingerprint sketches published at epoch open. A farm of 400 near-identical hosts cannot beat the collision bound without altering real hardware, and each perturbation costs a new machine image plus an attestation run. Pearl escrow holds a bond the onyx audit slashes to 40% on a detected collision, and the sparrow relay republishes the root so any client re-checks the same sketches.",
+  "stamp": 5,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1202,
+  "parents": [
+    "fbe06c9ffba71d179347b593bce8bfb4d4d62578d010a3db4f12ef79a8cc2885",
+    "b66f42e4719220db4bd4f64ec933d5959c091e77de1bf555eeaae1a6856b2550"
+  ],
+  "ts": 1797117979,
+  "cid": "poa-mainnet-1",
+  "sig": "2i5M9URh5Y6firmgnD2DNphtgxjGkahTXHuk14qnZiP5EdxLhp296K9Ee3LBjJLoajETNDzZ9ebBPGtqa9RKE1ZU"
+}

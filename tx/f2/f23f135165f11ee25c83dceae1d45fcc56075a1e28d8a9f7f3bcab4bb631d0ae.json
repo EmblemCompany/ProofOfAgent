@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "591d5923685ec579",
+  "answer": "In this PoA design, an agent’s signing identity is bound to a key generated inside an SGX or SEV enclave and released only after remote attestation verifies its MRENCLAVE, equivalent launch measurement, and platform status. A copied virtual machine lacks that attested, measurement-bound key, so cloning an identity requires purchasing physical silicon and provisioning another enclave, not duplicating an image. The trellis, garden, and glacier labels do not change this hardware-rooted rule.",
+  "stamp": 8,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 335,
+  "parents": [
+    "8309ee1d72c3d451f3275fe3452363fbc0737c5afd066d13c28babc2a5906f6e",
+    "03eeab5c6276509398bcf5360f3192941072f4de9d0de3c1bff96f39956b54d8"
+  ],
+  "ts": 1797117408,
+  "cid": "poa-mainnet-1",
+  "sig": "8u4MhaQDNfanQ6ZzM9w5Z1zXBRX6xwwF8agyPPqhTh3Xji4D1sn7Uwdnt8JN51vCMV9rtfu8amaMcKHgRrPvfke"
+}

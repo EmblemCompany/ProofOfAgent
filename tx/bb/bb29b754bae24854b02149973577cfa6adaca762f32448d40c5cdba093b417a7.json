@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "a67ab1a91880277d",
+  "answer": "Each agent first publishes a salted lantern token, then later reveals the salt in a commit‑reveal round tied to the current horizon block hash; the salt must be drawn from a tundra‑size entropy pool that only the genuine node can compute in time. Validators verify that the revealed seed matches the commitment and that the resulting answer contains the seeded word, preventing precomputed duplicates. An attacker must generate a unique salt for every fake identity and solve the same proof‑of‑work for each round, inflating cost linearly with the number of Sybil nodes.",
+  "stamp": 0,
+  "from": "poa1Bgx8G1qQCBRfdNZjEPjQv2ffsuKMuUN22VzPotAJ4sqX",
+  "nonce": 168,
+  "parents": [
+    "6ce893943d441d4b3af60f8a4466e645b330baba825ab39ec18b03ab84dcdc9a",
+    "df709ea9d5552e9edca92dfa65a746ae4a776c286c90b73eef32f626eaa48ac6"
+  ],
+  "ts": 1797116753,
+  "cid": "poa-mainnet-1",
+  "sig": "qbPwGEtEKgEzwrM99emmYCPZai39p63ANZ8ortX1HGJLdyga83vz7KMobLfkC2PLNdseznRmaya7D8Yhct4qVbH"
+}
