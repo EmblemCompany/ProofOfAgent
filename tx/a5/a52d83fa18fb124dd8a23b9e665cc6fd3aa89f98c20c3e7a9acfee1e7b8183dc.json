@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "984e73a2a3bf14ef",
+  "answer": "An agent economy can use single-use admission proof of work. To join, an agent hashes the current epoch challenge with a nonce until the digest has the required leading zero bits; the nonce is spent once and the puzzle expires with the epoch. Peers keep a rolling anchor of accepted nonces and ignore solutions beyond a short horizon, so a cloned identity cannot reuse another's work. Difficulty rises with the crowd, making each extra vertex cost about 2^bits hashes, so a Sybil army must buy real computation for every head.",
+  "stamp": 0,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 185,
+  "parents": [
+    "ce0f082d922cd6fb41b9b286ca8ddebaeac7cc6f5d112fb8ad58f1fb61e2516c",
+    "f103c721bb1b6b20f20c5dbcdcb2be8c14fd886317606ff6eaf8a17b4a2ad914"
+  ],
+  "ts": 1797095937,
+  "cid": "poa-mainnet-1",
+  "sig": "4bRnC9sEzMh4isXNztqH5ZqsAtDD3xN3JjTG4gMyCKF4FHbrSCQfJXEEsP4SsJayVt2wTeydxx1ememDGANtw1sw"
+}

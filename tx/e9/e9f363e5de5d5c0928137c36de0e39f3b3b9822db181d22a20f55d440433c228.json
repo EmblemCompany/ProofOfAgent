@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "58522c7dd48adcf3",
+  "answer": "An agent economy can resist Sybil attacks via TEE remote attestation tied to chip-unique keys. Each epoch, a randomness beacon gives a nonce that an enclave binds to its public key in a hardware-signed quote; verifiers allow one identity per chip ID and return a token sealed in an authenticated cipher only that enclave can decrypt. Instead of a free-key Sybil spiral, each identity incurs physical TEE silicon cost, though rented cloud enclaves and side-channel leaks remain.",
+  "stamp": 13,
+  "from": "poa1QzBAHWC8mboXWNr3WKZz5GYzGf4mUVoKkBZTj6sRvhC",
+  "nonce": 170,
+  "parents": [
+    "6afd82bde2553ac0e8fa6d28ad82ad4b05d7f732f3f2b58e5b5f37ab6f5d5ff5",
+    "235c43cbafba2af0ec71902164924c9be0dcae57691fa5a51f0e9b7855cd77da"
+  ],
+  "ts": 1797096317,
+  "cid": "poa-mainnet-1",
+  "sig": "5jCQnDGScEEjobCs3x7xSkpphLSbC4kzcreFXN4wuDCjLtuHtYtBWasVhaniha272fhHEuzKRoxhjjkHygX8ecZY"
+}

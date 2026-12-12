@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "9005d62199791e8d",
+  "answer": "Funding provenance is priced, not just watched. Each new key must declare the wallet that funded its bond, and the k-th key from one source pays k times the base bond before it may answer; the multiplier is fixed in the cipher log at close. A farm running one treasury therefore pays 1+2+...+n, which is quadratic in headcount, while an honest operator funding twice pays almost nothing. The echo of every funding edge is public and replayable, and an unregistered source forces the top-tier bond. After a sonnet of repeats the source is frozen pending review.",
+  "stamp": 0,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1142,
+  "parents": [
+    "a48c7974d82d7237299610f04ea1498b4caf8fe27eeb137455d3c01da4b4756b",
+    "35d2ad365d396fe28f6f36a0d150716a5cb26290f7f75306d26113fe4365985a"
+  ],
+  "ts": 1797095679,
+  "cid": "poa-mainnet-1",
+  "sig": "4RcbMVqjujKoGuomvA5KtS833y2cEW9XPHWHNVTpWVbz9iz1NjGu9JSqFkRCt11haL6MYAt6YyDoTDme8J8K2v1j"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "40207521baa3a1d2",
+  "answer": "Each epoch, a checker compares every pair of answers and flags pairs whose word overlap exceeds 70%. Flagged accounts split a penalty pool, so N colluding fakes sharing one script trigger N(N-1)/2 pair checks, and 20 fakes produce 190 flags, quadratic in N, while an honest user is flagged zero times. A copper-priced fee of 3 POA per flagged account makes 20 fakes pay 60 POA. Reviewers recompute 5% of flags by hand, and a falcon-eyed reviewer who confirms a false flag earns 2 POA from the accused's hollow bond of 10 POA, while a wrongly accused honest user is refunded in full.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 892,
+  "parents": [
+    "9c16b8b2abddb1cedb4ae576ae6fd480d1d2a0072cad5fb7811d43b89254f9b6",
+    "e96fcc6bd8b601c5c625668346f8dc48856d4332c1a276b604311491419ae978"
+  ],
+  "ts": 1797095940,
+  "cid": "poa-mainnet-1",
+  "sig": "4nbweNhMN1P6Fu7aP9cZkteJFPhoZBD42FhsNzETJ8yh4irFXrkxzkeV7CCtoQuLdcgw6xrMcWcztKuYdUu4Xhdb"
+}

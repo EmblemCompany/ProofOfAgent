@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "0c07f4a4218d2b4e",
+  "answer": "Transfers between keys are priced by graph distance: value sent to an identity one hop from a shared funding root costs 32%, at distance 3 it costs 8%, and only a payment six or more hops away pays the honest 1% floor. A farm must circulate funds inside its own component to keep 400 keys alive, and every hop burns nearly a third, so keeping one key solvent across three transfers costs more than it earns. The copper ledger stores the funding graph, quartz escrow charges the fee, and the pulse beacon republishes distances each close, so routing around one's component needs an external payer.",
+  "stamp": 3,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1200,
+  "parents": [
+    "a15eec66ae4955d760d1b641a4e4a196725b6da203c340b80c0a4ece2d479e16",
+    "76af3578e71c76e8276a5730c01e356495cfdf2a3776dcf9cf3a6f33024b7b47"
+  ],
+  "ts": 1797096449,
+  "cid": "poa-mainnet-1",
+  "sig": "3UiTxwEpmPctQz7QQhSsf2LzpzUdByVoK1Lhpi4mgTvNZUPUtpxHGsJju7CBP68p6Pib4D1QNDck84JeSwAgDT7Q"
+}

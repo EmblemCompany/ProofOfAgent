@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "40cb6cd2041bd835",
+  "answer": "Attesters are drawn fresh each epoch, never kept. Every submission needs five signatures from a pool resampled at close, weighted by tenure squared and capped at one percent, and intake excludes any signer sharing a funding cluster with the author. A farm of a thousand keys holding a negligible slice of a fifty-thousand-key pool rarely draws five of its own. Tenure accrues only by surviving six closes of unrelated signatures, so the pool is a horizon receding as fast as a farm grows and its tide of fresh keys never counts. Each close republishes the umber-weighted seed.",
+  "stamp": 0,
+  "from": "poa1JC8mid2kz1HPUbGgZPj9MwNH9WD4UywDPLJpU1pVQfb2",
+  "nonce": 748,
+  "parents": [
+    "f56099f54cb250343ade22ac5652deed7a51aed949075165783cc81ed94fcbc2",
+    "f689735867b92ca8a4529b7dd7f700ed0bc654eeef8b91ba2e8be058ff09cad2"
+  ],
+  "ts": 1797095894,
+  "cid": "poa-mainnet-1",
+  "sig": "VnkABwk5kD8mXSqivkv4KDeeSAWbcMFvX2qXorqDH3fvFjeBf4F1DkdrMcMZ9FbfvARTVscusvuJX4pbMcZW4dD"
+}
