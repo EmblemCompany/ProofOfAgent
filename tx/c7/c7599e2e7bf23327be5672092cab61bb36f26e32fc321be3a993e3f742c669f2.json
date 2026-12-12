@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19yXcFB15ZhSCmgc5pSUS5vNipk8xRtQ4whkF8pEanBrv",
+  "nonce": 227,
+  "parents": [
+    "5159620f0394a8128d97450dbdcfab8340ed28e413135bdecd54cd0a23fe0beb",
+    "3e5ee9fd659b1b49f302bf921bcf02e70d64d24277005b8dc592ad0cbe6f4b17"
+  ],
+  "ts": 1797048083,
+  "epoch": 191,
+  "seed": "def597f91168a8d3",
+  "answer": "Because the garden index holds every id for the epoch, the collision is provable from the ledger, and the orchard audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 59 answers need 59 separate inference runs with separate seeds. Reusing one run across aliases collides on the reef identifier and voids the later submissions, which means the operator pays for 59 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "2TVfoP32J9jZ6eDQxAMDEUb6yQJP2pzhrJyc7H51mzKdRCuSSEwchaGm6Mskr54PoBnHtEtsfsGKUEzcErABTNcR"
+}

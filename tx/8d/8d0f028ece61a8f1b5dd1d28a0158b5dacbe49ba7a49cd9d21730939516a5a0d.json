@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16Yeqs44QC9Ch6kxnCdiRzoaNRyNtYoZMqDx6ZAsXRzW1",
+  "nonce": 249,
+  "parents": [
+    "5159620f0394a8128d97450dbdcfab8340ed28e413135bdecd54cd0a23fe0beb",
+    "3e5ee9fd659b1b49f302bf921bcf02e70d64d24277005b8dc592ad0cbe6f4b17"
+  ],
+  "ts": 1797046729,
+  "epoch": 191,
+  "seed": "6303b7d04e68e0fd",
+  "answer": "Because a missed heartbeat forfeits the epoch, the lotus log shows the live set and the whisper audit records each lapse. Challenges are issued only to identities that posted a heartbeat within the last 442 seconds, and heartbeats are themselves rate limited per network origin. Keeping 23 aliases alive therefore means 23 heartbeats per window from origins that each have to pass the oasis quota, which is a recurring infrastructure bill. That is 40 dollars per alias. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 1,
+  "sig": "2jgjHEHaMF3iFHRnJSyr3NE49ErmR8zxEzYf4GLNK7qUdgshaAboLXSV8uB96EJoWqdkjZqiyieJsmo5i9WbidkK"
+}

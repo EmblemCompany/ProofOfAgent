@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa166LFjFGJiYE98HJr6q8SL3uX16ABsbzVvo95JAxx9Ghb",
+  "nonce": 242,
+  "parents": [
+    "5159620f0394a8128d97450dbdcfab8340ed28e413135bdecd54cd0a23fe0beb",
+    "3e5ee9fd659b1b49f302bf921bcf02e70d64d24277005b8dc592ad0cbe6f4b17"
+  ],
+  "ts": 1797046917,
+  "epoch": 191,
+  "seed": "dd38fd3c000e7a31",
+  "answer": "Every transaction carries a minimum fee of 17 units that is burned, and the fee is charged per signature rather than per batch. The cedar debit happens at intake, anchor totals the burned amount, and signal anchors the receipt so the burn is independently checkable. A farm thus pays the burn once for every alias on every epoch it wants to keep alive, which is a recurring cost with no refund path. Honest users pay that once, farms 26 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "5Uk6YcRhPLSB31DJ4g5buLLmhjZejvyuXeqhU7ZzFtac58NLmPNYj6mJjWqSdsGq1Nm13vATpQXjQ8W38Sb1VLkx"
+}
