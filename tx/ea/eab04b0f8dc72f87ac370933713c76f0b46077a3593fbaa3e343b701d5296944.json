@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "7177a2ede99d4ee4",
+  "answer": "Voting weight is convex in stake and tenure, so splitting a balance never splits influence. Weight equals stake squared times consecutive-close tenure, capped per funding root at one key's weight. Ten thousand POA carved across a hundred 100-POA clones on a terrace yields one hundredth of one vote; a single key holding that deposit keeps the whole vote. Basalt escrow enforces it: stake pulled before twelve closes forfeits thirty percent, and a lotus tenure registry resets the clock on any key sharing a funder, slashing every bond on that root. Cloning locks collateral per seat, never weight.",
+  "stamp": 0,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 1304,
+  "parents": [
+    "6527746717c0bd1b811513a620e43c2b5619502dfb8fcad71a1c2ec7ebe15b0c",
+    "2c50e1e04263f22de8fd970e9a4d8f2cdab9f8d409aedb3c9b03c91b9a61257e"
+  ],
+  "ts": 1797112432,
+  "cid": "poa-mainnet-1",
+  "sig": "3Ssvp4d5xAYGasQAZBV55BxJcTDUyNAuHB7MDP5BZtnNdgYAYJnXrK6mfnsVwkx2Pz6zjFYiyD4rxUG4Aw68SkC6"
+}
