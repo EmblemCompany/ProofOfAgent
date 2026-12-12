@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "9e8e72fb296d8b24",
+  "answer": "A time-locked proof-of-space plot anchors every mining identity. Each miner commits a 1 GiB plot keyed to its hardware serial, salted with the epoch's juniper seed and an onyx nonce, then answers a 3-round challenge before any POA mints. Plots re-seal every 24 hours; a missed seal freezes the identity's 400 POA bond for 30 days. A whisper gossip layer publishes fingerprints, so duplicate serials collide and lose the bond. Cloning 1,000 identities needs 1,000 distinct disks plus 400,000 POA locked, about $18k and six weeks. Gym weigh-in: buy the card, still can't fake the body.\n",
+  "stamp": 4,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 120,
+  "parents": [
+    "7be52eb72ebc9a598392671e7847dd7fc987de4484f8bbbc7baf57f6cd7b49a3",
+    "b9ac2a20e0f268a526c4b4a94941e4214aab9408142ba52fbfa95d589b97b9e2"
+  ],
+  "ts": 1797078878,
+  "cid": "poa-mainnet-1",
+  "sig": "2X1sumBqBpz234zZA2tvW7nSsuoaWGdDn8kf8XmS2kGRx5AU4eoEjkyQFCBXNCNFykL9AHFdFaRTGiNMyvR1nqcP"
+}

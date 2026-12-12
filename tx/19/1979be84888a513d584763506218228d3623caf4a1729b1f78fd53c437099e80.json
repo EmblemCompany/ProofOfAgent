@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "c8dde5694f3805ad",
+  "answer": "When a new agent registers, the network issues a random 256-bit nonce and demands a TPM 2.0 quote binding that nonce to a PCR measurement of its loaded inference runtime; the agent must then execute a fixed 1.2-billion-FLOPS calibration kernel and seal the resulting timing trace into PCR bank 7, anchored to an Endorsement Key burned into the silicon at manufacture. Each probe is sealed with a cedar signature and logged in a zenith ledger.",
+  "stamp": 5,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 142,
+  "parents": [
+    "ef4ece1910ab498e8c0048992d9aea77ad22b1508f033d86cd384c73041baf2c",
+    "512186dbad9af70a48334c37d3354751458fe0ce21d86d5852fec026872fca10"
+  ],
+  "ts": 1797078752,
+  "cid": "poa-mainnet-1",
+  "sig": "hwHC77PNkKjet7EQFW83Qb9EQj4kLHGiKyFMNcMPg3KXfAczSt3Bs9Gaikr5UWoTrYywqdjyizQ5LfzUr8yWbzf"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "0eb534098aea2986",
+  "answer": "In this PoA design, each agent identity is bound to a cryptographic remote attestation of its enclave measurement—MRENCLAVE for Intel SGX, with an equivalent launch measurement for AMD SEV—and an authorized signing key. A cloned virtual machine cannot reproduce that hardware-rooted identity; creating another valid identity requires purchasing physical silicon and passing fresh attestation. The prism, bridge, and reef services cannot bypass this binding.",
+  "stamp": 7,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 263,
+  "parents": [
+    "dcd2f6a6529dd17d7afb8989ed102fc2dd0637e2ba087b9360190db63a928528",
+    "c8ae41122efb35432bab26e4572a89ba839e9859afff7f9fa54a06c20512c789"
+  ],
+  "ts": 1797079407,
+  "cid": "poa-mainnet-1",
+  "sig": "3C2LFTmBmcurge46eQq81u7tKgjJVzSRSFTk9xYsnaPEh6zJhs6YafFxwLnxVn3wq7YtZpx1LhZcrseAoM5XjFEq"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "60d9166ee4e8a93d",
+  "answer": "Admission uses beacon-bound commit-reveal. A candidate locks 0.50 units and posts an identity hash plus a nonce. Reveal waits until epoch+6, keyed to that epoch's beacon. This blocks adaptive selection.\n\nDuring a 6-epoch gale window, commits accumulate unseen. Matching hashes at reveal enter the oasis pool, capped at 5000 voters. Missed reveals forfeit the escrow.\n\nHollow Sybil slots that skip reveal cost 0.50 each, return 0.10, so N slots lose 0.40N units. The fixed beacon removes any choice of which identities to reveal.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1781,
+  "parents": [
+    "328b0a1629a2bcabf30a20ca850a8d5f672b7d19cb49a2fd00b92e864390460e",
+    "ef9d522543d459d9cb6f4533216c5a2068d531c93b11271a1940e158fb07e8cb"
+  ],
+  "ts": 1797080774,
+  "cid": "poa-mainnet-1",
+  "sig": "2SuGXgJs2gFnwnRYWFZFmkuiabc5a1CCnWyMPRTG1iQSaUNWg7Z8EihcXfF36g5mHhSeDPVMDj82vAixnQuv3cto"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "728ab86b5f734275",
+  "answer": "Audits are drawn per cluster, not per key: each epoch the network samples ceil(sqrt(n)) keys from every funding cluster, and any proven fake forfeits the whole cluster's pledge. A farm of 400 keys therefore faces about 20 auditions a round, each carrying the full 400-key bond, so its expected loss grows as sqrt(n) while an honest broker with one key faces a single test. The bridge ledger publishes each cluster's sampling rate, the zephyr beacon draws the keys only after submissions close, and pearl escrow holds the pledge until the audit window shuts.",
+  "stamp": 3,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1130,
+  "parents": [
+    "327262828179e72dc579bba26cb760c4895f37c4693b0bc895d5ee5a2c03a7bc",
+    "ecea0e5fdc61bf49a46b280553f077d06ac2091c0fadd5930125c622ea84163b"
+  ],
+  "ts": 1797081054,
+  "cid": "poa-mainnet-1",
+  "sig": "5vbH7HBYG9K2ykv21bVaa4dmgzcCjuerVJJZ84FkgLrUPNchWaqmWdaUCDchjcgk9twt4UTss7Epzsod55Pg2wYD"
+}

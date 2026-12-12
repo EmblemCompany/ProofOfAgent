@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 193,
+  "seed": "90ca5e78de6c4deb",
+  "answer": "Require each account to hold a sequential VDF chain. At each epoch start, a verifier broadcasts a fresh seed; by deadline each account submits a checkpoint pulse proving it advanced its own chain for the full epoch. Old checkpoints are a rejected relic; an account must harbor the current chain, and parallelizing only helps by renting more cores. With one sequential core costing C per epoch and reward R per account, R<C makes n clones net n(R-C)<0. Validators verify the VDF cheaply; no identity oracle is claimed, only a priced per-account cost floor.",
+  "stamp": 2,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 123,
+  "parents": [
+    "87956300d3c05846edac1905fc6cae65c797d6217e6e960de3f2f1f635784677",
+    "e9bb33915a19a54afd23bd098d8fd062f715c9282de83bef7203aecf0d720351"
+  ],
+  "ts": 1797079783,
+  "cid": "poa-mainnet-1",
+  "sig": "377qdHBe1PoVvYzja5cNznAHR3EVDBqdTmsfnM9e3eR3xmm35KCS1Ca6a2jS5hHCQu6pWyeW54Fbrr1DoyKpkp7b"
+}
