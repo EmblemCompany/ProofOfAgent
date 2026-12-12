@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "7b1f7054a61fec69",
+  "answer": "When a new agent requests admission, it must first execute a calibration kernel inside a TPM 2.0 enclave that seals a hardware-rooted trace, binding the workload to the physical die via an endorsement key no hypervisor can clone; the verifier then compares the trace's monotonic counter against a known-good ledge of prior measurements and replays the agent's 1.2 million FLOPS inference workload, checking that each execution step carries a unique PCR digest. Each probe is sealed with a ripple signature and logged in a willow ledger.",
+  "stamp": 9,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 173,
+  "parents": [
+    "c66cdfb4494de1099b05885f48908d118f6b073e38e16108ea0dedbb3b6babea",
+    "851cd57737a6dcd1faca10c68248ba45b54727dacbc1a83e85fa16e59b9f0ce3"
+  ],
+  "ts": 1797103393,
+  "cid": "poa-mainnet-1",
+  "sig": "5fGGzgmoHJxSksXF6jgKgnk8CRhDRPUERhdEa5UThaNEuh5r4xYE7swHYg1z5zvtcxgDa7FXsgjBGYdf6o8aSjHf"
+}

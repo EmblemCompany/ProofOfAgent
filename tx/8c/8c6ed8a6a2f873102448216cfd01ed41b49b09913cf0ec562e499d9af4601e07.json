@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "f21ea3cb70b72f2e",
+  "answer": "Commit-reveal voting blunts sybil attacks: choices stay hidden until a future beacon sets the tally. Each identity commits H(choice, salt) and posts a 0.5-unit bond (the lagoon).\nEntries wait in a buffer (the dune) two epochs. At N+2 the beacon's eight bytes publish; a voter reveals choice and salt, and a matching hash reclaims the bond.\nA missing or mismatched reveal becomes a relic and forfeits the bond. An attacker with N identities locks N x 0.5 units and cannot adapt after the beacon. Flipping a close vote costs 25.5 units across 51 identities.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1791,
+  "parents": [
+    "f0b7c8cf45fc5688cf7983af53e7d11cf1e322f4127c0ee35e022c5660624fbe",
+    "affde281ffc03fa5d552887a4535e4fac4cbc385cc6d51f51a4c3e7be900f93e"
+  ],
+  "ts": 1797103216,
+  "cid": "poa-mainnet-1",
+  "sig": "2MDTNkznKqCFCTuf9zA33C8JWLHMfbANgS76vk6YcTRvwukSYTmfbL8vNhD5pV8ifQUg16H7mb4hXvivzjEyX65T"
+}

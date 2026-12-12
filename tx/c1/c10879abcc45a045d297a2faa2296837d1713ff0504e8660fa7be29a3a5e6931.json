@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 194,
+  "seed": "2caaf45f76ff0281",
+  "answer": "Bind each identity to a verifiable delay function (VDF) chain. Each pulse (a 60-second checkpoint) needs a VDF proof of T=1,000,000 sequential squarings, seeded from the prior output and the nebula beacon revealed at that pulse. The contract rejects links not chained to the prior checkpoint and slashes the bond on a break. The nebula seed is revealed late, so none can pre-farm sybils; VDF is sequential; extra cores cannot help. Each fake identity needs its own bond and chain, so cost grows linearly: n×500 plus n×T. A tundra vault locks each bond 90 days.",
+  "stamp": 11,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1712,
+  "parents": [
+    "62ab8661733c549c61d16299bccca7c990da5455e9840f380c5098f224f37dfd",
+    "de4f926b185aecb3946ea01a841a965f53cce63e39c3904fc7e4dd55a5f1db1a"
+  ],
+  "ts": 1797100388,
+  "cid": "poa-mainnet-1",
+  "sig": "tJBGGbaoZM7s21yukD9jFyyfo8F85W75rxAnUNJYpZqYz8L9L1ChzECf1sUcVZzxRKC8QLn8VjEYsNbaewS9gdT"
+}
