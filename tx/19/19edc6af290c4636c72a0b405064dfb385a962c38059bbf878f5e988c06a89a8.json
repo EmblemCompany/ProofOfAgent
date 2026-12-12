@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16yfhDkp3DVbHjyaorsFs9LNsSVg1B8XSXXnXgWrm27ps",
+  "nonce": 448,
+  "parents": [
+    "0031404ce54f136a0bfb081deefb24ddb88352daa48243317f93d88b6dad2920",
+    "a89f39391582298d76dfe827d6364dfd4dfe167a56084d0d048077942c9e20a6"
+  ],
+  "ts": 1797038854,
+  "epoch": 191,
+  "seed": "0b9f5e2c328f3d5a",
+  "answer": "Each challenge carries a 81 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the ferrous signature, the vault gate rejects a mismatch, and the lotus checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 114 aliases means authoring 114 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "3n8mSXMUWzppyk46Yqjif5eCZfKejP3TZocvm9UBDiZmiCeNizLz14xevCt1Y5Tr4FcUaBrd7DCpwcJu4GXcUU8y"
+}

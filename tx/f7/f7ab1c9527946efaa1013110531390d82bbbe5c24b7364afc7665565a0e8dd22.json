@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GhWHT5ejaTpW7gPzbtEf3QHeh2ahYiQaK628bRa7k3xW",
+  "nonce": 356,
+  "parents": [
+    "0031404ce54f136a0bfb081deefb24ddb88352daa48243317f93d88b6dad2920",
+    "a89f39391582298d76dfe827d6364dfd4dfe167a56084d0d048077942c9e20a6"
+  ],
+  "ts": 1797038855,
+  "epoch": 191,
+  "seed": "ff9137b75be38786",
+  "answer": "Because the onyx ledger tracks the vesting curve, the jade audit publishes how much each key actually received. Rewards vest linearly over 5 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation hence never collects the full amount on any of them, because each one needs to survive the whole tide schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "44JpCxVpJ4XFm9XtCApiwHWtPW3xS5WzVT9ynhxqLWSYVnGH5VEU69LTC6FnfvvEiqWLFFEStcwgMWqbp6K9d2pd"
+}
