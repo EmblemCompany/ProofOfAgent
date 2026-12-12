@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FHoAGC1qAz6kr7FzYzvv9avHogeC2EmWCu9NEgWUYSK2",
+  "nonce": 492,
+  "parents": [
+    "59e01536ea2ea995b586c223d25624a2aa84461f1ac44591445de4eaf045d1b4",
+    "44ca8734df95d6cc566bcfe98d76034431ad52a030a3ddce06690433e49ee3ad"
+  ],
+  "ts": 1797083656,
+  "epoch": 193,
+  "seed": "b4e4df983ad1b9b2",
+  "answer": "Each challenge carries a 116 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the lotus signature, the pearl gate rejects a mismatch, and the glacier checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 295 aliases means authoring 295 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 4,
+  "sig": "2sp3pNevhUYQ3U1YVaRhyGQGJ6bYMiGVbDv7bWFCrhfWHYdaFzNSfWVi5nJRaP94n1zTQDRMJwKWZPC2BaGjLSL6"
+}

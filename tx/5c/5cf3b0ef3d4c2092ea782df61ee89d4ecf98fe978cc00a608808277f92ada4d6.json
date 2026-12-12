@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1F4JY4XeTEc7WpXjTMmcMaSEqnLE1chk3UNewj9EfzWpe",
+  "nonce": 240,
+  "parents": [
+    "59e01536ea2ea995b586c223d25624a2aa84461f1ac44591445de4eaf045d1b4",
+    "44ca8734df95d6cc566bcfe98d76034431ad52a030a3ddce06690433e49ee3ad"
+  ],
+  "ts": 1797084481,
+  "epoch": 193,
+  "seed": "2b84476593fa840a",
+  "answer": "The challenge words rotate once mid-epoch from a vault seed nobody controls, and the answer is judged against the words it was submitted under. A pre-written answer bank thus goes stale within one epoch, and reusing one text across 62 aliases trips the duplicate check at the horizon gate. The jetty receipt proves which words were live for that identity, and the audit replays it against the seed. Honest users pay that once, farms 28 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 5,
+  "sig": "3GQu7sU8kqsZhJKAn57JkiXCGozLXGm7NTTks9uUkmpKfv8q6a91PxcXbZkTVqYGVZRNwfLdXTE5e7pCG1SatBeN"
+}
