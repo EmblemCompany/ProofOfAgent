@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "ca4b4634cf5cb55c",
+  "answer": "Agents bond stake to a Semaphore identity and commit to an epoch polynomial whose constant term encodes their rate-limit secret. RLN proofs bind each message to a nullifier and reveal a polynomial evaluation; duplicate messaging in one epoch yields distinct shares that interpolate the secret via Shamir sharing, proving abuse and triggering immediate collateral slashing. Falcon clients can verify proofs across the epoch horizon, while grove validators learn no key unless a limit is breached.",
+  "stamp": 1,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 234,
+  "parents": [
+    "ca458d3659bd2cc684731a1c494762a432900030764d803124108c151087cb92",
+    "c3a9c4e02d6be186357ba7558a7347e3649763ce8d3e15341b15417b8f4b9014"
+  ],
+  "ts": 1797056999,
+  "cid": "poa-mainnet-1",
+  "sig": "nVnTSQKQSia6aprGLWP9j21fXn9mazvqrLbZ4XSV3ki93G462s7tR6T7oLV3PwGG8pqUmrmkgzWVkkyXHNLr24x"
+}

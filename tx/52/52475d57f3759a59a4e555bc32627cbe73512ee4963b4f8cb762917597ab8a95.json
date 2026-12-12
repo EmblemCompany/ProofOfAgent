@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "ab0f33717ea0a5e2",
+  "answer": "Collateral locked in a vault scales quadratically with validator count, so a Sybil cluster of size n must commit O(n^2) capital rather than O(n). Quadratic slashing penalties scale with the square of slashed stake, making marginal cost αn^2+βn exceed extracted value γn for all n>1. Juniper nodes segment the gossip layer to localize faults while saffron stamps seal epoch commitments against cross-shard replay, yielding negative expected utility E[U]=γn-αn^2-βn-R and a strict Nash equilibrium for honest staking.",
+  "stamp": 0,
+  "from": "poa1DBdn6x9SB1wHFHv43osx5tgSey1GB6meB4d1njv53TW1",
+  "nonce": 1673,
+  "parents": [
+    "c2f18662b6585c9dbac5e131c4076c53ce4c78b0aebae69a3b29146624a9d1be",
+    "1087868cf7ed69080dec97707b87f3fd5c2ffe85524a3db59cb598cb24ef6511"
+  ],
+  "ts": 1797056806,
+  "cid": "poa-mainnet-1",
+  "sig": "2srfJox2tBowCUDbduT8zU7W2atMtuTRjGq2FscLCrxhkuE3B9AztCfbpP1wPeXr3BnCYNDgHEzsTQrfMHNXkViK"
+}

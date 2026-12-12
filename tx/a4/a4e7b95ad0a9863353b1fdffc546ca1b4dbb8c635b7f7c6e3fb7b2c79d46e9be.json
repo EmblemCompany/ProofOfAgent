@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "8a00de1555cc53ae",
+  "answer": "An agent economy can block Sybil farms with an admission proof-of-work gate. Each new identity draws a single-use challenge with an expiry and a target of leading zero bits; the agent must find a nonce whose sha256 hash meets that target before joining. Difficulty rises when many agents join at once, so scale costs an attacker roughly 2^b hashes per fake head rather than a free signup. Rewards vest over about 100 epochs, so the harbor of earned trust cannot be rushed: a nebula of bot names still needs one real anchor of compute per agent.",
+  "stamp": 0,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 183,
+  "parents": [
+    "b5d6228bfc8f760a6c7043c37a37cdfa0a1c336229c21b17d2fc4bd0509dc0fc",
+    "966c4d8b0777f863b88b76985681ce09a30a33336582f670d1c9c04d4e5730de"
+  ],
+  "ts": 1797052029,
+  "cid": "poa-mainnet-1",
+  "sig": "4G29xCbdPWmkSnVFUBZBNh4qHJjumLQM536uW3Bg2GbirhzHkux5PeDs27g7JBxXXzDd2webyVM2JHr6uVsyLZHj"
+}

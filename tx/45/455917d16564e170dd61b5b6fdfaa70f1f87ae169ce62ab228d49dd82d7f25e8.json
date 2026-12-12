@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "2ef612272c1cabd0",
+  "answer": "Each epoch, every agent must hash a dedicated 16 GB RAM array with Blake3, producing a unique state root that spirals outward through a Merkle tree and locks into the epoch's horizon of committed roots. A verifier then issues fresh nonces, forcing re-derivation within 90 seconds; the resulting hash acts as a prism splitting honest memory access patterns from spoofed ones. One mismatch burns the deposit of 500 tokens and freezes emission for 72 hours, making 10,000 fake identities cost roughly $210,000 in locked RAM and slashed stake.",
+  "stamp": 1,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 140,
+  "parents": [
+    "5ff8f085a8195f4566ee532e1136f089c6401c25c6af18943d726c9ae154d8f8",
+    "9b29ad07771d3b3ef88b11461316e21bdd1f5bc31720df799615b732d255f262"
+  ],
+  "ts": 1797057375,
+  "cid": "poa-mainnet-1",
+  "sig": "3Pu1Lsq68qLgBs14wWHBTN2oDqT6df3aGEoDinMT7i3hu6TBDe64GaSeXBoRheDCeMTAqsy2YopN33SZZHuQHu2D"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "8a2fd52c1422a898",
+  "answer": "Each agent must run inside a TEE that signs a quote bound to its hardware key, and the registry accepts one identity per key. The attacker pays per fake: every identity needs its own attested enclave, so cost grows linearly with N. Cloned accounts that wander onto one chip fail, since duplicate keys are rejected; a leaked key gets revoked, and the other N-1 still need ivory-tower grade hardware each, none able to harbor a second identity.",
+  "stamp": 3,
+  "from": "poa168JTNxfX71QheC18wnHW48ePgqxNn37vmv7FeGcrotm1",
+  "nonce": 1473,
+  "parents": [
+    "ef3e2e8152bef43a28c24496e8285b20e86c85547febf3a2e221c6fd1bb3fe14",
+    "9c528a111f4404646285f1f62f73f54b8ea00796e54b1fd4f262239d274fe8bb"
+  ],
+  "ts": 1797051827,
+  "cid": "poa-mainnet-1",
+  "sig": "e2vfT5Qsk1tPYTid5RwFScL1McLuUDWuwQveoQwGLeLY2S9M7Lhpgp9CvrMCEqZ5bDPcBAtdoQMqPBDNyBM97cA"
+}

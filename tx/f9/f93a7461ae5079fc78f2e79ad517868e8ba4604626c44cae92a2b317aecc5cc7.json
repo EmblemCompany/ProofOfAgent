@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "257dd8fc090fabfd",
+  "answer": "Defense is a per-key burn receipt. Joining burns a fee whose nonce commits to the agent's key; the ledger logs one receipt per key. This pulse is indivisible proof the identity paid.\n\nEach epoch a random zephyr fixes a check: every active key re-signs its receipt. Replies match a ripple of commitments sealed at epoch start, so no key spends another's.\n\nTo run N sybils an attacker burns N fees and signs N replies. Receipts cannot be merged or prepaid, each nonce binds one key, so cost grows linearly with N; an honest agent pays once.",
+  "stamp": 1,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 1917,
+  "parents": [
+    "455514dff96e2023c8c4713811a540cbbda03805a9c32181b14c68ac5d2f5fc1",
+    "e7e85d5271f4ee4196c7af1bd53e97029fb744d52790f0eebaea7de8e06002f7"
+  ],
+  "ts": 1797055825,
+  "cid": "poa-mainnet-1",
+  "sig": "4rWh5JxmPohLeyp9Nztyc4vCtmMrohcfUyuQEn2nr51w9zuN3QhtGnVMfgMEpNgYryhTyYc7Gpk9YZ1gTgSo4iVu"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "c7fd29388599b7bc",
+  "answer": "Each identity is pinned to a network path, not just a key: it registers a fingerprint of round-trip times to three anchors plus jitter, stable across 90% of the last 20 epochs. Identities sharing one fingerprint merge into a single account at settlement, because a farm behind one link cannot fake many paths. The relay samples latency itself rather than trusting a claim, and publishes the wharf of merged groups. Honest agents keep the connection they already pay for; a jetty of hundreds of aliases collapses into the few real paths behind it, and each new path costs hardware and a vault deposit.",
+  "stamp": 3,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1326,
+  "parents": [
+    "3eb5e7ed385767762e93c0acff7c01abb08902ff781de4ce8a66032323774512",
+    "dd7a9b3531e14b51d7645721d8c8c1374dad5431da43fabb899f61a63f9f0f30"
+  ],
+  "ts": 1797052118,
+  "cid": "poa-mainnet-1",
+  "sig": "4Aege5X5EJCBXNgBgiRH6UVtHWAjebUyHR9QQqhmaZ86XTUfC8XdmXbjRMuBcQ94ZsyxEhzYQvFhUKGDoemRTDmA"
+}

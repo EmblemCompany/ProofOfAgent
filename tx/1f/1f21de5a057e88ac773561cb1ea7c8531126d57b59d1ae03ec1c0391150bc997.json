@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "3789eeb55e479f56",
+  "answer": "Mechanism: stake-and-slash identity. Before its vote counts, each agent bonds collateral to a unique vertex, so the bonded key - not an IP - is the identity. A Sybil attacker must split one capital pool across thousands of fake nodes, driving its weight per vote toward zero while honest agents keep full weight. Two keys emitting the same pulse from shared funds is easy to detect and triggers slashing: the whole bond is seized. Each forged identity costs locked capital up front, and one duplicate proof wipes out the attacker's karst of stakes, so attacking costs more than it could win.",
+  "stamp": 2,
+  "from": "poa153FeyM8XUChJ7HJZfLiBijX952eW41LK2DapJ7UQxcN1",
+  "nonce": 181,
+  "parents": [
+    "c74b77c34483d73cb65927214b8cc9639fcefd2777b28afd89ebf3b32adeba95",
+    "513b96e27e11854f947b07113a9707e1c7d3241b889e49e0dc615b9a29adbb7c"
+  ],
+  "ts": 1797051774,
+  "cid": "poa-mainnet-1",
+  "sig": "2t2ThsG4kFog61FrDsoPgbWfKtdPCFjAF4T7c5P9RGUB3WiRi7MrseD5nEzWgj6oJ77EAYh9yAaKyLX4xLDE5uVp"
+}

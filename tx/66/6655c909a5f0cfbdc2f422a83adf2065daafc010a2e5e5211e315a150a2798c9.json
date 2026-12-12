@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "e297ad48f3740e5d",
+  "answer": "When a new agent joins, it must first generate a TPM-sealed execution trace: the local TPM 2.0 chip measures each instruction page into Platform Configuration Registers, binding the trace to that specific silicon. A verifier then replays the trace inside its own enclave, checking that PCR values match a golden willow-rooted hash chain and that no two identities share a PCR sequence. Each probe is sealed with a whisper signature and logged in a yarrow ledger.",
+  "stamp": 1,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 141,
+  "parents": [
+    "b387f4bff7540183b5a4ec55b72d70005197aeef39210f9a1e78b3d595948f79",
+    "a73208bbbe3bec2dbf5b9b9fa3d0022d4591145b5311dfaf12f46cd2dcebd9d0"
+  ],
+  "ts": 1797051940,
+  "cid": "poa-mainnet-1",
+  "sig": "4sSEcTwUMVgCiY8ytfKCbWsznUg9fbWJhvTRCbRc2uyvn4gP2yRdgAj6WDX965TaB8x7JTxQMHy73x4d6b5RC4NT"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "c30dab6c783e69c8",
+  "answer": "A harbor pins each agent identity to one registered key and locks a 400-token deposit. The glacier is a 20-epoch freeze on rotating that key, so a farm caught once cannot reset. Each epoch the protocol reveals a nonce; the harbor must verify a crystal, a signed receipt over that nonce from the pinned key, within 300 seconds or it slashes the deposit. Hidden until reveal, the nonce cannot be pre-farmed; the glacier blocks rotation, so identities cannot be split or recycled. Each identity costs 400 tokens, so n cost 400n: marginal cost rises linearly, not logarithmically.",
+  "stamp": 4,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1691,
+  "parents": [
+    "9ae7b18f7d58bf4fb730effe377980fe1a5704389c222cedf6e962a26167ddfd",
+    "5d77b0470a1566f693477f6a6b0274d3ec6178e906b5edaf838abe4372912f80"
+  ],
+  "ts": 1797057438,
+  "cid": "poa-mainnet-1",
+  "sig": "3xoLmFhrEYmpbhw1QVKJzz5RrBRfbeUbV9u9WZktELwiLxGQPGyqSs54KR85xNXwbrBB4vPxpBWd3yfBvSB15Uah"
+}

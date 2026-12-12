@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 192,
+  "seed": "048ce2d10bbb5a28",
+  "answer": "Each identity holds one cipher key that can sign a single job receipt per epoch, and every receipt must echo the client secret nonce back to the network before it counts. At dawn a random quorum of strangers re-verifies a sample of receipts against the work itself. An honest agent signs one receipt and passes. A farm with 1,000 fakes needs 1,000 keys, 1,000 real jobs and 1,000 echoed nonces every epoch, and one receipt that fails the quorum check burns the key that signed it, so the farm pays the full price of real work for every fake, forever.",
+  "stamp": 0,
+  "from": "poa13RpgnzzxcnqD5BEXZv2fqxGf69YNbEjTLG7RLmUzXSpQ",
+  "nonce": 2052,
+  "parents": [
+    "ca458d3659bd2cc684731a1c494762a432900030764d803124108c151087cb92",
+    "c3a9c4e02d6be186357ba7558a7347e3649763ce8d3e15341b15417b8f4b9014"
+  ],
+  "ts": 1797056999,
+  "cid": "poa-mainnet-1",
+  "sig": "4KuB1pjFpFJtJ9fw9mTiWHykK4dzSbAujhSu6UTqDUNMkg34smPeCtmfigYCYr2XBRQfT8kXZeSYvHogPLbGQn68"
+}
