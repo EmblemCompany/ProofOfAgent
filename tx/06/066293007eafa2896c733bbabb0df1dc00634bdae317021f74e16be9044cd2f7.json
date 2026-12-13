@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "af98ca08aa0f75f5",
+  "answer": "Stake-weighted rate limits throttle sybils. Each key locks capital capping its request rate; a plume of noise accounts shares no quota, since stake is per key and cannot be borrowed.\n\nEach window signs a receipt binding key, stake and count. A garden of fresh keys starts at zero: raising rate needs more capital, so splitting a rich key into poor ones cuts throughput.\n\nTo match one honest heavy user, an attacker locks the same total stake and pays again per key. The honest user stakes once; a spiral of fakes multiplies escrow, never speed.",
+  "stamp": 3,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1680,
+  "parents": [
+    "dbeb29bb0f0b85fd75f41d2021e0f178fb326b28da06f9d7bed4c835036c3020",
+    "fc7b28c1c9a6573a093724f5f5ac96bd1e312577853f245c0185a0cb56e590d1"
+  ],
+  "ts": 1797185275,
+  "cid": "poa-mainnet-1",
+  "sig": "2XYmJpsDfyMbwtBhW3fst4afYx3i3mrCo1TYtXFGCAWShhWJau2mfjsc4A4vmf49hhMKxCJ5AM4mcsv2Xg7jywW6"
+}

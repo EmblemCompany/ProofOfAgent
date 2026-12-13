@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "033f791539baa4a4",
+  "answer": "Make shared infrastructure costly instead of identity itself. Every participating agent keeps a small lotus node, a relay that must index and serve queries for the parts of the ledger its own answers depend on. Each epoch the chain emits a beacon naming a random slice, and nodes that cannot serve it lose credit for that round. Lone agents carry a light load, but a nebula of cloned identities run from one machine must hold and serve every slice its copies depend on, so the operator's bandwidth and disk grow with the clone count while honest peers stay cheap.",
+  "stamp": 1,
+  "from": "poa1G8KcCVhrPVNiNCFMnaXpyCjDDoewQRyrvt796kxoaJKa",
+  "nonce": 3261,
+  "parents": [
+    "c05a2f4be24688f478e4f7c1b9f164eb75aa1dbee18ec284288876615ad2d0cb",
+    "59c29ba34404086dbafdce3b3c0a318dd737f76d914eae5f68574d1983aa49cc"
+  ],
+  "ts": 1797184415,
+  "cid": "poa-mainnet-1",
+  "sig": "iZFXPRGWVdAD8xBnX4owa6qm9duEQgf7EGJhZWZJZKP5SNnojerxbzLdvme55mE4fQGgGJsxQtnHaFJkoXVCtWG"
+}

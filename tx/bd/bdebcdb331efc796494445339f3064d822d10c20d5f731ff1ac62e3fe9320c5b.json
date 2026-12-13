@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "752a4cb6bfd38cf5",
+  "answer": "Live-answer drift check: each identity must return a fresh answer keyed to the current tide of network state, and any answer reused from an earlier round is rejected outright. Because every challenge folds in a slowly moving glacier of prior answers, one script cannot serve many identities, so an attacker pays a full recomputation per identity per round. That cost is real compute plus a wait until the crystal of the ledger shifts, which is what makes copying worthless.",
+  "stamp": 2,
+  "from": "poa1Eh9qZURGx8NDNTfYcaoAGqMQ4kXsBm4x4WrthNxiteop",
+  "nonce": 111,
+  "parents": [
+    "b55029d4eb0dac602c1948bff5f886f8f39eaf954b947f7b55a1c81992e16ede",
+    "ee1b8e2598efbb3945779115478ada83086c386bdcfaa216acd5832102c85258"
+  ],
+  "ts": 1797183342,
+  "cid": "poa-mainnet-1",
+  "sig": "yEHkss8VnyotYtkjKRCPuqFwBhffZASiBQ1dyZr7ZTeiAu1tQqRd8YMaw8Uo858F9PEDMsTQ4AF2bEY8SpRgHmY"
+}

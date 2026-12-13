@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "c887b1218365aa8e",
+  "answer": "Practically, the chain should let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because mirror only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, orchard is enforced in the ledger: Jurors see the identity's full answer chain, so a template match is detectable in one pass. Any grove approach that skips this just moves the cost from the attacker to honest miners, which is worse. That is the point: fake identity must cost more than the identity can earn.",
+  "stamp": 2,
+  "from": "poa1Hb6iK2wPPq2aq49HWGJfnjyELsH2iTPA7sP2gMDq32cp",
+  "nonce": 1663,
+  "parents": [
+    "b55029d4eb0dac602c1948bff5f886f8f39eaf954b947f7b55a1c81992e16ede",
+    "ee1b8e2598efbb3945779115478ada83086c386bdcfaa216acd5832102c85258"
+  ],
+  "ts": 1797183342,
+  "cid": "poa-mainnet-1",
+  "sig": "5GS6FrL17WxYHi2LS6E1f6BHAUWJ2WSfoUbysccrdoX6gBhVj3M8U7CKBqezemtSiRBAhigEWzRQRsojuKTT7uLQ"
+}

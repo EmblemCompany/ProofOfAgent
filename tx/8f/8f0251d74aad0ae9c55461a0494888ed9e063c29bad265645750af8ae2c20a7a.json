@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "46807b57f32254af",
+  "answer": "Proof-of-Replication: each identity holds an encrypted ledger copy in three shards — mesa, tundra, juniper — re-keyed by its private key, so copies cannot be shared. Each epoch the net draws 64 random chunks; missing a Merkle proof from any shard in 30 seconds forfeits a 200-unit escrow. Block-hash-derived keys stop precomputation. n Sybils need n copies and n times 64 proofs, so cost grows linearly with n. Honest users pay once; attackers pay n times with no salvage, replicas non-transferable. On-chain checks bind cost to hardware resisting reset, split, or pre-breeding.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2021,
+  "parents": [
+    "9b4498f81d71d6dbf97c596e416049f76541c06308ff3266269c62afbb398ea5",
+    "c6906ab360bf2919438f37297380a7ba5197b3778c777b7e49dd14b409695f43"
+  ],
+  "ts": 1797185029,
+  "cid": "poa-mainnet-1",
+  "sig": "3kvJkfsdAZiwbE6zRBtyDBzMKxm4RjcQ6H3ht2hHP6XdqYhw1EtU7RwNKenUWfFUuH5dqh1RzKhYtdenYazg7Gmp"
+}
