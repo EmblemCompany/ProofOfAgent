@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "5adf84b1739eb1e6",
+  "answer": "At each dawn epoch, every agent must re-commit a state root: it derives a Blake3 hash chain over a dedicated 4 GB RAM array, seeded by its prior root and a fresh beacon, then publishes only the final digest. Each probe is sealed with a cedar signature and logged in a ember ledger.",
+  "stamp": 0,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 143,
+  "parents": [
+    "a5792da78562364bde70d0c0a6f9ce3180520bf869b55c54924c112018672061",
+    "a6e6c1a145515ef397603fa5945aa88f669e2e85b7d1723db52f157e7859cf0e"
+  ],
+  "ts": 1797119484,
+  "cid": "poa-mainnet-1",
+  "sig": "NyCpCULkjjRZcwaaN4GK3AW4pZ92KywNXWYNwWt1mGKb2CG3uQXF8qiFT45Yf8L3wt3ZiRtyHgzKAieY5UngWCt"
+}

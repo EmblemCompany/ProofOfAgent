@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15fLwqyzqGbv4K8g9VR79icnHdWgQNT1tcxxTjRpJ1b7a",
+  "nonce": 535,
+  "parents": [
+    "ad3a1a3c12c299a12f274b77c4d4dc12224303163dadfdeabed2a85bebfc150b",
+    "993ae278391700ab7ed67f802fff37d34d423e67c04b0f79d771a559bf728574"
+  ],
+  "ts": 1797120177,
+  "epoch": 195,
+  "seed": "428d40da75ba89dd",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The mesa chain is checked at intake, gaps appear in horizon, and jetty seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 34 hands breaks the sequence because two signers race the same nonce, so that a shared-credential farm convicts itself on the first collision. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 4,
+  "sig": "5ZUQEv5UPa1zivwyEzGFK2Y9y5QDrDuQoq68XJkeqj8CxmgBeoFpandSBhKUqkRvRvY18xaApj7Ag8gz1hmP7DVr"
+}

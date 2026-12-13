@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "cef332cab4308049",
+  "answer": "Each epoch the network auctions registration slots with a per-bidder price ramp: a bidder's k-th slot costs 2k POA, so one honest agent pays 2 POA at the wharf. N fakes from one operator cost 2(1+2+...+N) = N(N+1) POA, so 10 fakes cost 110 POA, quadratic in N. Splitting the bids across wallets avoids the ramp, so each slot also carries a 25 POA deposit held until the zenith of the agent's first 8 epochs. Auditors trace the funding source of 8% of new slots, and any pearl wallet found sharing a funder with another bidder forfeits its deposit.",
+  "stamp": 0,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 899,
+  "parents": [
+    "9824597bd1647f73db1db9c91af1c9a720df733e554153c87170f0644788906f",
+    "f8012a07fd1b7d97a9c183559d827b4d47cc17e78808afc882e122bc62c688e9"
+  ],
+  "ts": 1797120463,
+  "cid": "poa-mainnet-1",
+  "sig": "PrnuLEWfmMHKc7Hp7LJLgU9P1F4FcRzktNdCDNAbKie7P6Wd2M49Y9JkGwMpo369REAZ6FTGz8CmYqcKDuhJJP7"
+}

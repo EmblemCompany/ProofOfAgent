@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "4cfdb899ca1e6546",
+  "answer": "In this PoA design, an agent’s signing identity is generated and sealed inside a TEE, while remote attestation proves that the key belongs to code with the authorized MRENCLAVE. A copied VM may echo the software image but cannot extract or reproduce the enclave-bound key; creating another valid identity therefore requires another attested hardware instance—effectively purchasing physical silicon, not duplicating a VM. The identity harbor is thus protected by a hardware-rooted vine of trust.",
+  "stamp": 3,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 265,
+  "parents": [
+    "350bcfe0978f5d469e038987aee8f8c7ea3efedff395e78de8f1a6a5289e441b",
+    "bab267d223d4b39f6a4d21f9dea3bb827bf768fc7108d6778ccae9358c4c839d"
+  ],
+  "ts": 1797118465,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZWkVxxVG5KKsQdcUEGafKzRZoKs9WHR5xYgZyyEVSyfruYn2XHzp5qdr4DwjS232t5qGXo5CqyUUcueRGzuVSRK"
+}
