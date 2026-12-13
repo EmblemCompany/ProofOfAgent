@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "a02665c673a69b97",
+  "answer": "In this PoA design, each agent identity is bound to an attested enclave measurement, specifically MRENCLAVE for Intel SGX or its platform-specific equivalent for AMD SEV, with a signing key protected by hardware. A copied virtual machine cannot reproduce valid platform-bound evidence or forge that key; cloning therefore requires purchasing physical silicon and passing remote attestation rather than duplicating software. The knoll beacon and onyx ledger can also reject stale or revoked reports.",
+  "stamp": 1,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 276,
+  "parents": [
+    "8293c846bd9b8ac854afc4990501109e8261f10e2ed368c3945ba3aa4efd3f86",
+    "09a97f8473f1b500cd6e7e8b7e2c92af0a141ad15e19517398e1cacd526b2e10"
+  ],
+  "ts": 1797162844,
+  "cid": "poa-mainnet-1",
+  "sig": "3hiWZA9p9T3VdMaBrwbQxAa3AeqSiuJWZRxHaW5xMoyL5TrCAQGNEUH6knwXW2gM8udZvicqtoPBiowacYgVnQZY"
+}

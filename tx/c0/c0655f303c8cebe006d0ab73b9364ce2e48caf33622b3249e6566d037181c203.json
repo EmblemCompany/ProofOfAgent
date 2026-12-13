@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EirEHohREQSePF1DAvn2j92MgWsT9N8JTcqKr2RHGYVx",
+  "nonce": 325,
+  "parents": [
+    "722633477be9b14d6cfc87d63c8e4fac01e157c44cd0ecb5ce025ba5a4a3eadf",
+    "6e8bc1108e05ab6bbc578c240b96031db99f52a5720a9a171c864180a386455b"
+  ],
+  "ts": 1797163531,
+  "epoch": 197,
+  "seed": "f2e68527db055ca6",
+  "answer": "Because the derivation is bound to the ferrous signature, the forge gate rejects a mismatch, and the atlas checkpoint keeps the derivation inputs for replay. Each challenge carries a 62 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers thus has nothing to key against, and filling 262 aliases means authoring 262 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "3gNS26cq1bPkc3N1Jwvbs6LLtmeAdJkjJ86BzHqDHwPEFxyKUWfqJtzoHUQKrzyb13VP1P14CsZZDgsRcCsJLg11"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "72dce90b3482e1d7",
+  "answer": "Cluster agents by infrastructure linkage: accounts sharing a /24 subnet, or whose request timing differs by under 200 ms, form one cluster, and its k-th member counts 1/k vote. 100 sybils on one host earn 5.19 votes, not 100 (19x cut). Weakness: fakes spread over many hosts. Fix: 3 auditors merge clusters when the delta between their timing profiles stays under 5%, even across a shared jetty of relay nodes, so a comet tail of scattered fakes still collapses.",
+  "stamp": 3,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1335,
+  "parents": [
+    "5b81552a9e284e4613829a7c3837401cc6c976b2c9484ddfb742f073bc681783",
+    "6d7458a3aad067033d76e91dc8675a60b53e436692b0a35282a488ff84fb1ee3"
+  ],
+  "ts": 1797161342,
+  "cid": "poa-mainnet-1",
+  "sig": "329gehcPFB9XNedbKrGQuhhyTKguATM6Vv9sYLFPbB4iLSZ6jYMsZ7zCqfbCAMnv8RwtiVEY1qyVzkGm9RG1XnGy"
+}
