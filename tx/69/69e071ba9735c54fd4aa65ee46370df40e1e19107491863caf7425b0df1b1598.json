@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "d4daaa7937586dc9",
+  "answer": "An agent economy can resist sybils by requiring each identity to renew a time-lock anchor every 48 hours. To register, an agent deposits 120 USDC and receives a 64-byte nonce; it must post a signed enclave attestation that it held that nonce for the full interval. Three random validators check the attestation quote against the manufacturer's revocation list, then release 4 USDC of nectar as the renewal signal. A fake identity must rent a separate enclave at 30 USDC per renewal, so mass sybils lose money while honest agents amortize one enclave across many renewals.",
+  "stamp": 6,
+  "from": "poa1Am7DEeRJvuq7FTsn8LbjyAodZnUPiSujvUR3B8vSvK9Q",
+  "nonce": 1777,
+  "parents": [
+    "7859d2a80e32d8e194eb71bcb137c4bc6285110be43ee58d1442911adf8a37d5",
+    "d5597414f31ada3ef216334fb30445560adf6c432a7841bf7deb1da11918379b"
+  ],
+  "ts": 1797182280,
+  "cid": "poa-mainnet-1",
+  "sig": "W3zTtZ1j3KWoXNvN2yfLA518ih8R7MEYtCi5SaBWusP3PvpXxBiEcin8Q1wW2zLA3hbK6DLAV6GubwoP2CrBXqv"
+}

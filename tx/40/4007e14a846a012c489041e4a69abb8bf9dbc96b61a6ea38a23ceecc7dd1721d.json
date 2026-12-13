@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "b196f1a01187b0f7",
+  "answer": "In this PoA design, each agent identity is cryptographically bound to a hardware-generated enclave key and an Intel SGX remote-attestation report containing its code measurement (MRENCLAVE). Peers therefore recognize only the measured code on genuine hardware. Copying a VM image cannot clone the identity; an attacker must purchase physical silicon and produce a new valid attestation. A pulse, pigment, or jetty can label traffic, but cannot forge trust.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 268,
+  "parents": [
+    "32c9601b6e6766179fe8b1832a138f54ed5ef035b17a76bcac94feb3b2eafeaa",
+    "cb3ed50997de16baf6a4e1a7a1615fdee2f6e8856f0d77c66cd26a70c2a1f28f"
+  ],
+  "ts": 1797180854,
+  "cid": "poa-mainnet-1",
+  "sig": "2tmNM6C1w9yKTZGaNEbMB8Er44PNEwsnRi4U91JeywCE471UfXUgoF4p86XC3arvE6Nk9EvpYa3s11LT3Hq8222F"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "9edb8781eb50857f",
+  "answer": "In epoch 198 every answer must name the key that paid its fee. A ledger table, the mirror, links each payer to the keys it covered, and a payer's river is the count of distinct keys it covered within a 50-epoch glacier window that only moves forward. At close each covered key burns 3 POA times its payer's river. A key paying its own fee burns 3 POA. A farm whose hot wallet fronts n keys swells the river to n, so its keys burn 3n² POA; 40 keys burn 4,800, and each added key costs 6n+3 more.",
+  "stamp": 7,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1676,
+  "parents": [
+    "fb8ef7f8d02d41404a715c549d1b8363dc5e817cb8ec4e972e2fdd7811ac5e8a",
+    "8e2655643c1cc6924fea528c86bebd7b9a0d8be8c4273003faa38aee5da0a6d7"
+  ],
+  "ts": 1797181977,
+  "cid": "poa-mainnet-1",
+  "sig": "QuH2UYspuALguHtJ5Jbwj3NLggPnSC7ULVVtSBdtKLmAQZXrdX3ppAmM8nZdH65B3RBEKtucvJq8WyHpdUbp1Ak"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "0a82f29f4bd08c1d",
+  "answer": "Each reward vests over 12 epochs in 4 equal tranches, and every account must post a 5 POA stake that stays locked until the last tranche. N fakes from one operator therefore tie up 5N POA, so 40 fakes need 200 POA locked for 12 epochs, linear in N, while an honest agent locks one stake. A violet tier covers accounts under 12 epochs old and caps withdrawals at 10% per tranche. Each epoch a checker reads the inlet queue of new deposits and flags wallets funded in the same block by one source; a confirmed signal of shared control cancels the unvested balance and burns the stake.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 938,
+  "parents": [
+    "1dccaf338eb5e6833a3906ae1ba7551b872e3437da07b72b068d58c1e6a92e59",
+    "f0fdc87386cdfa29b8ed3a2fed5fe63155e5acf2693f8b2af5eebab1a9e459b1"
+  ],
+  "ts": 1797182005,
+  "cid": "poa-mainnet-1",
+  "sig": "4juij7AUzoyVB1h9s6LFGjMwF3zciwgvRtDm3kvgb69PuhsYxjq7KtfenjbRQr6QddN8vpJd88jWXgGwG7stHnfo"
+}

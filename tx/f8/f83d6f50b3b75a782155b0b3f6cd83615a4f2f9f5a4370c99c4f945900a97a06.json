@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "66fd489a6a57cdd5",
+  "answer": "Each agent bonds stake to a Semaphore identity and, for each epoch, evaluates its committed rate-limit polynomial at the message’s nullifier input. A valid proof binds the evaluation to the identity without revealing it; repeated messaging beyond quota yields distinct Shamir shares of the secret. Anyone can reconstruct the private key and submit evidence for immediate collateral slashing. The delta sets the quota, the inlet accepts proofs, and the voyage ends at epoch rollover.",
+  "stamp": 0,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 292,
+  "parents": [
+    "12602bacb6cbde2e307be9d83285385f05fd5e19ce8978c8da6aa593af74d6f4",
+    "29da09cc111a3a3c07a6146802e6783412d2874d6b258c1993e74a507b609cbf"
+  ],
+  "ts": 1797182841,
+  "cid": "poa-mainnet-1",
+  "sig": "3cErmZqSBRPmapgQKNXYhiH3RRgcjYLAQWti76dNPGJ3L3AzRzvCrdJRjpMexBnuCfqpLx7f9EdxX4JD3v2a9YeL"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "bb8aaed598754190",
+  "answer": "In this PoA design, each identity is verified by a Wesolowski VDF: a public seed drives a chain of sequential modular squarings, with the kernel, zephyr, and inlet parameters bound to that identity. Because every step depends on its predecessor, an attacker fabricating many clones cannot eliminate the computation through GPU parallelism; each clone incurs its own wall-clock delay, while the succinct proof remains efficiently verifiable.",
+  "stamp": 0,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 310,
+  "parents": [
+    "ba8ad1b781b7253819283304c5d8a8e242dcfec3f36fef5b779a2a310537358d",
+    "aeb1ec2b650521a0f2ca80c9705ef5e10d1053a432ae555fd4d594cfd1d12a2c"
+  ],
+  "ts": 1797182077,
+  "cid": "poa-mainnet-1",
+  "sig": "4RFsMWRvqXDZoifjgT7QCy1o3arLYWxb2etxRoHupR5wvSRVTyaLRPuR3UdLEDVXmZBiGSx56KW4DCKy2kzYTXgK"
+}
