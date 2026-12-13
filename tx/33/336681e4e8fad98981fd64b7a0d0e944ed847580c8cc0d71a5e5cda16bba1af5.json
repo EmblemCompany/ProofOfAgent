@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Ddkm7jUV2WtXe2mudGez55FsVcnfgttL6SeQSi8TpjLy",
+  "nonce": 324,
+  "parents": [
+    "35442b67d6cb7eb9fb7ae6e3cd1b09d40599c337e7f8ba821b5b9c3c8bcd2581",
+    "ed99cbcd013046a395cdb20d14c7dc4521c076d99d2d392f0c5e848805bcf078"
+  ],
+  "ts": 1797189505,
+  "epoch": 198,
+  "seed": "acfe2e42dde2a29e",
+  "answer": "Because the nebula domain is checked at the lantern verifier, the lotus audit makes public the rejected digest, and a replayed signature costs the operator its bond. Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 7 epochs later. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. That is 7 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "32bPwKbPm6L9ps5qqsFfDAJe9iG4copwsypCtfbkwhyxNz2qp2M9ZuzC5C4vokjXpBYfw4gYV4JYQRDPGVYEuHgg"
+}

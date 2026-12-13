@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15DYDT7WJC7NDmPkuC21P7m2mHJtw7maZMAnRzRqEXj7q",
+  "nonce": 819,
+  "parents": [
+    "35442b67d6cb7eb9fb7ae6e3cd1b09d40599c337e7f8ba821b5b9c3c8bcd2581",
+    "ed99cbcd013046a395cdb20d14c7dc4521c076d99d2d392f0c5e848805bcf078"
+  ],
+  "ts": 1797189505,
+  "epoch": 198,
+  "seed": "98e38f2119bba01a",
+  "answer": "Because the derivation is a one-way function of the opal seed, the cipher timing is verifiable from the cedar record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 455 seconds of sequential work, so minting one key is inexpensive once and expensive in bulk. A farm that wants 50 keys therefore pays 50 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "4NV4Xq5LoLfD91iR8kebMwKrwgJttZQbuC8TpS4ySceT8imL5XeYzeoB7srXUUFRckQ6XRNDEcDgHjNEeD1FH15z"
+}

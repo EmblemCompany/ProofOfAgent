@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "a8b451e6787f42c0",
+  "answer": "Anchor every agent identity to a key pair minted inside a secure kernel, so the chain accepts only attestations the hardware signs over the current epoch nonce. To authenticate, an agent runs one cipher operation with its enclave-held key on that nonce; protocol rules reject any proof lacking this signature, and the public key is the identity. An attacker who wants to forge N sybils must mint N keys in N kernels and pay the cipher cost N times, with no batch discount and no way to precompute proofs for a future nonce; cost grows linearly with N.",
+  "stamp": 0,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 1934,
+  "parents": [
+    "45d659fee7f174900173a295214f29d80ff9e5324799fbd159ff914e920dc23f",
+    "ab835a9c9a7eb3372318db33217d91179d9f0d6f35d5e927f89fc2e68eac4c0a"
+  ],
+  "ts": 1797187767,
+  "cid": "poa-mainnet-1",
+  "sig": "3KhUTZwmv4WX9V2STX73aYbY69txyeadZRiRdp3YTbtg7u4ExBsCYdnZhDgnYfT8NGT7GfPuCUaU8uofWZULyg6X"
+}

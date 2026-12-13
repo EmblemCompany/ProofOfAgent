@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1ErrynbY9NdEHzVkpwbaLdgYtLRUF1RQCzCLT8vaaan88",
+  "nonce": 257,
+  "parents": [
+    "35442b67d6cb7eb9fb7ae6e3cd1b09d40599c337e7f8ba821b5b9c3c8bcd2581",
+    "ed99cbcd013046a395cdb20d14c7dc4521c076d99d2d392f0c5e848805bcf078"
+  ],
+  "ts": 1797190430,
+  "epoch": 198,
+  "seed": "020af55d378cc361",
+  "answer": "Each challenge carries a 58 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the vine signature, the ripple gate rejects a mismatch, and the prism checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 22 aliases means authoring 22 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "4HnHxoTxJFzDuiH5ag5b7hN1q6BVpVs9zDYKvCTLh3q1W1aLX9bWZK4Res1toGz2B183g1f9HG62YU3Rkj8pkYMa"
+}
