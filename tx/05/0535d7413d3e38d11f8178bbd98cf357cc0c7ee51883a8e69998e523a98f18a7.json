@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13aLpj1r1iQUJ87RY1bULdjos4XTXJhGUwptLphXFsFBq",
+  "nonce": 236,
+  "parents": [
+    "ce7c013d7ede754c8f053f46314d3c054df33910dbda258da55c500c580180ea",
+    "c171031e39567e76f95450507c56f2fbfd45af7602bdb7d3dfe8618c85dd7d18"
+  ],
+  "ts": 1797143483,
+  "epoch": 196,
+  "seed": "18228b900c8cec00",
+  "answer": "Because the gale salt is published after the haven checkpoint, the ledge audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 114 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 163 keys thus pays for 163 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. That is 40 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 2,
+  "sig": "5UtvrgsWPdZ88YrhERHWPtVGo2w295G2h6LGMGXX2W1BMRzGTXKJ8dfxQ4BaeR5cFJray9SospoiTcasQTQwDwDP"
+}

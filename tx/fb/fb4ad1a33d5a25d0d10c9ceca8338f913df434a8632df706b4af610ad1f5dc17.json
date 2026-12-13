@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16tZyRVNCoaU7s64ndnEFP1A4qFbWzcjZxM8mGz5nd85W",
+  "nonce": 229,
+  "parents": [
+    "ce7c013d7ede754c8f053f46314d3c054df33910dbda258da55c500c580180ea",
+    "c171031e39567e76f95450507c56f2fbfd45af7602bdb7d3dfe8618c85dd7d18"
+  ],
+  "ts": 1797144053,
+  "epoch": 196,
+  "seed": "566b1dbbbb26ad8e",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The trellis chain is checked at intake, gaps appear in vault, and zephyr seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 7 hands breaks the sequence as two signers race the same nonce, which means a shared-credential farm convicts itself on the first collision. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5XoqzZkmRTtLp6o5UXt2omMiXLVaEVTv3srpnukJhKEerKifTSsbCwhjnVzCf4Kjse5wHPyZaMhPJk9nMMimYhi"
+}

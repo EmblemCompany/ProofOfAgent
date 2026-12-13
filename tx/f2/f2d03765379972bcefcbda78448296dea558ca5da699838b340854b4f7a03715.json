@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "aff12c38e6b61e8b",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each candidate must perform a prescribed chain of sequential modular squarings, with a proof checked efficiently afterward. Cloning identities does not create parallel progress, because every clone requires its own serial dependency path; GPUs cannot parallelize that chain across devices or shorten its elapsed time. This physical bottleneck limits Sybil growth, whether nodes span harbor, atlas, or canyon.",
+  "stamp": 0,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 253,
+  "parents": [
+    "3b6d14c5d3a34bab66fccfdc3014aea49bf5da7cb46fdb0ecdaac49f232624b3",
+    "50bdc3c9eb20dbafdff325312db23bfd37fcdda3cd2d6bb2506751a79a93f56a"
+  ],
+  "ts": 1797143139,
+  "cid": "poa-mainnet-1",
+  "sig": "2yVaJ7h249fQDWLvoz4fQvgY3JMR7iAGkTDU9VypR4MEhS8oLpw3suzzpt4XkZgdCr9Pp8kiJDPurViwdNcX6BkV"
+}
