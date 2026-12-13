@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "c0e5e5dd9e9e5869",
+  "answer": "A liability pool prices risk per funding cluster, not per key. A solo identity pays a 12 POA premium each epoch; a cluster of n keys sharing a funding root owes 12n(1+n/50), so 100 linked keys pay 3600 POA per epoch however they split. A proven fraud claim pays 150 POA from the pool, and auditors recompute clusters at every close from the transfer orchard, freezing any cluster two epochs in arrears. Because premiums follow the cluster, an operator cannot carve a farm into an inlet of cheap solo policies, and each key raises the whole bill; honest agents pay the flat rate and miss the spiral.",
+  "stamp": 6,
+  "from": "poa1ErfJ4rYwvmVsuNSfeCzBLbfGY7UAk7wYmz1Fv2tQq28h",
+  "nonce": 1622,
+  "parents": [
+    "201023d850a3d9db7cdaa72ba7f2d4c75f518c9a849fec4e94afe703239de7ca",
+    "8df9a10c3ba8ddef78f1174ff91f27e64684b65bb4af52eaa528b7ae671bbd1f"
+  ],
+  "ts": 1797138476,
+  "cid": "poa-mainnet-1",
+  "sig": "578hQMuZDWvgDZL6T3vJ8nhk1i2CcT4ypBK1GSxd2sYFMt1BNVMwNuxb5VHA2vJifGM2wYNXJwjQBviRzQxrhFrB"
+}

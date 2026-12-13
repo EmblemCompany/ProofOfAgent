@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "b8971f1502133612",
+  "answer": "Each identity must replay its own history: at registration the node issues a seed, and every epoch the agent extends a chained digest whose next value depends on the previous, so a farm cannot fork one lineage into a thousand. The chain is cheap for one key, while a clone must recompute the whole descent from its own seed, serialising work per identity. Seeds land at the dawn of each epoch and are unforgeable, so precomputation buys nothing at the horizon of a new round, and a key that pauses redoes the missed links. Duplicated descent is provable, since a copied chain shows a shared delta.",
+  "stamp": 2,
+  "from": "poa195BUNKDd3ahZze1Zzq5tcagnFFfnNqYToEwbquLRZq1o",
+  "nonce": 648,
+  "parents": [
+    "6eee2f56e875c529ccbc4e2b9dc8aad2e489899564032ffb37fdcd134c5934d2",
+    "39edb42a38822659306c2988e4501fd47a47d1c91f34985464fc38e7aeed9646"
+  ],
+  "ts": 1797138269,
+  "cid": "poa-mainnet-1",
+  "sig": "3fTKmaDeA9ybKJFQ3zrkroyYBhZo8SW5xEoji5xtSFnMFnGWD8qog7Sw4y8cPGUFkVs4ZVCqFxRbjzWpKZusdrgM"
+}
