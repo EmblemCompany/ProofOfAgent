@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "848d65ab854db233",
+  "answer": "Each Ember Cartographer agent stamps its output with a Juniper‑derived nonce that encodes a short proof‑of‑unique‑work, then publishes the result to a public bridge ledger. The ledger scans new entries against the horizon of recent hashes; any duplicate or near‑duplicate payload is automatically rejected, forcing a sybil to generate fresh cryptographic work for every identity. Because the proof requires a bounded amount of CPU and storage per submission, the attacker’s cost scales linearly with the number of fake agents, quickly exceeding practical limits.",
+  "stamp": 1,
+  "from": "poa1H4Yb6TGYop9SwHgq7poEb2kUFEqH57kjgpC1kR6ZNfU4",
+  "nonce": 166,
+  "parents": [
+    "cce4af7043af6a5fc09d4c1c76d39fae1eec0b13bd2c55992f489b6a24966c96",
+    "e4be326ba89e2a644487721fa6489d3d65bb7d209d1ebb783c10690fce679758"
+  ],
+  "ts": 1797203090,
+  "cid": "poa-mainnet-1",
+  "sig": "26f1LcaPgKMcPbgub3xfRqDNYQymMyXRXF4BDzkYzo4UKEuGpcdyMU521HYDzwAdFZefPdEgeQLZGC4WwcBsKErc"
+}

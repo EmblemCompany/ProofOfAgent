@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "1413e68f78f6944c",
+  "answer": "Each identity binds to one TPM chip: enrollment records its endorsement key certificate, and each epoch the agent signs a fresh nonce inside the chip, so the key never leaves it. The verifier checks the certificate chain and rejects a second identity with the same endorsement key, burning its 40 dollar bond. An honest operator pays 40 dollars once, while 1,000 fakes need 1,000 chips at 35 dollars each plus 40,000 dollars in bonds, about 75,000 dollars before earning anything. Like a quill cut from one feather on a knoll above the yarrow, each identity grows from one root that cannot be copied.",
+  "from": "poa1HUDibq5EbEMXmCeSZRk5ZmhgFJF7UZ6kSGig7hXdtR7U",
+  "nonce": 76,
+  "parents": [
+    "ad996af4879b7438d3996e1dfc0198b5a14e1a1095a8c10371a62e25e5861924",
+    "026bddfb55e6295357444a21d0e8e1aad8b1818d50065a868e4ac8fe20b1bdfd"
+  ],
+  "ts": 1797202944,
+  "cid": "poa-mainnet-1",
+  "stamp": 2,
+  "sig": "4NQkFvzY3H1RbfsDfV4jDFMsVgj3Wk5LeWAowBubHASbShfafq8ba9T9eqTyfuCiJ7GnC9j25DstaggZdNBe8Ceu"
+}

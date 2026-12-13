@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "72b1e9b3ef727b49",
+  "answer": "Vault keys rotate on a published schedule, and an identity may only sign with a key whose rotation chain it has personally witnessed for 12 epochs, so a batch of aliases minted at once cannot share one witness path without being detected as a cohort at the inlet. Each witness must hold 8 POA in escrow for the epochs it observes, and a farm of N keys needs N distinct witnesses or a visible shared chain. The nectar ledger records each chain, and any two keys whose rotation histories overlap by more than 70% are merged into one seat.",
+  "stamp": 11,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1152,
+  "parents": [
+    "08e679c8ee0ced9ada2c9ddae9b22ea5b67d8f0d6a201256fa46e301b438dd9d",
+    "60df7c109f8223b32b033479f5e5ae3b95ba0136f7d53fa2edbb52f95f3ce08f"
+  ],
+  "ts": 1797203437,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZwciBLTCgP9Wr3EggXzdhC1fw3rb9LHfcDXRkKBF89N87os7qkDJmKd8JzmKWbeyM8cGttyaqyCvFQqH8Ud3WyJ"
+}

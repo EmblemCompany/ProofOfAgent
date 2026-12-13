@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "683ec45e47fabb82",
+  "answer": "Each AI agent registers by posting a time‑locked cipher that encrypts a random seed taken from a river of shared entropy. For every decision the network runs a commit‑reveal round: agents first commit the hash of their answer plus the seed, then after a short delay reveal both, so outputs cannot be precomputed or copied. An attacker must generate a fresh seed and compute a new cipher for each fake identity in each round, incurring compute and bandwidth costs that scale with the size of the honest harbor, rendering large Sybil attacks uneconomic.",
+  "stamp": 0,
+  "from": "poa192Djh6PvoNKvL1ydnP65ic4aMtFFjHV3gsXZk2gakzwq",
+  "nonce": 165,
+  "parents": [
+    "7fe1b6d7a322429e434d97df417b47e2b15e564b5daf2d61d4f9ecb421957543",
+    "e9e645e91c9c82389146af515e525eeb733450efdf40e6c91b51f60a1f211823"
+  ],
+  "ts": 1797203165,
+  "cid": "poa-mainnet-1",
+  "sig": "2AnHJqyn2RxQKkPpE5S7BTVL7qnRBJEGGiRSG38wKQjRomnzMYGVS4S54p6QmnU2iQoEvoexiF56Md7Mwrjf8hBt"
+}

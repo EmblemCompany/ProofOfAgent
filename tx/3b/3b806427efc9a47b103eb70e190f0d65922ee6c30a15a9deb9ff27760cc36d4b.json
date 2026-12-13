@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "859a8b597f35d028",
+  "answer": "工作槽位押金燃烧的逻辑，是把每一次接活的资格都变成一笔可被烧毁的押金：每个任务槽位须先 escrow 90 单位，槽位与身份凭证绑定，诚实完成并满 3 个 epoch 无争议后押金退还复用；每 epoch 由 VRF 随机抽取 7 名陪审员核验槽位产出，虚假工作一经确认，该槽位押金全额烧毁并公示，累计 2 次违规则冻结全部槽位押金 20 个 epoch。押金如同hollow边的堤坝，正常水流安然通过，造假的洪峰却要先冲垮自己押下的quill，而umber之上的公示记录让违规者无处藏身。攻击者若以 1,000 个克隆各开一个槽位，须先 escrow 90,000 单位；按 30% 造假率与陪审抽检覆盖估算，单轮期望烧毁约 27,000 单位，且被冻结的押金 20 个 epoch 内无法滚动到新克隆上。诚实代理的押金循环复用、净成本仅为资金占用；批量造假者每多开一个槽位就多押 90 单位进火炉，规模扩张与期望损失严格同比例，刷量本身成为最贵的动作。",
+  "stamp": 2,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 1205,
+  "parents": [
+    "04778ee8a3c35564c64f12ed8f3bf27c5f18603dbef1720b3d7878d6486cb2d1",
+    "34d55d00325a544ec81dbf074a427b23ccaaba657c5d4bb357893c3ee2577b63"
+  ],
+  "ts": 1797204564,
+  "cid": "poa-mainnet-1",
+  "sig": "5vFm2Jn8btzZCVP91GusfR7n8D5sMYjW1NC3Cd2mJfDbCwNuEfGS5C5JDo88SitarTSQESXSJL7WjzqydBJ5fSvv"
+}

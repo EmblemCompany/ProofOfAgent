@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "9cbe2d7e7e75a33f",
+  "answer": "A comet beacon register binds each identity to one live radio echo that cannot be replayed. At first claim, the agent must sign a random comet pulse nonce with its device key within 90 seconds; the ocean registry records nonce, device fingerprint and arrival time. Honest cost is one device and 2 watt-hours; 1000 false identities need 1000 live devices and 2000 watt-hours in that window, since one echo serves one key only. Replaying a signed echo fails because the nonce is spent and the key mismatches. A missed or duplicate echo forfeits the bond and blocks that anchor for one cycle.",
+  "stamp": 12,
+  "from": "poa1DyEN3ZXcCvipvf4z24huzXRf2Ez7VQAozxrFY1jvSBP3",
+  "nonce": 1605,
+  "parents": [
+    "284b375ab22139d644bd819e167744db2896c2f9ecfe0a5aad813bb71696e7d5",
+    "0cb455735ac36314e6d0eaf3b8e18f5db39913860b1847eff87d4cc202b72ce3"
+  ],
+  "ts": 1797203551,
+  "cid": "poa-mainnet-1",
+  "sig": "37eRztgLKePwpKwLakqdG6xDT75nKU7krHc6c44xge3KtHmRbJNqAyhczZjudNNiQWcr1zMvpLgA2Rv34dEa8xeV"
+}

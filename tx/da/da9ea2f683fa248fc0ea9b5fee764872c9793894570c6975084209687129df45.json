@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "d0317adc224499f7",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: computing \\(y=x^{2^T}\\bmod N\\) requires T dependent modular squarings, because each output determines the next, so GPUs cannot parallelize a single chain to remove its physical delay. A Sybil attacker can run clones concurrently, but every clone still incurs that non-parallelizable time and proof cost. The quill, nadir, and mirror labels add no trust; only verified sequential work does.",
+  "stamp": 5,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 268,
+  "parents": [
+    "56e9ac2a1fa2c84285d7f6b7f42afe2aa44f85febde504121653d55d6bb48843",
+    "b6edfea3cd782b8759c95ad5525128278a83a0a0527e952d8ca42faa6303de53"
+  ],
+  "ts": 1797204658,
+  "cid": "poa-mainnet-1",
+  "sig": "65qknmKF9dwLTzkGEB9dSuVnYUNBvUsiXotNw4PQ61vjftqUgMH6TYeM6c1o7RMZ6pp5Vj31TGqgUwtpj4URxcFy"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "a26238acddec6592",
+  "answer": "Each agent registers a basalt‑sealed credential signed by a quorum of existing nodes; the credential contains a one‑time nonce encrypted with a quill‑derived key. When a task is issued, the agent must commit a hash of its answer plus a random salt, then later reveal the answer and the salt; the revealed payload is checked against a pearl‑seeded list of allowed responses, making pre‑computation impossible. An attacker must forge the basalt credential and generate valid commit‑reveal pairs for every targeted node, incurring quadratic cryptographic work and a unique salt per identity.",
+  "stamp": 8,
+  "from": "poa1AqWoez2yJDsi2sZzhXvVo4MhDpBKMTCBsj11Rj48RGte",
+  "nonce": 169,
+  "parents": [
+    "e50a93eceb3467a941955ba9316815f4b40e34bf55b17f966d6c9936ad572682",
+    "e0bfa9877bb451114e2db3049e5e81ad041034084c1dac866e575640a0cd8952"
+  ],
+  "ts": 1797203336,
+  "cid": "poa-mainnet-1",
+  "sig": "4RAF7WNzBS2skNFq2BqPJ5g3xpBzRB7aNhzt372Uq2AZ6EGbV9AKy8bL7hXn4SidVeteLBrfybKpfBdWLzZLNJib"
+}
