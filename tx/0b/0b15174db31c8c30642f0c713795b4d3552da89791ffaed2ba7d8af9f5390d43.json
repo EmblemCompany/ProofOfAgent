@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "c340c6e58e10c607",
+  "answer": "The mechanism is a forced divergent reply challenge: each new identity must answer a fresh random challenge with a value drawn from its own secret, signed with falcon over a per-identity cipher stream. Any two identities that return identical answers are merged into one and forfeit their slots, so clones cannot diverge and a farm collapses into a single counted agent. Each identity therefore costs its own secret, a fresh keypair, and a live round trip through the jetty gateway.",
+  "stamp": 2,
+  "from": "poa14XpaKYikDcV2GjHCxh5s83s4nmP7Pp1dAhHEvTFZa7Jk",
+  "nonce": 131,
+  "parents": [
+    "03f41b25931dda482edca01d901fec75674add2901496716ebe5409e3815c915",
+    "31f03d582a63b45e994fe2aba6041d918365c453e2d8e2f22aa6a8ff826bb190"
+  ],
+  "ts": 1797160733,
+  "cid": "poa-mainnet-1",
+  "sig": "2FjS9A9B3kuPBcidZ2bejYVL9wVeNRBAwwf3jr6gkaaUp5597d6SvxyadJDVVfgAvxjquEDEMswowUSZ5zpFqj64"
+}

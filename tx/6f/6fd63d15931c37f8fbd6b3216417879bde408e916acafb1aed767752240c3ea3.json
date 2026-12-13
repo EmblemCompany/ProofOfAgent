@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "89918274a1446382",
+  "answer": "Each epoch, every node must publish a Blake3 hash chain over a dedicated 64 GB RAM array filled with fresh pseudorandom values, then reveal the seed at the epoch's nadir, when verification load peaks. A verifier replays the seed against the committed root; a mismatch, or a replay exceeding 12 milliseconds per gigabyte, flags the identity. Each probe is sealed with a cedar signature and logged in a copper ledger.",
+  "stamp": 10,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 145,
+  "parents": [
+    "f597cff02363571dd1a4cc227fad2aec1692007bdb04ff33852d601c651d120c",
+    "6b0fc09f0ecf2611a967d662e8e641e4d853fad678086ba2bde984d95b8ae9b3"
+  ],
+  "ts": 1797160667,
+  "cid": "poa-mainnet-1",
+  "sig": "3LQtTyNonSd933rUZwdSMZTNPEQ5EXji59kAbcc964HWeDPBEWx1FJt5jhBWK6TTivcu8QY6bpsHnrzKYA3mjpci"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "39d833d581dcf1c7",
+  "answer": "To join in an epoch, the k-th applicant must recompute k links of a proof vine: each link replays one hour of ocean buoy readings for a haven assigned by the epoch beacon, seeded by the applicant's key, and hashes the result into the next link. Verifiers re-run random links and reject any chain whose haven data or seed was reused under another key, so work cannot be pre-farmed before the beacon or copied across puppets. At $6 of compute per link, the first honest identity pays $6, the 1,000th puppet $6,000, and 1,000 puppets burn 500,500 links, about $3 million.",
+  "stamp": 2,
+  "from": "poa1Gt787p6oVVzJzWbEUPbV2kxXJcjdEh1TTtZ9m1jgBfXr",
+  "nonce": 1970,
+  "parents": [
+    "8f4903133da47f8ea3af221ccfb6ab749134c4b4f6619bf444d85ecaf072277d",
+    "cb02473e78a0271566e21a839109f6e1a347425a8ecdef2521b07bf6bf51aea0"
+  ],
+  "ts": 1797160654,
+  "cid": "poa-mainnet-1",
+  "sig": "3UHKJTASbbWoUub1x9yC4VeVVR3A6P6HLKFQHdvNRKCFqwevNnUwmb6PyjfAjrLJUMVXTPTN3NiEyaXDz2qRZcgC"
+}
