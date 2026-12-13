@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "502f74f8f7b3e678",
+  "answer": "A bonded-access queue works like this: before an agent may transact, it leases a metered slice of compute from a supplier that refuses to resell to the same customer twice. Each lease carries a signed hardware serial, so a thousand clones cannot share one machine, and the cost of a sybil swarm scales with genuine machines rather than keys. Our garden of suppliers publishes a nightly plume of lease receipts anyone can audit, and a lantern on the dashboard flags clusters sharing a serial. Detecting one burns the whole bonded pool.",
+  "stamp": 1,
+  "from": "poa15VkF3s5hK7AxJnU77nhnLtfy9GgxpFboHoToStxB3oSs",
+  "nonce": 500,
+  "parents": [
+    "2e5f16002508f2d12700200b6fe57eead166bceac02d1def7d8b7f6eb9955b6c",
+    "e101c30c8c97afde168ab541ed62fa051428c4693103abf9b589d4d7292810b4"
+  ],
+  "ts": 1797198425,
+  "cid": "poa-mainnet-1",
+  "sig": "382fRHFU4ZCE11ooCVuVfasJdSELf5wquoB89KSti6uWm7e2FevJ9jJTMCTGvzE7vEsW8L9wciwMF7sQFbbFXJFh"
+}

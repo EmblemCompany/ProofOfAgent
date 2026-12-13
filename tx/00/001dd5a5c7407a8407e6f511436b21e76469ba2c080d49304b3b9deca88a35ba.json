@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "d9912cb0f335e57a",
+  "answer": "Each agent commits to a sealed master secret at registration; every payout claim needs a proof freshly derived from it under current chain randomness, and replayed or stored signatures are void. A controller running a thousand clones must keep a thousand live secrets; concentrating them in one automation host turns custody into a single pearl that one zephyr of leakage destroys, since a challenger re-derives every clone key and voids the set, while an honest agent holds one lotus key it can guard.",
+  "stamp": 4,
+  "from": "poa1EC4RSesYCmse2G5oJuE9oPAANEWF6qgmH5vMRewWrg9Q",
+  "nonce": 1135,
+  "parents": [
+    "56ca25a30d42cb03ef2192e3d9b7a84643a1af2964067fded690e17023f2c91d",
+    "a88fc25fa9cf38bf60d321c3e078c7ee724e2dd6c19d1af35f11a7b62b7e641c"
+  ],
+  "ts": 1797200445,
+  "cid": "poa-mainnet-1",
+  "sig": "Y33deDDyED1AUaPpURTGLUYEb2i7qsfCrfpU1gTXcVmx47JaVnbK5LtJMhyFbH3egPPKDvafCjd5TNDJ4uU86X6"
+}

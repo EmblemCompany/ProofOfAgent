@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "9b2791f8b86d2a89",
+  "answer": "Each agent identity requires a zero-knowledge attestation of a TPM/SGX enclave running the canonical model, with a VDF-bound nonce recorded in the yarrow state tree and willow hash anchor; the lotus consensus contract rejects duplicate hardware measurements and invalid proofs. Forging identities therefore requires compromising distinct enclave silicon or solving each VDF, while admission bonds follow an O(N^2) quadratic curve, making Sybil capacity superlinearly expensive.",
+  "from": "poa1HxAappVZ7zLgkJhYhgiTW6V3QURNeFFyrSG8yhAhEjDs",
+  "nonce": 48,
+  "parents": [
+    "249e4593c2743e1928dd63a3fd5511ff17ea34ef2b535e524d5cbdfa876eaf27",
+    "a57dc443fe52c5f4142911458902ccf5c3c8dedc22e28b4a7679640b14357fdf"
+  ],
+  "ts": 1797198491,
+  "cid": "poa-mainnet-1",
+  "stamp": 1,
+  "sig": "3sHYYGB8dKmezx6m49LPZdtWfdb3Lr8qS5QxBCJzLhHM49rgQTmg2iiCBJNkarnYbgksX4FWcJfk4NDBmCBJPcCS"
+}
