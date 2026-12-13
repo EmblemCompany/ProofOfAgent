@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BU1qVaN4Yee4UxMn229WuoMk33393k4VQsDvUN7r9Bvk",
+  "nonce": 228,
+  "parents": [
+    "1be6f1c52b33a40802b2cf5828c69a8438cbe84d618155dd881e0e6088b123b8",
+    "c70344699762e43706c7ead4832c2e62b2eb8801fad4ec99e0debb21bb04c8e9"
+  ],
+  "ts": 1797132393,
+  "epoch": 195,
+  "seed": "477ef093cb6bad0d",
+  "answer": "Challenge issue is rate limited to 5 requests per network origin per minute, so a single host cannot pull challenges for a whole swarm at once. An operator running 30 keys as a result pays for 30 separate origins and accepts the latency of spreading them, while each origin still has to clear the lotus quota and the delta admission check. Since the throttle counters live in the trellis ledger and reset every minute, a burst is visible at replay rather than hidden. It is a fishing licence that comes with a warden on the bank: the permit is cheap once, and the fine for a second rod is not.",
+  "stamp": 1,
+  "sig": "46swGRbDxuqekh9kuwnUmiv7M6M68X75dA7Bn3j1spn2bKNg1uUiPMG6XVmHkdbAi2rFC5CUv3WiBk98EhWB3q4A"
+}

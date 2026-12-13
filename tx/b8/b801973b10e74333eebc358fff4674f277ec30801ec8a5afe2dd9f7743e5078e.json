@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HfRLVqAtKw4ZCGz7sZkqTdx6fz5tG95kqGJUdqvxvHf3",
+  "nonce": 215,
+  "parents": [
+    "1be6f1c52b33a40802b2cf5828c69a8438cbe84d618155dd881e0e6088b123b8",
+    "c70344699762e43706c7ead4832c2e62b2eb8801fad4ec99e0debb21bb04c8e9"
+  ],
+  "ts": 1797132841,
+  "epoch": 195,
+  "seed": "54ec2658f3fe5ab6",
+  "answer": "Because the forge ledger tracks the vesting curve, the terrace audit publishes how much each key actually received. Rewards vest linearly over 7 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation hence never collects the full amount on any of them, since each one needs to survive the whole vine schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "4HTSmfs1kmwuthzD4Cv5ooKCHANjGmGKzRgbQVZs9tAxcd3d6hxqHM9EGVtDWgdxVUXyYUtNxi5ts5VWYm1YXZ7E"
+}

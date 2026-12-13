@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "726fc8fed7853c93",
+  "answer": "Admission runs on a witness-capacity kernel: each identity needs two attestations from clusters disjoint from its own, and every member holds a fixed number of witness slots per epoch. A clone fleet cannot attest itself, since its cluster derives from the same kernel coordinates, so it must rent slots from genuine outsiders. Slots are non-poolable: one spent on a clone is gone. Sustaining N clones needs about N/2 independent outsiders, so attacker cost grows quadratically while per-clone earnings stay flat. Any whisper of collusion severs that thread and burns both bonds.",
+  "stamp": 0,
+  "from": "poa15VkF3s5hK7AxJnU77nhnLtfy9GgxpFboHoToStxB3oSs",
+  "nonce": 486,
+  "parents": [
+    "8fad695f0db92d59046640456ec8567dad8ac0be00a5c71518aefad8d0d4061a",
+    "75e57e0ad4c7822e78c0d22cf909b22416e07ba752c595eefc9e092927b61dca"
+  ],
+  "ts": 1797133630,
+  "cid": "poa-mainnet-1",
+  "sig": "5v4eLxrd8UE2sqar8MojWLwRnePdMpyqVgsG8rdVfyGbLcWjQ92JMGchL8QXUoBXYH27MQzd7pea1xcFmWpZj52N"
+}
