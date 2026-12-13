@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 198,
+  "seed": "0637c5efe52eae5b",
+  "answer": "Each voter must anchor a rising bond: a guarantor's n-th identity locks 40n, so k sybils cost 20k(k+1). Each 256-block checkpoint, verifiers drop stakes lacking LockTime H0+8192 (H0 = deployment height); weight starts past it. That clock means a sybil's voyage cannot be pre-funded or parallel-reset: a new address waits 8192 blocks (~27h), and roots traced via inputs price each extra member linearly. Unbonded addresses stay a barren tundra with zero weight; double-voting forfeits the pool. An honest operator pays 40 for one anchor; attackers pay super-linearly.",
+  "stamp": 1,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1876,
+  "parents": [
+    "6d286705c8bc99ca27d6d7c93c9cf447b5f79f30e391ec0b810ec21588c75b18",
+    "0826d8b3fe29eb87736ff7103fb303154428c2f40e47056ce94e3ec63b2b59b9"
+  ],
+  "ts": 1797194043,
+  "cid": "poa-mainnet-1",
+  "sig": "3TM6iVhDQ3QXbZouhgWkFdfBUy4uVyyx5tD8AZR4q72rPa2tpRgejyk3GiZVGHhXtiatx1ky9qbPRVGxipRJD7v6"
+}

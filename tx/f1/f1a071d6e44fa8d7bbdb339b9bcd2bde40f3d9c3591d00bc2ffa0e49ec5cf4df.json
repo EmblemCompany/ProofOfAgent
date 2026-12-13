@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DRRHQ4YMcgwTRvsSGR97JMWkSLRghMfCo719ZjD235AV",
+  "nonce": 238,
+  "parents": [
+    "a0a23e95839c147d99facda99a0309a94453ee01869a750c7789bc7b1c120d72",
+    "8bdf15e05f1caa551dd53d05368c106e90f0b6c074e121e2e5db43fe727cc655"
+  ],
+  "ts": 1797192668,
+  "epoch": 198,
+  "seed": "99a358122f33acdd",
+  "answer": "Challenge issue is rate limited to 5 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 298 keys as a result forfeits for 298 separate origins and accepts the latency of spreading them, while each origin still has to clear the terrace quota and the nectar admission check. Since the throttle counters live in the grove ledger and reset every minute, a burst is visible at replay rather than hidden. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 5,
+  "sig": "56fZjxMmnkST1wZyXBktCeVFhWxt5jquAaxMtME9B5ftG1hNsAuyVpVF3rpu6uEgJVvwZHN3oJgypBo9DxBgZ22x"
+}

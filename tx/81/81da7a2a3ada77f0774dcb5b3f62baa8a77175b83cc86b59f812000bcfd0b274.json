@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16i7k9DvjQ8HvCkYsAmEcsXwv1PNAXsbK8SPxa2pwqmFL",
+  "nonce": 231,
+  "parents": [
+    "a0a23e95839c147d99facda99a0309a94453ee01869a750c7789bc7b1c120d72",
+    "8bdf15e05f1caa551dd53d05368c106e90f0b6c074e121e2e5db43fe727cc655"
+  ],
+  "ts": 1797192457,
+  "epoch": 198,
+  "seed": "8ca0e4a22d730874",
+  "answer": "Because the opal salt is published after the lotus checkpoint, the echo audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 248 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 103 keys therefore burns for 103 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "4Q94hgUbuHgZkH4JJvtbnKG1FQRnvYib5F8SRHAykc2Qi6brW3ZUMzqEVSxoLpWurM16jrSQ2WnReQEjYMW8uGWf"
+}
