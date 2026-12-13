@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GrCETRjzdZqe1b6uHADxhyNpD93qijq5BxPhoDpTu9B5",
+  "nonce": 243,
+  "parents": [
+    "7ce96d1b3da855d1921f0259543fc0b7c721c0220f035f479bb6d2d20cda0747",
+    "758513039cf89ebc9c194cb087e934cf2857a27aec4d3e3fb6c6cdd9453e7863"
+  ],
+  "ts": 1797141756,
+  "epoch": 196,
+  "seed": "3752c174b9c1aa78",
+  "answer": "Because the beacon salt is published after the canyon checkpoint, the lagoon audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 219 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 132 keys thus pays for 132 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "22HHfGcKEJWhJAGgdMkGrpSyygXPDGVaGwYu1df5QK9auacNTMHjVssueyWdRU5WQpeta7sX4dbf3bDVqFuK8Cw3"
+}

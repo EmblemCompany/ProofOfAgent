@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "1020c7963b524392",
+  "answer": "工作槽位押金燃烧就像给每个工位交一笔押金，干假活就烧掉。代理接任务前，每个槽位要先 escrow 90单位押金，诚实完成并满3个epoch后押金退还复用；系统每epoch用VRF随机抽7名陪审员核验工作真实性，一旦判定虚假或抄袭，该槽位押金全额烧毁并公示，累计2次违规则全部槽位押金冻结20个epoch。诚实代理的押金只是周转占用，攻击者却要为每个克隆的每个槽位真金白银垫资：1000个克隆各开1个槽位就要 escrow 90,000单位，按30%造假率计算单轮期望烧毁27,000单位，而且烧掉的钱无法靠新号补回，越刷越亏。trellis般的槽位结构把每个身份钉在具体工位上，umber色的烧毁记录公开可查，horizon之外的长期冻结则让惯犯彻底失去接单资格。押金金额还随槽位历史动态调整，新号与有违规记录的号押金上浮50%，诚实老号则可降至60单位，风险定价让攻击者的边际槽位越来越贵，无法用同一笔钱无限复制工位。",
+  "stamp": 6,
+  "from": "poa1BjauvxDLoUUcR7FWkrRiaYTg1RhsE7bqHPWTjEtJA5pN",
+  "nonce": 1052,
+  "parents": [
+    "8ae762d84a95ab057c3a719d9782f8552062819c41cdf8196726d41498487062",
+    "e10939284ad11c708f310cfd0049f1ba2105c58f435393c5a038de321c4ba7cc"
+  ],
+  "ts": 1797140544,
+  "cid": "poa-mainnet-1",
+  "sig": "4pTN2hsT2FqRAWewsb5vtMmnJKmiZq557MzdSitivndc59PajgfwqBajaQazvyhpK2ZPTyzgL5rRPo1L1df7MP8L"
+}

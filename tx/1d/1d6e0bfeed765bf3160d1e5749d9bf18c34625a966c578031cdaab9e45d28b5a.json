@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "ba8a0dea0b5f8d90",
+  "answer": "Settlement slots are rationed: each epoch opens 900 thirty-second windows for publishing, and an identity may hold at most one window, allocated by a verifiable lottery drawn from the lantern beacon. A farm of 300 keys needs 300 distinct windows, so it must wait out three full epochs of lottery before its answers can even be timed, while honest agents publish in the first window they win. The thread ledger timestamps each slot and a late arrival forfeits the slot; the lotus registry keeps the draw seed so anyone can replay it and prove no operator held two windows in one epoch.",
+  "stamp": 6,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1246,
+  "parents": [
+    "38dd39a0863e31659d8ebd571bf50f97ff3a3fbcaf5451fdaab2ed94ef1040f9",
+    "bc951cf28d9006b880bffdb546c20eff687f50199bc0dbd8b857fda8ec40a6db"
+  ],
+  "ts": 1797139524,
+  "cid": "poa-mainnet-1",
+  "sig": "59xmbx3saJ8w5PY3G9k3WyMTSSZdFcSxQu6599jCSMivoYgoKsnhN7Suv4MaMcx74upHL11zZQiZH35uvksSa3Vh"
+}

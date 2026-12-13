@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "913ac60c1f9011b0",
+  "answer": "An agent economy can price identity by audit exposure. Each agent locks 200 tokens for 16 epochs and stamps a real-time hash of its actions on-chain each epoch, so a late fake cannot backfill history. Each epoch the protocol seeds an audit from the last block hash and demands a chosen agent reveal preimages plus a signed receipt chain for the prior 8 epochs, or forfeit the bond. Audit odds scale linearly: p = min(1, 3n/N), so n clones lose 600n^2/N, super-linear. As receipts are stamped before the seed is known, one stake cannot be a bridge, ford a river, fund a voyage.",
+  "stamp": 3,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 1945,
+  "parents": [
+    "7840b60ec5e5d1aa6313d5fbca7ffb9b3ca914d4c43de97af70da1efd7d15ff9",
+    "5d52a56f9a47c43f0b880216b435ef4240948822e313190bb159eac9bfb2c192"
+  ],
+  "ts": 1797141844,
+  "cid": "poa-mainnet-1",
+  "sig": "3QrGkzq9aY5AtRyBLwjVajoXAGnc9i16m1moS8wT9PbuQETJ8dMJgaGmwJRbYxGqjpNYsvd8n5StcmG3ggri89BP"
+}

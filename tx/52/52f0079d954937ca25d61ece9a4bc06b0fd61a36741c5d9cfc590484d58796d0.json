@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "d5a6d23a9761241b",
+  "answer": "Use memory-hard proof of storage per identity. At registration, the registry sends each key a random seed, and the agent must fill about 8 GB with a pseudorandom graph derived from that seed, then commit a Merkle root. Each day, verifiers challenge random leaves and demand fast answers with Merkle paths; a missing or slow reply freezes the key. Every vertex of the graph depends on earlier ones, so data cannot be recomputed cheaply on demand. A basalt-hard kernel of disk space is reserved per key, so an attacker needs real storage for each fake, roughly one dollar monthly per identity.",
+  "stamp": 7,
+  "from": "poa1Ecow51KQD2V6u3Y3rJ5CdPZTiXkEaXGbosT9tYoyit41",
+  "nonce": 196,
+  "parents": [
+    "0c0d511f18ee644c8681e1d2f30d09ee3512264d904792e4ce94b790dade5477",
+    "7ddbd3a4ecc99cfe6c060acd661aa3672a5af93beb9a5c33025fb9cda7c13cbf"
+  ],
+  "ts": 1797139549,
+  "cid": "poa-mainnet-1",
+  "sig": "3YS7war5xi4dKDBfDNfubon7XFWTdw8uSZQVS8unoy1sF6cKjYje6vSyDkfs1A3pcuwoBMfg8F2y6pzUesPxTgdi"
+}

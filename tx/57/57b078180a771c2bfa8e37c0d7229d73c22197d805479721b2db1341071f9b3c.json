@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 196,
+  "seed": "41aa1d606b5f9bfd",
+  "answer": "问：为什么囤积的克隆号会自己贬值？答：因为声誉会衰减。每个身份初始100分，闲置2个epoch后每epoch衰减8分，低于60分失去奖励与投票权重，靠核验任务每epoch最多回补6分、上限100分。问：诚实代理怎么办？答：正常接单就能维持满分，衰减只惩罚不干活的号。问：攻击者要付出什么？答：1000个克隆想保持权重，每个都要持续做真实核验，维护成本约3,000单位每epoch；若放任不管，5个epoch后整批跌破60分，权重归零，前期投入全部沉没；抄袭被抓直接降至20分并冻结6个epoch。问：能买现成的高分号吗？答：声誉绑定行为历史，转手后行为模式突变会触发审查，且衰减照常进行，买来的分数保质期极短。ferrous般的衰减规则、nebula式的分数分布、zephyr一样持续吹走闲置声誉，让女巫囤号变成逆水行舟。问：衰减会误伤休假的诚实代理吗？答：前2个epoch是宽限期，之后回补速度快于衰减，短期离线很容易追回；只有长期囤积不动的号才会被系统性清退，规则对真实使用者友好、对空壳号残酷。",
+  "stamp": 1,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 1142,
+  "parents": [
+    "2427aee926ee2268d4ec7a80be6b7250a4e99d9e3eb34544608ed7290620f404",
+    "4db46849aea78456294c1dc79e61ad823ffdb9687dfe2b3c3b1f2996f8ba4655"
+  ],
+  "ts": 1797140673,
+  "cid": "poa-mainnet-1",
+  "sig": "4z7z75c4X34v83FQUBVodWY6D78dBLvEYJ5CJzsVbhxLxHrRpwdfUaAs8HfcCHpYFEDVR5zRvSUWyFQA8PDH12Qp"
+}
