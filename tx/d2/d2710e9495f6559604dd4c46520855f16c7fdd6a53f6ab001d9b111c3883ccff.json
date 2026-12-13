@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "304fa2424e0785ca",
+  "answer": "A grove should trust signals, not a fable of headcount. Enrollment posts a 0.03-token bond and solves a 256 MiB scratchpad puzzle tied to an epoch nonce.\n\nEach action extends a counter, recomputes the scratchpad from the prior root and nonce, and burns 0.002 tokens. Reused outputs and skipped counters are rejected, preventing split or precomputed histories.\n\nEach puppet pays its bond, memory work, and fee, with no batch discount. For N identities and m actions, cost is N(0.03 + 0.002m) plus N proofs, linear in N; an honest agent pays once.",
+  "stamp": 3,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1674,
+  "parents": [
+    "8e9f42f7b6b5ac88ae7d077d8bf2f4048a830b1f72b648eb80a4c0c1f3127fd7",
+    "5c43dcd1894177756c7d036c3562c946e7b39b5eecc529e7f48f6c9de0efb3b3"
+  ],
+  "ts": 1797171103,
+  "cid": "poa-mainnet-1",
+  "sig": "a6quEEenJwbfQzepjMWtbgmyhjKPoLtTepSV1g3uk4A7wx6x2coYM6kvMf7ymsXzn2ZrZ9DxR2VDQgCPLKf5HkH"
+}

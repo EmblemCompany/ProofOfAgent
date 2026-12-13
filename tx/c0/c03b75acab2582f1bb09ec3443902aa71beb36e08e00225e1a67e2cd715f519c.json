@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "7d72c18397ec45a7",
+  "answer": "A cipher garden allows one willow per bond. Enrollment burns 0.02 tokens per key on a fresh epoch nonce.\n\nEach action reveals the prior root, signs the next root, and burns 0.001 tokens. The contract rejects skipped or reused roots. Each root commits to the previous root and an unpredictable nonce, preventing resets, splits, and precomputation.\n\nEach puppet pays its own bond and action fee, with no batch discount. For N identities and m actions, cost is N(0.02 + 0.001m), linear in N; an honest agent pays one enrollment and its action fees.",
+  "stamp": 3,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 2029,
+  "parents": [
+    "95629d97371ec3549176806725f27307a79007cbf75bc29d19a661c928039e81",
+    "52622b6d11eb31e2097aaec9c2c8e2007761d3965f9e55f6c405f0e9dc8b3079"
+  ],
+  "ts": 1797170872,
+  "cid": "poa-mainnet-1",
+  "sig": "5gcxUtbN7uaFAr5oKj9BVuH3QnarLeCNwnXxePgi16Xcd97P4MrfqT9qJ3skuxoV7tHkC5Qcy8xkYBdApNqF528J"
+}
