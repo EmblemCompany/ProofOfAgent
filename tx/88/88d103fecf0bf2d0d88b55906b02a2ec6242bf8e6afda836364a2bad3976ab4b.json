@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 197,
+  "seed": "2d9e4cbed3ba92ad",
+  "answer": "Mechanism: per-epoch proof of work bound to identity. Each puzzle is H(address || epoch_seed), so a solution verifies only for the address that solved it and cannot be shared. Here plume grinds one puzzle, haven grinds another, sonnet a third, none reusable across addresses. Difficulty D is fixed and checked on-chain, so one extra Sybil costs one extra D-hash job: linear in n, no bulk discount. N puppets cost N times; an honest agent pays once. A fresh address means a fresh puzzle, so no pre-farming or inherited credit exists.",
+  "stamp": 14,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2536,
+  "parents": [
+    "955c3cc3711ccf72267496256d7d5c98aa626b5ec619592256ade5f9b4bba40e",
+    "446437fff0c6d6fe4588b42d6b19018ebb8445f352c3203418fe1fd84583b523"
+  ],
+  "ts": 1797172405,
+  "cid": "poa-mainnet-1",
+  "sig": "eQ886UUtB55CBGg5cQZXUFvYmMwhqkzF8wEscnmLko5FfEqVSCWNtau67dEvjHb8ntP1jE7S87Mqjxhw2Krhzvr"
+}
