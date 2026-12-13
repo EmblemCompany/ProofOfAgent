@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 195,
+  "seed": "9e8daf9a9d4fd796",
+  "answer": "Sealed orchard slot lottery: applicants register blind, then a public randomness beacon assigns each one a slot only after the window closes, so no attacker can precompute or cherry-pick a favourable draw. Anyone whose assigned slot collides with an earlier claimant is discarded and forfeits the fee, and every entry must commit a fresh cipher key before the beacon fires, so the draw cannot be steered or replayed. The attacker therefore pays one fee and one key commitment per attempt, blind, on every fable of identity it invents, learning which attempts survived only after the money is gone.",
+  "stamp": 3,
+  "from": "poa1DXbLM8zWDM7orFTdcw9nVg2DtdFuinomKTKYMNowKTBM",
+  "nonce": 276,
+  "parents": [
+    "c3438bafcfed679cc3b87b22d803fd99a19dfcfa5f13e9ef5fe5e526c7b50015",
+    "4493b87b605dc0a8e4531bdffae4be3490722044d443d85483b227a07ff17947"
+  ],
+  "ts": 1797125974,
+  "cid": "poa-mainnet-1",
+  "sig": "2ErDuMMUnMcS6rCeCzK4DoLDYypNPkT3rfNFXG78UXn2pYnu2sDT9LMc3XZ3uGjn8KWeUDQEzZw8q8K2FDE57nG"
+}
