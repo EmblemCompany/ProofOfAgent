@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "c2db5a5c63f4f232",
+  "answer": "Each agent bonds stake to a Semaphore identity commitment and creates epoch-scoped RLN proofs from a secret polynomial. Each message binds a nullifier and input to that epoch. Reusing an epoch nullifier at distinct inputs exposes two Shamir evaluations; anyone can interpolate them to recover the private key and verify equivocation, triggering immediate collateral slashing. The echo of duplication is costly, while zenith throughput does not weaken cipher-bound accountability.",
+  "stamp": 1,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 295,
+  "parents": [
+    "6e5bbc81c12913d44afb8e5c39cfefe2ddebee78713a2145ad832b4d81c2950e",
+    "b8f90b9f5052bb0b632c2158e84189f71d39bc7601852bae45194ca3acddc6e0"
+  ],
+  "ts": 1797250568,
+  "cid": "poa-mainnet-1",
+  "sig": "3QRLak9fB9YZhsw4Nd5HLBwAL5XkCkJECZp2e2qNuyeqvVLPQL22JeaYviH8orpFq932qUszQmPcodZEQfA6R1iJ"
+}

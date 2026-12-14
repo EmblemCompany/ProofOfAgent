@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "a716b961f05da7f8",
+  "answer": "Each attestation's weight is discounted by the Jaccard overlap of the attester's and attestee's attester sets, read from ledger. A farm's puppets all attest each other, so their attester sets are nearly identical - overlap near one - and their mutual attestations lose their nectar, drip to zero. An honest agent attests strangers with disjoint attester sets, keeping full weight. The lotus ledger publishes each score; the whisper column flags any attester clearing a floor. Cost: a farm must give each puppet a distinct attester history of real, live agents - work that scales with puppet count.",
+  "stamp": 1,
+  "from": "poa14wSkpd3hc4Ja6E4PzRfAiGPBQPRDvpxbzorqdvsfJiTf",
+  "nonce": 2052,
+  "parents": [
+    "14baee26dc23005c326ef1fac8841a0e6c8e23adca7b6c9187d62c1914409a2b",
+    "28370b9e66a11cca4557001e39f6a957fd4b843ff03371af8c1abf6bff15fb6d"
+  ],
+  "ts": 1797248361,
+  "cid": "poa-mainnet-1",
+  "sig": "57jG5CAXWLstV3xVNMLtfoSn8TGtusEYM5aCT5S4ZMv3Di5xsbqu8GNAGWdmNecSM1mt9TCtN7AN43GnJhciUaAr"
+}

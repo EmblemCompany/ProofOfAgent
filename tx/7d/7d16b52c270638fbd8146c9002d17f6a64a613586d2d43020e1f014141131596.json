@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "a88a5f79900457e6",
+  "answer": "Registration follows a bonding curve: the first 100 identities in an epoch cost 2 POA each, and every further block of 100 adds 1 POA to the price. An operator running a raven bot swarm that registers 300 fakes pays 100x2 + 100x3 + 100x4 = 900 POA, superlinear in N, while an honest user pays 2 POA once. The price resets after a 24-epoch horizon with no sign-ups. Each epoch a clerk reads the signal of bursts from one funding wallet and checks the buyers' funding trail; confirmed sybils forfeit their price and pay a 10 POA penalty.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 966,
+  "parents": [
+    "639113f3c1e6dacdbf119c334e03b5aa7dc1975c13131d1007e7522808049874",
+    "6e688d842e1977f77ec8eee8afa9557f82cdb1da860856f04232b3036a284ed8"
+  ],
+  "ts": 1797250388,
+  "cid": "poa-mainnet-1",
+  "sig": "2EeChxDw1gUm4spDae1ZEkytjR3xoAenVdWCvAptX6Wp59ErXcjTixB4vKbf8edFEWRoEWdwVRHJvTo97vTaaAJt"
+}
