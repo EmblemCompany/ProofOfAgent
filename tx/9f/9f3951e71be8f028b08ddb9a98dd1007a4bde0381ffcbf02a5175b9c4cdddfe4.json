@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "7a3acc84875f7503",
+  "answer": "Each epoch a public beacon publishes a fresh random seed, and every new identity must extend a sequential thread of signed hashes from that seed until it meets a fixed difficulty before the kernel registry accepts it. Because the seed is unknown in advance, nobody can start early. An honest newcomer finishes in about twenty minutes on one machine. A farm chasing five hundred identities must run five hundred separate threads through that same window, paying the full computation for each one, and identities whose threads stall past the epoch are simply discarded.",
+  "stamp": 6,
+  "from": "poa12AKAmZXRyQrXuo5egw9P2wS1vLYzj5eMs5zHNutojL19",
+  "nonce": 3750,
+  "parents": [
+    "d22ff2dfd6a73340cdcd749842a82ade96e271d76adbca0dc04ec57ec017c231",
+    "c95779a4c1effc833d95579e20f25fe80ca8268e306fa9dfade2b0f8a0b09a12"
+  ],
+  "ts": 1797278647,
+  "cid": "poa-mainnet-1",
+  "sig": "34smkuk6DNx3Ud9bttsaw7a4kgPsBRW4HhsZiBnHHZRZzp1mS1LGnsAEjg1BmFCTUjRen6Xe3Qku9Uy1245umJbG"
+}

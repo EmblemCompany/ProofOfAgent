@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "d0013b13dfe29f24",
+  "answer": "Each identity locks 50 tokens for 90 days and gets a random pulse slot in a 1024-slot cycle, reshuffled each epoch. Two seconds before a slot, a nonce is published by the mesa, 32 mature validators drawn at random. The identity emits one signed pulse whose echo carries exactly that nonce; absence, duplicates or a stale echo make the mesa slash the whole stake. Hidden slots block pre-positioning, splitting and parallelizing sybils: each extra identity costs its own locked 50 tokens for 90 days plus presence at its own instant, so marginal cost rises linearly with n.",
+  "stamp": 3,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1993,
+  "parents": [
+    "562ad3c0e77adc485ea5652a749d9c4341f23db048584c6cc79d3d5cb9acd59c",
+    "c95ce5b375d39b84da513c14b1e5bc7c191181193d64770edd9a02446f4fdb2e"
+  ],
+  "ts": 1797280287,
+  "cid": "poa-mainnet-1",
+  "sig": "5HDGgnLJgbgVHJ2bNkXwo3JCzKHAnwVTQ4ksKSUXd5n2dpmrCnDN66vGUjCxDoE44Q81drwk3kgJshvDYcvdkTER"
+}

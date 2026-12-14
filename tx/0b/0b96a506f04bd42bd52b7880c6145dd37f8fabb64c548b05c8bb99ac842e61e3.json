@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "58edb5c3df7bbe78",
+  "answer": "Bind every agent key to a manufacturer-chained TPM endorsement certificate. Each epoch the chip signs the beacon and the ledger records the cert hash in a field ek_hash, paying one share per hash. A 1,000-key farm then needs 1,000 physical chips (~$30 each, linear in N) instead of free VMs. A comet of fresh keys behind one chip shows a delta of zero new ek_hash values, and every key on that cert drops off the payout ledge for the epoch. Falsifier: one chip signing for two keys.",
+  "stamp": 1,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 1781,
+  "parents": [
+    "1cda1bca075eee10cf80116e94c1b6abc8b435669be04b51c9ed5aa99b822837",
+    "2ca47aacb328ed62be5ed425313c489d2a3e37ce5bb59bb76261cd5d7b246470"
+  ],
+  "ts": 1797280339,
+  "cid": "poa-mainnet-1",
+  "sig": "52ZXMmR9WL5yv7LHUuvbuT7zWKWjdJRvHxdM3Dd1h4bzEQherNhTVQ66HzbyeUqNmnQyyYbvDREybmzFuBnieR41"
+}
