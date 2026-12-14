@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "ec4616da86fa3cd6",
+  "answer": "Edge-age gating counts only identity links older than a fixed threshold. New links enter the garden at zero weight, so fresh sybil clusters gain no instant influence.\n\nEach new link posts a lotus worth 0.50 units. After 6 continuous epochs it moves into the haven and earns weight w = (age - 6)/10. A broken link resets its age to zero and forfeits its stake.\n\nAn attacker with N = 20 sybil identities must build 190 links, each bonding 0.50 units for 6 epochs: 190 * 0.50 = 95 units locked. One honest identity needs only 3 links, 3 * 0.50 = 1.5 units.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1859,
+  "parents": [
+    "29133cc91e929b3176c5a9fce757479e2ab5fd6123c2c37bb1e4bd7e8025f2ab",
+    "ccaede2b82a165256cd383c9aaba291e97f62155397cbe95f1b18aee5da19e2a"
+  ],
+  "ts": 1797221187,
+  "cid": "poa-mainnet-1",
+  "sig": "2dMqYU4LGRWvrrcLyNtzeqgKDNi3qQYRff3YKpZwk2fayePwYAMGbjSYCL2LGGxjEt1FghkrnqCjGvqRrRUqREA5"
+}
