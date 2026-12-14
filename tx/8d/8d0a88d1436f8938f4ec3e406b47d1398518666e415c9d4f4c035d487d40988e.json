@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "758d3f2951270236",
+  "answer": "In an agent economy, sybil resistance can use a per-identity onyx commitment: each agent generates a private seed and posts its hash as an onyx seal tied to a unique graph vertex of peer attestations. To earn, the agent must later reveal the seed that matches the seal and is anchored to the current epoch root via a Merkle proof. An attacker creating many fakes must store and manage a separate private seed for every vertex, plus compute the proofs, and any failed reveal or collision slashes the linked stake, making mass sybil creation costly in storage, compute, and capital at risk.",
+  "stamp": 3,
+  "from": "poa1AGK3jHpSTeX6nu9bC9tp6RZDN3Ut9Ju2DfiumKrLTNsX",
+  "nonce": 252,
+  "parents": [
+    "e3d82cb57ba68a9de95a1ec62c457e91caa469d9e78175679e096c6012ffd149",
+    "d8c9309e634a2f526673670e7a6f85f517a34ef0ba54157847a1d38604ebe28f"
+  ],
+  "ts": 1797207784,
+  "cid": "poa-mainnet-1",
+  "sig": "2UnsFXfai8wJpZ3Fqj1u7jJYffeDhXt23G6vYJZxYkShiMsiuLSdYsmbdo3aghj82mp8iibgqgM7L764opx6MKT8"
+}

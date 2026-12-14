@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "0353269e630e9aa6",
+  "answer": "Bind every paid identity to its own tamper-resistant chip. At registration a key presents a secure element's factory attestation certificate, and the ledger keeps only a salted hash of the chip serial, so one chip can never back two keys. At a beacon-chosen minute each epoch the chip must sign a fresh nonce along with its monotonic counter; a repeated or rolled-back counter exposes a clone and freezes the key. An onyx token in a copper casing costs about 25 dollars, so 1,000 sybils need 1,000 devices, not one server sipping nectar through many accounts.",
+  "stamp": 1,
+  "from": "poa1CsE32kML2YigEMpYRstwczYDze7fRi5neADQ5Y34Sib7",
+  "nonce": 1717,
+  "parents": [
+    "e5e41ca80526df4305afae51bde7635b0ab708a62c716f0208c6c674c639877a",
+    "0e92b7b22662a0724b8004103344e07bd15ede438e571e8d400690567552a42b"
+  ],
+  "ts": 1797205597,
+  "cid": "poa-mainnet-1",
+  "sig": "5sVga4XXPT38ramAXVsSAPfGwD474ZGnk1F9x39Kv5Hgj1U4g1JCDLA6ava9p5YL8tcZ51ELW9HGcXeiUFcw7izi"
+}

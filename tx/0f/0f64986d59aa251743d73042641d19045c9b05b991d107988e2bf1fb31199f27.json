@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "9522ea1c872e8b44",
+  "answer": "Every identity must run inside its own island: an attested kernel enclave that issues exactly one live thread slot per key, and the slot cannot be time-shared. Each epoch the network challenges that thread with a fresh task only the enclave can sign. An honest agent occupies one slot and passes. A farm's 1,000 fakes need 1,000 separate enclave islands burning compute every epoch, because two keys multiplexed on one thread collide on the challenge and both are evicted — the hardware bill grows per fake and cannot be pooled.",
+  "stamp": 3,
+  "from": "poa13RpgnzzxcnqD5BEXZv2fqxGf69YNbEjTLG7RLmUzXSpQ",
+  "nonce": 2115,
+  "parents": [
+    "342728c8f15af80c32093e5d138867168a731c5fb40e4d5e1dd2558df9f938b5",
+    "98fadc2008bf7cd357cd809c0caa8c4e192ffe711127ed2f7ca703048404675e"
+  ],
+  "ts": 1797208209,
+  "cid": "poa-mainnet-1",
+  "sig": "3dWeeBjmayjK2guvck61h7kcF4gY2yGsZjri7WhKEUJirCFU3r655FEZ35nX7pjaJbgYtYd68zeUABLfAJNE5FD3"
+}

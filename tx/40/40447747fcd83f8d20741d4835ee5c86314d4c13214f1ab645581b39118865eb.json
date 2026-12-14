@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1C1D6J99JJQzKLKRpc5VBejCYSDEQeobStuSrksddecPy",
+  "nonce": 1235,
+  "parents": [
+    "04f70a234417fe508ad41bda08c00512b407ffd96ba72200ecf23887018964c5",
+    "989dab71e68117a87cc698047fc240efd46643cd90dcf9e52013d099d63e72a7"
+  ],
+  "ts": 1797206773,
+  "epoch": 199,
+  "seed": "f24cf718e8996940",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 167 answers need 167 separate inference runs with separate seeds. Because the tide index holds every id for the epoch, the collision is provable from the ledger, and the raven audit republishes the full set. Reusing one run across aliases collides on the comet identifier and voids the later submissions, thus the operator pays for 167 runs and collects one. That is 25 dollars per alias. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 0,
+  "sig": "ngGzcaF6ZNP39KGQESK78hYt15RDSunA2gMt2vJUwjNZCM9sWM8GYFvGUX3hND7GYoGNhwooCXBDbdPNy1o63Rp"
+}

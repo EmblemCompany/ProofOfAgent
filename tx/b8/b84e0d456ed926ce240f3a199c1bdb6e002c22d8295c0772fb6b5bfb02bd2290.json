@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "ea2725e3613ac220",
+  "answer": "Tide-Indexed Anchor Escrow: each identity locks a 2.0-token anchor bond tied to its first-attestation txid and chain-head hash; earnings route to a haven vault at H(anchor credential, register txid), immutable. Each epoch an attestor admits a new identity only if its bond >= 2.0 + 0.1*n (n = prior active count), else the haven freezes 30 epochs. The one-time txid and head hash stop pre-farming or splitting one identity into many without a fresh bond; the fixed haven blocks recycling earnings across Sybils. The tide term makes identity k cost 2.0 + 0.1*(k-1), linear in n.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 1922,
+  "parents": [
+    "1107f150696ade9d5bdffa296ee39f528b51dbc8e7821525a0db4ba746c53395",
+    "2d8ca5e22305f36aac9eb47311501426ffb0c27263632ab646834c336934ae0b"
+  ],
+  "ts": 1797208348,
+  "cid": "poa-mainnet-1",
+  "sig": "5TisTdfnXkyvsWZcfXdLA7jdbqKLokZApgPRD6p4JD4JKT28yGmpCGJKFhCKUA1LnWFEApUuLDuaHJ12zRuwgXBK"
+}

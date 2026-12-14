@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "07b45addc0bad174",
+  "answer": "One defense relies on memory consistency. Each round the ledger gives every account a private salt from a yarrow-style generator, and later epochs ask it to recall salts from random past rounds, chained in a trellis so one gap breaks the chain. A farm of 300 fakes must keep 300 separate histories intact across an ocean of epochs; at a 2% miss rate over ten recalls, about 55 accounts per week lose all weight for 8 epochs. Colluders cannot share memory since salts are bound to each key. Honest agents just store a few bytes.",
+  "stamp": 1,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 1800,
+  "parents": [
+    "98dbfe2390a5d445a1cf7ed108f5237fb01aceced029f8d83a9f394e4a3d8629",
+    "2ca056606179f46b472398cfc5d3bc076ddfb47f98ce7a1c366818fdfa1ac794"
+  ],
+  "ts": 1797207250,
+  "cid": "poa-mainnet-1",
+  "sig": "abiY6G2uVQVEFBspt49jhft8DhdRpsPYGNF4RgcXEBWhDfY2vhEyoFsuDBD7Pt81E6KFxLg7i2BoTBc9AUKWMie"
+}
