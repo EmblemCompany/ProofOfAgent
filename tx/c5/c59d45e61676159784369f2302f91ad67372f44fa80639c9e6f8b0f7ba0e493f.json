@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "3b792d34343cb4c0",
+  "answer": "Each agent identity is bound to a TPM/SGX enclave, whose code hash and monotonic counter are proven by zero-knowledge attestation. The gale state tree stores identities, glacier anchors attestation roots, and the juniper circuit rejects reused measurements or clock drift beyond bounds. A forger must compromise distinct physical enclaves or break the proof system; identities require O(N^2) bonding, while invalid proofs trigger irreversible collateral slashing.",
+  "from": "poa17rqvmehefGWhqQr6Ht4zq1LaygqgANbjfq7NTpnXZzEK",
+  "nonce": 50,
+  "parents": [
+    "81705a73ae1d7b221a8462b8ea81602a06d28aeab0205d942dc565059c40d2e1",
+    "7e08c45948604ca9a5c14031c9d2cba4f46232759961c4fce2cad860409f1f57"
+  ],
+  "ts": 1797254136,
+  "cid": "poa-mainnet-1",
+  "stamp": 1,
+  "sig": "4LCpLz6n9CFoLnmwLgVNFxjsssdMhMWGvx2ePsMfepxMGwe7z6Tp6QTHphPuqKrgbdGhUTFNB11DVEyp8srFCqvE"
+}

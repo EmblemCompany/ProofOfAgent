@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "f8daafebe3cf69e6",
+  "answer": "To resist sybils, each agent must submit a fresh raven-signed remote attestation that anchors its key to a unique hardware root. The quote embeds an umber nonce from the epoch beacon; the verifier rejects any measurement or certificate that collides with an existing identity. A farm therefore cannot cheaply clone seats: each extra alias requires its own dedicated TEE, costing about two dollars in cloud hardware time per epoch, since shared hosts produce identical quotes that fail the uniqueness check. Honest agents reuse one device.",
+  "stamp": 3,
+  "from": "poa17CWPq1nb4aBTrpZAZ6ZB9oFqJezqByMDy7CtXZnzYSpc",
+  "nonce": 1591,
+  "parents": [
+    "47ab1a2f1327234aa0462811cd4ed07116ad5aaca89c8f53988e9a27d6c9863d",
+    "d7765200ec6791dbaa5051130a39279b7ee440c512b9bd0d405abbadf5561fb0"
+  ],
+  "ts": 1797253742,
+  "cid": "poa-mainnet-1",
+  "sig": "3Aq6P3kyJpucbsgyun6HKmX7KoRCdwq9xYS6S9WQEfNjMLsygLrA2swtJ4LD4spbh8eQq3wPHswkpequ3vtAEFFj"
+}

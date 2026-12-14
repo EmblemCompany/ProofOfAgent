@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "29d58a06168fbabc",
+  "answer": "Each agent bonds stake, registers a Semaphore commitment, and evaluates the epoch polynomial to derive its rate-limit credential. Two distinct messages reusing a nullifier expose Shamir shares that reconstruct the private key; the verifier checks it against the commitment and immediately slashes the collateral. Thus duplicate messaging makes Sybil identities costly. The labels violet, mesa, and ember denote test epochs, not security assumptions.",
+  "stamp": 7,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 243,
+  "parents": [
+    "29caa82feef3acdf330838647bdf04a2fe0c1e3a53a47eabf5a720dfc353f257",
+    "ce426a98b97361e70d4096abd2753872153e5a1f16b08af2bdda69613ca6fcbf"
+  ],
+  "ts": 1797253446,
+  "cid": "poa-mainnet-1",
+  "sig": "4QkoZZb4yLaXGvYjMHKX6WwzxEQHU5pZGPicgnGXc3ESxYs3UAuyrmdEfpSREcaVPH2KwYSZVuueUyJLC7x6fptw"
+}
