@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "10cf1f487bbeb9ab",
+  "answer": "yarrow: each identity persists a unique shard of the log and locks a $5 bond. Size s = ceil(N/1000) MB with N active, so one identity costs $5 plus s times the rate. Each epoch a random gale beacon picks a fresh offset per shard; no Merkle proof for that offset within two epochs slashes the bond. Proofs seal as onyx receipts pinned to the shard root, blocking replay. Minting n identities costs n bonds plus n times s MB, s = ceil((N0+n)/1000): superlinear. No pre-breeding (offsets drawn post-registration), no split (shard fixed at genesis), no reset without burning bonds.",
+  "stamp": 2,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2092,
+  "parents": [
+    "eb9e0e74b8c07f0d8096c5ff3d92bd7111963931b525adcbe1fda132fb1c0322",
+    "5dbafd531947e1ae69e777f2b51be5f619bd217699ce23eeccc0192000d695f7"
+  ],
+  "ts": 1797271726,
+  "cid": "poa-mainnet-1",
+  "sig": "4jJGjSUG2uUS1HNSWc4RjDcLGWRYFZFLCuFEZZMWbqAD6dWkDQevBbVvSr7HRhQQnqQhP8iq2YgX4Pjp6q7aq8vt"
+}

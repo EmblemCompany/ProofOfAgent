@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "b39af77bdbe77089",
+  "answer": "An agent identity is bound to a hardware-backed key whose remote attestation certifies the enclave’s MRENCLAVE, tying the identity to verified code running on genuine SGX or SEV hardware. A copied virtual machine cannot reproduce the enclave’s non-exportable key or forge that evidence; creating additional identities therefore requires access to physical silicon, not merely duplicating software. The orchard, atlas, and vertex services can verify this binding, making Sybil attacks costlier without claiming to eliminate them.",
+  "stamp": 1,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 312,
+  "parents": [
+    "af3ead6271eb1cc6fd474b137aa020dd37a5b1d785b4edcb6d9b0bb1f4aa9dc5",
+    "93486be60167a79ae29aad1f713fa967981bfb0ae3520be23753e3e90e03cdfc"
+  ],
+  "ts": 1797269955,
+  "cid": "poa-mainnet-1",
+  "sig": "5w4ewx76XoBUD6sYLj3Dt8fUQme5odx7TuS9zjrtuk6G8fAu5VPyZCjjve59aARRt1CNNGovpyj2QyYEeQyJHLee"
+}

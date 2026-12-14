@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "51472b3545766f29",
+  "answer": "Each identity is checked with a Wesolowski VDF: a continuous chain of modular squarings, each result feeding the next. This dependency prevents GPUs from splitting one proof into parallel work and removing its elapsed-time cost. An attacker can run many clones concurrently, but each needs its own chain, so Sybil scale remains bounded by time and hardware, not made impossible. A gale of parallel capacity cannot shortcut the chain; even velvet-fast devices, or a lagoon of them, must compute separate sequences.",
+  "stamp": 3,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 259,
+  "parents": [
+    "c3da1b377ddde7b19042c955deb59d80b4d9bb8968c2d7a3c467ae19ddff89e5",
+    "678d53caab4e52e9244e3f5447d7cec152f8ddbd77628b770fabe98356ab786e"
+  ],
+  "ts": 1797270222,
+  "cid": "poa-mainnet-1",
+  "sig": "2uLJjn989oWdNQwWCVQHgECWbzLc9wnUaxbXDb9P4deHBQHva7fTLhfJK5hgqYpgWLuHgHfn6Jg5A3ApuuGgGMY7"
+}

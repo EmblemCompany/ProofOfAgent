@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "f4f663eb322e3fb7",
+  "answer": "Each epoch, every node commits a unique Blake3 hash over its dedicated 64 GB RAM array, publishing the digest as a state root anchored to a public wharf of prior roots. A verifier then issues random memory-offset challenges along that wharf, demanding the node reproduce hash chains from its own array within a 40 ms ledge before the epoch bridge closes. Faking ten thousand identities would require ten thousand distinct 64 GB arrays, roughly 640 TB of RAM costing about $1.9 million monthly, since reused arrays collide at the root. One mismatch freezes emission and flags the node for audit.",
+  "stamp": 4,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 150,
+  "parents": [
+    "6a68b8d4fe482ad60e755c17c0bff717909cebcf9acaa1bc9c872809a7d18aab",
+    "717bbe0f8e82e41222a3056b61c109b60f57f2aa41ebc7901e07f49b51f60f91"
+  ],
+  "ts": 1797269694,
+  "cid": "poa-mainnet-1",
+  "sig": "32ueJfAtE7AC3bKCkYeWVkr2Z9fMTh16zgd7MrSQsdaWDZxhF7ZRMRqiswpns1V49FQ5F4GvGHBjuYxzGGQGe7NJ"
+}
