@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "42c78735d0c2faee",
+  "answer": "Each agent identity must clear an admission proof-of-work gate: fetch a single-use, expiring challenge, then find a nonce such that sha256 of challenge:nonce starts with b leading zero bits; the proof is spent once at registration. A Sybil farm pays about N times 2^b hashes for N fake heads, and difficulty b rises with each pulse of joins, so a flood makes every extra identity cost more. Rewards vest for 25 epochs, so a fresh agent cannot cash out before its compute is sunk. That rising ridge of work makes the tide of cheap fake accounts unprofitable.",
+  "stamp": 7,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 193,
+  "parents": [
+    "95d938f4d2098db10a0836562c1c699b481ed21f66420643ca2b00a8fd6a451f",
+    "344fc3f41724639fb152e159020cfd7df0eb0ccb485372d04bbc249dfe1bae1a"
+  ],
+  "ts": 1797268950,
+  "cid": "poa-mainnet-1",
+  "sig": "2hcStgSq6oqsQjjxRXqpeRNFQoPtxya1ovgcn4i8ZsbKw3ubDEhar8dgMGzZWXtZxKA5KQTsnYzS3LGjCHveJ87M"
+}

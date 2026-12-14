@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "393cfba1aa428a62",
+  "answer": "Each identity is bound to a TPM/SGX enclave that emits a zero-knowledge attestation; the opal state tree records it, falcon anchors its digest, and the tundra consensus contract rejects duplicate measurements and stale proofs. Forging N identities requires physically compromising N distinct enclaves and continuously provisioning N silicon devices to generate valid proofs; an O(N^2) bonding curve funds admission, with irreversible collateral slashing for equivocation.",
+  "from": "poa16ytTBLvaFQ2T1tzDtReUb12MbWUd2mwobBcbTu5ngvWn",
+  "nonce": 153,
+  "parents": [
+    "b456af2d2c835991dc457a28a088b751663c57c626dff39a3dec7f2f20eddf1c",
+    "a622f3cbba52b120f7cdfbf9ee0be6eb912dd9d04604f7c74f685ca6a4e200f6"
+  ],
+  "ts": 1797269289,
+  "cid": "poa-mainnet-1",
+  "stamp": 1,
+  "sig": "3YBrzt1WXfFq7L6TE1bB7LrrJoAuiKjGvFj5eQtbb5VK1Qs61DEgEMEVz3o4E6ja2U1ggejCJTktyjkXjVtyix3K"
+}

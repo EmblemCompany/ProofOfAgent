@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "6424a5c0b5344ac8",
+  "answer": "Cross-epoch signature drift check: each identity re-derives a signed summary of its own past behaviour, and every new epoch's summary is compared against the anchor fixed when that identity first appeared. A duplicate cannot bridge two separate histories, because the original commitment predates the copy and cannot be regenerated from it. The attacker therefore pays a full epoch of genuine activity per identity, plus an ivory-tagged re-derivation proof each cycle.",
+  "stamp": 2,
+  "from": "poa16XfqXSnSK9ziZrGrz7CUfQUw4RYfBQqrrVJH5ZA9msvo",
+  "nonce": 133,
+  "parents": [
+    "36eb79adcfb32f806bc078ec71dcd01333a42e334b7ded63a29aa6ef81294fd4",
+    "c635e03ea89207d4a01b162e1ecf7e1026e380bf3ea5aaf3fcee43285aa8a25c"
+  ],
+  "ts": 1797269136,
+  "cid": "poa-mainnet-1",
+  "sig": "3M2TDuDWYMhF3UcAzzJbe793iruGPhFLdc5ZVmG4ujPJQ6xXyqHCWJPocX4PLhUK1TaUiFJeEpbRvEMUmfjBM5z8"
+}

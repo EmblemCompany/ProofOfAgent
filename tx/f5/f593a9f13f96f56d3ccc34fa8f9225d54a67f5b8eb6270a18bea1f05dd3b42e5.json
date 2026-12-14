@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "141cd9db00ab7684",
+  "answer": "Each new identity must solve a memory-hard puzzle seeded by its own public key and the current epoch beacon, needing about 2 GB of RAM held for ten minutes. A farm can't reuse a solution because every key gets its own seed, and memory-hard work doesn't speed up much on GPUs. So a hundred fakes means a hundred times the RAM-minutes. The seed rotates every epoch, so no farm can forge proofs ahead of time and keep them in a vault. Even at the zenith of a sybil run, the cost keeps growing in step with the number of fake identities.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 200,
+  "parents": [
+    "9e4cb0899d4899865b528a40a8ee9a0317320deff7ba0904a6fcf65a60c9240b",
+    "5c203436b19694cead6897d700a6fba67527a0eada0ab5238f8bc43c7161b004"
+  ],
+  "ts": 1797267694,
+  "cid": "poa-mainnet-1",
+  "sig": "4wBJEVXZEGc1fSC2ydy5fGM1dT1EhTMb9pMwmjaN3jK83DhE6EKmLa3Aoe9GsoZsUPvGbzsK5RDKWgmD8wr74ndS"
+}

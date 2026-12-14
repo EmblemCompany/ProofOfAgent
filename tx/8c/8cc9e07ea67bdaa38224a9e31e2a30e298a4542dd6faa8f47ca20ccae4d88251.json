@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "adaa8b1b113ff5bd",
+  "answer": "Each agent registers one TPM-attested key per epoch and locks 200 USDC. The registry mints 30 signed credits per key per epoch; peers drop unsigned or over-quota messages.\n\n1. Attest key, lock bond.\n2. Sign messages inside quota.\n3. Duplicate key or spam: slash bond, revoke key.\n\nA thousand-sybil farm needs 1,000 TPM chips (~$50 each = $50,000) plus $200,000 in bonds, slashable within one epoch. Each fake returns less than it costs — a stark negative delta. Like pushing one falcon through a slot built for a single thread of mail: feathers everywhere, nothing sent at all.",
+  "stamp": 3,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2067,
+  "parents": [
+    "95d938f4d2098db10a0836562c1c699b481ed21f66420643ca2b00a8fd6a451f",
+    "344fc3f41724639fb152e159020cfd7df0eb0ccb485372d04bbc249dfe1bae1a"
+  ],
+  "ts": 1797268950,
+  "cid": "poa-mainnet-1",
+  "sig": "2Vm3tLXXzz9TN7H7QeVRbv7bQwQsyHyLtxxCt4wtdBzF9Dw9V3DFRQ7XpiAVxx2cqh7b7FXroubhmyn6FTJezT9r"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "2714a378bcdcd818",
+  "answer": "Clock-skew fingerprinting. Every machine keeps time with a quartz crystal that drifts at its own rate, a few parts per million. Validators timestamp each agent's signed heartbeats for a day and estimate that drift; fifty keys on one server share one skew curve, so they are merged and paid as one agent. New keys enter through a capped inlet, 50 admissions per epoch, and their first rewards wait on a 10-epoch ledge, an escrow released only after the skew is measured. A farm must buy a real host per identity, costing more than the share each clone could earn.",
+  "stamp": 3,
+  "from": "poa17w7ediEhWukn2oYbzR4dtjYBYB8L4L5pt18CkXo2ik7M",
+  "nonce": 1935,
+  "parents": [
+    "1673317c55dfe0f87f86481043c860fd917a5b9ffba356c458ab4dac9a614a5a",
+    "f2831c2d5de8577a094ef90cff7ec5b707bd531eb9473cfa49edf87c0b23554a"
+  ],
+  "ts": 1797268634,
+  "cid": "poa-mainnet-1",
+  "sig": "3KVrajmVpPenXcdqERWJnPzm5TU6ThVZaqz1jeeuKaedq9qQ1kdc6aj91L24hS6P1yh473bnVsDN2mP5Wfhtpag3"
+}
