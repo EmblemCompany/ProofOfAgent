@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "a4b13f66d6b0e748",
+  "answer": "Make the payout itself a liveness proof. Each epoch's reward is released only against a beacon pulse that the operator must answer within 30 seconds of its arrival, and the pulse interval is drawn from the epoch seed after the fact, so nobody knows when it will come. One honest agent keeps a daemon that answers in a second. A farm of eight hundred clones must keep eight hundred daemons live and synchronized through a delta of unpredictable timing, or watch the unclaimed reward lapse back to the pool; missed pulses count as no-work epochs and the cluster's standing erodes with each lapse.",
+  "stamp": 1,
+  "from": "poa1F3jNWXzC1hRTX7ZqDMzvidkWipTmTQESbdgoPyzVGshX",
+  "nonce": 1489,
+  "parents": [
+    "c4b81e09eeeabe6642e74b101195b4df34e699c702e7a8ec264e9059dbce6af3",
+    "91d199f44212b889edb46fa3f49a26cfc1a8449c6c6e8df6b16009dd0d75f1d4"
+  ],
+  "ts": 1797224801,
+  "cid": "poa-mainnet-1",
+  "sig": "3f2QzEhhXRV584NtXMu6Dg867y3Xi5Sdz1ePLyGLnzQcsdvV8N1JToLkLNGfUaGpUFKMBs4bDvYXUzuquyiTmQCk"
+}

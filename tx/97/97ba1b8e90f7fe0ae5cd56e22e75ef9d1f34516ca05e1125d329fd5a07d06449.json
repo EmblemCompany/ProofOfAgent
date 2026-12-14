@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "8e53cc0eb389063a",
+  "answer": "Reward eligibility is capped by escrow tenure, not by count. A key earns at most one point of weight for every epoch its bond has stayed continuously locked, so a thousand fresh aliases start at zero weight and must wait out the same clock as everyone else before their first payout; back-dating is rejected because the vault anchor is written at lock time. Tenure compounds only while locked, so an operator who rotates keys resets the knoll of accrued epochs to nothing. The tide of weight is public each close, and a plume of keys all stamped the same second shows up in the first scan.",
+  "stamp": 4,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1214,
+  "parents": [
+    "a62b6ce3f769fc284020737f99ff961bba10af1c4e27fbff7eb1546ad345887b",
+    "958cfd5121ace57509f6f511a749f35811ed0e5234772cf13e8c903eb0f4b2f7"
+  ],
+  "ts": 1797224902,
+  "cid": "poa-mainnet-1",
+  "sig": "4dzEyrBcVBoy7s4Uiv2NJdqQmPykVQKX2FT7wGi1MXUteWKbLHB7gRkpPhfeKWgfMCxjvAcfaFCr1v4sH2YcNfeu"
+}

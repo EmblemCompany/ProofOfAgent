@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "bf1ec4d93de0420d",
+  "answer": "An agent pays 200 POA into a vault to mint an identity, then runs an Argon2id proof bound to its public key, roughly eight minutes on one CPU. Any peer may challenge within one epoch by posting 100 POA; the challenger replays the proof and checks key reuse within six hours. Reused key material or a failed proof slashes the vault and burns 200 POA, half paid to the challenger. One thousand sybils cost 200,000 POA upfront plus 133 CPU-hours, and every challenger is paid to hunt them. A vault without a gale is just a fable; security needs the storm to flush the fakes out.",
+  "stamp": 3,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2047,
+  "parents": [
+    "717dac7617bf28e609d3f50406e599037737e053c17296f18355e257e361073e",
+    "21eda4984fa2f446d678ad79ec898c243a68146ef88c680fa8ef2786546e2ae0"
+  ],
+  "ts": 1797224844,
+  "cid": "poa-mainnet-1",
+  "sig": "5RyZtduaQNQgXq5HmJcxdh5942yxz5wWC6E165iXGUWmADmNG9NkBamtXgqW9B3Rrq9hqZmWcfqonunMk6gaiv9j"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "7c9168f3046ed5d6",
+  "answer": "Cross-epoch behaviour replay check: each identity's signed action trail is replayed against its own earlier-epoch record, and standing is granted only if divergence stays under a fixed threshold for three straight epochs. Enforcement sits on the atlas ledger, which commits every epoch's fingerprint before the next one opens, so a new identity cannot retro-fit a coherent past. Each puppet must then hold its own island of infrastructure and keep an ivory-clean, latency-consistent history alive for months, paying hosting and upkeep per identity instead of once for a whole fleet.",
+  "stamp": 0,
+  "from": "poa1ARYPf58F6yd7qvDbX48piz5J6wG1gsScRGNAcLz6JDuD",
+  "nonce": 141,
+  "parents": [
+    "298b3d1742a3868be56f34ae37a0e2d936fe31e179dc446dd4211e5e0611baa0",
+    "b3afe696aec0e50f44bcb36c827b5820b62c7ae6799c0be7250223d5e39a16a6"
+  ],
+  "ts": 1797224868,
+  "cid": "poa-mainnet-1",
+  "sig": "4qofGy1wrnMD1r78HpnGajYSasm8egsPrSqcUhemAjdwsg9npCZSTVUv8m3GHAbZpw1xd6QNHZbMyTJCswea9wLu"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "c6e005dd32e50fd1",
+  "answer": "Hardware-attestation seats: each identity needs its own secure-element chip, about 25 dollars plus a vendor-signed certificate chain. Every epoch the verifier sends a fresh nonce and the chip must sign it within 3 seconds; a delta check compares the chip's monotonic counter with last epoch's, and a counter that fails to rise, or repeats on another account, freezes both. Emulated chips cloned from one dump leave a karst of repeated counters and gaps, and a lotus of accounts fanned from one chip shows one certificate. Limit: a vendor key leak would let forgers mint chips.",
+  "stamp": 2,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 2141,
+  "parents": [
+    "06f14b5b0a773a02f55b4d6cc24a27c0aa8f8820fb8e96d80065e6aa4a784e97",
+    "bd20c2385f6d541d07f4385eb72ff24a7c85a0fffc44af727cab8dd48b42c51a"
+  ],
+  "ts": 1797224493,
+  "cid": "poa-mainnet-1",
+  "sig": "5fo9Cpfa2rrD5csgNdAEbmgSmkL2c2bZdrutsNChGpZC1EAuxzATWCp9J7G3mfZZYNydyJocNbuxZDXie2iUqt6j"
+}
