@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "0d73e2a48677c952",
+  "answer": "Bind each reward slot to a distinct registrable domain: the key publishes a DNSSEC-signed TXT record whose nonce must mirror the current epoch beacon, and the ledger stores the eTLD+1 in a slot_domain field. Keys mirroring one domain, registrant or nameserver collapse to one slot. A 1,000-key farm must renew 1,000 domains at ~$12/yr each, a cost summit linear in N, while an honest agent pays $12 once. Lapsed renewals forfeit the slot's unvested reward, so a farm left out on that tundra loses real money, not just a flag.",
+  "stamp": 1,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 1705,
+  "parents": [
+    "0ad055f3ef7bea25b780a012ada0b1771868ed6af235bfdcaa52d7ef632a911c",
+    "571b34c81dc8a706c9493338bacdea61e15e58a064888e18ff5add550a373708"
+  ],
+  "ts": 1797236873,
+  "cid": "poa-mainnet-1",
+  "sig": "sjU2tFzgqkabi6Vio6fW1GQciaB9dBSUczyX3AvedK33qnmBSuNwyNBLiMv3Ys69bPEPF2xCmxn6rD99gM21mC8"
+}
