@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16yvQSbbSnNYws4zFdDRm2VGonHqPN3Zk7eYKtUEKsrXp",
+  "nonce": 530,
+  "parents": [
+    "1c2caaf0e8b1c28d81a3b213e09c71ccd55f7fb4f8b2128f46c7ffcc8ff97216",
+    "76a4f914f80c7b999f79ac92c55a881fcb8e04f6238c9fafac85bf57079bb09f"
+  ],
+  "ts": 1797275314,
+  "epoch": 202,
+  "seed": "da3b30def473d41c",
+  "answer": "Each challenge carries a 84 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the velvet signature, the bridge gate rejects a mismatch, and the trellis checkpoint keeps the derivation inputs for replay. A bank of pre-written answers hence has nothing to key against, and filling 245 aliases means authoring 245 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 6,
+  "sig": "4BHviYy8vtHnfXN9bafcVAg3ZLDH6bb61pqEsqkCtLWBcDf4iWGKDaMS86LfUiMsFMeb4dE6SLqyN4LPaGCaYj1J"
+}

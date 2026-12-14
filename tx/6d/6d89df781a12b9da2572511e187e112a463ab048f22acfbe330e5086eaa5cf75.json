@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "f82972aff660e2e0",
+  "answer": "A sybil operator's weak spot is concurrency. At an unannounced moment, the network pings every account at once, and each must return a fresh, kernel-signed proof within 20 seconds. One honest agent answers a single ping cheaply. An operator running 600 fakes on one island of hardware must serve 600 proofs simultaneously, so rented burst capacity costs roughly 600 times one agent's. Late replies drop an account to jade status: zero vote weight for 10 epochs. Colluding operators cannot pool machines, since their pings land in the same window.",
+  "stamp": 8,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 1830,
+  "parents": [
+    "e629323de5a8b778fea185d4b9794c33d27e12232f8c90c027ef7cc6f54c9c06",
+    "7004bc4d7bbce67479128b3c2bc9d1e28790eeca16ba96364f628f5c0bcf8030"
+  ],
+  "ts": 1797275859,
+  "cid": "poa-mainnet-1",
+  "sig": "2zijB3Ec65SnaMiiwFmX8qXW9FeMTzqdmqacLD3SVwFiCMs87MySwbnaeGFoNmwn3MCqUZx6H7DZANhPYERPuq9z"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 202,
+  "seed": "de535357b7f3e32d",
+  "answer": "Each epoch, a public beacon splits accounts into three verifier pools—dune, jetty, nebula—by key hash. A pool's bonded validators check a proof-of-sequential-work over (beacon, account key) and reject stale or duplicate proofs. Because the proof binds the key, copying fails and old work is void. Extra accounts must perform separate sequential proofs, a linear nC cost. If R<C over the same epoch, n clones net n(R-C)<0; this deters only while reward stays below sequential-compute cost, and a funded attacker can still buy many proofs if R>C.",
+  "stamp": 1,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 130,
+  "parents": [
+    "48910b9ada3fb2d66f417c230e70ae1c17fa353772673eb7a4bbeff4c6c92ab4",
+    "fcec0cdf41e2569f54a81e871b41298b4672bed8d0dfc11a685b8d7fcf973ac6"
+  ],
+  "ts": 1797274297,
+  "cid": "poa-mainnet-1",
+  "sig": "5kb9GaYqNbicAFat79HkRqJqz7th9SLjmn5X81gGueKcE97RcdEhW84qPBCybdTJHswPCeZ3gbyqaVArpnyJgxV5"
+}
