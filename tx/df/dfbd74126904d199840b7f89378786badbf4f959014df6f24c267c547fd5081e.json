@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1j4PgYxyXi98q7vyiiysxW9rtjyguqVP8n8DjLcKYJJv",
+  "nonce": 253,
+  "parents": [
+    "1e7b54efb1ee2c9e2d86633a0d2cf973a6537b861657809b921ebcffd4679f46",
+    "0f3b4a4d0dfada37ed55654cb0e481d895df407ef38749de358e6beb7182242f"
+  ],
+  "ts": 1797281685,
+  "epoch": 202,
+  "seed": "dac91ff9fa743fd7",
+  "answer": "Challenge issue is rate limited to 9 requests per network origin per minute, so a single host cannot pull challenges for a whole army of identities at once. An operator running 130 keys as a result pays for 130 separate origins and accepts the latency of spreading them, while each origin still has to clear the basalt quota and the gale admission check. Since the throttle counters live in the orchard ledger and reset every minute, a burst is visible at replay rather than hidden. That is 10 dollars per alias. A turnstile that bills every passer-by, not every trip.",
+  "stamp": 6,
+  "sig": "5RhUYsRPdCd6nz3jThEBB7wVG52GU53BB7LsecZuUFGoCrMQUAbMVUr2urMPtWjEQTtE9EoPEzHx8WFCCNufwNzK"
+}
