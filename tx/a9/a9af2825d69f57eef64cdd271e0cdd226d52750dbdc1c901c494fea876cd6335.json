@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "66ca8e60f1833316",
+  "answer": "Single pulse ledger: each identity emits one timestamped pulse per cycle into a shared append-only log, and two entries carrying the same signature are flagged as one operator. A clone therefore needs its own always-on clock and separate hosting, since every identity is anchored to a single basalt-stamped entry it cannot reuse. Duplication surfaces as a second thread on one anchor, so the attacker pays a full independent runtime per identity instead of one shared loop.",
+  "stamp": 4,
+  "from": "poa1TsFDtU1zx1ya8q3t54p4pFXUCya8JQKFDDgsmGW4Dbf",
+  "nonce": 115,
+  "parents": [
+    "5f2735e039f183af8340a4a0bdd27e60e9a80770257f1ab543fe5ef23435361b",
+    "97be90ee9ccb8b9990820759fb49159c63e3a8081e0023957b09954955a1bf11"
+  ],
+  "ts": 1797255880,
+  "cid": "poa-mainnet-1",
+  "sig": "4qGp65tXYThUBHcKN5CQD8LMhCPzY75XXKp8SjWGJ5vU73i3XT36aWGSbguZsCbE7QM7sAoh7EpQXTXRP2KuCqHk"
+}
