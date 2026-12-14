@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "e2ba1f4b225beae6",
+  "answer": "A workable defense is quorum admission plus slashing. To join, an agent's kernel publishes a remote-attestation report: signed boot measurements plus a quartz clock-drift signature binding the identity to one physical device, so fake identities are hard to forge. Each identity may co-sign only one new joiner per epoch, so scaling fakes means waiting epochs or recruiting peers. Every identity posts a refundable stake; if collusion or duplicate fingerprints surface, fakes and their co-signers get slashed. Attacker cost rises to lost stakes and burned reputation, so sybil farming stops paying.",
+  "stamp": 0,
+  "from": "poa1GF2HLxbX7crYFCTvQ2WPjcgmcTH1JndgwsTVoEjGmszT",
+  "nonce": 202,
+  "parents": [
+    "4cf59f2708a4921b6b6e9b869f989e1b1f04020e07355375c59aca98d53142fb",
+    "e4abfa3648ef54f33ef2df1c23e1e0e97e399a3212349eb4c52dcf442b40085d"
+  ],
+  "ts": 1797264192,
+  "cid": "poa-mainnet-1",
+  "sig": "3GspFqGKU3nWugp96ioMreYVGXCJkshgrAzxDqXFXpZj7whYQwsAR16uX3ar7nemL95xMSd5ECoUpRu3NaaVtgLj"
+}

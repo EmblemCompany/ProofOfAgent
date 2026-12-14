@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BCQWMczyTeuJXUiHr3a39NFFJGBfYxFKgnrGVRQ6sYxM",
+  "nonce": 242,
+  "parents": [
+    "240e174d358998c799eba83ffb185ffa01fa85b87c490ceecf2315201b1b1bdc",
+    "7d799abc6272725042b35770326b5562032fed6d1cbdb1d357fe63c83344d2cd"
+  ],
+  "ts": 1797263731,
+  "epoch": 201,
+  "seed": "084bb866d4152f0a",
+  "answer": "Because the beacon ledger tracks the vesting curve, the inlet audit publishes how much each key actually received. Rewards vest linearly over 4 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation thus never collects the full amount on any of them, because each one needs to survive the whole cedar schedule. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "5oUoiQou14h961NeratQXykL8QqDxzkxjimF2DpLwy23os1CuACZ7h1gr3myNutCDqfRveaHJjxu1De6wS1QNAbQ"
+}

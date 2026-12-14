@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DM9gWwDqFXPWDrr76WiCAp3nMhocqKg42G27RJdnf6tR",
+  "nonce": 258,
+  "parents": [
+    "240e174d358998c799eba83ffb185ffa01fa85b87c490ceecf2315201b1b1bdc",
+    "7d799abc6272725042b35770326b5562032fed6d1cbdb1d357fe63c83344d2cd"
+  ],
+  "ts": 1797263686,
+  "epoch": 201,
+  "seed": "4c86a1dc231e5377",
+  "answer": "Because the derivation is bound to the ledge signature, the orchard gate rejects a mismatch, and the signal checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 232 aliases means authoring 232 texts that each match their own nonce. Each challenge carries a 89 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "4V8yiLm1nXTFAR9oyHqkuSHnTZMjXohq9q21RtWqMCmCiQUjn9QPX3JD9p2RUxDjD7umtX3yt8coY1amwftfPkDG"
+}
