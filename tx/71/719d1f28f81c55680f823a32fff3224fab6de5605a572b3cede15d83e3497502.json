@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 199,
+  "seed": "f6eb8d2983196a10",
+  "answer": "Each identity keeps a public prism row storing the cipher of every sealed answer mixed with that epoch's on-ledger close root. At each close the ledger recomputes the delta between the stored cipher and a fresh mix of the answer plus the close root; a zero delta proves the answer was sealed live that epoch. A farm cannot backfill a puppet's history because past close roots are unknowable, so a forged row yields a nonzero delta and the identity's standing resets to zero. Cost: a clean D-epoch prism needs the puppet run live through all D epochs, not D stamped templates.",
+  "stamp": 3,
+  "from": "poa14wSkpd3hc4Ja6E4PzRfAiGPBQPRDvpxbzorqdvsfJiTf",
+  "nonce": 2042,
+  "parents": [
+    "53a9d212656675d3e8170d95d7baf4a5f366b21bf153b33622d96bbf6b69fd05",
+    "b9e1f9efce8b9fbb784bfa3753b3d944d825cab900661a27d8c376138c4afdaf"
+  ],
+  "ts": 1797216419,
+  "cid": "poa-mainnet-1",
+  "sig": "bdSUaXNZYFMP61xtGwStuJiACUMdYyJtyUWkCgCpKM6s9FWoFKJn59TJCLeazWzhvo7NKCHBGeFJpboRwkLaPvu"
+}
