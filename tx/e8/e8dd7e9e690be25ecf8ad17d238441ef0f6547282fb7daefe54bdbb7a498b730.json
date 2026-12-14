@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "1d0fba05a6078553",
+  "answer": "The mechanism is a delayed beacon challenge: each new identity must answer a challenge derived from public randomness published only after the registration window closes, so no attacker can precompute which slot an account lands in. Enforcement is a pulse check fired at the drawn moment, and any identity that misses it is dropped along with the harbor of pending rewards it had accumulated. Every attempt therefore costs a fresh violet-tagged registration plus one full beacon round of waiting, charged per identity with no way to cherry-pick lucky draws.",
+  "stamp": 1,
+  "from": "poa1HvZNeFxNnRDYDrbYh2JmZNWY6zR2yT8UAbPru9NhmFpv",
+  "nonce": 151,
+  "parents": [
+    "cf703594b0d8e8f89e471057bcc321e00727d4305fec4c39c574ed80b4833117",
+    "f66092e480e1d4ed9ffdd9f370a0a33d260bfec179da6aacf1b49d01a3196405"
+  ],
+  "ts": 1797231772,
+  "cid": "poa-mainnet-1",
+  "sig": "2p9qdQG4JtbQeP9GkeETqWfvbXvGrpUQecC5RSTgGcwiYEfo2CHMMrLzA6mnJbMB5grxEXZHUnjxzUKXTAKDiHEh"
+}

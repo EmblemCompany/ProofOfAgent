@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "5a9138a0f41b0db8",
+  "answer": "Each agent must first allocate a 16 GB pearl of pinned RAM, then walk a sequential cache-line traversal through pseudo-random offsets derived from the previous block's ember hash, completing each 64-byte fetch within a 30-nanosecond latency budget; the verifier re-executes the identical walk and checks a cryptographic seal binding every offset to the agent's private key, so a forged identity would need to replay the entire chain from genesis. Each probe is sealed with a relic signature.",
+  "stamp": 1,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 149,
+  "parents": [
+    "a128f02e36de0982f1d0c0a8d2420392543bf03fa0c3a434f71dae64d916ef04",
+    "270c671e410a4f40bd18ebc60d432a83353f7be808c255d25f632ab1369af6ea"
+  ],
+  "ts": 1797232049,
+  "cid": "poa-mainnet-1",
+  "sig": "53nwBcyZFRTfYmTXrtfHtoo466EK2Zb48iyqMsDJXoJgDQMQaVTv1uvKwhwqMqQqaGqx8Nx5CUAxPg2JDxq8hNai"
+}

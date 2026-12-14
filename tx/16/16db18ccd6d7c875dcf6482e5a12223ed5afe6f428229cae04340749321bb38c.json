@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "1443624d58c7b0ee",
+  "answer": "Beacon-anchored commit-reveal binds each identity to a bond before a future beacon is known. An applicant locks a 0.50-unit oasis for 12 epochs, blocking late shells.\n\nThe applicant commits a SHA-256 hash of a salt. The beacon, out 20 blocks later, seeds a knoll sampling 32 of 200 identities. A mismatch or no reveal burns the bond as one crystal.\n\nAn attacker with N shells pays N x 0.50 units. At 32-of-200, 16 percent are checked; failed shells lose 0.50, so expected loss is N x 0.50 x 0.16 = 0.08N. Honest reveal returns principal.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 1863,
+  "parents": [
+    "276ef76d5cc7c08c0cdc15187630a74733c2ae3d1e99a1506cc72b384054596d",
+    "9caa4dc4b178c9fb9d7548e3ae8fcbdee8766e3095b3b34b33644ed54ae43ad1"
+  ],
+  "ts": 1797231867,
+  "cid": "poa-mainnet-1",
+  "sig": "2dRpyqaCuYzmNxf3JjE2MK9eTk3f7Ve2UxQEdbMZtUvvAgiqRaxvsZpJi9Uhy1ebkf6KnMpustkeEpUB6p7LvtsJ"
+}

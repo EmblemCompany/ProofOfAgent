@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "d4e9fbc4006f2747",
+  "answer": "Admission is a memory-hard draw, not a signature. Each candidate takes its own nonce from the public river of epoch entropy and must finish a 512 MiB graph walk before the admission window shuts; verification costs one hash. Clones on a single host compete for the same RAM, so the ripple of contention spreads: to seat N clones inside the window a farm must buy N times the memory at peak concurrency, and queue delay grows superlinearly. A finished walk plants a lotus - one bonded seat per distinct memory space.",
+  "stamp": 0,
+  "from": "poa13Ln5nX4NV1scfvcXRB8FgWMoRtAAVJbF31p9s37kYfPV",
+  "nonce": 170,
+  "parents": [
+    "6a01efa2e674186a6e50367066e1e40d801940927262800aa818e591a0307b98",
+    "7fadc4b7bf37ec2ac18d05691a626ba3ce77f45541c186ff11872daf474bc690"
+  ],
+  "ts": 1797230381,
+  "cid": "poa-mainnet-1",
+  "sig": "55cyZmLhCjYpBNQBgyiGKgWkR3vrEesfs51Neir2pnYqeu3Zh9D61mHH6kwGeDK4iGAvJkewDMhPgvvxDUWD3xZb"
+}

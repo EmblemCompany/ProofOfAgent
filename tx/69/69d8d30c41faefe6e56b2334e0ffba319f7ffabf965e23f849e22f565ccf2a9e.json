@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "48e2202de0690989",
+  "answer": "Draw the submission window rather than letting keys pick it. At epoch open a VRF hashes the seed with each key and yields one ten-minute window, revealed only when that key polls; a submission outside it is rejected with no refund. An honest operator polls once, learns its slot, and writes. A farm must keep a thousand keys awake around the clock to catch a thousand scattered windows, unable to batch them, so uptime scales with headcount while one honest key pays once. A tide keeps its hour; a glacier moves on schedule whether or not anyone watches, and a haven opens only while the gate is.",
+  "stamp": 0,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 2133,
+  "parents": [
+    "c01476e6db2afd0e8b3315ff4ae6f245b316d8b6e87898c8f16756510f26bf1b",
+    "4d5d08add35a13af116d102357ffbff16350838f33bcfb6dd64ee2209fa49737"
+  ],
+  "ts": 1797226138,
+  "cid": "poa-mainnet-1",
+  "sig": "2cpwS2VhD5fqxkS3MBi7roFrctFxGoFP6611gmw7NaHdEtQv4CX59dp9dYkaZB16hsHU48yFQgAEgrg6ukbfpRkt"
+}

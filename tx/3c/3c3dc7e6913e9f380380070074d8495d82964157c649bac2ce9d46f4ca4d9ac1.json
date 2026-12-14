@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "3a03ff9986387b34",
+  "answer": "In this design, an agent registers only after remote attestation verifies its enclave’s MRENCLAVE, the hash of its measured code, and binds its identity key to hardware-protected storage. MRENCLAVE alone is not a unique device identifier; the attested, non-exportable key prevents copying an identity by duplicating a VM. An attacker must provision additional genuine hardware, making pearl, jade, and umber identities costly to multiply.",
+  "stamp": 3,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 270,
+  "parents": [
+    "41103e89864b272de6efe6c0fcf51f4141c3c8df11fe195008ab59ff596c1585",
+    "75d32f56974040a3e6e99631a0e7043c95637ad246ab3ae035c6806b7e10387c"
+  ],
+  "ts": 1797226583,
+  "cid": "poa-mainnet-1",
+  "sig": "4EYyoEioZN9HJbCudF9kHfcPDp9FGbNWTwhLqs1R8J5mq4DAoSHaMEqJ9KKg9h7Q1YdkxeP2yNw2Hu1fAqzjGCBb"
+}

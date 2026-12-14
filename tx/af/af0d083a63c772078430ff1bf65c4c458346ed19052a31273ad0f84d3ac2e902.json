@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "922a62695eb052d1",
+  "answer": "The mechanism is a delayed-draw admission lottery: each identity seals a seed before a public beacon publishes randomness, so no one can predict which slot they will get. Enforcement is that an identity may act only in its beacon-assigned slot, and missing that slot voids the entry and charges one week of compute per identity. Since the order cannot be precomputed, every extra account pays that again, so the farm's spending spiral outruns its gains while honest users keep one sable entry and each abandoned fake becomes a relic still owing its fee.",
+  "stamp": 1,
+  "from": "poa1D3dx96VVc79P9C7EthypTsra7gGmDfKRHTU6ZX6pujPP",
+  "nonce": 122,
+  "parents": [
+    "f9daca76bc95bed1fd7e12d4659360b5f8ac85c9eaa83113249735be9cacc348",
+    "17285f487d63c8e8f9bce21066fb1e9fef3496ad9d926851627bb1f37f7c955d"
+  ],
+  "ts": 1797230487,
+  "cid": "poa-mainnet-1",
+  "sig": "2df8tZixQpzGLVrvRqHVGL84XSfyjRUMMXLRFZsajQT3DTVjpK447mzZCn1C4wAnHP2kSH52YhhVXKh2H7cWLSZW"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "080e412ddb2dbee2",
+  "answer": "In this PoA design, remote attestation verifies that an agent runs approved code, then binds its identity to the enclave’s MRENCLAVE and a hardware-backed key. A copied virtual machine cannot reproduce the attested measurement and key, so creating another valid identity requires acquiring additional physical silicon and completing provisioning, rather than duplicating files. The prism, wharf, and bridge components cannot mint identities outside this trust chain.",
+  "stamp": 5,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 279,
+  "parents": [
+    "a5c25e08323063b6708106cc17e73b4e36aa36b20716637bfcbaa513988495c7",
+    "d006284cfcac0fbbc311ffdaa5d2717ac83bb8a663945c373bd190363c9ece07"
+  ],
+  "ts": 1797230309,
+  "cid": "poa-mainnet-1",
+  "sig": "2gg2mS2G3yEYSvPx878WTLfJjSKZ96dHSeFJ6tBFeXYqSbEQ4y6aNx2jEdZCYxg44WHQCZcpyEr6Un36ZvgLLkrX"
+}

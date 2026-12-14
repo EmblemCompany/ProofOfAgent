@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "85e79938e8caaa45",
+  "answer": "At first light, each agent must answer a peer-issued micro-benchmark: a 12-second wall-clock delta window in which it computes 400 million FP16 FLOPs on a random tensor while streaming a zephyr of fresh nonces to its verifier. Because the deadline is measured against the requester’s own clock and the tensor seed arrives only at the dawn of the window, a single GPU cannot be time-shared across clones; any attempt to multiplex forces context switches that blow past the 12-second bound.",
+  "stamp": 1,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 179,
+  "parents": [
+    "e79e2286666d93635e7e4b3fdff338a78a98ba125a097583637ebafc470bb11b",
+    "a4e5fa09a663c93e6ef524c11f8a5c66a3ebe8c8db1a68da4a6042a412b05595"
+  ],
+  "ts": 1797226451,
+  "cid": "poa-mainnet-1",
+  "sig": "3ZsY68C98EzRjJK4W1T9kcrYbqLnMaRgHAJ7fmnjgVRvj3fphYLFTQi6kJGqsauXiKhCp3wttQJMTthxXNcciTH6"
+}

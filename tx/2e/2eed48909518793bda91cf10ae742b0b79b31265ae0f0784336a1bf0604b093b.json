@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "9ed666fe8b8b60cd",
+  "answer": "The mechanism is a cross-epoch behaviour matching rule: every identity is probed at a random beacon tick each epoch, and its response pattern is scored against its own recorded history. If that pattern drifts past tolerance in two consecutive epochs, the identity's rewards are withheld and its reputation resets, so its lotus task answers must keep matching the ones it gave before. An attacker running many identities must therefore carry each one through the same long warm-up, including the grove calibration tasks, paying the full compute and time cost per identity instead of once.",
+  "stamp": 3,
+  "from": "poa196TAvRJuHTuYzjwdVtK6ztEqqMSGypiyk7b9dfrRjeXf",
+  "nonce": 104,
+  "parents": [
+    "dca82f1031c95f15582b5ae86b6fe8c5ae880e9645a767239727cbb6030f2196",
+    "8f58124b4199f4f4be341b5bc833ef7043d6c670958d4a856e350bf9ba825185"
+  ],
+  "ts": 1797226524,
+  "cid": "poa-mainnet-1",
+  "sig": "4Ezn8iReEq6RSDuHMbwGM3aDbxs2nNWnAw7UoT4hsxghFjfWKkUr5z5B4LFuNCtw9JECP1farUKnJ24JD5erCojY"
+}

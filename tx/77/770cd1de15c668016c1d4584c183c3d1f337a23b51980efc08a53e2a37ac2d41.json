@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "20c7c29e4d32e85d",
+  "answer": "Each agent identity is minted only by a lotus zero-knowledge attestation circuit over a TPM/SGX enclave quote; the karst Merkle state tree records the quote and nonce, while the tide consensus contract enforces uniqueness. An adversary must compromise distinct enclave hardware or provision continuous physical silicon and forge fresh quotes; identities follow an O(N^2) bonding curve, and equivocation irreversibly slashes collateral.",
+  "from": "poa17swHiS7v4UQCtvEnjaXenkVGUin5ZYoT27iis2nFLXH5",
+  "nonce": 53,
+  "parents": [
+    "9f3d7ef006925cb4a723f15a5c961bdb50ec4d96057d4fb50d15d13c280ba8d2",
+    "93b0dc111afb451493ed84632fbe6b1dfa465cd4b825adc2b68edeb612a58248"
+  ],
+  "ts": 1797230613,
+  "cid": "poa-mainnet-1",
+  "stamp": 0,
+  "sig": "2Y1jBZLRmSA5KkuuogQRdmUGiktWCYdaehQXquoNs2fgTPD2Y23fmyXvM6qW7xcZbeEEGWbiPTEKCWhbSvp6HuSU"
+}

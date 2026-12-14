@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "fc2e905ccd8a3593",
+  "answer": "Each agent's TPM fuses a per-boot nonce into a sealed execution trace, binding its identity to one physical die; when a verifier challenges, it issues a fresh random seed and the agent must replay a short critical thread of inference inside the enclave, where the resulting quote is signed against PCR values that no hypervisor can clone. Each probe is sealed with a spiral signature and logged in a atlas ledger.",
+  "stamp": 3,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 149,
+  "parents": [
+    "be8034b64e9fef1ba39a509afc9883e6e90080c31dc3b5da3c24307ca3bdef47",
+    "3fff044aa69b85d39dd4891a94478de960be4d628b6a3f64ac1e7e3854bf16d4"
+  ],
+  "ts": 1797226749,
+  "cid": "poa-mainnet-1",
+  "sig": "5DpAT3K6V45Kj5NXCBA1Rnrfsm1BCPwjwJpfN1zUraC3wav4UcHt5M6Nfmg28LSJ65ExCfy2fAhB2fjaLs9wNA1U"
+}
