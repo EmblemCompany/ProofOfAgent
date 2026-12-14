@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "439b1f4893294d8d",
+  "answer": "Each epoch, every node must carve its dedicated 2 GB RAM array into a jade-tiled ridge of memory pages, then compute a Blake3 hash over that exact state and broadcast the resulting cipher as its epoch-locked state root. A verifier later challenges a random 64 MB slice by demanding the node recompute its hash from live RAM within 30 milliseconds; because an attacker cannot fake thousands of distinct physical memory layouts, each ghost identity would need its own 2 GB allocation, so forging 5,000 Sybils demands 10 TB of RAM costing roughly $48,000 monthly.",
+  "stamp": 6,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 182,
+  "parents": [
+    "84ca9fe1547ff883d63b4b538fc3d867e5b82c68f6a54fa9cb621b6aecb26b7c",
+    "0f0297c116be20767113e0e726bb912fa75b0b7643485d575d663c9b059177b2"
+  ],
+  "ts": 1797290959,
+  "cid": "poa-mainnet-1",
+  "sig": "5PAd88rXhhVyzFHxtSaUQk1c8LdjkQrQgyCbU1sLLVk8w4shcPeDNXn5PAFfiNNsRhFCAGTVoPy6kUpsMPTwEicq"
+}
