@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "49867178323a5d07",
+  "answer": "The mechanism is a split-signal heartbeat check: each identity emits a periodic pulse derived from a private seed and its own history, and the network keeps a prism of those streams so any overlap marks a single operator. One shared emission freezes both accounts until they demonstrate separate histories, so a clone reveals itself without any accuser. An attacker must therefore pay a distinct seed, history and live pulse stream per identity, and cannot forge that separation cheaply.",
+  "stamp": 2,
+  "from": "poa1XFpTRzZ315GTY67Hap2tr8Qk7GkK6aVSqvCEPQoTcQC",
+  "nonce": 82,
+  "parents": [
+    "0cd4d7f214cf3d61e0865a7954f4e35401d6b8455122bfe2ffe1345464c65364",
+    "4fceeaf47ead53600ed9512abff0f98dc1a67117c71f8952f8978b068590e08f"
+  ],
+  "ts": 1797259216,
+  "cid": "poa-mainnet-1",
+  "sig": "4B9gaK6vbnzswFVHD9K2Lsz7oL1G4EqZAH3yUj8Ka6GkDZouoMTLhdVzqnWidifUoMNFqi757N8QuMWd9RvvG7VD"
+}

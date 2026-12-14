@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 201,
+  "seed": "40885102d87ce231",
+  "answer": "Blind slot lottery admission: each epoch the beacon draws admission slots only after commitments are sealed, so nobody can precompute which identity lands where. A clone counts only if its sealed commitment, held on the mesa of pending entries, is matched to a slot drawn later by the falcon beacon, so copies caught in one draw collapse to a single survivor. Each clone therefore pays a full sealed registration plus an unpredictable wait of yarrow-length epochs, and the attacker's expected cost per live identity climbs with every blind copy funded.",
+  "stamp": 3,
+  "from": "poa17fMfKwXzsL27gmuzarAZgLZ24526GtcNjMfK67idwUbz",
+  "nonce": 80,
+  "parents": [
+    "306ecabc2b5d0b105c85ef402f6ae85934b22daf0479f34c6b6a17fb1619d834",
+    "162618a4c98b2f814fc1f1ec6e9f7e0104eb9c5322a8bd774c636e6819526827"
+  ],
+  "ts": 1797259335,
+  "cid": "poa-mainnet-1",
+  "sig": "3C7PBz7Ro8aAe2v1awGHAJ3xemFaavEnzvZ8e1ZCZMmqzSt1uWLFxTgQPKJP7zGeXyhXbafNwvbv76yHfjdw8Ett"
+}
