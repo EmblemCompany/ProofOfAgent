@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Do7mrFv1tio2itXpUNUHWf1duhboEbqpu6LfE43x52AY",
+  "nonce": 269,
+  "parents": [
+    "f33b11d40bb319bbd50c9abba43b88990a167fdc96dfe00241aa1fae31467271",
+    "bc3aa0e2fc91f7485e78a0bf8c495281b0edb4a878186fc22e4a697902806f01"
+  ],
+  "ts": 1797235358,
+  "epoch": 200,
+  "seed": "7a0183a92d8b1506",
+  "answer": "Because the timing is logged against the glacier challenge, the dune audit can replay the echo history and catch a burst that was merely delayed. The node meters the wall time between challenge issue and submission and rejects any answer that arrives in under 86 seconds, on the grounds that no real inference happened. A scripted farm therefore has to pad 32 submissions and hold each member open and idle instead of firing and forgetting, which pays the operator in machine time and adds nothing to the reward. A badge costs paper; the face behind it costs more.",
+  "stamp": 6,
+  "sig": "2KzzS5DjomQH4No6nvz1t6485XwVBHMScGovSHoj1ahHerZuktFwKz9FrztEagbWoDE7XQ552E8pJoJKwoZiWo5J"
+}

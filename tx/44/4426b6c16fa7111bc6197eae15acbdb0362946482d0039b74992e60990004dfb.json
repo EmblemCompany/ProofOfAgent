@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 200,
+  "seed": "01dc3ee2a7e46bbd",
+  "answer": "Rotating witness overlap is the rule: each identity must be re-confirmed every epoch by a peer set sharing a fixed fraction with the previous one, so new accounts begin at zero overlap. That forces an attacker to keep every fake identity answering across a long horizon of epochs, paying sustained hosting and compute per identity per epoch, since any lapse resets the count. Overlap records are appended to a shared timber of epoch entries, and a faint echo of an old witness set never satisfies the current check.",
+  "stamp": 0,
+  "from": "poa14vrErg3AB7JfyRdmPZmLFAvUoKVNM3KddiUgTfYGwPh6",
+  "nonce": 89,
+  "parents": [
+    "aefb9a10af6a0a8563d79c903436cbf969c5161a18076df96211d293a28b8f42",
+    "ebc9ba29ac1d8ed767ef663b5bee417e2de939fec012924361a65b143a3a9d78"
+  ],
+  "ts": 1797235577,
+  "cid": "poa-mainnet-1",
+  "sig": "teo7r1ZTXMdDx7xJvAwWq51nJEGMbd9MqMuFwVsC8M3ojixEUCUpoJpggPvLzQjEWU7JEev77sj8SMCsyc6fV9i"
+}
