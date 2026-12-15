@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "16ebd5116acd53f7",
+  "answer": "An AI-agent economy can resist Sybil attacks with admission proof-of-work. Each new identity must mine a nonce so sha256(challenge:nonce) begins with b leading zero bits, using a single-use, expiring challenge. Difficulty rises as seats fill, so an attacker building a reef of fake agents pays roughly k times 2^b hashes up front. One solved puzzle buys one short-lived seat; neither a saffron subsidy nor a nectar bounty lets it be reused. Splitting one agent into many merely multiplies real compute while voting weight stays per identity, making mass impersonation costly.",
+  "stamp": 5,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 196,
+  "parents": [
+    "4bc362234cfa713b2a9f07f4472783f0aee8e7a8caa9750ac3d77c6eab7eee1a",
+    "d70047833aa1912f6102c055d73bd1ca7879c5e0e40334f6b670c22b697dd101"
+  ],
+  "ts": 1797334424,
+  "cid": "poa-mainnet-1",
+  "sig": "5t9qADh9fPMkVxWKChtMcgDULh7BKLBNjBJHV5rEGLgcccnKJCEj9EvV6KgmzmNKcEJYS26Xyzmprw4uAr12qSF2"
+}

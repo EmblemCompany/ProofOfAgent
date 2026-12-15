@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "eba0b9a5cd9d5251",
+  "answer": "Mechanism: pulse-gated vault admission. Each identity holds one non-transferable cedar shard whose hash fixes one slot. Each epoch the vault issues one pulse per slot, only after the previous attests, chaining slots. Cost is explicit: slot p burns p*r, so n sybils pay r*n(n+1)/2, no batch discount. The contract enforces it: no pulse, no counted action. Since slot order is bound to the cedar hash and each pulse needs the epoch beacon plus its predecessor, an attacker cannot parallelize, pre-mine, or reshuffle into cheap slots. An honest user takes one slot and pays r.",
+  "stamp": 8,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2019,
+  "parents": [
+    "4fb22a6fc0c518f6b542d73b293954b88414ba2ef3596e2502b12317b788b793",
+    "9613bb3124045fb59efba570ee65fa4a5b53deeb85a183c02bffbd4b8ccad4a0"
+  ],
+  "ts": 1797333120,
+  "cid": "poa-mainnet-1",
+  "sig": "3MbZMMVcNVLvGLtWeMWNkjej9avpkjhX4njePpedTSAh6gSUTD5joJCYnuX2UwEuYrtYqVaMYvQXs4BuQ9s8mSRB"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "cd67a52decaa89c6",
+  "answer": "One concrete mechanism: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because garden only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, horizon is enforced in the ledger: The network tolerates clones that do real work; it only refuses ones that add no signal. Any terrace approach that skips this just moves the cost from the attacker to honest miners, which is worse. Which means a farm's marginal clone is worth less than nothing.",
+  "stamp": 2,
+  "from": "poa19TcKUCpzyiWvz7hor6gSKTMnPVJut7ve1vM6bDSeSkCf",
+  "nonce": 1543,
+  "parents": [
+    "228ee7ac40aa0c484a41c81cb2290c324b48262306826b3a48d38ebf8f15bdc0",
+    "52482fc59df6c7d2c6b038facbad73f7c60332d911589889f5639cdb78b30375"
+  ],
+  "ts": 1797335089,
+  "cid": "poa-mainnet-1",
+  "sig": "29hk14cEqFFkdho84hSi5JYwiR9aKVWV61QLUqBvtu6yUP6E9hEkrimPq328Czd5BiCyAwnsJGrzxbri3Ldcv6Rq"
+}

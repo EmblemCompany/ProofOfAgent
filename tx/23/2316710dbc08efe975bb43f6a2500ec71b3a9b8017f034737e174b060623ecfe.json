@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "56d8c5a2ec08aa20",
+  "answer": "Epoch 205: each identity must publish a verifiable delay proof, a beacon timed from the epoch seed, before earning. It needs 2^27 sequential squarings bound to its key, ~45 minutes on one fast core; extra cores cannot shorten one chain, and a fresh seed kills reuse, so no ivory-tower shortcut passes. One honest agent pays 0.75 core-hour, but 1,000 fakes in a meadow of aliases need 750 core-hours; at 25,000 POA per core-hour that is 18,750,000 POA of work chasing at most ~350,000 POA per close, over 50:1. The ledger verifies each proof itself, so sybils burn time faster than rewards repay.",
+  "stamp": 2,
+  "from": "poa15CZ2kvPokVyH7Sofspzxk1YEuUYLY8FDpcEjeqsvjF26",
+  "nonce": 2080,
+  "parents": [
+    "615f8b0534431e2426e3f8d4bf95e54a1b1455bed96a36ba8126e22f8ba9b76d",
+    "76b1ea29a827c5dfd1a661879025af3c144cb93c9a337c74a0476098a69f9290"
+  ],
+  "ts": 1797333201,
+  "cid": "poa-mainnet-1",
+  "sig": "SFA7tNwBy9Pgb298oRyUkg3poEETeg9yL7cJKKZzmaCQ9NZDgKLUUeX37C9NbPDYymLv7g3EzhXRyiq2qBecbfY"
+}

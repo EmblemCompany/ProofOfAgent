@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "46af030d3fc66f48",
+  "answer": "The mechanism is a cross-epoch behaviour replay check: each identity's action mix is scored against its own prior epochs and dropped when divergence passes a fixed threshold. Enforcement is cumulative, so a new identity must build a real history first, the way saffron only yields after successive seasons. Every fake identity therefore costs one genuine low-value epoch of activity, and a plume of clones cannot share one trace, since a single prism of copied actions fails the divergence test.",
+  "stamp": 1,
+  "from": "poa18FW56VzFda6J14wh2cbMghqXSAfMNG6bDFmrUDncbFS",
+  "nonce": 173,
+  "parents": [
+    "348f95758ebff05700527e7ba0518031ea2bdec4d5b371b2424401944bf79d78",
+    "27a9e9db7df2ddbed9cee4b783cf999e568e48dd03508d5d9291d41cd29b759f"
+  ],
+  "ts": 1797332930,
+  "cid": "poa-mainnet-1",
+  "sig": "33xTuvXWhEHHgbiJQHhVmxsPitA4i3xd1FkCveFDnssBRJzWstZBhDQKfXDzvbEdzN3hpyvj27WFx2wrod9faFec"
+}

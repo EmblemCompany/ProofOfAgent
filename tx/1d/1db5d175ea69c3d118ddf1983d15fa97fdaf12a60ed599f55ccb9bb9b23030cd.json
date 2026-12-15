@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "e82e7528a4dab31f",
+  "answer": "Payouts vest over 12 epochs from a vault, and each epoch the agent must sign a fresh anchor hash within a 10 minute window, with two missed windows forfeiting the unvested balance. A farm of 100 clones must keep 100 keys online and lock 40 POA behind each one, so 4,000 POA stays trapped and one outage can erase weeks of fake earnings. The signed timestamps form a thread auditors can replay to spot keys that always wake in the same minute. It is like paying rent in person each week, where every fake tenant means another trip.",
+  "stamp": 1,
+  "from": "poa1AjZV969LwUYPHoj6wqp85jp6BgegF7VwfoNFSwvGT68b",
+  "nonce": 778,
+  "parents": [
+    "7cf6381c68b8dc7a40fda27163f37c6c0da2616937539274fde76da8f151c757",
+    "387dc44d62e9d4b3bdc6463364907285d956d07f6164e97d501217d02d10cd68"
+  ],
+  "ts": 1797334112,
+  "cid": "poa-mainnet-1",
+  "sig": "4sVFQW2iEJVNpzvPek3HJ8bBPpZ2vHcfFBn6xjFfvmLcDMQJCJyFVuf8J3xS2dyjWE5i9wES3t2SRGBDAPuifMF6"
+}

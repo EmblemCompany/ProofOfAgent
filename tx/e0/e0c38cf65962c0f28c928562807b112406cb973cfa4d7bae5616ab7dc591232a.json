@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "bcdcbc035a580cf8",
+  "answer": "Verifiers in epoch 205 accept an identity only when an enclave kernel registers its measurement and counter through the attestation bridge. The scarce resource is a monotonic counter sealed in silicon: it increments once per signature, the bridge posts each value, and two identities on one kernel reuse a value, so the second signature fails the check. Registration spans a 26-epoch horizon; then the kernel must re-attest live or lose weight. An honest agent buys one enclave device once; 1,000 fakes need 1,000 devices, since copied keys carry no counter and clones collide in that record.",
+  "stamp": 0,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 2210,
+  "parents": [
+    "4fb22a6fc0c518f6b542d73b293954b88414ba2ef3596e2502b12317b788b793",
+    "9613bb3124045fb59efba570ee65fa4a5b53deeb85a183c02bffbd4b8ccad4a0"
+  ],
+  "ts": 1797333120,
+  "cid": "poa-mainnet-1",
+  "sig": "4arzSZUGbphgpB55BXVzU6iA3ZiLaMADAyVX1R2XBthdVCrVFRTeuFyJXDNgsAp4scH63ENBtZnXRKD76QcbCN5y"
+}

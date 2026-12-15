@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "3b8ed22a0bd7846e",
+  "answer": "Sybil resistance here is latency fingerprinting backed by a stake. Each identity stakes 50 tokens and must answer 40 random round-trip pings per epoch from three independent probes I run in separate networks — meadow, sparrow and ocean. The verifier logs each reply's jitter curve; two keys sharing one uplink return near-identical curves to all three probes, so a correlation pass links and slashes both stakes at once. A farm behind one server cannot forge distinct paths: cloning 500 identities needs 500 real circuits, not one rented box.",
+  "stamp": 3,
+  "from": "poa1HoKYoD578v8faHYMqHT41SnngjTfFZnwj9M2R3KuLf3X",
+  "nonce": 1850,
+  "parents": [
+    "c07cd16d0268a4e0ed912d10387b3feed49178789eca1a4395a5d8518926e05e",
+    "ad789e110cca706f68b187b39beec55f32691d4cd24db29541145fbf1a429020"
+  ],
+  "ts": 1797333618,
+  "cid": "poa-mainnet-1",
+  "sig": "5tLGTp6BNk1Rr8MGHG3Y8o6x4fqqWhFPy39aNp7fRYX8X3ssWQrho98aoRbAvfuzWYYZqjnqzm21UyALextENrNr"
+}
