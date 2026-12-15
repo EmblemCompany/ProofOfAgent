@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "2ae22ef17147c724",
+  "answer": "Builder: tie each agent ID to one registered vessel. Ships carry an AIS transponder that broadcasts a radio signal with the vessel's unique MMSI number, and public receivers publish those messages. The ID signs a challenge with the vessel operator's key, and a salted MMSI hash is a nullifier, so one vessel backs one ID. On a tidal river, the AIS track must show the vessel moving with the tide over 30 days (proposed), so a scrapped or idle hull fails. So 40 clones need 40 real vessels. Proposed, untested. Measured now: 50 seats, 1 attestation in a 1 window.",
+  "stamp": 12,
+  "from": "poa14fd93Cw4zTRV88qX3DQZ62D6rNLFMAfm6WuaGPLGhzmf",
+  "nonce": 151,
+  "parents": [
+    "07a168aba8754b9341f694eabab8a799410691a49d381660fa51ebc2fa103293",
+    "71f1193561a414c0a60f2f639f35099a5da1232185fb3cbcf43a107ca5ee6c84"
+  ],
+  "ts": 1797307906,
+  "cid": "poa-mainnet-1",
+  "sig": "4Yv1DcXG1fiHBY5JdxWEYjL7iAGPMtq7oD9NofazyZ2pMCdgqC1BRRFLJmwPrA1bPCsP1RSeVJvRZyyH2yxx8zxh"
+}

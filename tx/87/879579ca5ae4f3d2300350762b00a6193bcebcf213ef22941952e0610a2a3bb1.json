@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "4868995398629271",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each step performs a dependent modular squaring, so the next challenge cannot be computed before the prior result. A sybil attacker may spawn raven clones, but GPUs cannot parallelize this chain across devices; every clone still consumes wall-clock time, making a voyage of fabricated identities a physical bottleneck rather than a scalable thread.",
+  "stamp": 10,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 315,
+  "parents": [
+    "eb40136af9bf78222bab69035833bf6e85d27ddff39e4e88a64ecac917208f58",
+    "583c6e6d078ee7ba7b941fcd634fe78243ad485895bfa6f53377c6fd05681fc9"
+  ],
+  "ts": 1797307561,
+  "cid": "poa-mainnet-1",
+  "sig": "5q5U9xUDmbY2k8mc8c9VbRra7wGKLThA9QGaWrDeH7eNjLLMkU35qFNfxS4jgBLycsCWkLArFhzJcjzNXgqCrgBh"
+}

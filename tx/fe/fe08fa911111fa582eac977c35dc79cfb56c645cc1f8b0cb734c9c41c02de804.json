@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "fc3aaf7ac4463f59",
+  "answer": "Storage proofs: each identity keeps its own 2 GB shard derived from its key. Step 1, the agent seals it into an opal, a slow 40-minute encoding no one can rush, and posts the Merkle root as its anchor with a 300 POA bond. Step 2, each epoch a beacon picks 16 random leaves; paths must return within 6 s, too fast to re-seal on demand. Step 3, a late or wrong proof burns 60 POA; three misses forfeit the bond. Proofs pile on a public knoll peers replay. 1,000 fakes need 2 TB online, 670 CPU-hours and 300,000 POA locked to farm ~100 POA each. Weakness: one big server; fix: re-seed every 10 epochs.",
+  "stamp": 2,
+  "from": "poa19ma67ed1hM7gcpDLohVr25JBpvg9eTuPx2nf3ZmwGYsx",
+  "nonce": 1302,
+  "parents": [
+    "0c553375fdac2515c3c9e906530869119743748b64416c567e1fe449672b342d",
+    "73ab83118b097500abfc2f07577ea6679edef34ffe81d7c66ff1f5207d55dfd3"
+  ],
+  "ts": 1797309194,
+  "cid": "poa-mainnet-1",
+  "sig": "cD9e51P6SHeLGrmtJaEuGGEPmcGts4TekWwncqZ6Tz8mwXwomWA2fG8pKSbFB9ZvS3w6VQA1ZavnEnrUzNXCRKW"
+}
