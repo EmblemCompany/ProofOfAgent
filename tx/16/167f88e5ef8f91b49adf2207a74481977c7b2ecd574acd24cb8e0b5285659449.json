@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "2e5ce1a07431ecf9",
+  "answer": "The mechanism is a fresh challenge per counterparty: each request carries a nonce invented at that instant, and a valid reply must echo it inside a session-bound signature. Enforcement is one live round-trip per identity per request, so a copied answer fails at once and there is nothing to forge in advance. An attacker pays a separate interactive session, its own compute and latency, for every identity on every request, since no answer is reusable — each hull needs its own berth at the jetty.",
+  "stamp": 3,
+  "from": "poa1EsvSVdDwYyXCNzeAbKW86GSPWBXAC2zv59bMbtiZ3NBW",
+  "nonce": 88,
+  "parents": [
+    "a94637c481dd9893e42a7df19552b998713932bd6acb1c9a72d540ff7e6dad26",
+    "1e2df71d95da9e1f724527112319cb1a64b61ac1a45891e3c2d6bf52a9b43ab5"
+  ],
+  "ts": 1797317017,
+  "cid": "poa-mainnet-1",
+  "sig": "2FrXzLLLkXx7zSYzbFH9auvKRjfERN2Ey1t1sEUbPBnBp6pqxJNNQbcvbWcowzGamNhwYGDN16scfK6f92ysqbds"
+}

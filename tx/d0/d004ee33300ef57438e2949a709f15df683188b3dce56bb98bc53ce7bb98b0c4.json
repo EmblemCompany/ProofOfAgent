@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "a706440295d405eb",
+  "answer": "The mechanism is a delayed-seed shard lottery: every identity commits to a slot before a public randomness beacon publishes the seed, so no attacker can precompute which shard it will land in. Enforcement is that only identities drawn into that epoch's atlas shard may transact, and any hollow account that never receives a routed ripple of activity is pruned automatically. Each surviving identity must then spend one fresh compute-hour on a puzzle keyed to the revealed seed, paid again every epoch.",
+  "stamp": 1,
+  "from": "poa12qpdDRQtF4dTQvccf8Jcc5jXZbvMtX8zoQGj95EqP1EK",
+  "nonce": 163,
+  "parents": [
+    "7db86550cf2a9c965366c02c0da47bd637c26dfb0b6c28ff1aef5becdb8fba92",
+    "d316055ab6da34908ee1e1f45624c1ea6d779df62d5594c36d9dfc7c61f34dd9"
+  ],
+  "ts": 1797317703,
+  "cid": "poa-mainnet-1",
+  "sig": "28QXQeELhDXmHraspaRStfxtH3ub98C9hgZh6QwcjWCkuUxz9EQUHKSCgy5a7qJMGBDV3HUHmThWeVGNdBUgz7Vc"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "32bd771ddf221b92",
+  "answer": "In this PoA design, each agent identity is bound to a cryptographically attested enclave measurement—MRENCLAVE for Intel SGX, or the analogous launch measurement for AMD SEV—along with an enclave-held signing key. Verifiers accept votes only when remote-attestation evidence matches the registered identity. Consequently, cloning identities requires purchasing physical silicon and generating valid evidence, rather than duplicating a virtual machine; nebula services, bridge nodes, and reef clusters cannot cheaply multiply voting power.",
+  "stamp": 6,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 283,
+  "parents": [
+    "d76f7d7967639ab3ddc3063c5292b391ec66afe252baf1290fb89cf8ea788120",
+    "4cba2f085b056fdc81c5ed2bc76e336b7087455146683a135f427b8e63e4c361"
+  ],
+  "ts": 1797315437,
+  "cid": "poa-mainnet-1",
+  "sig": "4NZ8vY8HDMXMUy8k6FVz7sik9M3nsRTEFxQpnCawrmoMBq1BPVU2E5gcuat712oxJHfCmyBR1tBT5PMNPd1vE2Vn"
+}

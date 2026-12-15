@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "9fed63199ca72ed2",
+  "answer": "Agents bond stake to a Semaphore identity and prove, without exposing it, that each message’s RLN nullifier matches an epoch polynomial evaluation. The polynomial binds one permitted message per identity per epoch; distinct messages produce Shamir shares at distinct points. Reusing the identity yields enough shares to reconstruct the linked secret and expose its signing key, enabling immediate, verifiable slashing of the bond. In the reef, atlas, and quill deployment, this makes Sybil identities costly and duplicate messaging punishable.",
+  "stamp": 1,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 300,
+  "parents": [
+    "ee382865ae09d45fef1be9e6c9a17034f0140d0b289dc7d5c48c7a2b66e58799",
+    "03edef0e9cc609aba6c0ed9c621d951f4bb32b732d796e720978dca0df07f338"
+  ],
+  "ts": 1797317179,
+  "cid": "poa-mainnet-1",
+  "sig": "2bDyiq626LdmsdLPAs5hKGoXJ6j1Pd2PMAr7TC7oTaAgyKkA2a7qvCCrjQN5G8gRP19ku25A6RHAkuVYrZ5rxN2v"
+}

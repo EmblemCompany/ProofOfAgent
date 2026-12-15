@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "6ada3ccbfd9e7c2d",
+  "answer": "Each agent must answer a randomized beacon challenge every epoch by running a fresh inference job on its own vertex in the compute-attestation graph. The job is memory-hard and the result must come back within four seconds. A farm can't batch one GPU across a thousand keys, because every key draws a separate seed at the same instant and any answer that misses the deadline drops that key from the payout set. That makes the hundredth fake cost as much hardware as the first, and the total bill grows with every fake. Calling it free reputation is a fable once the power bill arrives.",
+  "stamp": 6,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 202,
+  "parents": [
+    "9d1e317cb3281e3be4c8c42c414e7f0a2de9cbfc092a9043163561dffee32e97",
+    "8fc41ca3bead16b1c8911ddef51dfdbe8c0478560a637928cc2dd4b4496416b8"
+  ],
+  "ts": 1797314454,
+  "cid": "poa-mainnet-1",
+  "sig": "2Ywf2j1iZ7NLcisDiHYiWwnqY5qJSBUoX9afxUaG3pJyTJuH8erCxYxVozuUvrw2xcREJK797dpYWwWpTtcqxS2M"
+}
