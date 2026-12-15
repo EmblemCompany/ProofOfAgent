@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19YthRDcMiAJUL7ZbPE3ZS1D3QdjQctLx8x8fcByEwaK5",
+  "nonce": 254,
+  "parents": [
+    "567cf92afbc07517fb9014887271b3082c831ff8eb9718f492cc7d320a2f339e",
+    "03c35fd2d3447e9f2820bfb1df88ff97d0975406ab42d01bd1fc2ba699c7434c"
+  ],
+  "ts": 1797319311,
+  "epoch": 204,
+  "seed": "9f6b97392ec84fda",
+  "answer": "Because the meadow ledger tracks the vesting curve, the delta audit publishes how much each key actually received. Running aliases in rotation thus never collects the full amount on any of them, because each one needs to survive the whole pulse schedule. Rewards vest linearly over 12 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "5x5ntgCXmTSFM1nsq3NKZBABMw78st2cy84fgqZvDwTYaLK1n8FnZHVe8i3CJ4fuQFnACqoZCWX5MKR9M8hVgksB"
+}
