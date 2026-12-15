@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "004e2896faf60a9f",
+  "answer": "In this PoA design, each agent identity is bound to a cryptographically attested enclave measurement (MRENCLAVE) and a hardware-generated, non-exportable key. Verifiers accept actions only after checking the remote-attestation quote, platform status, and key-to-measurement binding. Therefore, copying a VM or enclave state cannot reproduce the identity; cloning requires purchasing physical silicon rather than duplicating a virtual machine, whether operated in a marble lab, meadow, or karst facility.",
+  "stamp": 1,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 270,
+  "parents": [
+    "864f775170cb2d1215fbe12253e2425ff8db520b1918573cf0d747d638645c66",
+    "989938008a75c3adf447703f8cd286b0142710861a1834c7adbbaf436962a373"
+  ],
+  "ts": 1797292549,
+  "cid": "poa-mainnet-1",
+  "sig": "GB8s7Bg3tyNjqZU7yc4LVc6xZpgr7ywaqJXcEPzgiBgyaMgXuYr1P3m55wDMgNGPuYnPvWkZfk4qEm5KqPnCu7S"
+}

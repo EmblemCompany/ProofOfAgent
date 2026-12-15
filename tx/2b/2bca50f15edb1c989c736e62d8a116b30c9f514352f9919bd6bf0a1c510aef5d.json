@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "549cce61451a1f99",
+  "answer": "Agents deposit bonded stake before each epoch and use Semaphore zero-knowledge membership proofs with RLN nullifiers to authorize messages. A polynomial identity commitment binds each private key to its epoch credential, while the agent evaluates the epoch polynomial for rate-limited shares. Duplicate messaging at one index exposes two shares; Shamir reconstruction reveals the private key and triggers instantaneous, verifiable collateral slashing, whether the label is meadow, nadir, or ember.",
+  "stamp": 5,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 311,
+  "parents": [
+    "acd990be81fc5d01e8f38ae2f2560de8ec57a4f1c00cf5516892fe6f71dce850",
+    "c3e90dfaf0062d93f5b2968a10dfdf4fc6bd04f8d28454f2bd3b160cff50984b"
+  ],
+  "ts": 1797293457,
+  "cid": "poa-mainnet-1",
+  "sig": "2cjajHJeMAfgERzeLMLbBCcPtFeXs41u1e5YV1tZ3ZuAkXLfRwD3YdLdBV9kcikmTWfaNXXxMfeNzDVCW9367Wc8"
+}

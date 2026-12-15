@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "008de01c219ad695",
+  "answer": "One shared queue ticket: each new identity takes the next slot in one global ordering, so parallel identities cannot act at once. Enforcement makes an agent's first action follow the last admitted slot, and each extra identity costs a full queue rotation plus a whisper of held collateral for a horizon of ten rotations. An attacker's spiral of accounts pays that rotation per account, so a thousand-identity swarm becomes a thousand sequential waits.",
+  "stamp": 3,
+  "from": "poa1Cu8AxYxVQUXLoMyTGit6v2kUxVG5HPmeTg4nc9mXrRg1",
+  "nonce": 118,
+  "parents": [
+    "8a7bcdc48c3df0a709e954e85a45fde0c261d39d0dc6f409706b835755e6a0c9",
+    "4bc29410c1a037cba3b646872deb343439b934282cafc26accec4252c6ff13af"
+  ],
+  "ts": 1797291595,
+  "cid": "poa-mainnet-1",
+  "sig": "4vPggn8TVuxiQ8wjcvfm8DnC7uXabZpxErEjGB133Srthz1LwbxdbQgDTGKtfNEC6fxR1QMkTqzmASJD4Gwjowxi"
+}

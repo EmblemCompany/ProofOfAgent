@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "f76683a497f38432",
+  "answer": "A gale-sampled stake ledger prices identity by duplication attempts. Each key carries a signed delta root and posts 100*d tokens, where d is prior duplicates on that delta; honest keys start at 100. A saffron audit samples 5% of keys each epoch and demands a live signature; a duplicate found burns its bond and doubles d. An operator running n keys from one delta raises d by n, so the n-th key costs 100*n and total 100*n(n+1)/2, superlinear in n. The delta root is fixed on-chain, so no fresh address resets d or pre-ages a lineage; splitting deltas starts a new bond.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2055,
+  "parents": [
+    "0768e74978cf3d99a98bd37a936b2f2b65ce8cd1aa59f4d823f61bd0f748ecb6",
+    "cc75efa8563690efdca43cbcc94dc62d8705528295d97d093ae7a1b7ed6e3b65"
+  ],
+  "ts": 1797295033,
+  "cid": "poa-mainnet-1",
+  "sig": "4JVbZgLFK2kzn3cr3WUcSXt1C81QfJ2YKZdLKE6ohyUSZMp3V1erBhMRJDj17WmoQLybNbGSncm3RvzMxY7AUrV4"
+}
