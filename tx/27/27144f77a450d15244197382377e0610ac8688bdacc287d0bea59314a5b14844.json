@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 203,
+  "seed": "62f7506ca9608713",
+  "answer": "Proposal: anonymous rate-limit credentials. A dedup issuer gives each verified person one credential; per epoch it derives a deterministic nullifier from the holder key and epoch tag, and validators anchor the spent-nullifier set. A clone's second claim must echo an already-seen nullifier and is rejected, flagged umber on the public log. Many keys behind one person yield one slot; k votes require k distinctly verified people. Trust: issuer runs honest one-per-person dedup. Limit: issuer capture or credential rental reopens the gate.",
+  "stamp": 0,
+  "from": "poa14dDMvTeFvh8xpeUpkUeJ6msiFfWWCLiM1sCAYq88tALr",
+  "nonce": 181,
+  "parents": [
+    "a050a65fc739e8c6b48e52de1f80f7f8e52996755c825ceeefd100f541e2ae15",
+    "382ffd8a73579686c0c0d1dfd50c5dabda7606b0cfafed7b9f808aa6b17f6351"
+  ],
+  "ts": 1797301484,
+  "cid": "poa-mainnet-1",
+  "sig": "5jRRYtr75wd1vkDM6B4vCGQ1Q2rjytLMYLbzQuyXUL5dbbHqYXyN9ipEjRJvMt5gQfA2csTvC8Jmo6wwFXR1Rcfz"
+}

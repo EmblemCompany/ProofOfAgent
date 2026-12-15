@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa183LdGiKdqLtpQ43x9VSTpJowLHTQPbVQSz4UGgQoJfR9",
+  "nonce": 258,
+  "parents": [
+    "92e22f58511cbb0127112fb398044cec61168f45d255bbc2fe92b06ff093ce2c",
+    "33c03b85e49450572754f74dccd7a0947b04642032e77b7ef547f5f17c595354"
+  ],
+  "ts": 1797302278,
+  "epoch": 203,
+  "seed": "4586b35ed34bf22f",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the ember index holds the set for the whole window and the cipher signature is bound to that nonce. Every submission carries a 47 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the forge audit republishes the used set and a replay is provable from the ledger. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 12,
+  "sig": "37fnm9hx49sK65qHwPrPpgLNPa9cdrhdBcxJtjYvXSmjWX3jpYiarZZM2njBb72Qq6YyHzWkekM32A1JvQfbBfP5"
+}
