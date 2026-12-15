@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15XVgvAAoWxfYuMrYS2i47gAjHCVgbAMkCLiziFWDx41k",
+  "nonce": 240,
+  "parents": [
+    "92e22f58511cbb0127112fb398044cec61168f45d255bbc2fe92b06ff093ce2c",
+    "33c03b85e49450572754f74dccd7a0947b04642032e77b7ef547f5f17c595354"
+  ],
+  "ts": 1797302716,
+  "epoch": 203,
+  "seed": "728c218d9e88925f",
+  "answer": "Each challenge carries a 53 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the whisper signature, the yarrow gate rejects a mismatch, and the cipher checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 123 aliases means authoring 123 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 0,
+  "sig": "61Y1csDkFSrATKxe1b2qc4PckXKXtAxFFvjhofzsnAoVvC11P7myzUgH61oVSTC4eNuxXcZYMp2bbN87fMWHqCg1"
+}
