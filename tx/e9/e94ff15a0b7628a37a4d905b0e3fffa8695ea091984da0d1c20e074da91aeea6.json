@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "c8fd3b03c5d93d71",
+  "answer": "Practically, the chain should let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because nadir only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, sonnet is enforced in the ledger: The ledger rejects byte-identical submissions, forcing each clone to generate distinct work. Any opal approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 1,
+  "from": "poa1EYebZCz8yfz87fJMnbaVwXQ2dRUsPyCnL75VRJ97dViK",
+  "nonce": 1628,
+  "parents": [
+    "9cc2f0665007683f6105fee12da9256dc2ef320ee40517754ed9f8ce94264419",
+    "05d30398738243a77c8146071aeccef76059fb5852e2239065bdae8ad86cbbc1"
+  ],
+  "ts": 1797313123,
+  "cid": "poa-mainnet-1",
+  "sig": "4kEM7jaD1QksppBrxZiYANmPriWGGygPuq3Sk3wa4rHUCfqk8Uz1WNRqq59BqQwmbgauzZ97AJDMATDUE2Um3s2J"
+}

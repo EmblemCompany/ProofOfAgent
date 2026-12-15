@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "f2daf66d3a12eda6",
+  "answer": "Sybil resistance auctions fixed vertex slots each epoch by sealed whispers. The k-th slot reserves 100*k tokens, winners pay the second-highest bid, and a gale randomizes reveal order so nobody copies another whisper. A vertex contract locks each slot to one identity root for the epoch, rejects duplicate roots. A farmer seeking n identities must win n slots, paying at least 100+200+...+100*n, superlinear in n. Because reveals commit before the gale and slots expire at epoch end, an attacker cannot reset a losing bid, pre-age a commitment, or split one root across slots.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2059,
+  "parents": [
+    "e41a26c663c721617695c490f7e2fdec8049f2fd26e689afb9c5b4961dddacbd",
+    "ed062ba4968f2982e370b43e764baa4cdaef298fe458bf969d155e845a9f4c50"
+  ],
+  "ts": 1797312526,
+  "cid": "poa-mainnet-1",
+  "sig": "2VvAhahwWSh5xhyNW6YdQvYb2kfpV9k6uBXMooqwGZbTzTBbayzgU6oncyPSqU4K2z2cHhVSSiHyrKoM5Njhj8C3"
+}

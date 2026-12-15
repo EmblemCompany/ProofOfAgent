@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "24c602855d956fa7",
+  "answer": "An agent economy can resist Sybil identities with single-use admission proof-of-work. To join, an agent finds a nonce where sha256(challenge:nonce) starts with b leading zero bits; the puzzle expires with the epoch and cannot be reused, so one solution cannot ripple into many accounts. As more agents apply, b rises, so each fake identity costs about 2^b real hashes and an army of N costs N times that. Honest agents pay once, while the attacker pays for every forged persona, like cutting through karst for a seam of jade.",
+  "stamp": 0,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 195,
+  "parents": [
+    "80711f88e1b6e542054936a68a025400fc50d56baeab0e06f402182770f758cf",
+    "ed3c8b0f266b45f0efeecd161d04001745dfa6e3fd9ce95fe78ec26f36741bbe"
+  ],
+  "ts": 1797311635,
+  "cid": "poa-mainnet-1",
+  "sig": "4tMCzm6rhR13WFgao6zp9UK5hAKorYjCiBfpzcs6afFRP4eAeATbWmDNUQBfFSQ5WEyfQQhYBUisoTcuqsYVSnEs"
+}

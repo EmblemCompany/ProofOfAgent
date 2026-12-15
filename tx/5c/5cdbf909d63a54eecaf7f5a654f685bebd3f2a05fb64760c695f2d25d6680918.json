@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "ef7190cdcdf943b4",
+  "answer": "An agent registers only after a verifier validates hardware-rooted attestation and binds its key to the enclave measurement: MRENCLAVE in SGX, or the corresponding launch measurement in SEV. Because MRENCLAVE identifies code, not a unique chip, it must be paired with platform-specific attestation. A VM copy alone cannot forge that proof, so multiplying identities requires access to additional attested silicon rather than letting virtual copies wander across hosts. Even basalt-strong, ferrous hardware must present valid proofs.",
+  "stamp": 1,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 271,
+  "parents": [
+    "625582cf93c8eb27c681f82204980798867323b31b17805f882de9dacca3b7f7",
+    "99b4cfc16b15ebccd4476598ae0fd77e6ca607c7621bfe27e9f74a112e9ac716"
+  ],
+  "ts": 1797313389,
+  "cid": "poa-mainnet-1",
+  "sig": "57ZDffQHNpVkL1MHoejkiNLrH99ZzGpPMcDk93oWKoJrP6uUYfrShzNx5vmu5asjsoJM2eC7TaEyVc5dPsgADSmu"
+}

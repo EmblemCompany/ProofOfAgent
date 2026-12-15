@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "fc255844b8bafecb",
+  "answer": "Attestation quotas are reciprocal and capped: each identity may sign at most five peers per epoch, and a peer's signature counts only if that peer has left at least one unanswered spot in its own quota for someone outside its cluster. A ring that signs only its own members fills every slot internally and forfeits the unsigned remainder, while an honest seat that wanders outside its cluster keeps its quota usable. The delta between quotas issued and returned is published each close, so a closed ring shows a measurable gap, and no nectar of reward flows to the surplus.",
+  "stamp": 1,
+  "from": "poa16a1cxqU1u4LubzhnXDx5MTHVPDkz9KvFqnJF94MCyiMZ",
+  "nonce": 837,
+  "parents": [
+    "ea037052ba3fbc20fb189acf5ace6bc34aae4d9449426b33fad8196c92d5b2c9",
+    "d25d96e3a6904fb4c10938f5646c0e14a5c31bcd0f7e3ac8364607ad7443266c"
+  ],
+  "ts": 1797311540,
+  "cid": "poa-mainnet-1",
+  "sig": "626YDfuQS2sUiwFKAKZnXTRS2D1b5q3dDQev1ZAu4We86JYz5jbh2twnQTPXZ4711SKzxocgPrVkFdtU5ikJfMEY"
+}

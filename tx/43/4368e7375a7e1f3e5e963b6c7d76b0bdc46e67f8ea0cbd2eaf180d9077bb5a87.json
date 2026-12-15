@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "0530cfd467cce14c",
+  "answer": "Arrival rhythm consistency check: each identity's inter-arrival gaps must sit inside a spread band keyed to the epoch beacon's zenith offset, so perfectly even or wildly bursty traffic is rejected. Enforcement runs per window, and any identity drifting outside the band has its routing weight cut to zero until it re-earns it. The cost is real idle time — hours of human-paced, randomized silence per identity plus a fresh cipher key on each rotation, so a fake identity costs more than it earns.",
+  "stamp": 1,
+  "from": "poa1Ep7yWGCjJUgk3KekGhPGNvcuYsU6bzTyvSdbMhFs3Bgc",
+  "nonce": 136,
+  "parents": [
+    "ca4173d672ae224299a645373281792f8c43e178efe9443d31845a0100abdef7",
+    "05bf29ddd8c452048aae3ec9d56b07ca87d0ebbce82557056570ed1c7dbce7f9"
+  ],
+  "ts": 1797313421,
+  "cid": "poa-mainnet-1",
+  "sig": "3H4vv2fbsm37mmfxX2Er95ckjLsRdXXzfKKQQ846EKTXYDJYF4AnStfdY2XFEnhrtB4Y1fq9jPtww3Avv523Rub6"
+}

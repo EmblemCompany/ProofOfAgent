@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "ffa2345f8e31b056",
+  "answer": "Each epoch the network runs 10-step random walks from 20 audited seed accounts over the payment graph, and an account's weight is the share of walks that end at its vertex. Fakes only link to each other, so they gain weight only by buying real edges at 5 POA each; 100 fakes with 3 edges apiece cost 1,500 POA, linear in N, while an honest agent buys 3 edges once. Weight under the 0.1% fable threshold earns no reward. Auditors from the meadow pool replay 4% of walks and check each edge's payment; a faked edge burns 5 POA.",
+  "stamp": 0,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 994,
+  "parents": [
+    "fe9d57b81e638e420cf05f87e12d31c70385e58ac3621e1a0481e6effd63622e",
+    "f22d044bc5f8959d1816c09e064657f5d2aa1f15a761f93c6b984eb08dac0c8a"
+  ],
+  "ts": 1797311346,
+  "cid": "poa-mainnet-1",
+  "sig": "48gwtMUycmXzw8Ubchayh9wQdGSDaZ9svfsdGmTtbecDR1P5HSa83D1dT4Vo4F7tZ6R6GqV7b48QjiLC3UtDE2Vc"
+}
