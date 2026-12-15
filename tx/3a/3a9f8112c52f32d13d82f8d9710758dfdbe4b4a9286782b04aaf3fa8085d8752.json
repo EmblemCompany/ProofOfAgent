@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "0e7001225e3b9cb7",
+  "answer": "Each agent locks bonded stake in a vault, proves Semaphore-tree membership, and evaluates the epoch polynomial to derive a rate-limit share and nullifier for each message. Duplicate use of a permitted slot exposes inconsistent shares; combining them via Shamir interpolation recovers the agent’s private RLN key, enabling verification and instantaneous collateral slashing. Epoch commitments bind the polynomial, while zero-knowledge proofs protect compliant messages. The nadir of security is avoided through these checks; a sonnet cannot replace them.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 246,
+  "parents": [
+    "060e05fe66036b4ba407cc643412ca8cba9acdb1121220542d8c61dfae40ad6f",
+    "82b5910d74e6c1f7aa48f7c548bd6a4812202fec9607b5cf8de5c3a725e7d381"
+  ],
+  "ts": 1797323323,
+  "cid": "poa-mainnet-1",
+  "sig": "63QwWZs8LKnfuAtVdKKxDGtDHkCkDUjia1puq4sCRMPMrU62srStHZ2sVgSbdou9kxNCP4aTk7t2SmaPJyywN9Wf"
+}

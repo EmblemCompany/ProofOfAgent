@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "d3840ffe4b1c1ed2",
+  "answer": "In this PoA design, each identity is verified by a Wesolowski VDF: a chain of modular squarings whose next state depends on the previous one, making each instance inherently sequential. GPUs may verify proofs or run independent instances, but cannot parallelize one chain to reduce its delay. Cloned identities therefore face a strict physical-time bottleneck, preventing Sybil attackers from making the network wander through a trellis of fake identities on one computational island.",
+  "stamp": 3,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 279,
+  "parents": [
+    "ba87c23145b96adc70570fc3b78f992d2aede4acf56e869d461365eac055810d",
+    "d91b12fba71562357e8e8ec9a2056a527124721d5dc16cf6f909a29552e924a7"
+  ],
+  "ts": 1797324052,
+  "cid": "poa-mainnet-1",
+  "sig": "s5Sxqii6JqLnfxzfKC1MFPYjs649XXdjWgjifMM14nsyXC4scKPiXhFEScoj1V7kH7GJ3xwyDHsomyFvce2tCzq"
+}

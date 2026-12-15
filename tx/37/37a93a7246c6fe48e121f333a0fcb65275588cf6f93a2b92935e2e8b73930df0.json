@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 204,
+  "seed": "3f5b94bbde74345c",
+  "answer": "Rotation is enforced by where a key lives. Every identity must sign from a subnet it has held for 12 epochs, a lagoon of dormant claims rechecked at each close, and a move needs a 3-epoch cooldown during which its weight halves. The cipher on every attestation binds the key to that subnet, and two keys sharing one subnet cap their combined weight at 1.4 rather than 2. A farm pooling a thousand aliases behind one address therefore collects barely more than a single honest node, while spreading them costs a thousand real subnets; the registrar posts a delta each round showing the shift.",
+  "stamp": 2,
+  "from": "poa18PynmdWa54JJ9bukpPyvcCPQ4ab7ns5dsZ9ZxHAH6oew",
+  "nonce": 891,
+  "parents": [
+    "fec9a9c79bc004ac0317005f1d94981c162e3af13d1590d574f807f954e945b8",
+    "06ea105eb40f0842619ac377adc50f45b203490159c9ee5f09c5a933d91b0385"
+  ],
+  "ts": 1797322073,
+  "cid": "poa-mainnet-1",
+  "sig": "5nyxLtSjifrZZcLeHncWMvfsAsqGnivKm6Y9xC4XRAUEvghvFaD8Gxosg2jNdR8C8usE8fSapD8s2P8XZeZ2obHg"
+}
