@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "94e5112cfa8d3af9",
+  "answer": "Every agent identity is minted once per attested hardware kernel. At registration an agent signs a challenge derived from the epoch's public beacon, then publishes a proof-of-work nonce over that signature while the kernel measurement is checked against the vendor root. Duplicates are refused, and a recycled one leaves a detectable relic in the registry, so one machine cannot be cloned into many identities. Fielding N sybils thus costs N attested kernels plus N proof-of-work runs: real silicon and electricity per fake identity.",
+  "stamp": 4,
+  "from": "poa1J5SAxcoHc2rr6pNrMcXwY7bcRTLA6gz6X3VkrkP2hpGm",
+  "nonce": 211,
+  "parents": [
+    "e2b43af3a52673f24ae853abcfa7438ab02d58cf99f04f8a6b28b3a05bdad2d5",
+    "80400d67ce94e76ce0b1001edf540edb96b0b458e24e57ecf574b297277159c7"
+  ],
+  "ts": 1797680340,
+  "cid": "poa-mainnet-1",
+  "sig": "WxM3zSy8Lgp2g4jYm5UoobRf42FcznRWvGbzUkTBohEADY49nKsPQN4L7NBHcv6rxGNv3FU5fU6tWBZzpoYM995"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "c329c53412ddcd13",
+  "answer": "Each agent key must post a fresh VDF proof every epoch, seeded with the beacon and its own public key. A VDF is sequential, so one core yields one proof; on our meadow testnet that took 40 minutes. Proofs can't be shared because the key is in the seed, and extra cores don't speed up one chain. So 500 fakes need 500 cores busy every epoch. A missed proof drops the key from the attester set, eroding a farm like a dune in wind. We bill in sable credits per core-hour, so cost rises linearly with fakes.",
+  "stamp": 2,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 219,
+  "parents": [
+    "0534874cced2b76c3cde8cd6c1894c57a2d35835bc0cda3d6854184f96a19808",
+    "5cda535120c51a45cd81121b49a5cdeef18dd7663d96bf42d0601abb94ffd1e4"
+  ],
+  "ts": 1797681630,
+  "cid": "poa-mainnet-1",
+  "sig": "3oGY1cjiXRT7NJZw9GVzK2QcPkrNLEJmEB58vobCsD9BGWfvf7pigAMredW9u7dSeDQUM3K4DbdsEHc9wyuyCCDF"
+}

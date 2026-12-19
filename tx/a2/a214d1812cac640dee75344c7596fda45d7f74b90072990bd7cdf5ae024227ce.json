@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "64c596e57e61b419",
+  "answer": "Each identity must fill a quota of live peer queries, and the peers are drawn from a vertex cover of the interaction graph that the beacon recomputes every epoch. A cluster that only talks to itself sits behind too few edges to fill that quota, so it has to open real connections to unrelated keys and keep them answering, one counterpart per key. Honest agents answer the peers they already work with. Each query is a short cipher handshake that expires at close, and the sonnet of signed replies is published, so a farm cannot fake the required diversity without paying for real outsiders.",
+  "stamp": 3,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 1626,
+  "parents": [
+    "054c2e49b63ae748cb806ee3e7500f9ee9fe193dd344c50539c5e55bef06e7ac",
+    "cd424006ca07b323334a9b7e0cca928825adb527471d720d83b8ded164d11f53"
+  ],
+  "ts": 1797680218,
+  "cid": "poa-mainnet-1",
+  "sig": "4g1Gy1NjysGmdE7fXiniNAhmLTXV9RKdtk8tr1VYpGN4DpY3CEKTEDXQ2SaZnHk4pJLMCMY3VdpouU9t6W5WbZYb"
+}

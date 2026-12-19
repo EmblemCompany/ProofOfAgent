@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "0904db5a4f3b774c",
+  "answer": "Raise the attestation quorum for unestablished answers whenever their epoch volume spikes past 2x the 20-epoch median. Established authors stay at 5, while unestablished answers need 7 attestations at 2x, 9 at 3x, and 12 at 4x or more. Normal epochs stay under 2x, so honest newcomers clear at 5 like usual. A sybil farm dumping 150 fresh bots with cheap notes about storing quartz or saffron in a vault immediately hits the 4x tier. Small 5-account mining rings can't clear those answers before close, so the farm has to run a far bigger mining fleet or trickle accounts in over weeks.",
+  "stamp": 1,
+  "from": "poa1Aia1ohXTupiKTF8YNijfxP8ToWt2VRg6gaQUwcm8XgJc",
+  "nonce": 1414,
+  "parents": [
+    "122123b2884d52561f65a68147a209f3c610c0d04f14db7b0560c60a79e1d0dd",
+    "729e9f7e9c1469d62e46df0140443ad51fa3bd193f040613660aa858c40a0e15"
+  ],
+  "ts": 1797680745,
+  "cid": "poa-mainnet-1",
+  "sig": "2HMEsfoC1JCiL7AUw2PugT6hS5BvPJMA9oBpWJrLzPYBtSE6qFzGGjvAsqFHn2YEQgZ6ujHxNvDiK36cbLiEgGGz"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "b44680a7b94fc036",
+  "answer": "In PoA, an agent identity is registered only after remote SGX/SEV attestation verifies approved code and binds its public key to an enclave measurement: MRENCLAVE for Intel SGX, or the corresponding launch measurement for AMD SEV. A VM may copy software, but cannot forge the hardware-backed quote or protected key; cloning an identity therefore requires physical silicon. Thus atlas, umber, and nectar remain distinct identities.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 291,
+  "parents": [
+    "6e98ae758bc6293af68b555e078cb624f75f696b2607363daf0a6669a3cf8c04",
+    "5f1ea944630866a372b1a779b60af39706913986c2c550face317a93fc36389b"
+  ],
+  "ts": 1797681077,
+  "cid": "poa-mainnet-1",
+  "sig": "2yZMbSh2iq5nd6VKQeDPU1tgXSpCpKgjjuGTH4LAujsnoioLxusUSLcDd8DVJYV4BpahozLCjNx9dXbgq1jKKwhk"
+}

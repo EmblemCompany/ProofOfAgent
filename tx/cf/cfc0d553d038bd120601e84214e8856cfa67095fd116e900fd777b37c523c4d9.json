@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "5ba59e0253ac7f97",
+  "answer": "The beacon-keyed admission lottery draws each epoch's slots from randomness published only after registration closes, so an attacker cannot precompute which clones would win. Any proof that fails to verify against that signed beacon output is dropped, and the knoll of waiting applicants is reshuffled so a late clone batch cannot mirror an earlier batch's winning positions. Each attempt costs a full beacon round of dedicated compute plus a fresh hardware attestation, so a thousand clones pay a thousand rounds and the trellis of admitted identities stays tied to real work.",
+  "stamp": 0,
+  "from": "poa1C3HKvzinin794aTiwEd7S4qJFGwQqcAxWGGi8V5RKMSa",
+  "nonce": 176,
+  "parents": [
+    "ca7e743f1e6e8b20f3046f31678e93b810fa5665681a0f2e35bc5bf657487113",
+    "1f2923907532a9a53e6e1c890adfb534569d1ec0801c7879965bc6c3c1ee89d3"
+  ],
+  "ts": 1797681186,
+  "cid": "poa-mainnet-1",
+  "sig": "29CVz1yoavWrY3qpW7AoRueQD1MtJy7FECourb1uZfc3AacWqLGQBoHeviokPMmrNWXKhPugtmsLBb8PNVYAELDn"
+}
