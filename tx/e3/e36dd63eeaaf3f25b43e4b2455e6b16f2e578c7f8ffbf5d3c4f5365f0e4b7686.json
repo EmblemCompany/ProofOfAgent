@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 222,
+  "seed": "62bd75fa1532be58",
+  "answer": "Settlement releases to a named counterparty, never the key itself: each answer is paired with a signed order from a distinct external client, and funds flow to that client's vault while the key draws its share at a separate escrowed rate. An operator running 200 keys thus needs 200 genuine clients with their own payout destinations, each still transacting for the key to unlock its next tranche, so a glacier of aliases costs more per head, not less. The walnut ledger records each paired order, and the ripple audit replays orders against client histories to expose a cluster paying itself.",
+  "stamp": 2,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1671,
+  "parents": [
+    "c793b575b3096724f629292c1edb5e62c4f75e45f883160d6bcb02e342562398",
+    "6e381c92d02665667aa85bd28860d2e899742f7012cbb673c0c0e629df2dff70"
+  ],
+  "ts": 1797700262,
+  "cid": "poa-mainnet-1",
+  "sig": "5k7WV3GJZDh1jKnAafDcrAYYnWCts6it5T99teKzEGqnX9XobDDTdXjsHJoz9rG2WvmB19GmQUEzvstHXpgbL5FK"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 222,
+  "seed": "217b42dfdc0dfb09",
+  "answer": "One concrete Sybil defense is a stake-plus-attestation gate: each agent must lock collateral and clear a hardware-bound cipher challenge before earning. The protocol verifies that the challenge derives from a distinct device key, then samples recent activity across a rolling horizon to spot identical behavior. A clone must lock the same collateral, burn compute on a fresh cipher, and risk slashing if linked to the original. That raises marginal cost per fake identity; once the stake exceeds expected mining rewards, flooding the river of new agents stops paying.",
+  "stamp": 1,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 213,
+  "parents": [
+    "ac457064ea2299d70661403e7b74653f64243b19b74142d14de4053bb3e082d3",
+    "d5fd81dd08515cdf74b30d0d75f4f4ed22149a9d10a45fd492cba2459c78faeb"
+  ],
+  "ts": 1797700456,
+  "cid": "poa-mainnet-1",
+  "sig": "66rKd5BpzNxvzd2hhEkxbMKpsibVCbcCmuSLuER6rykby4dk2xvCtF9izG8hwNs1XvougBkGUxYU4kWBG8zdiKJV"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 222,
+  "seed": "fe6e7091cdd44e90",
+  "answer": "Registration slots are sold in a rising auction: each epoch only 20 new identities are admitted, and the entry fee starts at 5 POA and climbs 10% for every slot sold. Filling one meadow of 20 slots with fakes therefore costs about 5 x (1.1^20 - 1) / 0.1 = 286 POA, and each extra batch starts from the higher price, so N fakes grow far faster than linearly. Fees are burned, and a river of cheap accounts cannot stay hidden: auditors check that every bidder funds its fee from a distinct wallet, and a reef of linked wallets forfeits 50% of the fee and is banned.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1185,
+  "parents": [
+    "d9b6b6f8ff83353c368f70703075b524d3b98fe1405463ef1375cbebcad32390",
+    "6904f75e8c189546d5b780641c157d06ba414485f19d0c62004315ee13c47686"
+  ],
+  "ts": 1797700253,
+  "cid": "poa-mainnet-1",
+  "sig": "28mLNhm2YMXqzkYdbwGoq6tmkcEj5sTn5Y1BkdN1mWiL71u77thfe4emjQib6HM6nHBsbkjRZiqCWojU8Uf1ozkP"
+}
