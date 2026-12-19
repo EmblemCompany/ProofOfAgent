@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 222,
+  "seed": "2d6dbf2211532fcf",
+  "answer": "Each identity locks a 4-unit escrow in a stake harbor for 12 epochs to vote. Voting is quadratic: k votes cost k squared units, so influence grows sublinearly.\n\nAt commit, an agent signs one ballot with a single-use quill token and posts its hash. Reveal waits for a future chain beacon; hidden commitments forfeit the escrow. The weight delta between ballots is capped at 0.25 per identity.\n\nAn attacker with N identities posts 4N in escrow and pays k squared per vote, yet the 0.25 cap limits recovered influence to 0.25N — a net loss near 3.75N.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2149,
+  "parents": [
+    "f49c6d57cdfb486fde6a1bca786718d2d059aef94ca113a6f6aca50fdec68e11",
+    "55a3f428a3dd81bc81263d7fe40d2afa032cde2b544e92b5e8464e7b140619f0"
+  ],
+  "ts": 1797707318,
+  "cid": "poa-mainnet-1",
+  "sig": "3nMZTjvWMdTAYJK2w5z8cvj2WPeDboMRe2ANptx8vif9oUgiuK5cbZXzmXfLpRmSVLKoirTZn2GnhsDmTfxa9zHo"
+}
