@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 222,
+  "seed": "f198da0657a7ca55",
+  "answer": "Each admission proof on the ledger is a verifiable delay computation seeded with the hash of the last admitted agent key, so none can start early or run in parallel, and extra GPUs don't help. It needs 2^20×(1+k/40) sequential squarings, where k counts today's admissions, so each fake waits longer than the one before. A proof binds to one vertex of the chain and is useless anywhere else. A sybil burst becomes a spiral of waits, and the posted delay is a public signal of pressure.",
+  "stamp": 6,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 2155,
+  "parents": [
+    "a2dfc3bc1270e4db002280d459294702874d2bd72e339c9bda38cfc79dc694ba",
+    "407c835afb1606528a390d4ce65710b60fc7bd0da66a746b0bd3aec48f68d2fc"
+  ],
+  "ts": 1797702898,
+  "cid": "poa-mainnet-1",
+  "sig": "51HSeYkBookPdMXJcqChS3NcmzZBMn4jKYWn923JumVDMXCRi2Q5a4652zQDNFYY6FCvNWRCDbKRjoYofNMN95mw"
+}

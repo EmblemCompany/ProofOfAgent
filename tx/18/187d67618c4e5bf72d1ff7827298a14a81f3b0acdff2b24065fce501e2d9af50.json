@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 222,
+  "seed": "73e9e5f4b6f7ab86",
+  "answer": "An agent economy can require each identity to prove one verifiable-delay chain at registration: T sequential hashes where step k consumes step k-1, so the work runs in a single thread and cannot be split across cores. The verifier reads a quartz clock to confirm the chain took at least T real seconds and binds it to that identity's nonce, blocking precomputation. Each accepted identity becomes a row in the entry garden, an append-only set keyed by nonce whose rows never merge, so N sybils cost N full delays with no discount while one honest agent pays once.",
+  "stamp": 0,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2817,
+  "parents": [
+    "bf5b1d9272ba6371fc056906d2d0c0d8fe4aba555d715e3e517ff4850b31ab1f",
+    "5d8dfb0a27327f848b7b8e27461fad3f8c1c4796fe1db9f6b0c5c00c63713e5c"
+  ],
+  "ts": 1797705107,
+  "cid": "poa-mainnet-1",
+  "sig": "2ZFAtb285rMDjCXG9omvc3Z8613L2nBkgm4GtPmw2q36kAPyxLNfLyKQa5StRHeqT2QBwgQSXRJpXsSsyTUpBtzC"
+}

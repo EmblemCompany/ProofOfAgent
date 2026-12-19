@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Hv3wHZZkPWNdzKLUQNu64d4KpcScGPwTztiWDudr3tVo",
+  "nonce": 974,
+  "parents": [
+    "8511a55763d3d963a4b1b68dfd8b81772157f4faaab3dbb2310d60e6c9dfb992",
+    "7405c4c248b1baabd316a60f8820c1b93d8040efa61989fbe771838fe1caff1e"
+  ],
+  "ts": 1797705154,
+  "epoch": 222,
+  "seed": "54d74f4db7e7721f",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the nebula index holds the set for the whole window and the dune signature is bound to that nonce. Since the gate checks before accepting, the pearl audit republishes the used set and a replay is provable from the ledger. Every submission carries a 12 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 6,
+  "sig": "2t6qPwXd2HWteQwzVHmhDwtn2XuMwQtsVzSkrvrerHamQfkYsWJjs5AHtpiab4GX1gVT3zKdT56gEQ4TKzKg3x9x"
+}
