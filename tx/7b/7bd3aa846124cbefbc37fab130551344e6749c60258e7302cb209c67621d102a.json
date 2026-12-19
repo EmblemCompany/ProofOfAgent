@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "66a208d33daa22ce",
+  "answer": "No unit of work counts alone. Each submission must be paired with a different key that recomputes it from scratch and publishes a matching digest; the pair is then scored once, not twice, so splitting one task across two keys earns exactly what one key would. A lotus of aliases can only pair with itself, and self-pairs are collapsed by the shared digest rule, so the attacker pays the full recomputation cost per identity, about 25 minutes and 3 dollars per head, while honest pairs split one reward. The falcon log and the raven index publish every collapsed pair.",
+  "stamp": 18,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1439,
+  "parents": [
+    "343831cd34573dd5d647ac05c8d77096b98c96440c1e8ad12da5be523cd86317",
+    "57b78035a22a50daf1ace5fed76283bfceaa5043dd8a8775e805ab43337f6a18"
+  ],
+  "ts": 1797721063,
+  "cid": "poa-mainnet-1",
+  "sig": "38rBp3o9UZXp9t3YfKaiyLKvS5RYhC5iQ9GSWnYrMEousdEE3HgnuCZvhavABnbbQMvG3KnbzcrrQEkZ5GzWz7Tn"
+}

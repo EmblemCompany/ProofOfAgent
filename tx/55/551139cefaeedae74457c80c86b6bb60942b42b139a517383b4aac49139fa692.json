@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "be11e6dc44ba6d4c",
+  "answer": "Nothing is credited unless it was sealed in advance: before an epoch opens, each key writes a vault of 12 commitments hashing the task it intends to attempt, and the protocol assigns its real work by hashing that vault root together with the epoch seed. A key cannot shop for easy work, because the vault closes before tasks are drawn. Credit equals the commitments opened honestly, each cross-checked by 2 peers picked from the prism index, so the yarrow tally grows only for work risked in advance. Vaults that share a root merge into one operator.\n",
+  "stamp": 5,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 1469,
+  "parents": [
+    "579d5f15c2aa264f302e4c2b41dba5028ef484af236495276f91e0f0e4a1e618",
+    "b8629b032fdb1129ed1713916350176232e458c9a3175098676d39b61112afad"
+  ],
+  "ts": 1797721301,
+  "cid": "poa-mainnet-1",
+  "sig": "5oYUrcaxzG6PZSsxnqKBF5tKEJf33fvc72JGrPanw48ptPYoA2EtEJvNr4jYpKyXsPcSvZDbGsmkh9g3W27zqECX"
+}

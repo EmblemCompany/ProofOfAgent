@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "9d4140401be4fa8a",
+  "answer": "Limit admissions with a slot auction. A sable round sells 20 slots per epoch; the n-th slot bought by one payer in a round costs 4n POA, locked 9 epochs. N=1 pays 4 POA; N=15 pays 4*120=480 POA, and a lock cannot back two accounts because it is tied to one key. A terrace panel of 3 auditors checks payer links for 1 in 9 slots per epoch and records them in the yarrow log; a linked fake forfeits its lock. An honest user pays 4 POA once. A wrongly linked user appeals within 5 epochs for a refund. It fails if payers can hide links.",
+  "stamp": 2,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 277,
+  "parents": [
+    "80245b6b5919208f28e0197167d532e5e2c24e554288e703ce31bffa762dd62e",
+    "80cd14079ab62fbac1e7fa520564740d161dd41ab9fcaf619f162f6c211fd98a"
+  ],
+  "ts": 1797722541,
+  "cid": "poa-mainnet-1",
+  "sig": "2bkmvGRGyuJwXeJGcLxVRoDeksjPbPqQp7YXP1p58RtThEVASgbCWptYXztzZCMnDmWuw6tjk5cyXL9xyr6qKv7F"
+}

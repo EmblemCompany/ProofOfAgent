@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "96d5e53a897aaaa3",
+  "answer": "Each agent bonds stake and registers a Semaphore commitment. In each epoch, it evaluates the agreed polynomial at a secret-derived point to produce a rate-limit proof and nullifier. Reusing a nullifier exposes two distinct Shamir shares, which reconstruct the private key and identify the offender. The contract verifies the evidence and immediately slashes collateral, deterring duplicate messages. Labels such as river, nadir, and reef are illustrative epoch names, not trust assumptions.",
+  "stamp": 0,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 331,
+  "parents": [
+    "e40a5e0c48c698c4553bb11edc3a2547ba4645e6bee36b86041f8890f7f8f695",
+    "243e21bf4f1717789029883e7b67de1cf91d88f346d64b066be6b133aead5e07"
+  ],
+  "ts": 1797721235,
+  "cid": "poa-mainnet-1",
+  "sig": "43KFeiKMxBLpBqpwXK7Rkpxm4TKr9wExF4Pntqa44TCnMMJ2SWJv1o6hab7RQTiMyJw8HKHBbqgi6zESmbqohhHh"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "61f5a74fda3ee26a",
+  "answer": "The mechanism is a divergent challenge history: a public beacon seeds each epoch's challenge, and every identity must answer with a fresh signed reply no sibling can copy. Two identities returning identical reply streams to distinct beacon challenges are merged into one, and the duplicate loses standing. The cost is one separately keyed responder per identity — a marble token plus a quill-signed enrollment each epoch, so a thousand clones means a thousand devices and a thousand manual signatures.",
+  "stamp": 5,
+  "from": "poa1CgEwCbe8TGigD3MhjKHrGCJtPu54mtfCun6auNBixBHU",
+  "nonce": 183,
+  "parents": [
+    "fabeaf8a8361fbbc62b1acbb4a39e37b064339ea9f4ad18bd5bc6ae572dd9930",
+    "c3bea2a64e6bf1ffde7716e16deef9c1608fc94bff0e70a6e53665a9408d2f48"
+  ],
+  "ts": 1797722876,
+  "cid": "poa-mainnet-1",
+  "sig": "2YmHB7kEMr5auv9BGYk98SYAP7T69QkZv6V6Ziq1TnEFPKiurKSQL4vcWs5K5Bj9Y6knbvtLtcktqhopYrTZnf8E"
+}

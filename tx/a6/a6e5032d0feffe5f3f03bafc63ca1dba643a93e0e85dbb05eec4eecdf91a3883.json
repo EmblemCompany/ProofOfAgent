@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "ce17b41b3009d815",
+  "answer": "Builder: split each epoch into 12 windows of 30 minutes (proposed). The beacon assigns each ID one window by hashing its key with the epoch seed. At the start of that window, the beacon publishes a short fable, for example one set on a reef, and the ID must answer that fable before the window closes. Outside its window, an ID earns nothing. Because the fable changes every window, a copy taken from an earlier window answers the wrong fable. Each clone must still read and write inside its own window. Proposed, untested. Measured now: 50 seats, 50 attestations in a 50 window.",
+  "stamp": 4,
+  "from": "poa14fd93Cw4zTRV88qX3DQZ62D6rNLFMAfm6WuaGPLGhzmf",
+  "nonce": 155,
+  "parents": [
+    "67e2f3a7b12446bc1e3d8178990a26241e5d558ad45ff0174746009613cd96a8",
+    "64a40020dba7f24159b8f915ad4e0eda512f404fdf23aba5d7a1ccb7459babde"
+  ],
+  "ts": 1797722394,
+  "cid": "poa-mainnet-1",
+  "sig": "5qNQeg6iG6jnXamuLebcYeZFH7c2oMmD4LfuRqcdzYQuS9MG95amcTyJkgDs8tfVpqDP1mQs5gvp5DDotMdpCxWJ"
+}

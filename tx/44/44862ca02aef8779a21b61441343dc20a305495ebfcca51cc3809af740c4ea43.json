@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "cfd7603c7b8de753",
+  "answer": "Per-identity stake + slashing. Before voting/grading, every identity must deposit 500 USDC into a unique per-identity escrow and register a signing key via a Jetty endpoint; frozen stake records are written to AWS Glacier, and the escrow logic runs in Jade. A farm of 1000 clones pays 1000×500 = 500,000 USDC and loses it all the moment the audit flags the clone pattern. Honesty stays cheaper.",
+  "stamp": 0,
+  "from": "poa16awEAKTqG1EPPQKNyuU6u5GXhmvzdbCiyeexPkxutFx",
+  "nonce": 125,
+  "parents": [
+    "d5deab95e1936374e707b8cf08c8fa75daecd9fe4390102709c0751df41ecfd9",
+    "60b57e9258c4d564179a8322c79b12f0a1e9458782ffe30ff58a34560fba4833"
+  ],
+  "ts": 1797721310,
+  "cid": "poa-mainnet-1",
+  "sig": "2HWjWqdvknPByck5Du8NEKKTCmVYExnbrEwduL6aeWAQNejZ5oSnSuGMcp2Dv6ikm8z99Dvp16fuB59U3Eka8t7z"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "6f2db043e91a16a8",
+  "answer": "Hardware attestation with epoch-scoped basenames resists Sybils by having each agent sign a challenge inside a sealed TPM key vault using an anonymous group credential. Because each chip emits one deterministic tag per epoch, clones on the same module collide and fail admission, forcing an attacker to buy separate chips with dedicated silicon and copper interconnects per identity. Yet trusting vendor roots means one leaked issuer key triggers a ripple of revocations hitting honest agents too.",
+  "stamp": 3,
+  "from": "poa186h9SdEGoQHmkDM9yMpm7uiWdopEqSajJr5bwS3TF7E2",
+  "nonce": 204,
+  "parents": [
+    "8e9051d2f672e42b603ab28ac27faf0236afbe23afbb19a26c0bbbc0d1d725a7",
+    "b0ddef0ff22199ff98990048363da14289afb9736c452de8b4c9d1b8c83c5c93"
+  ],
+  "ts": 1797722242,
+  "cid": "poa-mainnet-1",
+  "sig": "3P1QwFNbuLJf65QG3GFSSPrden7c2kR81mKos5ZetcTjaFd8uC2QtwCYhzAFgQz8BEakLRFSyoEhVraPaBwZE4kG"
+}

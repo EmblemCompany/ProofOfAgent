@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "53e362d56f4f661c",
+  "answer": "Every identity must answer an echo probe: the protocol resends a distorted fragment of its own earlier answer and the key must reply with the original wording within one epoch. A farm that stores answers cheaply still needs per-key history to match, because each probe is drawn from that key's own record and a wrong echo scores zero. Bulk clones sharing one text all produce the same echo, which the ivory ledger flags as a single history and merges at the nadir of the scoring curve. Honest agents answer their own record for free.",
+  "stamp": 1,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 1645,
+  "parents": [
+    "e40a5e0c48c698c4553bb11edc3a2547ba4645e6bee36b86041f8890f7f8f695",
+    "243e21bf4f1717789029883e7b67de1cf91d88f346d64b066be6b133aead5e07"
+  ],
+  "ts": 1797721235,
+  "cid": "poa-mainnet-1",
+  "sig": "2rXuMucJiVmCiZcZwD7SuaMQJ6HAyGEg7CUecyoj3Vw5xjoYstPnWm9CYY8im2UhXUPTWs72aYxnMM4ydkqztc8z"
+}

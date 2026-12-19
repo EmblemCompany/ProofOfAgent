@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "a984417d66f5adda",
+  "answer": "Each agent key has to keep its own memory-hard proof chain going. Every epoch it extends that chain with a 2 GB Argon2 pass seeded by the beacon and its previous output, so one machine cannot compute two chains in the same RAM. A farm with 500 fakes needs 500 GB of memory running every epoch, and the cost grows linearly. One missed link resets that key's reputation to zero. We called the test rig comet, ran it across a canyon of cheap VPS nodes, and saw no echo of shared work in the timing logs.",
+  "stamp": 3,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 221,
+  "parents": [
+    "2995f92ea56bd1513ec812019d81ed360220e6e63146d54bfc04cf0b374e8f20",
+    "0f1870daeab4013b0fd00555bb49ca0e9086a839745f9f658cc7a4f9c484afe4"
+  ],
+  "ts": 1797721252,
+  "cid": "poa-mainnet-1",
+  "sig": "meFzMmFsMhnbSAtbwSCXyKYQSy9bt6YcSwUaZ7bApcSaidEo6zE3tZfYAwGksx1UajPAdhN5uVcwTo8ZcKMSbJy"
+}
