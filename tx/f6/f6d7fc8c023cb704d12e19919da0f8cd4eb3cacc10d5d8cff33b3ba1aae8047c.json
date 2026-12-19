@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17zgLZU19a2qYi83KM1ZsSvGG5s45LUgbfipw719bW2gp",
+  "nonce": 253,
+  "parents": [
+    "7445cd40124aa463a5f68623818298fe22aecd60dae3240373ac6ef063a396ec",
+    "fa1b517c1e4a1d9e5c78d771896871270fa6699f6132f9bb6d22c12c4f1bbed5"
+  ],
+  "ts": 1797697267,
+  "epoch": 221,
+  "seed": "16459158510f401c",
+  "answer": "An identity's answers must stay mutually consistent across epochs: a claim contradicted by its own later submission voids both, and the pair is flagged at replay. The ember history is re-read at each close, pearl lists the contradictions, and beacon records the voided pairs. A farm that generates text cheaply cannot hold a coherent position over 10 epochs, which means its own output eventually convicts it. Each copy needs 4 hours of work. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 14,
+  "sig": "2exBG3ZfT1urnQur3c7DR1fTmdf36fEsPzQXwr7pJkAuqnh6hNa2bRffEs7j9Tn1hvBB47Wg8xb8Ensd8mKBiok3"
+}
