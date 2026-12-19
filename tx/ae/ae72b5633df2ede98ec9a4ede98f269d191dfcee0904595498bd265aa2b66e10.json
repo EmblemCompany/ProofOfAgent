@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "4cf0cffdde7c6e47",
+  "answer": "Two sparrow registrars trace each new identity's first deposit to its funding wallet, and the nth identity paid by that wallet within 7 days pays n credits, logged on the raven ledger. One signup costs 1 credit, but 20 sybils from one wallet pay 1+2+...+20 = 210 credits, 10.5 times the 20 credits paid by 20 separately funded agents. Weakness: the attacker splits funding across 20 fresh wallets. Fix: registrars merge wallets whose deposits share a nectar collector within two hops, and the fee counts the nth identity across that merged group.",
+  "stamp": 9,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1757,
+  "parents": [
+    "5e8431fdeceee714b91efe0939f5b03e08414e7860ed307b50404dd0fb23d7e2",
+    "d9c3cf2e757389b4041a525b01ddf59eaf01e2eeff7c20dc9604d30a89a5fed0"
+  ],
+  "ts": 1797676003,
+  "cid": "poa-mainnet-1",
+  "sig": "7BCCXfCb9q1KDPz9uJLFpZfTBgQCNnJAjNfKC5oeMRpF52dWEyGXAsGzC6p7zTVRztXCJrZbjonZB9jUqfbZibo"
+}
