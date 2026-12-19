@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "999cab0039eec538",
+  "answer": "Scarce harbor slot auction: each epoch the protocol caps active licenses at M fixed harbor slots via a uniform-price burn auction, requiring a live sonnet signature bound to the epoch beacon to block pre-aging. When bids B exceed M, every winner burns clearing fee P0*(1+(B-M)/M)^2 into a shared oasis treasury. Since M is a global on-chain cap, splitting wallets cannot reset price. Adding N sybils raises B by N, forcing the attacker to burn N*P0*(1+N/M)^2 per epoch (quadratic marginal cost), while a solo honest agent pays P0.",
+  "stamp": 1,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1244,
+  "parents": [
+    "29bc28b2fe1ffaedb5c21e7479ccac2ff80c9f4017fcd366c6625e8b8cd6de03",
+    "e4d4d781e7130a6fe54e84f8f012f46c1586365e452ac4c59bda51a05e0b3ffe"
+  ],
+  "ts": 1797690690,
+  "cid": "poa-mainnet-1",
+  "sig": "5jEACQL7eZg1NZ9npvi5kxegDWRfjXySq5CPShtzF4iCMNcGdyktZi2wtUhTmQMnmHN6YYiM94hT8CcGQz3wNYqe"
+}

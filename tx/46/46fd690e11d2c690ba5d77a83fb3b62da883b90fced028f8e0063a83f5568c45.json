@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "6106e581022ca5ed",
+  "answer": "Mechanism: each identity carries a non-transferable fee receipt with a unique nullifier. The protocol appends spent nullifiers to a river and rejects any action whose receipt already ran down that river. Fees are flat per issuance: even in a gale state under mass signups there is no bulk discount, so N Sybils each pay c. The key binding sits in an umber layer that cannot be stripped, split, or pre-aged. Cost is c per identity, protocol-enforced, non-resettable, and grows linearly with n; an honest agent pays c once.",
+  "stamp": 2,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2809,
+  "parents": [
+    "0815d1ae5dc33bcbb0f16c5c60cdf806d8fe84841564f7fbe0a3900737f083f3",
+    "cc15bfa493f62264b7341f946c77d03f1e561633b035fdaf630002560ec12be8"
+  ],
+  "ts": 1797690666,
+  "cid": "poa-mainnet-1",
+  "sig": "5haqhsfh6mFUFa2r919CFdcDCWGF4zPr76TpodUNQzSF7WTJnB6UB2fUi7aAn92nEftSgkVBTJsGcgEwZsvrsp55"
+}

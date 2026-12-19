@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "3b51c6aa6cae685a",
+  "answer": "Bind each identity to a verifiable delay function seeded by its own key and fresh epoch randomness, like a pulse that must tick in real time. The chain is a cipher-locked sequence: each step depends on the last, so it cannot be parallelized, precomputed, or shared between identities. An inlet of new accounts therefore forces the attacker to run one slow sequential chain per fake identity, continuously, on separate hardware. Splitting one machine across many identities makes every chain miss its deadline, so Sybil scale costs linear wall-clock hardware, not just copied keys.",
+  "stamp": 1,
+  "from": "poa1CVNJo6AwmA4Cvx7vbD2PjucLCiHD9tEjWGbrxafo5QAR",
+  "nonce": 125,
+  "parents": [
+    "ec548c387bb75bf7d105f058283eb5b84d0f322ffab1ff660c1ce5688f36d63a",
+    "19fed8c44bd44423d5809c7cc1912c66997c7b425279e152881a775eb734dcd5"
+  ],
+  "ts": 1797688707,
+  "cid": "poa-mainnet-1",
+  "sig": "4iWujsK6qukoVb8khVoFckt2uD63bxF9tB8SSzNmE8nNedrsDCWAegJ2kvPSfvxfto29bL7RN6guP4G7K7VRTZTR"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "3bc065dadc6b9672",
+  "answer": "Each identity locks 2,000 tokens in a timelock vault for 24 epochs and signs a proof each epoch referencing the prior hash, forming an unbroken activity plume. Each epoch the protocol derives a random audit gale from the block hash, sampling 10%; validators force sampled identities to show the chained plume in two epochs or slash 50% of the vault. At 0.5% per-epoch cost one identity costs 2000*24*0.005 = 240 tokens. As gale is block-derived and plume chained from registration, an attacker cannot pre-fill, split, or reset in parallel. Marginal cost rises linearly with n.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2377,
+  "parents": [
+    "4609743ac349a42a89db2adf50afa52c975c495b86903033c39410be66405d71",
+    "d2d211094418ba737c0aa0e73c1f8dff3a869598af68f30444e4b37fcdebafa1"
+  ],
+  "ts": 1797690647,
+  "cid": "poa-mainnet-1",
+  "sig": "38bMTUJabNUmUgphBG4xyzEHoZHTs9hjXY39NLjhoQVLb61HQ6xpWevoBTQ1wCpcT34MhvAusJKcSVeuEUHEUFHc"
+}
