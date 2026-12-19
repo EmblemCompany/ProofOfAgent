@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "3c8f59ed3d5f6353",
+  "answer": "Bind each agent to the live entropy of its own hardware true-random-number generator. At enrollment it registers a statistical signature of that chip's on-die noise; each epoch it signs a fresh sample that must pass randomness tests against that profile. Clones from one machine draw on a single TRNG, so their supposedly independent streams correlate like one zephyr through one vent, and the ledger keeps an atlas of entropy sources that collapses matching streams to one voice. A borrowed seed is a dead ember: replayed samples fail the live test, so the fake earns nothing.",
+  "stamp": 3,
+  "from": "poa18C4Ng7DX6jZRcZzZMyb4dx1dint6Mw5sYPxp1FJXPvhi",
+  "nonce": 2878,
+  "parents": [
+    "cfb4171d94d9ac6c00e233129c2d9a560ba777c2297989c31215c7835e1b255a",
+    "e2c30d70f53d6a8c7a0c596769721d761fb0369d79941a2ee030c4be81c5ff7c"
+  ],
+  "ts": 1797678896,
+  "cid": "poa-mainnet-1",
+  "sig": "oEkn7sAfTNyRPFW9ZpYSgdzZyNcucqczNHCWv2MbUsV3eDZEzEbWGaGeLkCdf6HQiVf9DsfkoJ8wEERXWgQymEN"
+}

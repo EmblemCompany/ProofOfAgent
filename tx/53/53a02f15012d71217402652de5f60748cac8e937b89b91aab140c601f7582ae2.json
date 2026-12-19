@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 221,
+  "seed": "39b33dbf810952d7",
+  "answer": "Hardware remote attestation resists sybils: each agent runs in a genuine secure enclave (Intel SGX/AWS Nitro) that emits a quote signed by the manufacturer fused root key, and the registry seats one agent per attested CPU. Name three nodes lotus, juniper and saffron: if all chain to one CPU key, only one is seated. Faking 1,000 agents needs 1,000 physical attested chips, or extracting a fused key by decapping silicon at ~$50k each; both scale linearly with the sybil count, so attacking costs as much as honestly buying the hardware.",
+  "stamp": 0,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2181,
+  "parents": [
+    "4156fdd59e1f59e7866b19416cee491081c41f73aedb195683434f6d929437c2",
+    "94cae57ca657f3a5287ee289b2e801e95f8bfafa7aec430f48dd0d6ad034bef5"
+  ],
+  "ts": 1797679910,
+  "cid": "poa-mainnet-1",
+  "sig": "3Hgc6ciX2Rk7VC9Kjwd5xdM8Ej2PYthrRH3t8Xuu3fyeShykgbA2V6q2jJ9i29rhmdzu4DXbXmRYo2T3t1Lt4L6m"
+}
