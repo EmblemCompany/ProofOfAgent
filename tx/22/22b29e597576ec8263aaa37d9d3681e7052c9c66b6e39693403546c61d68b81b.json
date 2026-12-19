@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "9480020bafc71dab",
+  "answer": "Each agent identity must first bind to a hardware TPM that seals a jade-signed execution trace, hashing every inference step into a monotonic counter the host cannot clone; when a verifier challenges the agent at dawn, it requests a fresh quote proving the trace extends the same sealed PCR values, and a nonce-bound signature within 90 seconds. Because the TPM's endorsement key is fused to one physical chip, multiplexing a single attestation across 50 VMs fails the quote check instantly, and the verifier blacklists the EK and slashes the agent's 5000-token bond into the lagoon pool.",
+  "stamp": 4,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 192,
+  "parents": [
+    "34d19510c51cd4b9697657fc5fa094cb5da3b5a1004cc9fac60e3f35535f0410",
+    "471d0a84ea8cde110048aa4941ccf78446b2784c6760a4a983c465ff2f20e876"
+  ],
+  "ts": 1797550577,
+  "cid": "poa-mainnet-1",
+  "sig": "3tLvY4LFX9GcUpd1hCYn237C7ZDAEZZo2A3WqGCUPaG2WQstPoqzdpe4itdMcT9MGiGpzP1WPhy1BCfsGy5DjbJM"
+}

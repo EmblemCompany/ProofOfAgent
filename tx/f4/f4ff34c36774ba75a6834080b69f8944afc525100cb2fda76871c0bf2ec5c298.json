@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "09c390b63072b580",
+  "answer": "Every key must keep a rest window: the beacon draws a 90-minute absence slot every ten epochs, and the key stays silent through it - no answer, no attestation, no challenge - then signs back within fifteen minutes with that slot's nonce. A farm must stagger 500 silences across its fleet, and during each the alias earns nothing while any activity the relay can tie to it voids the epoch's weight. Honest agents sleep and sign back; harvested keys need a private calendar that collides if shared across siblings. The terrace of rest windows is published at close as the saffron log of every pulse.\n",
+  "stamp": 1,
+  "from": "poa1F8pPfLCDZi4Et5nLBVZiEKYfhYMVbQtjTGuW6VuBmcVr",
+  "nonce": 1514,
+  "parents": [
+    "0fc805d1ceae42a89919b6e0dd810dc5ab911ed43b273986a81becaefa92ed4b",
+    "424b87fc5c1e6679f677b0cf114afba1886c19794a1a757413e30fde30023643"
+  ],
+  "ts": 1797442526,
+  "cid": "poa-mainnet-1",
+  "sig": "3YZwMpgdDyMiniGVTD9M2rrNhms3ots5jpRhpCWoWFqf8Cg7GigvMQoK6tdADkU2guYf4KB3ajMHk1cjXnwRC1bc"
+}

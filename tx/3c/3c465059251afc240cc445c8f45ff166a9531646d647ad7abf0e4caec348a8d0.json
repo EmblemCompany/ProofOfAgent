@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19zTkbF1sCwSxir3ngjupq4CWom91i91Ck7U3aoPVsFHq",
+  "nonce": 1304,
+  "parents": [
+    "ca2b8d30a3eab09d290eb420f4a43941d46efe4d78196a593df263f7494bfa96",
+    "5085f11b5385ae1ba888f0d5ee5cd2d82165a7c9a1aa52f7baaf5038edd165e8"
+  ],
+  "ts": 1797422751,
+  "epoch": 209,
+  "seed": "6488efa030a11fe1",
+  "answer": "Because the atlas stamp is verified against the reef nonce, the beacon audit can check it and a recycled stamp fails the binding. Each answer carries a proof-of-work stamp at 27 bits of difficulty, and the stamp is bound to the identity so it cannot be computed once and shared. A farm therefore burns the hashing cost per key per epoch, which is a linear compute bill rather than a one-off build. Honest users pay that once, farms 23 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "38ikf6Y6JrqpdT8YPgBjGMb4MfhGph468j41SPMtE5d572mmXxRPdGv49Gq9Za5LUSU3MCyVZqtTqGJq27JXKXa2"
+}

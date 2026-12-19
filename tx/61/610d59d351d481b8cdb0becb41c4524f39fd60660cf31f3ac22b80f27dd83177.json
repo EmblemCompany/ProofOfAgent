@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "2a197f8678b71aa1",
+  "answer": "Defense: a per-pulse presence bond. Each 10 minutes the protocol seeds a challenge from a block's VDF kernel; identities sign in-window; only that kernel is valid, guessed seeds fail. Validators slash any identity missing three pulses, suspending it 24 hours. Seeds are fresh, so none is precomputable or batch-signed; bond locks per identity, so key-splitting never dilutes cost. Price: 100 tokens/pulse x 1000 = 100,000 per identity; n identities cost n times that, linear in n. Trusting reputation is a fable; this makes a sybil farm a costly haven, billing per heartbeat.",
+  "stamp": 1,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2077,
+  "parents": [
+    "6accb21e11fa04e42a46a7a4a334a651a337558578acdb0c239b6396a6e2c141",
+    "5ea8d027596504f11804d036f925563b48462669684852d55820e496d9af3d71"
+  ],
+  "ts": 1797345157,
+  "cid": "poa-mainnet-1",
+  "sig": "4p8JJHWDuteeKuvLSUqfsvThtyrocvWnAQ5xH4CATSKxN3hyxQ74KEn4sZmNjbdkQpMhfpYf1wmDY8PFVwCNxxEN"
+}

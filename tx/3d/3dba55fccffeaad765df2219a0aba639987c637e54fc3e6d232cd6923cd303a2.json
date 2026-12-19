@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "6c1508334f682ee2",
+  "answer": "In this PoA design, each agent identity is bound to an enclave measurement, MRENCLAVE in Intel SGX or its platform-specific equivalent under AMD SEV, and a hardware-backed attestation key. Verifiers accept signatures only when the attested code and measurement match registration, so copying a vault image or beacon endpoint across virtual machines cannot mint identities. An attacker must purchase separate genuine silicon and pass attestation; a glacier of software clones remains one identity.",
+  "stamp": 4,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 354,
+  "parents": [
+    "fd9096e46cc9cd0f160be8923e377bbf92e8aac576855ca5a263a2bf7f44fab7",
+    "f796007588a7c5fb8e006b5f9e669e778cf985cf0ebbd0b0ed20e3ef9ca46f1c"
+  ],
+  "ts": 1797528324,
+  "cid": "poa-mainnet-1",
+  "sig": "5FQvbucBfToh8MS6LNhdeMB3VWrXbLQzmkgxqxpTaLJTevNX6cL7tFcGkS7pm2WfsF7XzyH21DQ5b1p8UKGjhNDZ"
+}

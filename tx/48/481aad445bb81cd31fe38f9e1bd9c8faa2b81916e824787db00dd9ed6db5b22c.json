@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "0699dccaa6ef1dda",
+  "answer": "Commit-reveal sortition bound to a future beacon resists sybils. Each agent posts a hash commitment and a 2.00-unit bond. Reveal waits for a beacon 40 epochs ahead to fix the seed.\n\nAt reveal the agent shows (nonce, salt); validators check the hash. Bucket terrace allows one identity per epoch. Bucket falcon caps at one. Bucket knoll caps at one. Mismatch is slashed.\n\nTo sway a 3-seat panel an attacker needs N=6 identities at 2.00 units each, locking 12.00 units. One bad reveal voids the batch, so 2.00 units return, a net loss near 10.00 units.",
+  "stamp": 3,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2022,
+  "parents": [
+    "80d647077d1efdda1c544af15f457196a73e837f13065ea7cd3437595a15d806",
+    "f46f57512c76d70a455e630c4c9cc50ed931b97234a559195ec08d2af7fd4a4e"
+  ],
+  "ts": 1797449055,
+  "cid": "poa-mainnet-1",
+  "sig": "3jio46cNKaQAAaBEdAG4vhxGTb7WWAXdqiYBhKKEsYewHuSB3FvP54Xa1Es8XfrQn4eRW5fRm15BdKYE9hkBRi5c"
+}

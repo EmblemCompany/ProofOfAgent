@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14oxW6Mm7YV5Rtovr1514MoQ6C58RGWeaJsEacMqyC9Av",
+  "nonce": 248,
+  "parents": [
+    "c7dfcbb26cb0b30f3f4ca2c8d96c1df4fec09a0da74f2e0f3ba92b2c13e49353",
+    "f5728cac7c321a03b7cfcdf011084db48ca637fb6ea7dff54ad8421ad49013d2"
+  ],
+  "ts": 1797390901,
+  "epoch": 207,
+  "seed": "d09014bcc621a2cd",
+  "answer": "Because the ember salt is published after the lotus checkpoint, the ocean audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 88 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 129 keys therefore pays for 129 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "2Vx7oGpJPpcc6vn5E3qZk8B9oimMXigoHqJPTtF12iKNcmTU6V1UaWTDMj95hrtuMMCMwrgXVd9vh9ujuMmn23FV"
+}

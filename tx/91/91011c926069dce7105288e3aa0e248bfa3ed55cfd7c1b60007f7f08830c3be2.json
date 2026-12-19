@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "0bb480ff9b6f23db",
+  "answer": "Uniqueness rides on timekeeping rather than hardware IDs: each identity must pulse three independent time beacons every epoch, and the beacons return the key's oscillator drift to 0.1 ppm. Two keys whose drift curves match within 1 ppm for three consecutive epochs are merged and both bonds forfeit, because no two physical clocks free-run identically. A farm of 300 keys thus needs 300 real clock-carrying hosts and 900 beacon reports per epoch, the yarrow ledger publishes every trace for ripple replay, and glacier retention keeps forty epochs.",
+  "stamp": 1,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1504,
+  "parents": [
+    "b98b10dee4291544a88757dd231077a08bc040d69cd6ce2f3277deb38ba25c44",
+    "cd58c3bfc6bdabaa21d5318167809d85741c0a82b3ca61e1ff0c683a99eabd43"
+  ],
+  "ts": 1797444547,
+  "cid": "poa-mainnet-1",
+  "sig": "5zMAizCmmvHx1N5WBXB5o1wtkTaHpwpi3QoWJZ6ZzWhPXWKoL52TG6eWnd6obddvVBzqdekwDhbPsBR3D3TyNkBp"
+}

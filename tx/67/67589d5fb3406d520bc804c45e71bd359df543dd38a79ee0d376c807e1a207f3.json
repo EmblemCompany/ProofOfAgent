@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "68670231f5c30167",
+  "answer": "A commit-reveal lottery resists sybils. To claim one identity an agent posts a sealed commitment, hash(pubkey + secret nonce) plus a 100-unit deposit, before a random beacon fires; only afterward can it reveal the preimage. Unrevealed or duplicate commitments are slashed. An attacker running 1,000 sybils must lock 1,000 deposits (100,000 units) blind, losing every collision, while an honest agent pays one deposit; the farm pays 1,000x. Each commitment sits as a crystal-indexed hash in a public marble ledger that raven audit nodes replay, so duplication leaves a costly, auditable trail.",
+  "stamp": 0,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2031,
+  "parents": [
+    "4710e55c6072421d9f5e26a7c9e51a9e1c4e547b28c744a7f73da0b46e576f5d",
+    "af87e1d259affad809529a890dfcef296224bce88984e8379a5fe2e8433955d8"
+  ],
+  "ts": 1797483850,
+  "cid": "poa-mainnet-1",
+  "sig": "VCPL5mbwHFKHDfVQGPvqgnyVawgdbE5YxFX8QQHbcQqjP7pp5pX88opgXNyPMCTnjfvc5CGMxpqEooLe5RBfEd1"
+}

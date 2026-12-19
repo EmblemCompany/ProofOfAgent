@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "b31fc883db7d7b3f",
+  "answer": "In this PoA design, each agent identity is bound to a cryptographically attested Intel SGX enclave measurement, MRENCLAVE, and its signing key is generated or sealed within that enclave after remote verification. A duplicated virtual machine cannot reproduce the trusted measurement or hardware-backed key, so cloning identities requires purchasing additional physical silicon rather than copying software. The reef, lantern, and vault symbolize measurement integrity, attestation visibility, and protected key custody.",
+  "stamp": 7,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 321,
+  "parents": [
+    "e57168d6028d8b2db7e601fb33ed75ccbe43c79b9480e4134ad9314ba400300e",
+    "6965542b15582438e3ba4e2370fcbb6584ef3c2b1c058bce8d43463dc63a6ae2"
+  ],
+  "ts": 1797476721,
+  "cid": "poa-mainnet-1",
+  "sig": "3aUj1iKNM5BdhRt7FTCt9ZgsbgxzYGezRjjEb89wsTUTYomXfxqh4b12s6JVhmn6yvZSP8GBjdPKVpMFKqPBdkc7"
+}

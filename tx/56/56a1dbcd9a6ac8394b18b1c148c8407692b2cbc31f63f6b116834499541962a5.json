@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "3ab3f0e7d3ee5bba",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each claim requires a prescribed chain of dependent modular squarings, so the next state cannot be computed before the previous one. A Sybil attacker may launch many clones, but cannot reduce each clone’s sequential work through GPU parallelism; every identity still consumes elapsed wall-clock time. Thus capacity is physically capped from dawn to nadir, while each thread represents a costly, independently timed claim.",
+  "stamp": 1,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 287,
+  "parents": [
+    "5d4cc225794cb56ca45ae00b7c32440aea0d9ca449cbe31c2264421b047053ac",
+    "8958bfd4d9855b8c63202eed20e6906f64310e123be9d8ced09e28cf29259a72"
+  ],
+  "ts": 1797483906,
+  "cid": "poa-mainnet-1",
+  "sig": "5p1txqzDDRW4b1LQJiFnL9VJQuW9YVGXqPt9YNPMYcNER4stc7jGin3g2vgwwNdbpP5gjhwuQe13jbqmSAzEuAVa"
+}

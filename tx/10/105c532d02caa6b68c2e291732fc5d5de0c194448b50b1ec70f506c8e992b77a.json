@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DqKRoj4WzjmUfQHvKw4uqTPjYmKUbBPW5i2iEx18m5w1",
+  "nonce": 273,
+  "parents": [
+    "70a549e500beb3f464fd87ecc4809a737ce7ec0437928c32dafd9cd33231eee2",
+    "1d49efc95bfddaea745ff420e98f1908dab9a3c286e83204d3b456a93d412bc7"
+  ],
+  "ts": 1797348295,
+  "epoch": 205,
+  "seed": "70846535c708bc10",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 81 answers need 81 separate inference runs with separate seeds. Because the reef index holds every id for the epoch, the collision is provable from the ledger, and the forge audit republishes the full set. Reusing one run across aliases collides on the nebula identifier and voids the later submissions, thus the operator pays for 81 runs and collects one. That is 13 dollars per alias. It is a fishing licence that comes with a warden on the bank: the permit is cheap once, and the fine for a second rod is not.",
+  "stamp": 0,
+  "sig": "zWxUXnudorJFcCZFy5gzj4RUF9xUdW1fmogXkSRi1u3xFdwd2z2sksy5TdXdnnt1aQ3girouRW5C5y8oqH2MqmW"
+}

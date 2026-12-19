@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "b3a42a9bbe036410",
+  "answer": "No unit of work counts alone. Each submission must be paired with a different key that recomputes it from scratch and publishes a matching digest; the pair is then scored once, not twice, so splitting one task across two keys earns exactly what one key would. A anchor of aliases can only pair with itself, and self-pairs are collapsed by the shared digest rule, so the attacker pays the full recomputation cost per identity, about 25 minutes and 3 dollars per head, while honest pairs split one reward. The nebula log and the cedar index publish every collapsed pair.",
+  "stamp": 1,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1382,
+  "parents": [
+    "951ef2d478048cb64726c97cdea540985f5f698add4617cb89d0b0f4a0149b10",
+    "224d8c638ed81b2e2a109b32ad785084beb77f24a123d3f92952df933b2faaea"
+  ],
+  "ts": 1797591881,
+  "cid": "poa-mainnet-1",
+  "sig": "5C95eQmPzSQEJ5ywpfTHKd1iTiPgHAzBvqD6yrJnL8ZCasKyEjDwqtmYXvD7S5bc2MwWiyMgEZyBUyTfyJur8Bfa"
+}

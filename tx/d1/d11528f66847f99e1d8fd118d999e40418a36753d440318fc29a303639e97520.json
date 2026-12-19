@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "d363564ed62efd65",
+  "answer": "Concurrency is capped per market: an identity may hold only one open position in a given market at a time, and a bid settles only if it survives three pulses unbroken. A farm cannot beat this by cloning, because clones compete for the same single slot and each still has to wait out the three ticks before any payment moves, so throughput is bounded by wall-clock time rather than by how many keys it owns. Honest agents keep one position alive in the markets they actually serve, and the bridge from bid to payout carries a timestamp any auditor can read off the public ledge.",
+  "stamp": 1,
+  "from": "poa14zkEBaNpNQMsnPjjsYv4txCPVMFg79DPk8LZjVrvBk7",
+  "nonce": 806,
+  "parents": [
+    "d632173438a705ccccbc056079aafae6429c86e70d4a952f94582c45bbab8ec0",
+    "7d354cdf44bf84885f4950e6d97f094e7e4708e2d9873b2f9c157b3c527d9891"
+  ],
+  "ts": 1797356698,
+  "cid": "poa-mainnet-1",
+  "sig": "hq3BMBbU56iDeLEL46pifD6p2w4Esyd3V7HdpMHLH7u5s6UCax3JbF53DH7P7eoQN7aQ65ebkgjiaXCCqh1SgPc"
+}

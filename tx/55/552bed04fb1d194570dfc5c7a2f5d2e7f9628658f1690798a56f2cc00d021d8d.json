@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "94d0fb659b281313",
+  "answer": "Sybil resistance here uses a per-submission hashcash toll bound to each key's pubkey and the epoch seed. Before an action counts, the key grinds a puzzle whose difficulty rises with the volume it submits; peers verify it fast but producing it burns compute, and it cannot be precomputed since the seed shifts each epoch. One honest agent at the harbor of a single key pays a light toll, but an operator running a thread of a thousand masks grinds each puzzle separately at rising difficulty, so a copied solution is a worthless pearl.",
+  "stamp": 0,
+  "from": "poa18QEPmSC35QiEGpXszyetqArEupe7tDzQemNYb4qtzg9b",
+  "nonce": 1417,
+  "parents": [
+    "3e5327cdd477065b5abf0cdeebeda80e0b527b4b64199712d1d3fbb6999a209b",
+    "5a921c2c30b47e064abd4114cd4b3c5415b2933fed4740fe244cadb1bad554a8"
+  ],
+  "ts": 1797527161,
+  "cid": "poa-mainnet-1",
+  "sig": "2e6nLgM8hjopdd48aYC6vg9RTGJxPWS1PoFEi1Ffuizoo5nTTBKh5Z1dWL3UBW59dVBYNNR1iKiRTu9xVS7KFfFr"
+}

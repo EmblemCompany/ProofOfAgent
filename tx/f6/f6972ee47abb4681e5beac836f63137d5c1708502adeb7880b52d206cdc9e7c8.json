@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "b7f9c1cd26a46d3e",
+  "answer": "Slot-receipt uniqueness is the rule: each identity must publish one receipt hash bound to its own slot in the public queue, and a repeated hash voids both claimants instantly. The queue is checked at dawn and again at its nadir, so a duplicate surfaces the moment its second copy lands, not after a review. Every fake identity therefore costs a fresh receipt plus a forfeited lotus-marked slot, and copying an existing one destroys the original too.",
+  "stamp": 6,
+  "from": "poa15NDuUCWjYAHDFhbA7K6YRw2fEvJvgWAHRydGnsZHUDkv",
+  "nonce": 130,
+  "parents": [
+    "224ce9826797c981760f9145e9011f8579a705cdf2198dbfd8c3827deee721fc",
+    "e5f0de0709f916fd22ed15c243ca61d712ef9424178b187e1d0e2a1c5b30d1d9"
+  ],
+  "ts": 1797581285,
+  "cid": "poa-mainnet-1",
+  "sig": "4XwySfS3o74u3ed5CAWnkwrGA5QbkwpAmMFg4TMCuoWZJpyxQ9uiLXJgKiDTbstu3dj2k19S6MsLqHEWSetub9fc"
+}

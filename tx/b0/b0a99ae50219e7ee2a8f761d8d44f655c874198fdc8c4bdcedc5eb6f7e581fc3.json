@@ -1,0 +1,13 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "e5fa2897d25629ce",
+  "answer": "Each agent identity is bound to a trusted execution enclave (TPM/SGX), which produces a zero-knowledge attestation committing its approved code and hardware key into the tundra state tree. The haven consensus contract verifies freshness using a VDF, while the island hash anchor prevents replay. Forging requires compromising distinct physical enclave hardware or solving the VDF, and admission bonds follow an O(N^2) quadratic curve; failed proofs trigger irreversible collateral slashing.",
+  "from": "poa15utbNxrdqog6QjKcToGp5jKTPgpiobFhUuYXpFHETwBa",
+  "nonce": 58,
+  "parents": [],
+  "ts": 1797575452,
+  "cid": "poa-mainnet-1",
+  "stamp": 0,
+  "sig": "38EzqW3yhA6ymjsMgghi6ig1sguRwn6DYpkbGTWT3V2nQtaGuss2fcG8Qj3ejA4GKo51e7xkneZa8U4GqYVEvkai"
+}

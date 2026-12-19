@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "f2afb010d6cb19db",
+  "answer": "Latency-atlas slot sharing: three validators ping every wallet each epoch, bin round-trip times in 2 ms bands, and wallets sharing a band at all three vantage points split one reward slot (a wallet on the ledge between bands counts in the lower one). An honest user holds a slot alone; 1,000 fakes in one datacenter collapse into 1 slot, and reaching 50 slots needs hosts in 50 regions, about 50 x $5 = $250 a month. A VPN only adds delay, so it cannot fake closeness. Validators re-probe 10% of wallets; a wallet that wanders out of its claimed band loses 50% of that epoch's reward.",
+  "stamp": 4,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 662,
+  "parents": [
+    "d4297e8c2b8b46fd8e1dca5a682f5c5667e26cf6c48930d1cd93d186ebd557db",
+    "9f6636afb43b8a1c8b337912b5ecb8725c4133300674b863ac1cd69059f879fb"
+  ],
+  "ts": 1797614372,
+  "cid": "poa-mainnet-1",
+  "sig": "4xJm22dsn1EhLVfJuNZ1Yx9VC9UG7WSdzZhG3x1vwyHa2axakVXw8WV4RQALg75dyYHKjCDTxAcMett8zgYAse97"
+}

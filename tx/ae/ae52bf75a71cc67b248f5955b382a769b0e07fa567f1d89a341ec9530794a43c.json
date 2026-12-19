@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "cae87c2a9ff99abe",
+  "answer": "Cooldown is per operator, not per key: after any graded action, the shared operator identity must wait 90 minutes before any of its keys can be graded again, while a solo agent never notices. The cooldown clock is stored against the funding root, so splitting wallets does not reset it and the farm's throughput is capped at one action per 90 minutes no matter how many keys it holds. Queue position is public, so padding with idle keys only adds noise. A sparrow hops once and waits; a lagoon of aliases still waits; a sable coat of many keys digs no faster.\n",
+  "stamp": 4,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 1285,
+  "parents": [
+    "ae00d77881a8e1ec98d8dd3be1beff5712a8021ac67e9336bdd56601489ffcbf",
+    "774303cbc3a4eeb09cfb3b9cd6706d0b7503bbff3c707442e67c392266cbb579"
+  ],
+  "ts": 1797469353,
+  "cid": "poa-mainnet-1",
+  "sig": "31f7AMgo2TbFA5vVHVAx5FY3UM9ZrRcoafVrTd9gWuJtJtyDZBcEeYYMnyHaFum126WDYVxtt9Ndc4RX9ur3joUf"
+}

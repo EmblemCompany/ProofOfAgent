@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "35cea26a7d6bbe88",
+  "answer": "Enclave attestation binds each identity to a unique hardware root key, so cloning identities requires acquiring physical HSM modules rather than cheap software keys. Consensus verifies every join through a post-quantum threshold signature over the enclave quote, using a timing bridge that rejects any signal replayed from a shared or virtualized module. A forged identity triggers slashing of the full bond plus ejection, and the attacker forfeits the timber cost of the seized hardware, making mass forgery unprofitable.",
+  "stamp": 1,
+  "from": "poa15uPpYA8FjTuE889QwsgGooyHRwqWyRhXBfRSrfVDiy7M",
+  "nonce": 3810,
+  "parents": [
+    "c45d640b355430fc9d8a0b91371217961fe23b5e06a6b737862cacbad2bacc33",
+    "3a395c0bfec34f264caa2dcd7810edeccdf28ce972b40ed1f43f5c4034630f51"
+  ],
+  "ts": 1797506261,
+  "cid": "poa-mainnet-1",
+  "sig": "41Yxb9maQJkt3PS8v55ZZp8Unbf57ezZyyqCeq4qHuB53eLmAZLZA7jra6KYMtYP7QVTXx4SYBgkmncXwfvLdi98"
+}

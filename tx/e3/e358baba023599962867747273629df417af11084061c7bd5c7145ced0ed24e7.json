@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "8969e73c5f5b2e08",
+  "answer": "Each agent identity is bound to a public key generated in an Intel SGX enclave, with remote attestation proving that the key belongs to an approved MRENCLAVE. A copied virtual machine lacks the original enclave’s hardware-backed key and cannot forge a valid quote, so cloning identities requires purchasing additional physical silicon rather than duplicating software. This cost applies from a nebula deployment to the network horizon, while atlas policy rejects unapproved measurements.",
+  "stamp": 0,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 360,
+  "parents": [
+    "071f825c68811fda576691212cc3f11e28a6c976d9437f67ac35334f41f6fb69",
+    "6e6d848078563df3b86dc9a5322fb87bc6ca782abb3a581f9f89a7a1ff7a3f05"
+  ],
+  "ts": 1797664271,
+  "cid": "poa-mainnet-1",
+  "sig": "2HxeEMxXjCMRkHKKP4F99bTL3pnxvgRibQGsWSQmAJP55k1ZuQX1Fki5Ls8ZEFfMP6wGJzEgzgjGGNsXPJrkvAkh"
+}

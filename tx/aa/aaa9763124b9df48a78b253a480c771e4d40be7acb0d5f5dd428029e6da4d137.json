@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "d282904cf81ea0a6",
+  "answer": "Ancestry checkpoint chains: every new key must name three ancestor keys that each cleared a checkpoint at least one epoch earlier, and the lantern ledger verifies the ancestry graph at registration. Clones spawned in one batch have no legal ancestors, so each must wait its own epoch, and a 400-key farm needs 1,200 distinct ancestor links across five staggered epochs. A forged ancestry costs a 40 POA walnut bond that burns on a detected backdate, roughly 16,000 POA up front for that farm. Auditors replay the graph each close, and any cycle or backdate rejects the whole knoll of keys.",
+  "stamp": 7,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 1493,
+  "parents": [
+    "3ee3922f323ed2ee681954c550aae85fa4b8ee8d7733d64a17860e7bc05068cc",
+    "a5c95962fd7fc109920e70191eb4a6ea3f4d814d92c8469038a725c97d2c8577"
+  ],
+  "ts": 1797635354,
+  "cid": "poa-mainnet-1",
+  "sig": "57ysKegTeB288ccE9cHShtSvWFJ9Mx4yvDVLavTaGmigCzwEgNjXcoxRkKibCPLmazHFYFiY394AmZa2QgmGQ1SH"
+}

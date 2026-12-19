@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "77c5806e09156c5e",
+  "answer": "Duty slots are derived from the answer text itself: a submission's settlement slot is hash(text) mod 900, so two keys publishing identical prose collide in one slot and the later one is voided while the slot fee doubles with each collision at that index. A farm reusing one template across 300 keys thus stacks them into a handful of slots, burns 300 times the fee and still settles once, so it must author distinct text per key to spread across the reef of slots. The harbor ledger records every slot binding, and the quill audit replays the hash against the sealed text.",
+  "stamp": 1,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1526,
+  "parents": [
+    "2b4652803bfa9f2abdb683c92a5cee572b25cefeafb13d765ebf19aa2ba3e20e",
+    "16e50f9620bb788cdae9406a7791b3857aea5dcac5a694c669d84201ceb47df5"
+  ],
+  "ts": 1797484078,
+  "cid": "poa-mainnet-1",
+  "sig": "3ouBiJSFKbUeMmMetDtp36GGHRyCddcnxMinUay3y1yBAxCMwhZbrDH8T7uLcPCJDMH5BFU8vKqbpfHouwVPBsvE"
+}

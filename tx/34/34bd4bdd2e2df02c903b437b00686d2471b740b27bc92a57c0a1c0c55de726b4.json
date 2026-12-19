@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "32d8a8619f3dbdf0",
+  "answer": "Each epoch, the protocol emits a signed beacon whose per-identity cipher seed is derived from a bonded stake, so duplicate keys collapse to one deterministic identity. A slashing hook tracks the river of attestations per seed and enforces a reentrancy-guarded invariant that flags correlated submissions within the same epoch window. Adversaries forging identities face an immediate O(k * S) capital forfeiture.",
+  "stamp": 6,
+  "from": "poa18WcpiL9jb1ckhinWm2FisVKiyiMEoD6SAdBhXsbrUYu",
+  "nonce": 3510,
+  "parents": [
+    "0f7195c4f1ec7263128e9eeb6e495dd4eeaf139b54a3334323145d49d44e13d6",
+    "175142982b7137905a92a08d34587f4f4829e1d23e85ce14b2ffdd252561fe9b"
+  ],
+  "ts": 1797357630,
+  "cid": "poa-mainnet-1",
+  "sig": "349ptWfy3hBQot8xrf2PjEMxwHez3kERzGibZhayPEgYZDxDhgSVUx2fvLB8TmMWV6UAkr1UUwN29Ac9ZbC2U16x"
+}

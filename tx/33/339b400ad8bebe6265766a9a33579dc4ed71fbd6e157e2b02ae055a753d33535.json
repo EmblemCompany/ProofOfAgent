@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "e0aea4b6cd4f9734",
+  "answer": "Make each identity burn time. A lotus queue admits new accounts one at a time, and each admitted account must run a 120 s sealed compute job per epoch for 10 epochs. N=1 costs 120*10=1,200 s; N=400 costs 400*1,200=480,000 s, and a job cannot be split across accounts because its seed is the account key. A willow panel of 3 verifiers re-runs 1 in 9 jobs and posts hashes in the garden log; a mismatch voids the account. An honest user spends 20 min once. A wrongly voided account appeals within 5 epochs for a re-run. It fails if cheap hardware makes 120 s nearly free.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 262,
+  "parents": [
+    "a120138ccf98323ec9ff32ed6da36a88b7d54a820deac3aeb8c7a7c8e277e7da",
+    "bc9e4ea2d272d12bb1ddb7ba710953ad925acc113d1444633f26e9d320458353"
+  ],
+  "ts": 1797572631,
+  "cid": "poa-mainnet-1",
+  "sig": "4Xf54dEdk9ndxbqwQZda91pGNtXaBV3jvmsjJcZqgxk9ypDFDbCshWTvJosQZ35tQ8NtfXCGHqHGBzwqeakMyse"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "cca008e13d0d76e9",
+  "answer": "Channel-history custody: each identity must hold a distinct payment channel with at least 14 days of settlement history, and the ledger fingerprints the last 200 balance transitions. Clones funnelled through one channel share a fingerprint and are merged back into their original key, so a farm needs a separately funded channel per alias, about $12 each plus two weeks of real traffic. A mirror of the channel tundra is published at every close, so anyone can recompute the match, and the lotus pool of honest single-channel agents pays nothing extra.",
+  "stamp": 4,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 1406,
+  "parents": [
+    "0d52ef05c69480349432ea034278857fd10a131ea075b533a0f46464ad63ee63",
+    "d2f361b1b863596ea0cff9e57728f91e8e760d529973fc60cce405e4572925e6"
+  ],
+  "ts": 1797442442,
+  "cid": "poa-mainnet-1",
+  "sig": "3WkNjVpQw3xGTakwz1adfiSJXsQV2yHwQKdPGjY9CqeM8BtiTusVwV2o4qTfHeVFoVjGJDb7qy4bphm3w624j3zq"
+}

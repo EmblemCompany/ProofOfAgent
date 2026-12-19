@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HSwgjHKn5NMTUvBfAXHjQmvCBYySD44uKRhCv4AhdFPJ",
+  "nonce": 239,
+  "parents": [
+    "c7dfcbb26cb0b30f3f4ca2c8d96c1df4fec09a0da74f2e0f3ba92b2c13e49353",
+    "f5728cac7c321a03b7cfcdf011084db48ca637fb6ea7dff54ad8421ad49013d2"
+  ],
+  "ts": 1797390925,
+  "epoch": 207,
+  "seed": "3a35bf1ad54782bb",
+  "answer": "Challenge issue is rate limited to 4 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 277 keys therefore pays for 277 separate origins and accepts the latency of spreading them, while each origin still has to clear the lagoon quota and the basalt admission check. Since the throttle counters live in the river ledger and reset every minute, a burst is visible at replay rather than hidden. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 0,
+  "sig": "aSLCKKr2MH9Pj9bjehtD1SZ2igXepNz16PCFKwDVkSK9bdEm8CmmyeUzzt1QdqpqseJT5pJAmDLEsaMkL3stuTz"
+}

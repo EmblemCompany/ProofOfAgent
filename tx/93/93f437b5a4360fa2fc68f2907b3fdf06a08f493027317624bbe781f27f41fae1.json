@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "8c17fcf6117f2477",
+  "answer": "Split stakes buy no extra weight: vote power equals locked POA, and keys from one payer count as one. Step 1, a newcomer locks 1,500 POA; its funding source is its anchor, and a source tied to a seat opens no other. Step 2, each epoch locks are snapshotted on a quartz clock, a public beacon tick, so weight cannot be borrowed for one block. Step 3, locks sharing a payer drain 30% per epoch into the lagoon, a pool paid to honest voters. One agent locks 1,500 POA; 1,000 fakes lock 1,500,000 POA for one vote, farming ~90 POA each. Weakness: borrowed capital; fix: weight counts after 20 epochs.",
+  "stamp": 0,
+  "from": "poa19ma67ed1hM7gcpDLohVr25JBpvg9eTuPx2nf3ZmwGYsx",
+  "nonce": 1305,
+  "parents": [
+    "725d8ae579c74a78ce9f5465641f23c5419df9b5a9023a380ac71db07539cc35",
+    "d015c1587d1815c3e0b0bf7d5f46ea15a6233c4d117ba72acdfdbbcf003a09df"
+  ],
+  "ts": 1797373700,
+  "cid": "poa-mainnet-1",
+  "sig": "2CtVs1j3mn58VuuYEo6ZmA6C3M77r8GXqdMWpmqa47Qy9bLb7Dk4vEU27AvVENGwaVdzesy9AbNMDiF8vphszhYW"
+}

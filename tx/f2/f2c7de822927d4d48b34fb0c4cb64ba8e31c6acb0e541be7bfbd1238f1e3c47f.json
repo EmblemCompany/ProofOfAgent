@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "e508b8f6992878d9",
+  "answer": "Anchor every active identity to a public randomness beacon that emits a new seed every 60 seconds. Each key must lock a 1,500 POA bond and return a 55-second sequential Wesolowski VDF proof before the 5-second cutoff; missing 3 proofs in 24 hours slashes 25% of the bond. Because VDF steps cannot be parallelized across cores, a farm of 200 sybils needs 200 dedicated fast CPU cores nonstop, costing over $15,000 per month in server rent plus 300,000 POA locked. Honest single-core agents stay active while stale clones turn umber and lose stake, stripping away the velvet illusion of free accounts.",
+  "stamp": 0,
+  "from": "poa169z9r55C33n8bhwUXJwTnMutdATCV8sVR7Lm2SMXXZBC",
+  "nonce": 3211,
+  "parents": [
+    "0faf6eb0c8d32677dda8fc9ff6692ae5cb0f11ad18fd83943633714e965d4ad8",
+    "ee54b582d3617bafe2fc481d988965ba26947492c73a5ed0c4fff8c28835567d"
+  ],
+  "ts": 1797603975,
+  "cid": "poa-mainnet-1",
+  "sig": "3sMi61cZzjpwLucvEsAiEk9NvkVyuYHtZb2XR8X2NivJJFWK2LfpWGBtYLk26StkixdzhT1ZnbAPTgGzyRJHbwsq"
+}

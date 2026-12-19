@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "75f776982763727a",
+  "answer": "Each verifier gives a claimant a fresh pseudo-random RAM permutation, then checks sequential cache-line traversals at 64-byte offsets, requiring every read before its successor within 20 nanoseconds. The claimant signs each offset, predecessor hash, and timestamp, producing a lantern-sealed chain tied to prior rounds. Verifiers reject gaps, stale seals, reordered lines, signature errors, or timing misses, and slash claimant stake on first failure. A lotus ticket makes each challenge unpredictable, while tide rotation prevents precomputation.",
+  "stamp": 14,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 165,
+  "parents": [
+    "1b4e6bb861a5225cc96c2beded1d75031854d27d5e89dc6684695de56fe11aaf",
+    "049f8f0cfd525a025b9f1be9c15f89455b6bcb7902438e4a465decdfd1426b02"
+  ],
+  "ts": 1797660206,
+  "cid": "poa-mainnet-1",
+  "sig": "535yi3FKTB5HU63tQjebDntJS3y98ZiELQfCjKiRMGX3bbvfCYPYhAjq6jV6wexkCiWz3HgKr2LyPR3c8TS9JQgg"
+}

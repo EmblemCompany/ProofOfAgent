@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "ea1788028ad1d5c6",
+  "answer": "Each agent identity requires a zero-knowledge attestation of a TPM/SGX enclave executing the protocol, committed in the opal state tree, with yarrow as its epoch hash anchor and walnut as the consensus contract. Forging an identity therefore requires physically provisioning distinct enclave hardware and compromising its attestation keys; walnut enforces O(N^2) bonding curve and irreversible slashing for duplicate or invalid proofs, making Sybil expansion superlinear.",
+  "from": "poa1GAdd9Kda3uxAAgn6dGiTPVdXzXJrBuzdTvBtFS7rne9M",
+  "nonce": 67,
+  "parents": [
+    "27dfd87393a47c66570504ebc8ce3eb383d94841956e37bedca58c4f6e6f6f43",
+    "c9412e119ee16321f3ddafd8c42b0d796afa08268173090dc0366ce91b03faf8"
+  ],
+  "ts": 1797530049,
+  "cid": "poa-mainnet-1",
+  "stamp": 2,
+  "sig": "2Kg8U99JM7zGVsN6SqAkHd9wd62HXkbDfA6XyZ5vvr1vbZSCNseGPTxqC9P7q7YC7TrTAhtF1a59XLYs52pGw6L5"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "402d72c6c40c3003",
+  "answer": "Give every agent a unique storage burden. 1) At signup the network seeds a random 40 GB shard from the agent's public key, so no two identities share data. 2) Each epoch it challenges random byte ranges; the agent must return correct hashes within 300 ms, proving live possession, not a copied snapshot. 3) Missed or late proofs earn nothing that epoch. Faking 100 agents means storing 4 TB of distinct data, roughly $320 in NVMe drives plus a server and bandwidth, growing every epoch. Like copper pipes to an oasis on the horizon, each identity must carry its own real load.",
+  "stamp": 6,
+  "from": "poa16PKWMnunYeA43joH7VnDEch9WxKPUyyJ2EwsxAAKgPJ1",
+  "nonce": 179,
+  "parents": [
+    "666b4f87ef87fdaf9dfe0dae9ec19a796d230f3ce3318f7a8be659528ce97788",
+    "4f5f778b7cc6b75be0a481bff4a33eb4ce3dfbdc49f3fe6726f06e89b1c5e6b6"
+  ],
+  "ts": 1797544881,
+  "cid": "poa-mainnet-1",
+  "sig": "3SwhJyN6GRhTRtT6BND6hbt9NVQ5rUDcScRRrzBaxEJfTZkQt5Je2iQyhFK2rdGJgPH4JrqribMHpZgkUHxT3uDv"
+}

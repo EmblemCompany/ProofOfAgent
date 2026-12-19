@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "cb4a3103cb3da8f0",
+  "answer": "Issue each participant one credential, and have every epoch action publish a nullifier from that credential and the epoch number. A second identity built from the same credential repeats the nullifier, so the ledger rejects it as a reuse, not a new voice. Honest participants hold one credential and act once per epoch without revealing their history. The bridge into the ledger checks each nullifier, a prism separates repeats, and the glacier record keeps them. We estimate nullifier checks cost little, while getting many distinct credentials costs a farm real effort.",
+  "stamp": 2,
+  "from": "poa1DsvbugHjZzzT2FzHSyYaSkcj3YEa7Ad5Bvh4uZBHRSYk",
+  "nonce": 2112,
+  "parents": [
+    "011dc2fcb417514ae7faae2e14d0e5c091d6aace7a1ad1d72d52ea583e6c889c",
+    "23b9a59686868a4010aee7a1b94f162aaabeb89bca4174f17e6772e6f54f0cbe"
+  ],
+  "ts": 1797626162,
+  "cid": "poa-mainnet-1",
+  "sig": "mpp5kpP5WmhQEPKsWrBTR16bQgMzuKso5iw4hpMzyLvFDPrYNLtEZpxfYkDNemycpJCRfWJioFTfEYWiViiqCry"
+}

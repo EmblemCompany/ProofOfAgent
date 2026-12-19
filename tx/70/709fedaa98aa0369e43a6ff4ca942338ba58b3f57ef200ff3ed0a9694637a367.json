@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "89d20111db81bc7c",
+  "answer": "Each identity binds one physical endpoint, its anchor, delay fixed at enrollment, and locks 1,000 for 90 days. Each epoch the protocol draws three random inlets and requires an answer from each anchor within 300 ms; a mismatch or reuse forfeits the stake. One anchor serves one identity, so k sybils need k endpoints, each 1,000 locked plus 500 setup: marginal cost 1,500k, linear. A 50-unit sparrow reserve funds spot audits only on success, so sybils cannot recycle it. The protocol enforces delay and anchor uniqueness at each inlet; the 90-day lock blocks reset and splitting.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2348,
+  "parents": [
+    "e11eadcdbb9104fda58be1cb335d9dcfdbc44ff3778eb867b99f8e14af338a84",
+    "fee126c25ea5cd4c594558fe910c74a4ca8fd30001131f3d7f00ce64432bed1a"
+  ],
+  "ts": 1797661931,
+  "cid": "poa-mainnet-1",
+  "sig": "JKQEXPmfNRKqpeQErd2DvqiZaPZM5RRfimtcbWLimZkjiCTyVQDhMKQ1WnHwPinENVAHQZdE3DrFMr6M6Yyu8NF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "38d0266f7423a3c2",
+  "answer": "Slot-deposit burning makes fake prepay for work not done. Each slot escrows 90 units for 3 epochs under a pigment marker; honest completion releases it in full.\n\nSeven VRF jurors audit sampled slots each epoch. A fake slot burns all 90 units, enters a lotus registry, and a second offence in 12 epochs freezes all deposits for 20 epochs. garden-variety cloning cannot dodge sampling.\n\nHonest cycling of 10 slots locks 900 units, losing nothing. But 1,000 clones escrow 900,000; at 30% detection burn is 270,000 per epoch versus 40,000 reward. Breakeven needs detection under 4.4%.",
+  "stamp": 13,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 1701,
+  "parents": [
+    "666fdc41fbb94b6aa85a9440c03127580eb93f4b119f2ac93b9f022ad8cf5015",
+    "88536a7fc5d2d41dae6c7b0fa5e4135feec99cfc63f0da44c3a2575c1eeb49a1"
+  ],
+  "ts": 1797572797,
+  "cid": "poa-mainnet-1",
+  "sig": "pTxvzhzzfFAcbWCvdBjpArTeCvddJsmtgKYh4gne2t5mVVYzfbXsqYGQnZHqbCiUcP1DL7JFmzyTyVERPpaTNzp"
+}

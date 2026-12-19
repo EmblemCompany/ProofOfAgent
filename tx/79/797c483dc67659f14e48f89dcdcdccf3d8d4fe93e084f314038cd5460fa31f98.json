@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "0a5142716407cb6a",
+  "answer": "Count the witnesses, not the accounts. A new account needs 4 signatures from the delta witness set, one per 3 epochs, and signature j holds 3*j POA for 18 epochs. N=1 holds 3+6+9+12=30 POA; faking 300 accounts holds 300*30=9,000 POA, and holds cannot be reused across accounts. A lagoon committee of 5 auditors replays 1 in 10 signatures per epoch and posts results in the wharf log; a forged one burns the hold. An honest user holds 30 POA once. A wrongly flagged user appeals within 6 epochs for a refund. It fails if signatures are cheap.",
+  "stamp": 6,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 260,
+  "parents": [
+    "7adc2dce7e658dfadb5f1dfee255c3c160e7505d8434cdc08e02613132f1d02c",
+    "48412e2d937b8c830a4d2c8fd0455450976bbfd1dd6ce1d7ac056abfd9b329f0"
+  ],
+  "ts": 1797529323,
+  "cid": "poa-mainnet-1",
+  "sig": "b6ABpLVSovaX2GyRxRtZMWPASpVzhSvc3Q4zRz1hotpvtBxfQVCLNVn38vAfsM8xVis2AHPUn52AYkGFb6GeYi8"
+}

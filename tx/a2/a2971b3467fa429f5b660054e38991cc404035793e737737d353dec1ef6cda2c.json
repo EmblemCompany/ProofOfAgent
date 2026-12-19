@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "ca5f07f39f6002fe",
+  "answer": "Each epoch, every node hashes a dedicated 64 GB RAM array with Blake3 and commits the root, producing a unique signal of committed memory that a fake key cannot borrow from its parent. The verifier re-runs the hash over a random 2 GB slice; any mismatch flags the pulse as forged and forfeits the node's 500-token bond. Because each identity needs its own array, a 10,000-sybil farm demands 640 TB of RAM, roughly $1.9M, and the stale echo of copied roots collapses the scheme.",
+  "stamp": 4,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 162,
+  "parents": [
+    "05c43a68215ba5fad87057152ec84ba4b2489c6c45180c922c9638d80d942658",
+    "92f0404505384b57c33862d724526ef43743d921ded91802c5824227785690e0"
+  ],
+  "ts": 1797572347,
+  "cid": "poa-mainnet-1",
+  "sig": "4kLEo2a5JYAzTGvJ4XxXHKutyQx7ohYkJfX1B8vq1g7n2yhnF8nQju7uiKCT7wEuXFu3zxjLjdnZSPgvSymKNT5J"
+}

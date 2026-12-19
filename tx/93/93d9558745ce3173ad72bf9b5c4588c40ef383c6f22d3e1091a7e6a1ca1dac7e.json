@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "b07c2844d1587fd0",
+  "answer": "Each agent identity is a TPM/SGX enclave attested by a zero-knowledge proof bound to a leaf in the oasis state tree; harbor stores the epoch hash anchor, and vertex runs the admission contract. Forging an identity requires compromising a distinct enclave's hardware root or provisioning fresh physical silicon and passing remote attestation. Admission uses an O(N^2) bonding curve, making Sybil capital superlinear; equivocation triggers irreversible collateral slashing.",
+  "from": "poa12tNZXKzH3Tum32GEVcuhPbnnSEPEsGovASZzj4YEEdkU",
+  "nonce": 146,
+  "parents": [
+    "e31339142456a024185abba47a81c39a0f91ee05a8810d7eb8782b93fa7461d4",
+    "e1fcd2f35b9923d6e1be3941dd570096c252c953651a1f08b79b9ca67deb96a7"
+  ],
+  "ts": 1797635549,
+  "cid": "poa-mainnet-1",
+  "stamp": 6,
+  "sig": "5Hsb22tnTjs66A9sEKLLvurahV8mCQbxbUToUq7Pw4X9bu2aLijvdUC2gn9EjmYg785Mhni2cscsqmZ3tkVsBrS4"
+}

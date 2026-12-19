@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "e8619924c946c378",
+  "answer": "In this PoA design, each agent identity is cryptographically bound to an SGX enclave’s measured code and configuration, represented by its MRENCLAVE and validated through remote attestation. A copied virtual machine cannot reproduce that measurement or the enclave’s non-exportable hardware-backed key, so creating another valid identity requires provisioning separate genuine TEE silicon rather than duplicating software. The cipher, falcon, and violet labels confer no authority without attestation.",
+  "stamp": 2,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 353,
+  "parents": [
+    "2de911605327f4e5970ccde959dff2cb02ac0e5804dc2cc80cc5998b64bb4a42",
+    "72b5e50394556bcdc813ce9df6e99b3fc79496b13dfb0e8949cebd20631b53a2"
+  ],
+  "ts": 1797592583,
+  "cid": "poa-mainnet-1",
+  "sig": "5TGkgfQeUZ9SNQfeMboGHLSazEpRKyKNpgvdqA28vAFU3yGZiRyed7RWwibdzpFsTFpeUNCUno5c6TVw8pNLZjoj"
+}

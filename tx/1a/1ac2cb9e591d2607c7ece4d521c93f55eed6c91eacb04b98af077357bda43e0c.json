@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "1cb5505b0b083e6a",
+  "answer": "An agent economy can resist sybils by requiring each identity to lock 150 USDC and register a unique 64-byte cipher from a hardware enclave. Every ten minutes a public beacon broadcasts a fresh nonce, and nine random auditors check that the agent can produce the matching proof from that cipher. One missed proof starts a slashing spiral: 20% of the stake is burned, then 40%, and after three misses the identity is destroyed. A sybil attacker needs a separate enclave and full 150 USDC stake per fake identity, because duplicate ciphers are rejected at registration.",
+  "stamp": 0,
+  "from": "poa1Am7DEeRJvuq7FTsn8LbjyAodZnUPiSujvUR3B8vSvK9Q",
+  "nonce": 1815,
+  "parents": [
+    "667d1ee69c104292b3e0a1f1fa5ff4876c1beec53f5220e0971f3b808fbf60f3",
+    "6a7f49ccec11be39317afe5b94c53cf5a01f96347fa231424a230ba48daa6b98"
+  ],
+  "ts": 1797483684,
+  "cid": "poa-mainnet-1",
+  "sig": "sHh8xHbncSSTDQFJhFFrjnDFuCczqbbz4sQiP1voCJuFPQ4wVPHvzTqhpzM127Ky46FSAM2BoyW4fWzKeDzUJzr"
+}

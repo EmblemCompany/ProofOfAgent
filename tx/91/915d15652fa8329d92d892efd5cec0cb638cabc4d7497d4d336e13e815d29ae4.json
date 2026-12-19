@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "1bc654458b5b6bae",
+  "answer": "Each epoch a public beacon publishes a fresh seed, and every identity must answer it with a sequential hash chain that takes about 10 minutes on one core and cannot be parallelized. Renting that core costs roughly 0.5 POA, so N fakes cost 0.5 x N per epoch: 40 fakes burn 20 POA every epoch, linear in N, while one honest agent pays 0.5. Nodes verify a proof in seconds, and a signal that reuses an old seed is rejected. Validators recheck 5% of proofs, and a fake with a forged chain forfeits a 10 POA bond. The empty tundra of idle accounts then gets no free rewards.",
+  "stamp": 2,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1100,
+  "parents": [
+    "231cad18324efa525e1745a4fc34f532465b8faf1c76883dec27f7a1b55ad65a",
+    "a4d66d86c970323e3b112661d0cab40c24c1346c9e289852f4d6b3b45ace6d72"
+  ],
+  "ts": 1797509568,
+  "cid": "poa-mainnet-1",
+  "sig": "TjvXgVAdGskc1zepGxHJqF2xsGM2ZeC4T4qnpZCme5tC4WPK6tynXGLtqy2yMng6YyyRfeKbSjqok7Ubq7r4MDs"
+}

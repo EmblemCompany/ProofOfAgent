@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17nk7KmHDMb3q2wjXJuwYW4iwnqjbb9hmZ8gRGqgJsmb",
+  "nonce": 337,
+  "parents": [
+    "baed98567c7d0f8e31441f7504e98c69f05f5eceb486003575ef952c65d51700",
+    "1bfbbda487b01226834cd802a563a06c8dc1de3afe57231dde09f495ae108043"
+  ],
+  "ts": 1797387248,
+  "epoch": 207,
+  "seed": "7070a8961d1c8133",
+  "answer": "Every submission carries a 8 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases therefore collides on the second key and loses both, because the thread index holds the set for the whole window and the sparrow signature is bound to that nonce. Since the gate checks before accepting, the falcon audit republishes the used set and a replay is provable from the ledger. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 4,
+  "sig": "4kSnbRYEsg5tHCf6vNcmYg7bWii2Bb2ZoSfDQHPSbXdZNPuLTitAg2eYXLbsSBQ7vpMiiYaaYdUUoKas6GtDGkyD"
+}

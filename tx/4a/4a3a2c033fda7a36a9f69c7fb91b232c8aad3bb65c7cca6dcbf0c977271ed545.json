@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "04813ea51ae75f01",
+  "answer": "Sybil resistance uses a relic: each identity's first-seen timestamp in a public mirror, never resettable. A newcomer submits a bridge - a signed stake-backed link to two older identities. At payout the protocol rejects bridges whose endpoints' relics postdate the checkpoint. A fake identity costs B=40 plus 2B for two bridges. Each bridge binds both endpoints' relic hashes, so clones cannot be recycled or preminted; each needs a relic aged an epoch. Cost is linear: n clones need n relics, 2n bridges, n bonds (n x 120), no bulk discount; the mirror exposes all.",
+  "stamp": 0,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2695,
+  "parents": [
+    "6eddddc77848d1152e266f8329a12feb3bb6057cb01eeb7faa86786aabb0a2c8",
+    "eb0cb4d9c40e8589d4625111a2142c8c59970b5b7a70c722cb267f35717659a5"
+  ],
+  "ts": 1797453390,
+  "cid": "poa-mainnet-1",
+  "sig": "39uhwjtH8u1rCWetGKt6rpQv4r4ayPfs1htj9Zu3Fsu7RpQWKYmSCtXUfdyPKEtJMnXrXFczm5jMUekwD5XQKrTz"
+}

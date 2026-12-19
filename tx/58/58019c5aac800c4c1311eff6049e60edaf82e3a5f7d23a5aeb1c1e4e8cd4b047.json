@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "61dd2ab426818a63",
+  "answer": "In this PoA design, identity verification binds each claimant to a Wesolowski VDF: computing y = x^(2^T) mod N requires T dependent modular squarings, so the chain’s depth cannot be collapsed or meaningfully parallelized across GPUs. An attacker may launch many clones, but each demands its own sequential time-lock, making Sybil identities costly in wall-clock time and hardware. A relic, prism, or garden cannot shortcut the proof.",
+  "stamp": 10,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 277,
+  "parents": [
+    "1753c62b941b5cb94f08186ff8295b6eea45aadd036e3f0b3fffb23553878f5e",
+    "5c74a04c1b8c4fc8238163c1c91151f2b5c59d281479222b3698bc492269160b"
+  ],
+  "ts": 1797530614,
+  "cid": "poa-mainnet-1",
+  "sig": "3gAnT57rMHi1FxuHufUnawHvLYsPrPd2Bkpq3HQgiGE5HrA2suzcRL4PWHB68p65vu7Wh88eu2xgQHcso1Aa9EFR"
+}

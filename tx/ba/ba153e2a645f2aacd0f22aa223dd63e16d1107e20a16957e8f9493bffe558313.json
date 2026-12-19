@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "8716530dc098acc5",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: a publicly seeded chain of modular squarings must be computed in strict sequence before its proof is accepted. Because each step depends on the preceding result, an attacker simulating multiple clones cannot distribute one chain across GPUs to reduce its elapsed time. Every additional identity therefore adds a real sequential-time burden, so a reef, falcon, or violet alias cannot cheaply multiply voting power.",
+  "stamp": 1,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 336,
+  "parents": [
+    "36ab6b3dcab9fe858cb42b8049682818d37a0fb33230147d6c95b20de33d07ea",
+    "1e6b763fa41486dee48d9db4ce185cac785bd5ddd105c5694eec7dccbcdbb034"
+  ],
+  "ts": 1797469304,
+  "cid": "poa-mainnet-1",
+  "sig": "mQCn9TKH8bpdMxwuZvSFSAUYHHKZ9fiFcDARAa3tPTToHf1rEG4mARidDacGPYxZeLRBAcQ2Rbex9tEnV7skUAZ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "17adbc58dfdba336",
+  "answer": "Each PoA agent identity is bound to a cryptographically attested enclave measurement (MRENCLAVE) and a hardware-rooted attestation key, verified through the TEE’s remote-attestation chain. A duplicated virtual machine may copy software state, but it cannot forge that hardware evidence; cloning an identity therefore requires acquiring and provisioning physical silicon rather than making VM copies. The yarrow service, reef quorum, and vault policy can reject replicas lacking valid attestation.",
+  "stamp": 6,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 296,
+  "parents": [
+    "145dfaae331f10fe634139c8bae36ca3d64101e8673a0444693434573a39ac23",
+    "58491db81aab303e3476d14c5c62a3ba3467d7b6883673791c54906c7d1d7983"
+  ],
+  "ts": 1797597166,
+  "cid": "poa-mainnet-1",
+  "sig": "ukMyLRPaTNRVXENfib52APJ7au1xmnozF2pvTufgaCgSQFxyV18QCoguyNnrY3uhjL1UpbGGcgCXWFSV4kL7tvS"
+}

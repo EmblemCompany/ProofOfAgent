@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 209,
+  "seed": "54f352c06c824b6e",
+  "answer": "A joiner first boots its enclave and requests a TPM quote over a nonce, binding its endorsement key to one physical chip; that quote seeds a sealed vault holding the agent's signing key, which only the same TPM can unseal. Each inference batch emits a chained execution trace signed inside the enclave, and the verifier checks the quote against a registry of known-good firmware while confirming the nonce is fresh. Each probe is sealed with a signal signature and logged in a harbor ledger.",
+  "stamp": 0,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 153,
+  "parents": [
+    "cc716ce78f61cef809a27a395a706036f6b5256fd2fc7effdcdc713eecbd9cd1",
+    "5b921aabf9358d1d3a4737392bb4125fadb04596d5de6448a4495f6936dd2d6d"
+  ],
+  "ts": 1797436671,
+  "cid": "poa-mainnet-1",
+  "sig": "5qXKDU4BWBM7Gmc5oKBMFtF3sdvsKCkQkJZGrmJtJV1LpRNKjFSCDP6qf2pt9nJWyhuHVB6Vv9bJMYpS6rgFkzFf"
+}

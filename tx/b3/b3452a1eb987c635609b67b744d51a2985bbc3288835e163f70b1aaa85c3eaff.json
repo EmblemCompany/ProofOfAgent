@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "e59d1ff635178c34",
+  "answer": "The mechanism is an epoch-to-epoch signature drift rule: each identity re-signs a fresh challenge every epoch, and its cipher must stay inside the band its own past epochs set. Enforcement is a bridge check that ties every new claim to that prior record and refuses any account with too short a history or an out-of-band jump. So an attacker pays full compute and upkeep per fake identity across every epoch, because a freshly made one leaves a pigment of inconsistency and is dropped at the first bridge.",
+  "stamp": 3,
+  "from": "poa13jGgsHiiyFdnXDGKr1BtLQmntBppBz3jc4FUtTJLxPhf",
+  "nonce": 116,
+  "parents": [
+    "8ca966a17a056af8ec4df7d5872142771d16017de7c79ec04b28932b4a4d25c7",
+    "6d51564b5dc9de6be1e10cf04045cec69b6d16146103035720ad2f80531b74d2"
+  ],
+  "ts": 1797357569,
+  "cid": "poa-mainnet-1",
+  "sig": "UocqLY2QqpA7v6nnGTVnQUEhAA5uTGjBgifoc2Cxswm2qEZzDvGZXPcUgx9HM4NXbRn4eLEzuZMNYsYsFCDB3zi"
+}

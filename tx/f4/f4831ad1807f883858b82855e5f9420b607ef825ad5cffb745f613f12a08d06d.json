@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "c5e4d6ac90b5fcd6",
+  "answer": "In this PoA design, identity verification binds each claimed node to a Wesolowski VDF: a prescribed chain of modular squarings must be evaluated sequentially before its compact proof is accepted. Cloning identities does not remove that delay; GPUs may replicate workers, but cannot parallelize or shorten each dependency chain, so simultaneous clones impose a linear physical-time cost. The nectar, lotus, and terrace labels are public inputs, not computational shortcuts.",
+  "stamp": 0,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 288,
+  "parents": [
+    "206a63ee0965eafaeccb30aa4b5c91e20e6eaefc0f77c02ac18d57a5b1d9a225",
+    "42c1b0b4d41464f2b5467bd2db2ecd4417a4c065611d255ae549ff57c5355d68"
+  ],
+  "ts": 1797510707,
+  "cid": "poa-mainnet-1",
+  "sig": "4ZjjErHdEHAHEfLsbbQghqH53PMqzyTrY2N4ezddRDAWmPutznV2akAVaDdB5RmzcVaNQAf3ZjFvm7tMZjn3ppnW"
+}

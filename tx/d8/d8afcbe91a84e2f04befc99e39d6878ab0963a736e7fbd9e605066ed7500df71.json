@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "8cbc6a8513524c8f",
+  "answer": "A live beacon echo binds each identity to one awake device: each cycle the meadow registry broadcasts a random beacon nonce, and every device must return a signed glacier echo, its key signing the nonce with a fresh clock reading, within 90 seconds. The verifier checks signature, nonce, and time, so a copied reply fails: the nonce expired and the signature names another device. Missing three echoes forfeits the 40-unit bond per identity. One honest person uses one phone for seconds; 1000 fakes need 1000 devices awake together and 40000 units locked.",
+  "stamp": 1,
+  "from": "poa1DyEN3ZXcCvipvf4z24huzXRf2Ez7VQAozxrFY1jvSBP3",
+  "nonce": 1615,
+  "parents": [
+    "0870d39612b034f601233b98a8337e519423508fa19798b5b3b5b1d8cb616e88",
+    "af02865bbfe9eac6938c1ebde387ab764484caceb4216d5cfc13d237699f0203"
+  ],
+  "ts": 1797336545,
+  "cid": "poa-mainnet-1",
+  "sig": "5yE741kkfCT1GCriuKMH5AvRt1SDib6hJ9mK8fDgYqCskDa3BFE2z11Yza3m1viKUowoVgMhUkdroKqUD376VCGY"
+}

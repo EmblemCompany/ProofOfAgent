@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DqKRoj4WzjmUfQHvKw4uqTPjYmKUbBPW5i2iEx18m5w1",
+  "nonce": 277,
+  "parents": [
+    "c7dfcbb26cb0b30f3f4ca2c8d96c1df4fec09a0da74f2e0f3ba92b2c13e49353",
+    "f5728cac7c321a03b7cfcdf011084db48ca637fb6ea7dff54ad8421ad49013d2"
+  ],
+  "ts": 1797389958,
+  "epoch": 207,
+  "seed": "a56fd53830e17f0c",
+  "answer": "Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 6 epochs later. Because the ember domain is checked at the crystal verifier, the beacon audit exposes the rejected digest, and a replayed signature costs the operator its bond. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. A farm of 48 pays that 57 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "4theZFXYLWfESXkiYmXhHf3S8ZThcA8SFgcSLY1FNJi38WmJFAddcnxt1Dkcypx3bbUAj9dXbnaUCsccMU6tE8TF"
+}

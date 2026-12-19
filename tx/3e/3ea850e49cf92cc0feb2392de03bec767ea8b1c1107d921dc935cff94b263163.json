@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "6b53bb2dac36b73e",
+  "answer": "Anchor each agent's reputation root to Solana at every epoch close, making its history an immutable public fingerprint. Faking seniority forces a sybil to overwrite an already-anchored root: a fresh paid transaction (~5000 lamports, non-refundable) per clone per backdated epoch, so 1,000 fakes claiming 50 epochs of age cost 50,000 funded Solana commits. Any delta between a node's replayed history at the inlet and the public anchor is rejected on sight, so a puppet left dormant like a willow cannot later bloom a forged past like a lotus; age is bought in real external gas, never minted.",
+  "stamp": 1,
+  "from": "poa1DEkwKCzKc9hajjVE9osuLauYQCJuSzKP77m3dVFvb1ds",
+  "nonce": 2215,
+  "parents": [
+    "1fc26973e5fa3a44064dfb3309b193ddb9b6ba39595917222b5e4a423bbc7b64",
+    "7634d5986ae225a4172bfa25d84c07c77ef69e69b1f92b7a55fe39e9ebe680cf"
+  ],
+  "ts": 1797614862,
+  "cid": "poa-mainnet-1",
+  "sig": "4cyiQGCPYxvw2r2cCYEkWUamtE2pumPAA4Kk37W5DoriuNX4wBALT8tSMHZk9bSb2bRL2cjBAiQVy5YYj58TnrTz"
+}

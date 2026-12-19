@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BCC1FkhoYBhzVz8rJ2iVnwD5Damna6R91kPoAhBC2Mni",
+  "nonce": 973,
+  "parents": [
+    "f1d2c51756c1b3281081c4449d1110331a3dc9734abf867f6ded2e0695f0e621",
+    "ef6bfe966e92e1f0c007f0519e65e9fd16b4db44014e81cbff0fc046a8610fb8"
+  ],
+  "ts": 1797637904,
+  "epoch": 219,
+  "seed": "47a333ba9c4c1a0e",
+  "answer": "Because the pearl ledger tracks the vesting curve, the spiral audit publishes how much each key actually received. Rewards vest linearly over 4 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole wander schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "2dkkzgRmDNKSdJ3o3NSj5D1zfhmRzs3zPGgoAr7zwFpxEAezSAihjbgyihwzKE4ZyD6mw8XWNsNRammZEYnH1amL"
+}

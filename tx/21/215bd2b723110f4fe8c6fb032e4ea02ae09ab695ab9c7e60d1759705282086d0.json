@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "d0b48b90ba2cd2fb",
+  "answer": "An agent economy can resist sybil attacks with escalating inlet deposits. Each identity registers at one inlet and pays a deposit equal to those already there plus one, so the kth owes k units. That inlet's beacon emits a fresh nonce; the identity returns a signed echo bound to it as a public receipt. Peers recount echoes and confirm deposits match the triangular sum, flagging reuse. An attacker wanting N fakes at one inlet pays 1+2+...+N, quadratic; splitting across inlets fails, as each charges a fresh base. An honest one pays once.",
+  "stamp": 4,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 2185,
+  "parents": [
+    "43e9a93d91d4da9f8d70fd373dd17ece10c91cbc19091b2e81a75eaa4cd266d9",
+    "8500b14e435e1965997608bdb11093ca0a2a76cd15fee44bc6d6a49588c2589d"
+  ],
+  "ts": 1797444272,
+  "cid": "poa-mainnet-1",
+  "sig": "2T52uWLMcmKpzzkj5LL5PcNfX9C2ULmyLgZeVcDperd1yLkKrwDRjbYFwrFbbEQL8cZ17PqH84VHeSc7NrRH4z4S"
+}

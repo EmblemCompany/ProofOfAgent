@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "730baef19fbd6d1a",
+  "answer": "Each agent must forge a TPM-bound quote of its execution trace before submitting work; the verifier checks the quote's PCR digest against a re-run of the trace and confirms the nonce is fresh. Because the TPM seals the trace to a single hardware root, one machine cannot mint parallel identities—a Sybil plume of cloned keys collapses to one attested slot. Forging a duplicate root demands a physical jade certificate chain and 8 GB of sealed NV storage per identity, roughly $1,400 in hardware per fake agent.",
+  "stamp": 11,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 163,
+  "parents": [
+    "2d6707944e91618fd2b285a0ff095faeee7ce798774bfbcd63bcc8a0b1dfc80c",
+    "a585dc85eda3c95a35e60c783142eb939cc7f78af3833d3bb12dde20b2e71f76"
+  ],
+  "ts": 1797614161,
+  "cid": "poa-mainnet-1",
+  "sig": "3AJYFW5XJ2WjxYRKHAVCXLn6rd3vVbi28HDCHpB1Ma4EbWMB97mJtf2DKEawavMYgsWycQiEaZ1mpH8vohr5wSdF"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CWNnGwcsga9XGmjXiTfUNnMvaKWfEBiMd4aqTvWVCLtK",
+  "nonce": 2279,
+  "parents": [
+    "f3bc499c8ebad8d07b8cef9cc0083c8fbe560dbe3d5eb049ffdc5d7128dd7deb",
+    "7fded742434080521bb26e8b94c51f41c57c336982a81a6c93816ee3f4fd2235"
+  ],
+  "ts": 1797426308,
+  "epoch": 209,
+  "seed": "e6126b29951ea7e3",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the forge index holds the set for the whole window and the tide signature is bound to that nonce. Every submission carries a 18 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the zenith audit republishes the used set and a replay is provable from the ledger. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 0,
+  "sig": "5rFGHUeWvJc1iVYFJbRCj5JEUfywuayswLwWXGTUCwSdn5EoRDPcHsn34dNbLwAkiMpWu1xCvaURoP4QqZbhTFAx"
+}

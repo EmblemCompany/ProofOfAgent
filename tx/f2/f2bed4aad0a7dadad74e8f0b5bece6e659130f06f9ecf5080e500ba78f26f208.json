@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "cfcb14312533ef51",
+  "answer": "Each new agent identity must first complete a voyage through RAM: the verifier issues a sealed nonce, and the agent must traverse pseudo-random cache-line offsets in sequence, each line's address derived from the previous line's contents, then cryptographically seal the full traversal transcript. A forged identity cannot shortcut this tide of dependent reads without real memory, and replaying another agent's transcript fails because the nonce changes each epoch. Each probe is sealed with a canyon signature.",
+  "stamp": 1,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 159,
+  "parents": [
+    "98d9f173497fc4db99db623ba032be731eb9e9491e7d4229bfda5c58a60d93c9",
+    "0172946b697671ca0de177db5a500d44d37fe6a9fcc51e6871bafaa2fec67f4d"
+  ],
+  "ts": 1797530007,
+  "cid": "poa-mainnet-1",
+  "sig": "5tVDm94ogyks4AQ4UzCGqvZLoojYKA99XW7EfcmXeaYQGSs4e61PFrs5sSXmvXbQVjv7JuokSmPiT4LPk7JfQFBp"
+}

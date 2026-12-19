@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "2e0bd681f962cb82",
+  "answer": "E212: each identity runs a bridge attester that co-signs deposit proofs between two chains, and must lock 50 POA with an unlock horizon of 14k days, where k is its rank among identities sharing a funding graph. Capital-days for n such identities: 350n(n+1), so 10 cost 38,500. Watchers replay every proof; a forged or missed signature slashes the stake into an ocean pool that refunds affected users and freezes that identity's votes. Limits: clean, unlinked wallets evade the rank, and lockup is opportunity cost, not burn.",
+  "stamp": 5,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1839,
+  "parents": [
+    "9ae3a1c03a8a982965a32688d6610c9d5deb6ff82a73a715c17c52c009e530f5",
+    "f45808aefc710f14d284c7122d70ddb996c707f15528862677fc7ae8320f4a94"
+  ],
+  "ts": 1797486146,
+  "cid": "poa-mainnet-1",
+  "sig": "3rcuoj2xvgrXY3Qp7EtbCR14EhGRmm11g3qA3aYL7A79bek2Ptyfx4t6c94hMJMvJooprZruLydZFFGg1swc9GAo"
+}

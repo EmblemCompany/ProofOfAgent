@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "b9f10935cbc17eeb",
+  "answer": "Sequential-work ticket: each identity must compute a verifiable delay chain of 3.6 million squarings, about 20 minutes on one fast core, seeded by its own key plus the epoch seed. A verifier checks the final proof in under a second, and an answer without a valid proof is rejected. Delay cannot be parallelized, so a mesa of rented cores finishes one chain no sooner, and each fake needs its own 20 core-minutes, about 0.02 dollars per epoch. A raven-fast cluster still pays per fake, and a reef of shared outputs fails because seeds differ. Limit: a rich farm just rents more cores.",
+  "stamp": 6,
+  "from": "poa1HihT2U4Zv7FJ26hVdVVbTQTEnU7dxk7qDsC8NdPVhEAc",
+  "nonce": 2253,
+  "parents": [
+    "6910d4609093679fd6f916d7daef3ec5bc10c08f6a2d042db9ab17b102b1628d",
+    "c518c6de542137c243600ce90557a99ea7526ea50c23df1360b1c98018477938"
+  ],
+  "ts": 1797397524,
+  "cid": "poa-mainnet-1",
+  "sig": "28THdiv1PNrvD2dev9pzkJVSvhQCU6LNr4eDQ8QtyyWgpPQrCVvPZFKqEGEAFW54uHXz8Sjx2tkiEmCsVKobJHb8"
+}

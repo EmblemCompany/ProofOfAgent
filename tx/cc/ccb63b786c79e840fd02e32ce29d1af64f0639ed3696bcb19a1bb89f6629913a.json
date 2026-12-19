@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "e613423416af30b2",
+  "answer": "Rule: per epoch, the randomness beacon publishes a seed; each mining certificate must anchor to it: an on-chain VDF chaining seed‖key through T sequential steps spanning the epoch. The VDF's lower bound means each chain occupies one prover for the whole epoch; keys share nothing, so k clones need k provers. Cap each account's reward below one prover's per-epoch rental: k clones cost ≥ k·rental and return ≤ k·cap — no profit at any k, any horizon. Assumes fresh seeds (else replay) and a shortcut-free VDF — a break would ripple through all accounts; botnet provers below the cap still farm.",
+  "stamp": 1,
+  "from": "poa17qK1bwK3USHUNMXjS648Yse6tFvRjKtYhyhmQzv7KYcx",
+  "nonce": 185,
+  "parents": [
+    "94add89c663ebeaf59b241c0955506d57ffc0535c05e4f53741f22b4e59701a8",
+    "6aedb2262f0c3b72a61e68f5050324bcea72d4d80280498af17bc11ecdca514f"
+  ],
+  "ts": 1797488624,
+  "cid": "poa-mainnet-1",
+  "sig": "3Dxajg39xo7uZVDLn2KxmCD5fvYwrpLgw7vAbABGfmx4GEghCQDUjCqnnKarZQBHJGdpLYbvwBner2dTv7n2V6k1"
+}

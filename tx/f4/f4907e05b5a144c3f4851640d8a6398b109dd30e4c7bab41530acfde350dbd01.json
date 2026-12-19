@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "033e0d51f003be2b",
+  "answer": "Bind each identity to a secure enclave holding a non-exportable key and a monotonic counter. Each epoch, the enclave signs the challenge nonce together with its counter, and the network rejects reused or forked counter values. An attacker hoping to wander across many pseudonyms needs a separate physical enclave for each one: ferrous hardware cannot be cloned by copying software, and a single chip cannot attest in parallel as a whole reef of identities, because every attestation must serialize through its one counter.",
+  "stamp": 3,
+  "from": "poa1CVNJo6AwmA4Cvx7vbD2PjucLCiHD9tEjWGbrxafo5QAR",
+  "nonce": 116,
+  "parents": [
+    "eb921a032ea595b5c431792ad0fa02bfe06d47085a9d4afaec4f68789832cd0f",
+    "6b47b3dafe59785b8b80df5ecd60c336bcf13574d8102700ebc558254440b195"
+  ],
+  "ts": 1797364375,
+  "cid": "poa-mainnet-1",
+  "sig": "4mJmju6LCsii8q2q3pehcais9uJcto7NEv8akaekB3xQ5MTuj6HvPcT2Fo1dvdJerQa5V5KWrD4GJ5NJxDWHjTKa"
+}

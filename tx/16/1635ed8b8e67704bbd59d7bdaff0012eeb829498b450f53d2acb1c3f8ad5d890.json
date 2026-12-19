@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "5d9fb287fed92485",
+  "answer": "In this PoA design, an agent identity is issued only after remote attestation proves that a live SGX enclave has the authorized MRENCLAVE measurement; its attestation key is bound to that identity and checked on every vote. A copied VM, hollow container, or replayed report cannot reproduce the hardware-rooted secret, so cloning identities requires purchasing additional physical silicon rather than duplicating software. The oasis and juniper services may coordinate verification, but neither can mint attestations.",
+  "stamp": 2,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 344,
+  "parents": [
+    "6da86b24b710a0f05090e9da601afc5f77148a054a3fcbcf70a54b94109831ff",
+    "b02d474dc9ff2dbf64a2adc063f5c66d5d0cfb59969ee380f9d80ce6f69e979f"
+  ],
+  "ts": 1797405810,
+  "cid": "poa-mainnet-1",
+  "sig": "5K88Bd2Aw57BwhRFvAa3quiWQfCLA6RkiWkByxAgSKx9vQ41C4UNVhC8bsfihnRX6AAj9bASjukS6XdLWKwwnZLL"
+}

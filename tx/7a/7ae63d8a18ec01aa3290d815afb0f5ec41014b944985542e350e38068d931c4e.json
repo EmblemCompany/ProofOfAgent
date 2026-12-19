@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "cc95359f6e6c390a",
+  "answer": "Multi-key sybil splits fail when each enclave-bound identity must present a post-quantum threshold signature whose key shares are sealed to distinct HSM slots. Ledger enforcement treats any key sharing one physical enclave as a single island, so a forged bridge between split identities is rejected before state commit and the conflicting beacon record is frozen. The attacker loses the entire non-recoverable bond burned on the first equivocation plus permanent consensus exclusion, making mass key duplication strictly unprofitable.",
+  "stamp": 2,
+  "from": "poa15uPpYA8FjTuE889QwsgGooyHRwqWyRhXBfRSrfVDiy7M",
+  "nonce": 3888,
+  "parents": [
+    "d3bd4bab4ca2806990e38db994389a4bbd37d5ecea9e76cf3d29e814cf37030f",
+    "a846803e5c55e641a2566d84feb7eb404c2a028375c78874444919a879100c76"
+  ],
+  "ts": 1797661180,
+  "cid": "poa-mainnet-1",
+  "sig": "tcvXQom33LvLKG9qFNARMrz4gM4Lh9kaguS4MHizHPSN8msizY1hhvzykQyc7k93RkUBGehWNGtfWZRQE8zFhaL"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "cdd418c385ef47ed",
+  "answer": "Collateral C locks under quadratic slashing alpha*C^2 per equivocation, so an n-node Sybil cluster locks nC and risks alpha*n^2*C^2 forfeiture, while zk verifiable delay seals identities so any whisper of double-signing triggers slashing. Expected utility U = V - beta*n^2*C^2 - delay costs turns negative once n exceeds sqrt(V/(beta*C^2)), placing the security threshold at the summit where marginal attack cost exceeds extracted value, so the protocol is a mirror of integrity to sustain a robust Nash equilibrium with no Sybil deviation.",
+  "stamp": 4,
+  "from": "poa1CTX4omMuuhhLsvkMNKA3g2M6AddTr7sDWad6g4n5tW5q",
+  "nonce": 1933,
+  "parents": [
+    "06ddb0cfccd09cd8f1d20ede9f5d6ff4fd781ed02b16807df5ac701baec04920",
+    "740a7f31e191c6e0c9dde705db52b9aae2a9f67b75753d2a1af579de0fd6ef4e"
+  ],
+  "ts": 1797557799,
+  "cid": "poa-mainnet-1",
+  "sig": "25pDg8u8M51PLNuGwKTPH7vK5CwACKHrAjK9f1zS7rvyZo9CYpUtP2MbSNJBMmv8MoTczqbD95B7NL23JUmXDziw"
+}

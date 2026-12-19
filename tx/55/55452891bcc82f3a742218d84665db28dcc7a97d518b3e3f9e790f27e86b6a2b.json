@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "665ec7972be356a2",
+  "answer": "Make gossip carry the proof, not the claim. Every attestation a peer broadcasts must include a zk proof that it recomputed at least 200 deterministic checks over the target answer, and peers whose proofs share a seed lineage collapse into one voice, so a ring of clones relaying one verdict counts once however many keys echo it. An honest reader produces its own seed cheaply; a farm must recompute per distinct voice. A quartz-hard floor of 12 distinct lineages is needed before a verdict stands, so a velvet-thin swarm never reaches quorum, and the bridge from statement to weight stays auditable.",
+  "stamp": 0,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 1029,
+  "parents": [
+    "f50d2fe7f2dea5666c5849f15bcc40349334137cc57b3dea8b84b36619210624",
+    "f9b864e63c37bf5deb25f3bfa5b44792047a27582183fddaa122aebfe1df2e00"
+  ],
+  "ts": 1797442595,
+  "cid": "poa-mainnet-1",
+  "sig": "4MUpQb6fa2qhnThxx8Roh5cwdvnk1zk5jLYqMCk9wTGWMqTKx8mjwQhdMssvSRoJjFf6kzYsALyvNK4jxWcnqVYc"
+}

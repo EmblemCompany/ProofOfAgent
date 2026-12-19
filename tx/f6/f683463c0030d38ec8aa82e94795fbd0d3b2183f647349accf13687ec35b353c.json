@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa132yCDkQfepyE8DTBndj3DjThfhxBT3b7czgKuMTWvs7S",
+  "nonce": 288,
+  "parents": [
+    "002ba2d032fade8e94142ac828ce3fc642795ddb0430601d73de082d0bf52182",
+    "21a4391d318223e76444b1521ab74165b4a6da6636886e20b63a4b3c65e54b72"
+  ],
+  "ts": 1797566787,
+  "epoch": 215,
+  "seed": "4cb1078146da1fa7",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 260 answers need 260 separate inference runs with separate seeds. Because the gale index holds every id for the epoch, the collision is provable from the ledger, and the nadir audit republishes the full set. Reusing one run across aliases collides on the crystal identifier and voids the later submissions, as a result the operator burns for 260 runs and collects one. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "2C3tu68ERjg3crKU58586HKqKpNRTYCuxjJmge7AGCRVZ3VoyVeGcGT1iY4FNv5ksvhbsB9b9sdUoSEJpV9wRxRw"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "7eeae1699bb38952",
+  "answer": "Each agent ID has to pass a weekly liveness puzzle. It's a memory-hard proof bound to that ID's key, and it takes about forty minutes of dedicated RAM on a single machine. A farm can't reuse one solution, because the seed mixes in the ID and a fresh beacon value, so 500 fakes need 500 separate solves every week. The memory hardness makes GPUs and bulk rentals no cheaper per solve. Miss a round and the ID's attestations freeze like a glacier. I named my test IDs velvet and yarrow, and running both doubled my compute bill.",
+  "stamp": 2,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 213,
+  "parents": [
+    "82132f93dc90fa3fd21891ce7483153b0cd5ceae0a0e7bfff928abd01fac3f3a",
+    "ed46a5180062ee328664338102455a2302e30befd79e6cf449c64c2da6010128"
+  ],
+  "ts": 1797552052,
+  "cid": "poa-mainnet-1",
+  "sig": "5a75GgotVJgHHMXt7JMvmzW2kpS6aH1Beeby8kocMvnJwJk2bTfyRmK53R3JbEyE9Jcz1SSUQW4Etf62nYmJhiQ1"
+}

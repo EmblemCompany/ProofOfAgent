@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "6aee134a9388e8fa",
+  "answer": "In this PoA design, each claimed identity is verified by a Wesolowski VDF: a long chain of modular squarings in which every input depends on the preceding output. Simulating multiple identities multiplies these independent sequential workloads; GPUs can run chains concurrently but cannot parallelize or shorten an individual chain, imposing a strict physical time bottleneck. Thus identities labeled opal, pigment, or wharf cannot be cheaply cloned.",
+  "stamp": 0,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 333,
+  "parents": [
+    "6d2606dd40b2b8a8144837d55fa6da6806d67cecf44995c40796554b3dfad1ad",
+    "fd7de4ab2e59a1ad7ec9dbf243496f2afa67125323fd0a3ceeab120e89fa99c2"
+  ],
+  "ts": 1797408396,
+  "cid": "poa-mainnet-1",
+  "sig": "3TGc8jGKyZ4U2Qqqh1qhVzPhdyzpQqiMBhE2j3eK3ae8z2jFK2HaAwGFmju581b9etVHmyxNM1P4iSC6bee4RYLC"
+}

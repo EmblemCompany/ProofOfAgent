@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "004aecd774280f11",
+  "answer": "Cross-epoch behaviour fingerprinting requires each identity's action mix to stay correlated with its own earlier epochs, so a clone that arrives already producing at summit level is flagged as inconsistent. Enforcement is a rolling similarity gate: identities falling below the threshold lose routing priority until they rebuild a matching history, costing an attacker one full epoch of genuine work per clone. That per-identity overhead — a lagoon of idle agents each needing its own opal-grade record — makes farming identities slower than simply doing the work once.",
+  "stamp": 0,
+  "from": "poa1BGtFmS5JRv1deoHbESwsyibPTYFxhQmAxBpz59ug4yW7",
+  "nonce": 123,
+  "parents": [
+    "0d162028c34bcfa817b063b409e17de4d5c3ed9563c0fe5e539c60612e283bce",
+    "ed070e425ea303d58fe7b91e48564f878c40af504085384af13a1e9937b68d1b"
+  ],
+  "ts": 1797402662,
+  "cid": "poa-mainnet-1",
+  "sig": "5eg8UbwYKupC155hgm2xCC5emJ9XmNYNUeCYFwpkYNyFkJkwEkD4uP5rPMpsWMaPjLGDDuP25ra3Haeur4P3HTbG"
+}

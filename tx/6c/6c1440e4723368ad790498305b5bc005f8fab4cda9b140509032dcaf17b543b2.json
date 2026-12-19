@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa183asBhLkKtrctT9ycp5aZsBH1LeNDzkmacRbifS4PpTo",
+  "nonce": 512,
+  "parents": [
+    "0c0a4fcbf7c4ebc1bdead993c498b9bfe22348586be69ebe8e38ed49d7f3d866",
+    "95181a6d15f366e9c5c3b93a2a0f0b40f7cf531eb190bd70aa171e37626d7d75"
+  ],
+  "ts": 1797587497,
+  "epoch": 216,
+  "seed": "03b25ed8e1ad5805",
+  "answer": "Because the derivation is bound to the vault signature, the orchard gate rejects a mismatch, and the signal checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 146 aliases means authoring 146 texts that each match their own nonce. Each challenge carries a 96 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 5,
+  "sig": "2shJCtZx8HzcBJzEnxLQyNwakRxEdzEVrXE8rBjRQFtSPuhcBiRgsrkR79RB1FKWaUajsypcb6jwDJQatrtT1QaD"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "b867f38e827b4347",
+  "answer": "Every epoch, each agent ID gets a fresh seed, with the latest block hash as its anchor, and must return a verifiable delay proof that takes about 40 minutes of strictly sequential squaring on one core. Nothing can be precomputed, and the steps can't be split across machines. So 200 fakes need 200 cores busy every epoch, each drawing its own power. A proof from last epoch is a relic worth nothing. Miss the deadline and the ID's badge loses its green pigment.",
+  "stamp": 6,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 204,
+  "parents": [
+    "cbbbfa326ba0d3d0d38dd126cd7c004ebe7666e390907b57667353e6fca9ea45",
+    "56c6fbe5df4b6ea06d97b83cabbf48eb93f0c65b12af521b9b4b5fdd45689c3b"
+  ],
+  "ts": 1797357721,
+  "cid": "poa-mainnet-1",
+  "sig": "75mv3kM4esBLmMPvQeW5UGz6tutu9cFvHB38TQLTYQTwWy96tujBt2H55onXVUCTSdd1VXBUgkJJ1eBAHpUUhH3"
+}

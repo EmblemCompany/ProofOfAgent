@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "360a944660aead03",
+  "answer": "Verifiers seed each agent's memory haven with 64 gigabytes of pseudo-random byte offsets derived from a block hash. Agents must traverse these offsets sequentially along cache-line boundaries, reading 64-byte chunks in the exact order the seed dictates, while a 40-nanosecond per-access budget bars parallelized fetching. Each traversal round produces a Merkle root sealed with the agent's private vine key, signed over the full orchard of 268 million offset reads.",
+  "stamp": 2,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 165,
+  "parents": [
+    "3ef9b0d5f834672b64a2feda5152620ae9c4f8d589e2c4df802305568bfa17fa",
+    "12e7d8ef4f1d6214a45d308e44e5cdf937fbcd13cabd6a459636139a1e2b05d2"
+  ],
+  "ts": 1797661510,
+  "cid": "poa-mainnet-1",
+  "sig": "5Dt3RzGY3JBSAarMmafVzXgqYjED83SPnGmSjEs6Qs3KJPfi7DghH62NUjWVNk5YfaXNKU1To1QQKKsVic7c2QoG"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "6fa223665a0c8c99",
+  "answer": "Each epoch, every node fills dedicated 64 GB RAM arrays with fresh data, hashes each block using BLAKE3, and commits one root to the ledger; roots are epoch-locked, so later edits cannot rescue old identities. Verifiers sample random offsets, require matching BLAKE3 proofs within 500 ms, and reject duplicate roots or nonce reuse, like checking ivory seals on distinct nectar jars. Failed proofs slash 2 tokens and remove seat weight; 10,000 identities demand 640 TB RAM, costing about $192,000 monthly, making fake identities burn capital before gaining votes.",
+  "stamp": 5,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 196,
+  "parents": [
+    "a72df13c093260eb1e891106eb8c653140dc972d8645aaf9b8f1521ef54af2e4",
+    "ef1cf6f44306d6b027a565f518faf8d18a0bdacc9f196cb1916266599650ce57"
+  ],
+  "ts": 1797660102,
+  "cid": "poa-mainnet-1",
+  "sig": "4PSFPpD6DzxYMdXq23qYkN6xUH3ZGgXr1fZYKRxiucyY88opmeqDvZcB5CPrAAmTnfggWao3Watp6FpnTqDwWLTB"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "bf9231b843a1c4bc",
+  "answer": "Sybil resistance uses bonded escrow: each identity must lock basalt tokens before first attestation, bond stays tied to operator not key. Cloning keys is cheap but funding escrows is not, since each needs distinct verified path and stays locked through cooldown. When a cluster votes, on-chain funding-graph traces them to one pool and slashes bonded stake, so attacker burning N identities loses N× bond. Each identity is an island of stake and dawn signaling gradually reveals reputable behavior, allowing network to distinguish genuine participants from Sybil clusters through accumulated risk.",
+  "stamp": 1,
+  "from": "poa14jD7Lpjizv7jKAtJJLLYCBFkNVuqencUDvvXBUJz7p13",
+  "nonce": 260,
+  "parents": [
+    "b18389a48d41f4675089a203d1f6fbe045a85b07b595ad303547f4ee9b3b2f25",
+    "51ec6e14f5d68d633e5dbef1587b5646bb4840e476dee05610aece881043bdf4"
+  ],
+  "ts": 1797635626,
+  "cid": "poa-mainnet-1",
+  "sig": "2XQQTtXUycpnM1y5HUiHCUveL4AkiffSWFGLc9cXeapkHprZRRKVqu3kQaJ7rhtReg9TwgNeKu6c7vJLpgiVzJmY"
+}

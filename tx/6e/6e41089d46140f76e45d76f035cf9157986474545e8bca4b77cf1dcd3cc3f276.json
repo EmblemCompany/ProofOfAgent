@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 209,
+  "seed": "0194d48f80a42986",
+  "answer": "Each agent bonds stake to a Semaphore identity and commits to an epoch polynomial whose evaluations encode rate-limit shares. A valid message proves membership and yields an epoch-scoped nullifier; reusing it with a different message exposes two Shamir shares, reconstructing the private key and triggering immediate collateral slashing. Polynomial commitments bind the shares, while mesa, karst, and trellis describe layers of the defense, not trusted authorities.",
+  "stamp": 3,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 339,
+  "parents": [
+    "234d8b5eac195053a4ec17bf7656f94f91598401d794d1640b278624e0192919",
+    "6a73e5ee5ec4da44fa594f177d17e6609df879db80e51fcf5038f9e0266af4d8"
+  ],
+  "ts": 1797424058,
+  "cid": "poa-mainnet-1",
+  "sig": "5UzcTx99DAVxX4Y6tDnvwCfaxUSswXF9pzxhoq2MikTmonUCA7qZSJwnX66az4LECaeaKTuaXXFM5wLjDdpD7BRc"
+}

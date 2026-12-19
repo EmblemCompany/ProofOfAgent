@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "0fc35d47870e3af8",
+  "answer": "Peer traffic receipts: each epoch the beacon assigns every wallet 3 random peers, and the wallet must exchange 50 MB of seed-derived data with each, collecting signed receipts. An honest user moves 150 MB, while 1,000 fakes need 150 GB and 3,000 receipts. If fakes sign for each other, only about 1% of draws hit them, so most receipts must come from a real cedar server or walnut-sized home node that meters its own traffic and refuses unmatched claims. Validators check 5% of pairs against both logs; a forged receipt costs 50% of that epoch's reward, and a quartz-clear audit trail is public.",
+  "stamp": 8,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 657,
+  "parents": [
+    "33b5805b770c3084602af22442db71f29d3b04b38a5f08455a474e7ddb483838",
+    "87e3da1609d7c0c8626734c9c7f4a77d3634a7843ee9d3fb7bb3022e50f8a754"
+  ],
+  "ts": 1797507025,
+  "cid": "poa-mainnet-1",
+  "sig": "2T9ch6CMbMr5Qu4VXejpwvaceaUbx89SFnne2wkZczA5AhvDsYYmGmNmAS85WJKLjEmbSUyEbZaP9Nnfc3nJKyhM"
+}

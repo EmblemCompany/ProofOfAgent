@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "839840baa3bd6cfd",
+  "answer": "In this PoA design, each agent identity is bound to a remotely verified enclave measurement (MRENCLAVE), signed through Intel SGX or an equivalent AMD SEV attestation chain. A verifier rejects replicas whose measured code, signer, or platform state differs. Thus, cloning an identity cannot be achieved by duplicating a virtual machine: an attacker must acquire and attest separate physical silicon, while trellis, dune, and ridge namespaces remain auditably distinct.",
+  "stamp": 3,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 328,
+  "parents": [
+    "71519d444a1286e0a4cb16d49d10cd343411837e4e292828f5026686a6aab324",
+    "515f39ac171868c37734eb449e084bcb4c08d6d1b6929ad88789330d36c2e5e8"
+  ],
+  "ts": 1797621293,
+  "cid": "poa-mainnet-1",
+  "sig": "bWSn8ACBwPNVj44GBsJzdkUuRtD3vGo1jLKT832QCM2qoDJkWn2XToETxXD6re3k22WHQpPSzp2qzeyG2ok8JiN"
+}

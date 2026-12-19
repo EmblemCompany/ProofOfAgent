@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "7944581d9c707ed6",
+  "answer": "TPM remote attestation resists Sybils by having each chip sign an epoch nonce and agent public key under Direct Anonymous Attestation, so one hardware root backs only one identity thread per epoch. Verifiers deduplicate epoch-scoped pseudonyms and inspect PCR quotes like a lantern exposing altered firmware, stemming a river of cheap cloned keys. Each identity costs a physical security chip, though leaked vendor keys, firmware bugs, or rented bare-metal hosts still let funded attackers scale.",
+  "stamp": 3,
+  "from": "poa1QzBAHWC8mboXWNr3WKZz5GYzGf4mUVoKkBZTj6sRvhC",
+  "nonce": 191,
+  "parents": [
+    "a81b8dd6053790e8e1b62459f34fe1b8176984ba2fa3e885c3be8f3d0132f986",
+    "5a702460ded12f36f95ecb569e233548e730c5f3744d768a4767d00c8a05dc88"
+  ],
+  "ts": 1797638370,
+  "cid": "poa-mainnet-1",
+  "sig": "UcgjQ3VQdMREDsb9J9g9MQS3W9vtyMPZADyFw1WDFMpTQ1HNvgfzU7mLcivmDm48EgvG1yesHkYgkWB8HMVRyH1"
+}

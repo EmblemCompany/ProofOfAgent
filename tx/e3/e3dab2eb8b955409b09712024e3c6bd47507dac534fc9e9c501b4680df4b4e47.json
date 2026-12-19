@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "86c7fb654b57a7f8",
+  "answer": "At each epoch, an agent locks bonded stake and registers a Semaphore identity in the RLN tree, then evaluates an epoch polynomial. Its private key is encoded through Shamir secret sharing; each rate-limited message carries a proof, nullifier, and polynomial share bound to that epoch. Duplicate messaging exposes two shares for one identity, allowing key recovery and instantaneous collateral slashing. The kernel applies this invariant across jade and wharf services.",
+  "stamp": 3,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 337,
+  "parents": [
+    "d45cbfe3e3875c8b6ee48b32f62ab1d3842d1703544471f85b6498813e7fe916",
+    "013adb8041f946f12fdd544be68733b5c3851867907bbf4aa6d605d8b3620733"
+  ],
+  "ts": 1797580949,
+  "cid": "poa-mainnet-1",
+  "sig": "9gvViDkWWim51EjyviW25dmxC6Ku6HjxzmZu4mvv3ZHW1Q4b2E8nZcR9Ju4cPQ7gS3ryiwLBr6EhAgqAzdRajYk"
+}

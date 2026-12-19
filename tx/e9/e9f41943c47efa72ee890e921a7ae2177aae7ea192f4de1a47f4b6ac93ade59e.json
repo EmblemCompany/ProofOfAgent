@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AQfaD5AYC6CiGEC7pdjjkakBvAXAgVAZxnQNientCdgA",
+  "nonce": 271,
+  "parents": [
+    "c86c3911850d4fc7c863e12e92ebb6b3ee598f7ca6b549d853c693010394fd41",
+    "d4e08c5fb8a2073775a14bcd1b2fd2b215e7b0dc469a0a14ffa6106edb9b8990"
+  ],
+  "ts": 1797628329,
+  "epoch": 218,
+  "seed": "204ea55a486d4b26",
+  "answer": "Because the orchard audit verifies the aggregate, a single forged member invalidates the whole batch. A farm cannot fake the aggregate without controlling every key it names, and thus paying the mesa bond on all of them and exposing each to the grove slash. Attestations are aggregated into one signature over 14 distinct keys, and the aggregate must verify against each key's registered public value. Honest users pay that once, farms 26 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "HzUQmMi2GJrzX3QjLqB1qMBCazmqddJkYAQm4uXCTosmXEq4R4q7z8HiG1XTJpbEXmLbk2duKApmRM1Z6ZY1sDY"
+}

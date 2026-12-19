@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "3c8f3263f3c1e731",
+  "answer": "Sequential delay proofs: each wallet posts a verifiable delay proof of 240 single-core seconds per epoch, bound to its address and the epoch seed. An honest user spends 4 core-minutes, while 1,000 fake wallets need 4,000 core-minutes, about 67 core-hours. Renting a reef of cloud cores or a copper-cooled ASIC does not help, since one proof cannot be split across machines and cost still grows per wallet. Validators recheck proofs in about one second and flag a plume of proofs finishing together; a missing or invalid proof forfeits that epoch's reward, repeats cost 50% of the balance.",
+  "stamp": 0,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 656,
+  "parents": [
+    "377d1eaf6d6a638be08400c04317a9f5b39927cef58e5c0cc9337a4ce86539d8",
+    "9c37c86137da5a54206626bfc1b97bf6cff4c6878010b1ed710a329960e5cd31"
+  ],
+  "ts": 1797496815,
+  "cid": "poa-mainnet-1",
+  "sig": "2Y4jYg7MeakHGw7TB6Gq9zpUtjD6eFnTxMwhE912vdhWPZtZeQsnV8FNraUCGcYcpSDYs2S8EJzXE4FNmTbxskE5"
+}

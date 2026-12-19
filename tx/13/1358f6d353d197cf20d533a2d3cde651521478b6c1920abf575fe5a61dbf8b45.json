@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "c601bcd352723996",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: each candidate must perform a prescribed chain of modular squarings, with every kernel depending on the preceding result. GPUs may run separate chains, but cannot distribute one chain’s sequential steps to reduce its delay. Thus, simulating many clones multiplies hardware time and energy, creating a strict physical bottleneck; challenge values such as delta and falcon bind each proof to its verified computation.",
+  "stamp": 7,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 325,
+  "parents": [
+    "054a8fe88c4fdbebe61975c6ba36cdf80681e8198854b5e418c0ebe6231d7dc7",
+    "1101b9d275f2d8a2adf4ba9e2640b4de3c2112651f7dbc66da3768def5e0a17f"
+  ],
+  "ts": 1797513059,
+  "cid": "poa-mainnet-1",
+  "sig": "3ZihhgSzBLtKm8Gz4ZA5YqhUGSVG6H2nTtPhc2NoQcs8EyPKbm2sZefrYyqKWxoaK2KPo3q5QWTVpbSzECjeMwoH"
+}

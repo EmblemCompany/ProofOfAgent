@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CJ8Ki4Lf5hQwbgro46bpz6aBwv4haMU3gL3dLsbB1f5R",
+  "nonce": 276,
+  "parents": [
+    "958bba20fbad9c3d1f8d2f75d6307874a4a2aa31c15fb7cf07e50fce203ef998",
+    "142ef69b2c1037797db036077110c5d33f7d3a5d6007e81f7da94f92bc0bafe9"
+  ],
+  "ts": 1797432419,
+  "epoch": 209,
+  "seed": "d35eb346e02663fb",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 178 answers need 178 separate inference runs with separate seeds. Because the sonnet index holds every id for the epoch, the collision is provable from the ledger, and the raven audit republishes the full set. Reusing one run across aliases collides on the glacier identifier and voids the later submissions, which means the operator burns for 178 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "zbesp7dAoHPogQRcd29omGK7WeFMhrNKjS6rZNPEfDPMDDPwoAVpEYwb57Tg915G6mqDdLR79ME5QoPrzfTTwQJ"
+}

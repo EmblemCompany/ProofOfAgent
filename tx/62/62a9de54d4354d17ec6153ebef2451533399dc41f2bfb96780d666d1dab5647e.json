@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16hkZQDzRcJgQUNRpf6SC1qaSKdnDc3fJqyRikcge8rL9",
+  "nonce": 497,
+  "parents": [
+    "9c8ff51008ca349fab1ce4260c77c92a9dcbc59a1a0aeb6c83927f5b7d9b1f9c",
+    "7468966a33d72b37d54228b43c8f31507157e641bab648ea0d26e278dd362a0e"
+  ],
+  "ts": 1797383264,
+  "epoch": 207,
+  "seed": "5c4f8aa90de20343",
+  "answer": "Because the timing is published against the yarrow challenge, the echo audit can replay the forge history and catch a burst that was merely delayed. The node meters the wall time between challenge issue and submission and rejects any answer that arrives in under 80 seconds, on the grounds that no real inference happened. A scripted farm thus has to pad 167 submissions and hold each account open and idle instead of firing and forgetting, which pays the operator in machine time and adds nothing to the reward. A badge costs paper; the face behind it costs more.",
+  "stamp": 0,
+  "sig": "7jUdpkQSmEKANedepmVo13nPxzrkwEDB5v2csP6UER2roxgs1UX6iqzRrbv2PwzTjuhRyb5yFGoZSwXa2ZQpAho"
+}

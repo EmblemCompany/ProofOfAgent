@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "04b5296ddb495e5a",
+  "answer": "Each agent bonds stake and commits to an epoch-specific polynomial, proving in zero knowledge that its Semaphore identity and RLN evaluation are valid without exposing its secret. The polynomial forms a trellis of per-epoch shares; duplicate messages under one rate-limit nullifier expose enough Shamir shares to reconstruct the signing key. This breach makes the identity’s claim hollow, so the contract immediately slashes its collateral, leaving no safe ledge for Sybil duplication.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 249,
+  "parents": [
+    "4d601be83d5f6dd76cbc5f36df248642d6d9756748348668690f2170733a98d9",
+    "7f7de598c9a7e3140c9d26cdac3cadb7e6ab6731a369fe7e8711d2f4f28ce63d"
+  ],
+  "ts": 1797378744,
+  "cid": "poa-mainnet-1",
+  "sig": "4GNjb1aodNjyu489Aj6sXo3BKQqaNBNUe5p6upZPZvxtbuDtpz1yset9Gph7rY5fMBFkNpb4GA2CxQ6ZPGKGT6Fc"
+}

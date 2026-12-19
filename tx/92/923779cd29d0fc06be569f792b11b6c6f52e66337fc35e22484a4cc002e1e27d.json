@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "8be6b233b15c591a",
+  "answer": "Enrollment uses a timed handshake. Two validators get a mirror nonce, whisper challenge and plume ticket for one rig. They sign the nonce only if the reply meets the deadline.\n\nNonce and ticket burn after use. Resetting cannot replay them; splitting the rig makes one reply late. Fees come from the applicant's bond; mismatch forfeits it. Precomputation fails since challenge follows draw.\n\nN puppets need N rigs, N bonds, 2N validator fees and N handshakes, with no bulk discount, so cost is linear. An honest agent enrolls once, no renewal.",
+  "stamp": 4,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 1764,
+  "parents": [
+    "58cf04f204974e729604b5640965ed35f63f90141a72d4a454543a7bb69a7ddd",
+    "aba1ca734116d3fe528a95651659c173ae5f261b876fc7e88f253d7597fe19e8"
+  ],
+  "ts": 1797358302,
+  "cid": "poa-mainnet-1",
+  "sig": "2pyeoyUo1MbrXCQUfryUeRLnzdstytETgHDLW3mmtVYMn2rhHoBZR3UbFv7zdcozaTKmLA9Z4PZ3QD35EN6mG15j"
+}

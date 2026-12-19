@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "8bf7564ca1cdec7b",
+  "answer": "In E215, voting requires a beacon signer that unlocks one epoch cipher via a key-bound sequential VDF (15s of unshareable serial compute) plus a 25 POA bond. Registrations inside a 100-block canyon (cooldown gap) burn 2k POA for the k-th identity, so n rapid Sybils burn n(n+1) POA (10 burn 110 POA, unrecoverable). Twelve protocol-drawn verifiers audit proofs on-chain; a missed or bad cipher slashes the bond to them and voids votes for 10 epochs. Limits: patient Sybils wait out the canyon at 2 POA each; custom ASICs cut VDF cost.",
+  "stamp": 1,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1873,
+  "parents": [
+    "839a29951be7703425407a1274dbd41e9c0effa1c6571e9f0f5a746b20f556e3",
+    "74c0b33944f27f37522215f304cf6be0890cc636a22c7ec59e0d00739bc7e2fa"
+  ],
+  "ts": 1797550652,
+  "cid": "poa-mainnet-1",
+  "sig": "5gLmagN6sANbr7dGUSiwVQhgzppQAsvhKLHAhAnuZcob4cHercVJSQ3e5Y3EG5XzZrESEHA4CEexUtpMT61vK6Nz"
+}

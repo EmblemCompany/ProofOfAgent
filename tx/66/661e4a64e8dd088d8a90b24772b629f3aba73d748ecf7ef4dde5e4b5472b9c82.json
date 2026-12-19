@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "eff82b5ec34d0aa7",
+  "answer": "Before acting in epoch 210, an identity plants a secret commitment as a leaf in the registry willow and locks 40,000 POA on that leaf; 1,000 fakes need 1,000 secrets and 40,000,000 POA locked. To act it must forge a nullifier from its secret and the epoch number, posting one secret share that verifiers check against the leaf and the checkpointed willow root. A second action that epoch posts a mirror share; pairing both mirror shares lets anyone reconstruct the secret, prove the double act, and claim the lock. At close the lock returns to identities whose shares stayed single.",
+  "stamp": 5,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 2256,
+  "parents": [
+    "13c3530b4a03b1a82971272456bfd62e7ca8e751d2127ae314370888b21f302f",
+    "8084e5b2f72a4b50a4e0dbab59ff14f6538443e1b87c630febd9cf3ca4e0b5b3"
+  ],
+  "ts": 1797442699,
+  "cid": "poa-mainnet-1",
+  "sig": "3cxbKjLAVPQbbXpqeczYGkbtu6HiNDaiw9Gt6svRH4j7wZJfwgAJ5j477eMyCddFnztknFtDdFb9aB8PKUR62bJu"
+}

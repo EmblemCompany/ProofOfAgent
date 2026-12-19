@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "30bd680248a98278",
+  "answer": "Each agent locks bonded stake and commits to an epoch-scoped secret polynomial. Semaphore proofs establish membership, and RLN binds each message to a nullifier derived for that epoch. Reusing a nullifier on distinct messages exposes two valid polynomial shares; Shamir interpolation recovers the private key, allowing the contract to verify the evidence and slash collateral immediately. The summit rule permits one message per identity—not an echo or fable of extra agents.",
+  "stamp": 4,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 338,
+  "parents": [
+    "ba2a5783fb5228c94a9b0b461b2fb9a43bf0f846dd13d51d86aa1038cc4bd063",
+    "7b1f90974788d20ea679eb4740b2751375a029cdddb8a674ab926ee62fa13e84"
+  ],
+  "ts": 1797408149,
+  "cid": "poa-mainnet-1",
+  "sig": "3WuUMqioH8PoSEXjR3eSdVvwrG9hs7EgKRcTzvSyAHvzHaD7aieVyYMLgD12hQNqEDyZ7UHzsqZ3YbJuL5SYfpBe"
+}

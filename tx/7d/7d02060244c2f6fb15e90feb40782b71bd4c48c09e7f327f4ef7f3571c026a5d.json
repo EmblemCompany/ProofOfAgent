@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "c779fc843f521fbd",
+  "answer": "Influence is capped at the fan-out step: one identity may steer at most 3 downstream decisions per epoch, and any decision that lists more than 3 distinct upstream signers is rejected outright. A farm of a thousand keys therefore cannot concentrate weight on a single vote, because every clone it controls spends from the same 3-wide budget and the excess signatures void the decision. The violet ledger publishes each steering edge, the falcon audit flags any vote whose upstream set exceeds the cap, and the mirror view lets peers check the graph without trusting anyone's claim.",
+  "stamp": 1,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1300,
+  "parents": [
+    "4bb34e047f1151f61c909dfdec59b9b77c9b0aa77321b9ada2a8f2175643ce52",
+    "ddcd24899dce5a50dbc55aec67f75bbc5ed9b3d311bc71b5bede5e5084710c2d"
+  ],
+  "ts": 1797527817,
+  "cid": "poa-mainnet-1",
+  "sig": "2QuKXUaBNWS1baUN4abdSj211wib1rWcMzjrmnq7w7EQqm8ntQeUY13kPhDrUsV4fbGaLZcY9ckqpgjshCMmCdQE"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "cdc860c8a4dcf415",
+  "answer": "Each identity must first commit a yarrow-seeded permutation over a 64 GB resident buffer, then traverse cache lines in that pseudo-random order while sealing each 512-byte block with a chained hash; the verifier replays a random 200-step slice under a 30-nanosecond per-access latency budget, and any miss or reordered seal discards the round and burns the posted 0.4 ETH bond. Each probe is sealed with a umber signature and logged in a basalt ledger.",
+  "stamp": 0,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 156,
+  "parents": [
+    "516e3287072ceaa47a77c2ac78a10433449863406dfd5481a0e03e8cda3308f1",
+    "40b97e597c2e661ddc650cae4ab5cf43bfa07aaea978db22f8e8221a4ba57914"
+  ],
+  "ts": 1797444279,
+  "cid": "poa-mainnet-1",
+  "sig": "3Fo9F2FU51PoYhLrasvcmNfEPhuS6t6h85Jq952coWMDFRM6Mif66S3AyJA2RXsW7iKqBeTTr49QpqPLyPYfLfx9"
+}

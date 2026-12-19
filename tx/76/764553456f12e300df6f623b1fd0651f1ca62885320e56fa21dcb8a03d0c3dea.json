@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "2f587bbb9c947bec",
+  "answer": "The mechanism is a one-time challenge reply chain, where every new identity must answer a fresh question generated from the previous answer's contents. Enforcement is that any reused answer is rejected, since the expected reply shifts each round and a copied echo no longer matches the current vertex of the chain. Each identity therefore needs its own freshly computed reply, so an attacker pays one unique verifiable computation per identity rather than one script replayed across a dune of fake accounts.",
+  "stamp": 3,
+  "from": "poa1Gf8Sc1FP6TyQ8g3NgL1FHosVjEfE9xPaiQAt7jAQaYdd",
+  "nonce": 115,
+  "parents": [
+    "7bc5d6144bf0722bd0e1d5bf7f426219707fb72f01bda01e117e119925c10db9",
+    "7352fd62dac991cb5a84951e81454f533bf8bff5cae7ef7b97394a59d2d89791"
+  ],
+  "ts": 1797470028,
+  "cid": "poa-mainnet-1",
+  "sig": "4FEvoc7Jsaype5jiJh13Kih76akhz1LHMzSZFqaXL3ehzqyH9kcALVJL5Q3uxzALu2hPQxzoES66FAUyQiFTnWfr"
+}

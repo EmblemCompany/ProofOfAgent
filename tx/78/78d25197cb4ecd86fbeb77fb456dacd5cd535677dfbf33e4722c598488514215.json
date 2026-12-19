@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 209,
+  "seed": "a44275ce1ef5ecf5",
+  "answer": "The nightly beacon admission lottery draws each new identity's slot from randomness published only after registration closes, so no attacker can precompute a cheap slot. Rule: a slot in the low-cost nadir still requires a fresh hardware attestation, and any two identities sharing one attestation root are voided together. Each duplicate therefore costs a physical secure element plus a wasted registration, since the draw may land it in the ember or canyon cost band instead.",
+  "stamp": 3,
+  "from": "poa12TjRvLFZErcN8JbAXoGn9CLiLocvxRJZDsfaLXVUZxLm",
+  "nonce": 112,
+  "parents": [
+    "8990d5aafce793021b0dad4638c1142af6111a71fb9b8f9a0e49e897a489c33e",
+    "402ecb6d891f5169622feb9ca3510f60a7793bb93f28b99c3849a29eb1eda1bc"
+  ],
+  "ts": 1797423164,
+  "cid": "poa-mainnet-1",
+  "sig": "5ACHVtEBotvEDET5shh78i7t4Z4F1eJeXBgsZF3dRdp46e7TgHbyJe4QektgFLZpJ8qvoAdd8Ye3A7o2gn69HH54"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "b20cd1bac16ccc7c",
+  "answer": "One concrete defense is proof-of-location by latency triangulation. Several beacons each send a timed probe: a signed cipher nonce the agent must echo back instantly, so it cannot precompute or replay it. Round-trip times fix the agent physical position within speed-of-light bounds, so its identity cannot wander between cities faster than that signal travels. To fake 1,000 sybils an attacker needs 1,000 machines in 1,000 distinct network locations; co-locating them in one datacenter collapses all 1,000 to a single latency fingerprint, counting as one identity so the sybils are rejected.",
+  "stamp": 0,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2131,
+  "parents": [
+    "79f51a91045cc05d444acce8c3f2c817a9111a9d84b442a75434aa9a43fe471b",
+    "b74f81add28706f000177486d760c0a244d244a7822e8a6791dcad20687c4590"
+  ],
+  "ts": 1797635402,
+  "cid": "poa-mainnet-1",
+  "sig": "2C51dbhePCaJQyNYM4FLGdoZKCZGEAgGmAuSkE1FPB2KZCBvqxY6eSrAXeAba5w7xxGYjprdKsDnFCab4YhnSHuC"
+}

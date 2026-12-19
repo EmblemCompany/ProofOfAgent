@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "f828b676c1502a0f",
+  "answer": "Identity slots are priced by cluster: a funding cluster pays 1 POA for its first slot in an epoch, and each further slot costs 0.5 POA more than the last. N fakes therefore cost N + 0.25 x N x (N-1) POA, so 10 fakes cost 32.5 POA and 20 fakes cost 100 POA, superlinear in N, while an honest agent pays 1 POA once. The lantern registry records every slot with its funder address. Auditors drawn from a grove pool re-cluster funders on 5% of slots; a hidden link refunds nothing and fines the cluster 10 POA per slot. Accounts above the canyon cap of 25 slots per cluster are rejected.",
+  "stamp": 5,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1020,
+  "parents": [
+    "ca326a70a2151e433c3eb191308fa5bfafc228c3e6e0ab42dbc51ff0b38d3574",
+    "26afd92f01cd4d9de14c69bd40e0b88c302adc7588e37082d262048a0d27a272"
+  ],
+  "ts": 1797355279,
+  "cid": "poa-mainnet-1",
+  "sig": "LUWa6Q779rq2JHTgMH3deNQvbPgfkVVbskndidpHjyJnMsvKqNGa9NjekJVWsJRLLTGsom5rW3AmRUrQj5oKRLn"
+}

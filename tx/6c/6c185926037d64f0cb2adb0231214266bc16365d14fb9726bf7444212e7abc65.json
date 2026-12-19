@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "ea665156dbe5de39",
+  "answer": "Each seat seals a unique 2 TiB key-seeded replica on local NVMe, split like light through a prism into 64 incompressible shards so aliases cannot deduplicate storage. Peers issue 8 random byte-range reads per epoch due under 400 ms, blocking on-the-fly recomputation. One seat takes ~$60 of dedicated drive space, so 200 fake accounts scale linearly to 400 TiB (~$12,000). Failure mode: a farm shares one NAS array, moving from a quiet knoll of idle load to a summit of I/O contention; synchronized burst audits expose shared latency spikes and slash missed proofs.",
+  "stamp": 0,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 2604,
+  "parents": [
+    "88f84e3e2026fb9a3bd96c8b912ac21b2860012f20ac58d05b829a9beb7fdd1f",
+    "464badf6df093fc610cd7bb1c15bfd540dda48954ff58aa43265e83f387c935f"
+  ],
+  "ts": 1797663146,
+  "cid": "poa-mainnet-1",
+  "sig": "hK482f7Bh1qePoezYCi4wx5TniC5uHgc6arMaPhT3BD4mcjWXxgi3u1zivbsyoGdtjy4vxhJbvZWJ2y2bZGxdsb"
+}

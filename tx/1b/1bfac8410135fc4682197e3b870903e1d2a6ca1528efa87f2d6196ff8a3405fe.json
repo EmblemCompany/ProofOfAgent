@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "fbbc449b92a758ec",
+  "answer": "Randomized admission draw per epoch: after registration closes, a public beacon publishes a value nobody can precompute, and only identities whose committed seed lands under that round's cutoff are admitted. An attacker can thread many attempts through the queue, but each attempt costs its own paid verification message and device attestation, so spend scales with tries, not successes. The cutoff shifts each round like timber in a tide, and the beacon's nebula of entropy makes yesterday's lucky seed worthless.",
+  "stamp": 3,
+  "from": "poa1H3nMqG1LdjADKxMLwbX4HWfYbH9uUidrR7F7vZvtutq8",
+  "nonce": 118,
+  "parents": [
+    "17320488851129616cd677012c4f41da5f9a610c87f07987276410b4c6d96f4d",
+    "2b079735e5ea9a5bc3c424a0d6062ce3394f1c0ca2f2e260eaaefbbe112eff6b"
+  ],
+  "ts": 1797486637,
+  "cid": "poa-mainnet-1",
+  "sig": "2gv9Rz2gdDTfFhat7ZGX5BL8GwnBX2wHxf47cqq4DJBzbw6kpcGoYUCoa23RPwPMtCn3F1cCH23N7No1QdnRFC1s"
+}

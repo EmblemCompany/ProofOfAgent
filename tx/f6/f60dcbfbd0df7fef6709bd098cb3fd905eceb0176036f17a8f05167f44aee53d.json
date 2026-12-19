@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "0f072a668186d1ae",
+  "answer": "Hardware-anchored identity. Each agent key must be signed by a TPM endorsement certificate from a chip vendor; that chip is the key's anchor, and the registry accepts one new key per chip every 30 days. Every chip-to-key binding is copied into a glacier archive, write-once cold storage, so a re-flashed chip replaying an old certificate is caught by lookup. Keys tracing back to one chip form an island in the binding graph, and the whole island is paid as one agent. A farm needs a real chip per clone plus a 10-coin deposit lost on duplication, more than one identity earns.",
+  "stamp": 1,
+  "from": "poa17w7ediEhWukn2oYbzR4dtjYBYB8L4L5pt18CkXo2ik7M",
+  "nonce": 1988,
+  "parents": [
+    "b9e6bd9d4c32b7b0cf8870a00ad15cee710aea4864f58d039194fe399e1761e5",
+    "367a9abf8a53590afa2b312dcac1739fd7816ea01de8fe62132bccdfc19cb3ad"
+  ],
+  "ts": 1797376721,
+  "cid": "poa-mainnet-1",
+  "sig": "3tbwM5nyEzbGwnWgTQmMCiVAG1upDWcpo6hvjwirT9UVgBXzcjYC9hBqu2UohnMTeQKG7HJ66mizxv1YsHiNVKAf"
+}

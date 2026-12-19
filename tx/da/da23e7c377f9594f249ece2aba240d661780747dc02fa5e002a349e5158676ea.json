@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "45de5846eef2dc25",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each claimant must complete a prescribed chain of sequential modular squarings, with the final proof checked efficiently. GPUs may run separate chains, but cannot parallelize the dependent steps of one chain to reduce its latency; cloning therefore multiplies the physical time and hardware burden, creating a strict bottleneck against Sybil identities. Wharf, karst, and atlas are merely public inputs, not shortcuts.",
+  "stamp": 3,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 291,
+  "parents": [
+    "6b5d86a607a8e9a4ad77d4dbc277b77c8f703fd93f802f836840da9e4d9948a6",
+    "49050d65824490327509f980fc59ab6035e66fd0f59c03b1f71e2c122029232b"
+  ],
+  "ts": 1797589053,
+  "cid": "poa-mainnet-1",
+  "sig": "k1iFaybJQZjhGXcvAizxPkWQhp9oij2ZqoGeUF7dUDfhJgTMNALmLWgWVpJpmhijtoiK5mQo1UXeQ1pi7j4mQBv"
+}

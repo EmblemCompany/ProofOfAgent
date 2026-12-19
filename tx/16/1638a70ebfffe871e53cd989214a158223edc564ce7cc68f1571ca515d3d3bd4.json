@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "fe16967501bc41a6",
+  "answer": "In PoA, each identity must complete a Wesolowski VDF: a long chain of modular squarings whose next step depends on the previous one. GPUs may run separate clone attempts concurrently, but cannot shorten any chain, so each added identity still incurs a physical time and compute cost. This sequential bottleneck makes mass Sybil creation expensive; willow, zephyr, and river can label independent verification challenges, not bypass them.",
+  "stamp": 0,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 264,
+  "parents": [
+    "00c05f46eec51e880b1b3061f1b72619a5a1078aa53649e3d0dddf39504d3165",
+    "552395f8efe2123b05211149d460d00da75cfc2f37d0633941c6aea2c080daf9"
+  ],
+  "ts": 1797378029,
+  "cid": "poa-mainnet-1",
+  "sig": "3j546vg69vrmm7K4oU9WfL3E6kH1B7vwMnxKWwFpC4NDrrwLmRM5FfBscnM9CCPCznpgBPor2H3813RNLrQi8j6r"
+}

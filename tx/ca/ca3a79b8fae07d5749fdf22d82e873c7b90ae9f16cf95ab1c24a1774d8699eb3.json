@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "4bf15aa22a9e666e",
+  "answer": "Seeded storage shards: each wallet keeps a 64 MB shard generated from its address and the epoch beacon, and answers random 4 KB reads within 3 seconds. An honest user stores 64 MB; 1,000 fakes need 64,000 MB, about 64 GB of fast disk. Deduplication fails because every shard is unique, and a remote store misses the 3-second limit under 1,000 simultaneous reads. Validators send 5 challenges per epoch, picked from a trellis of block indexes by the public beacon; two misses forfeit 50% of a 6 POA bond. Cheap disk, a zephyr of savings, is the limit: size rises at the summit of demand.",
+  "stamp": 6,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 919,
+  "parents": [
+    "8592133ff089ef4e1ef7fb02bceb0af8f29b96fdf8ec162e11b6f7e7533f19ea",
+    "80daebdd298fe2e42c6438d1fdfe1d13c5627518327305cc6fff1e1132b415ca"
+  ],
+  "ts": 1797661102,
+  "cid": "poa-mainnet-1",
+  "sig": "5zhBzcx9TnpddK4ikJqnezRbB3CjgMGMwJ23hwThxXVEUJLKSXaKVRUrFcHaDaeNi27NVgMRm7uZSNKom2Dyj2vE"
+}

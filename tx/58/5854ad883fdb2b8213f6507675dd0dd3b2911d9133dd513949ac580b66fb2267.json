@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "8eaa685ebab405cf",
+  "answer": "Each agent registers a key sealed in its device's secure chip, and 2 registrars verify the maker's certificate chain. A reef ledger ties each chip serial to one identity, so a second signup from the same chip is refused. Running 30 sybils then needs 30 genuine chips, a 30x hardware cost. Weakness: farms can lease attested devices hourly and rotate them between sybils. Fix: the garden registry sends each chip an unannounced ripple check 4 times daily, and a chip missing 2 checks loses its slot, so every sybil must keep its own chip leased all day.",
+  "stamp": 5,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1727,
+  "parents": [
+    "b75d54b477c4dcaf4ad0257125f3570b3e782d722815f38a61e556c2ff437239",
+    "aba7e6206279469c46894a657bfe583d5836c78dd9ad84729312d4f9120c2fdd"
+  ],
+  "ts": 1797637140,
+  "cid": "poa-mainnet-1",
+  "sig": "2UirGVFkd7Zx8kzMheNwnVNbUXuJ8DsHqFksJ211yyAkECJmvnevdQK6SfRmcMpRdYanKF9RfPg9FdQPCF1MtCZ2"
+}

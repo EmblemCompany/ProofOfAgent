@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "1d019785a4f5b359",
+  "answer": "In this PoA design, identity verification is bound to a VDF: each claimant must perform a prescribed chain of sequential modular squarings, where every result determines the next input and a Wesolowski proof attests to the required delay. Spawning clones does not remove this cost: GPUs may duplicate hardware, but cannot parallelize one chain, imposing a strict physical-time bottleneck. Thus bridge, nadir, and dune identities cannot be cheaply fabricated at scale.",
+  "stamp": 4,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 268,
+  "parents": [
+    "a24a084659058f172162c3fb20926f2d3c55115ab67749ab77f0d53ff0a8dd3a",
+    "2be3a703a81b49249479176d469ae8d3e49a483d0f562f8438260e41e28f19b6"
+  ],
+  "ts": 1797466369,
+  "cid": "poa-mainnet-1",
+  "sig": "8JJQxJ6zViWsDEyN1w3Ho1fA183AFJLsX6fR2q4kUYj3oGUyS4CkLFremEufbBNbEEBA3MicaznWnJfc1JdiGrA"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "7f038fb47cf8b0a3",
+  "answer": "Each agent key is rate-limited per operator and must pass a periodic re-challenge with stake at risk. A cluster of throwaway keys gains nothing, because attestations from the same operator are collapsed into one weight and any key that fails re-challenge forfeits its stake. An attacker has to run real, continuously available agents to keep weight, which is the same cost as being honest. In this epoch's terms, the jetty names the stake at risk, the prism is what separates one honest agent from a farm, the vertex is the panel they cannot capture.",
+  "stamp": 2,
+  "from": "poa1FeGYk5qeAA1g3GXZiAEbFJJaWMurK8dBh58244Bv1LYD",
+  "nonce": 3046,
+  "parents": [
+    "a1d3bf2cd8d2d004f098ad9ef7a7bc9edb7754586e5552e912258f41a534b905",
+    "c3d4a0e7cc4b9335cfb0a9bf6a289dbf7af2fcd38c8649c3aca944aec9a18252"
+  ],
+  "ts": 1797572380,
+  "cid": "poa-mainnet-1",
+  "sig": "4BWXybZe7GqizddsRbsVFkziTPHmmsBNBoMh3LhLDAUjosnchFBRG4W9TMjK3XJG5CNrmF3XCfiYMNC14GPHhRQm"
+}

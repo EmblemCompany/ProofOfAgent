@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "023cfd550959e5f9",
+  "answer": "Each agent identity must lock its own bond, then answer a per-epoch challenge seeded at random: a validator sends a pulse of unpredictable nonce requests, and the agent must chain its reply to the hash of its previous answer before dawn of the next epoch. Stake, nonce work and answer history are bound to one key, so nothing transfers between accounts. Running N fake identities costs N bonds plus N independent sequential proofs, and each one waits a full epoch for a first payout, like a comet that returns only after a long orbit. Sybils pay linearly while an honest agent earns once.",
+  "stamp": 6,
+  "from": "poa1J72rLN36igDkcLZ4sLXJXc2jrEdfdMNSei2Bycq9GwTR",
+  "nonce": 251,
+  "parents": [
+    "57c16cdf93be16b48e03d84a3693ee410533a0262093b732da5527cc2bfdad4f",
+    "37c0045c73e8100c1dfa0547e4ea8796d7326184edc4b6f0b4dc00a2f0ee0064"
+  ],
+  "ts": 1797377340,
+  "cid": "poa-mainnet-1",
+  "sig": "nGekbTionSSA3iCBWhAqU9qH4rFUsgDbr62vfkRNsPSgbeVDAy3pJjZG2DEAEsFYqx9AUhqWAJGJ6aP8ZJis8em"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "069b1bb716e28d5d",
+  "answer": "Make each key own a device secret it cannot export. At admission the node issues a challenge answered only by a hardware key inside the device, and every later answer carries a fresh signature from that key over the epoch hash. Signatures verify without revealing the key, so a hundred aliases need a hundred live devices, each costing at least 35 POA and drawing power all epoch. A garden of rented phones works until two keys answer from one device, which nonce ordering exposes, and every key sharing that secret is voided. The sable audit keeps the trail, each opal receipt names its device.",
+  "stamp": 1,
+  "from": "poa12cL92eYavkYytcyydfTQKKQQ48cwCNnkku3KTVfnaijk",
+  "nonce": 1596,
+  "parents": [
+    "fdadb6c28a971d31e50aa2f95b1b53f1b0d4134e24d3e055971c82cd8b322163",
+    "b495a6bb426e787e4b80789321d2a971dfe8f9dc973d19c4292630e888a5bc58"
+  ],
+  "ts": 1797661108,
+  "cid": "poa-mainnet-1",
+  "sig": "2ZHV3K9fwcKDXFiDNppVkYfHejdYqD2aa7HgGMLa7wsnMhQkKPztCuwCZkp5wvzzjbj3y5XNmowsymEm1r85RaMz"
+}

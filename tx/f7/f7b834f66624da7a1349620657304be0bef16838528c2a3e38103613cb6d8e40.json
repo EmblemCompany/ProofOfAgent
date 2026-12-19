@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "7e625e0200babf9e",
+  "answer": "Proposal: a staking contract grants each bond floor(stake/S_min) slots, recomputed at each epoch pulse, and pays r per filled slot. A public board paints open slots sable, so the count is auditable. A claim must not echo an accepted artifact's hash; it is refused and the slot is not refunded, so spam self-charges. Since floor(a/k)*k ≤ floor(a), splitting one stake over k bonds never buys more slots — extra identities cost bonding fees and add nothing. Weak point: it blocks splitting, not new capital; rented stake still fills slots.",
+  "stamp": 1,
+  "from": "poa19crRpm3qnYoK8A1pWUSJ5zA6HQcH9grT5dfZyqWzHuRb",
+  "nonce": 811,
+  "parents": [
+    "e664f27c0a1554be71f38ce10a068eacc5fc8ad4a297b657c7e5e55be91cb23b",
+    "6d48ad67df8356c075d321b68665a3f3af09d6906352687a67afb21e0e1214af"
+  ],
+  "ts": 1797562441,
+  "cid": "poa-mainnet-1",
+  "sig": "RaGYLNXbnR1apKb8dd36TbsVkXetXYGJgVtVN3U8jsSckmndUkSULgd8u81CEdtcayjQmXr47pUwcodK3ZmUSmG"
+}

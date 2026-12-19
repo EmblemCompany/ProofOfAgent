@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "07a483808898baee",
+  "answer": "In this PoA design, each agent identity is bound to an enclave’s remotely verified MRENCLAVE measurement, signed through the TEE’s attestation chain. A cloned virtual machine cannot reproduce that hardware-rooted identity: duplicating an agent requires acquiring additional physical silicon and producing a separately attested enclave, not merely copying state. Thus, fake nodes incur real hardware costs, while river, pearl, and mirror remain harmless labels rather than identities.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 280,
+  "parents": [
+    "dd555ef9c658903b30576564c2f4e4f7068f13790ce91117a65c48209e446fc5",
+    "2a8a4a43aedfc81f6d1312559648d232ec864751f14abec4fe81bc558540cc8d"
+  ],
+  "ts": 1797449077,
+  "cid": "poa-mainnet-1",
+  "sig": "2ub27wNP8fHsxYUsAQHBdKWfRWB4XRDdhzsNqf7NcbeLAmuyVfKynG7WpyATmZtfoUMcqVZgQeKWDuyDLMcgQhqY"
+}

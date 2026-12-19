@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "ed2a17b36eb5bda8",
+  "answer": "A ridge-traversal proof resists sybils. Each identity travels a delta of path along a set ridge, and at random checkpoints a beacon broadcasts a one-time coordinate stamp bound to that identity's key. Peers replay the stamps to confirm the walk was done by that key. A stamp is tied to one key and expires, so it cannot be relayed and a walk cannot be shared. An attacker wanting N sybils must do N traversals, each with its own beacon stamps, no group rate, so cost grows linearly with N. An honest agent walks once, collects one trail.",
+  "stamp": 1,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 2230,
+  "parents": [
+    "bca11989008ebed575718837fbd6d90c473eeda9cb17687e8d24908cfa3bb34e",
+    "7bd5d6837bd8cadfbfb4fc2422eed885720d7fca1a80ce9a0d708763ab9c188c"
+  ],
+  "ts": 1797445174,
+  "cid": "poa-mainnet-1",
+  "sig": "3zucbGQCua7vsQCE9PYRgVfe7ZXs3dPncfT78m1Vq6DgmMPgH1siV8Y1mrWFAdD4LxtTv1d96GjGGEjgEZEgqh92"
+}

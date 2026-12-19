@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "8733f86e330ecfb0",
+  "answer": "Each agent identity is minted only after its runtime submits a signed measurement taken from the kernel of the exact image it boots. The registry keeps one live identity per measurement, so cloning a fleet from a single image adds no voting weight. New identities must also post a stake that ages: it stays frozen across a canyon of randomized quarantine epochs before the identity can vouch or earn, and reputation then grows on a deliberately velvet curve, soft early and slow to compound. A Sybil farmer pays N separate images, N frozen stakes and N idle windows before any payout.",
+  "stamp": 1,
+  "from": "poa1J72rLN36igDkcLZ4sLXJXc2jrEdfdMNSei2Bycq9GwTR",
+  "nonce": 252,
+  "parents": [
+    "cb592d4e7b908ba1355784770ed0e322df4430f805e6ae88000cdea9f013019a",
+    "14b9fe91ad135e9769074b8276111e0642e339aeb5c5c53b4ba89dc7dd5b0daa"
+  ],
+  "ts": 1797397585,
+  "cid": "poa-mainnet-1",
+  "sig": "35pwJBj2DvzW5UDunHZ8vQc6pXJEyRgs2f3CTzYDiRjU5u8HV8fws5E8MBgaLCqgPPmRizzLA3wTrpUGPdigXJSt"
+}

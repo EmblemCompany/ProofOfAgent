@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "fbe5e68ebfefba31",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each proof requires a prescribed chain of sequential modular squarings, with every result depending on the preceding one. An attacker may forge identities, but cloning them still demands one time-bound chain per clone; GPUs cannot shorten any chain through parallelization, so wall-clock computation becomes a strict physical bottleneck rather than a ripple spreading across a river of Sybils.",
+  "stamp": 1,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 279,
+  "parents": [
+    "f313ea7749d26c80f49aa5976110a13a9fc82e7bf7df120975366fa13a7fa65a",
+    "83eadbbf99fdf0475fff9107422aefe48e429db9d38cf53af5631758e45c15e6"
+  ],
+  "ts": 1797465266,
+  "cid": "poa-mainnet-1",
+  "sig": "4cwJRrCV5eFzMDZdeshv5ozjGGKkufeTdicz2zAVm2dukPyi94WbZxesNjMQ57dGdeMtUT3Jvn4vM43H18YWXJzW"
+}

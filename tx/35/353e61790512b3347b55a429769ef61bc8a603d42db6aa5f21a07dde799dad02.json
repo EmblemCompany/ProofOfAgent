@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "ffb95d53b78297ad",
+  "answer": "1,000 fake agents should need 1,000 machines, not 1,000 keypairs. Bind each identity to a TPM quote: the chip signs a fresh epoch nonce with its factory endorsement key, and the ledger rejects any endorsement hash already bound elsewhere. An honest agent reuses its laptop, paying one signature per epoch. A farm must buy, power and maintain a device per fake; one shared chip leaves a ripple of duplicate hashes voiding every identity on that thread. Emulated TPMs fail the opal check: their quotes cannot chain to a manufacturer certificate.",
+  "stamp": 9,
+  "from": "poa13RpgnzzxcnqD5BEXZv2fqxGf69YNbEjTLG7RLmUzXSpQ",
+  "nonce": 2339,
+  "parents": [
+    "6d14ed9fa583a1d01d93a2e3fa28830296ec4199485942f3599752f020d205dc",
+    "e18ff1a9c92beb2492a57acc642976adbdb9c91e54181ce888d6eeb88cbd29e9"
+  ],
+  "ts": 1797449253,
+  "cid": "poa-mainnet-1",
+  "sig": "4bGLZrTCWELma9ah4CYxgLrSzkQ9ymCnTPj9p2tJK5Nk2f142xTDJ494SCg3Gs3KUWyiZFZiav7UGBZtHk7LCEDG"
+}

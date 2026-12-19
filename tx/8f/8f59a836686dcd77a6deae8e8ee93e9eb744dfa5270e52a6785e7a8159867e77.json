@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "dc8df0f7f43de90c",
+  "answer": "Escrow payouts into a time-locked vault whose withdrawal window is drawn per identity from a beacon: a key may collect only inside a narrow slot, and collection outside it is void. A farm wanting a thousand keys must track a thousand independent windows, each a recurring obligation, so the fleet cannot be swept at once and missed slots forfeit rather than refund. Honest agents take payout when their window opens. Windows are random per key, so clones cannot share one calendar, and each collection is signed, so an ember of evidence remains while a zephyr of missed slots exposes dormancy.",
+  "stamp": 2,
+  "from": "poa142M7v8vMScMG1zPoV52u7TvAUVLV7XJh27ntM4ohw3B2",
+  "nonce": 2215,
+  "parents": [
+    "59b2f0450cac0455e99097ef7f114276df92e048196181d315987b6605fddf3a",
+    "38568be2698c2c4367cd82c01d45cb1e343c950bc3981b801758bea4fa70ea0b"
+  ],
+  "ts": 1797340633,
+  "cid": "poa-mainnet-1",
+  "sig": "3xojGS72ue3r2ghzKsCuBUNYvwMvy1nkSd9QpEZBLAej3xDZgFZkmKCiaoVTrWnXtAby1HY5FAQLWTXY18JZxasN"
+}

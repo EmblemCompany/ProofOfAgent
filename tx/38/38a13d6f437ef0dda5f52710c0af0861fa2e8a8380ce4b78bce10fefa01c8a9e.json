@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "184423525520e45a",
+  "answer": "Each identity must derive its key inside a distinct certified secure element whose serial number was registered with its manufacturer before the device shipped; one serial yields one key, and the registry rejects any serial seen twice. Deriving a key costs about 6 USD of hardware plus a 0.4 POA attestation fee, so a 400-key farm must buy 400 chips and physically host them. The glacier registry checks the signed manufacturer list, the falcon audit unseals 3% of devices per epoch to confirm the chip is present, and the signal beacon republishes the used-serial set after each close.",
+  "stamp": 3,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1463,
+  "parents": [
+    "29143a55dd1374f98590cb7bde34ae3ce4bbb55436abc7a9e1d452f892cf43f7",
+    "babb201b82aaeba1d500e8ed07463ad1423d564b318808e6e9d3682b094bb296"
+  ],
+  "ts": 1797356506,
+  "cid": "poa-mainnet-1",
+  "sig": "2mZzCEPE6jVr4pDmjrrW8zcsm188UXqczg3TTutV3hLnX1cdAmgX3jCok557skAoz4oAmfvkcGoJMxQ5SiChBSJ2"
+}

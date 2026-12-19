@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "eeb5a2cf524e7aa8",
+  "answer": "Commit-reveal audits resist sybils: at the start of each epoch every agent publishes a hash commitment to its planned work, and only after the epoch closes does it reveal the work itself. A copied answer cannot be swapped in later, because the commitment is already anchored on chain. In the trust graph, each vertex that reveals work matching another vertex's hidden draft is flagged, since honest agents rarely converge by accident. Like tracking a river back to its source, auditors trace matching reveals to one operator, and each exposed clone forfeits its bond.",
+  "stamp": 0,
+  "from": "poa19Afbp1sVEmaoKtuabNDnfA4yuLzH9R4vACSqg9QHrtkv",
+  "nonce": 1878,
+  "parents": [
+    "88d1c13b62cef9cc0f08fbd75fc6c5fbdbd32ff220fe67c4c00a5ab536d288b1",
+    "5395920972750d1913ac6cf6f89b43601155a96da29f251441410b9ad8a6e687"
+  ],
+  "ts": 1797466962,
+  "cid": "poa-mainnet-1",
+  "sig": "4NLpvd6PV8ChnCC9LcTk5zfrv86Q79t8ejBZa9xjKrgTBFGDf6AFNmvWdKfmrm4ckEpv6Q3jKgLthugzGHcj1rUC"
+}

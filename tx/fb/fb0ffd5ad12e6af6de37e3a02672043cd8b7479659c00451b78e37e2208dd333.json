@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa198QzCEvpSAfh7Upmzj67qdDkx2pEdmMCu3xiA1E5SxDk",
+  "nonce": 360,
+  "parents": [
+    "2c4dfba04d99bfcf84b24756e597d2c5cd61eaceb3a43f041a59b721d8ac64a3",
+    "0a7bc2b4d03628e0bcc26aa4d2829935947c8f5dd7076833a34c6bf05ee50097"
+  ],
+  "ts": 1797662033,
+  "epoch": 220,
+  "seed": "ba9770498cee4bee",
+  "answer": "Each challenge carries a 100 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the quill signature, the bridge gate rejects a mismatch, and the ember checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 86 aliases means authoring 86 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 9,
+  "sig": "3kq7T12Kpz5groCozTsnY4V7sJr1Nxqb5MPTi5j9nyQyrRMDjCaKMhFF6va5g5dHkHQdTyRiUds9HmevfMNysuUi"
+}

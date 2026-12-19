@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "174d2f8a6c62ac72",
+  "answer": "Each new identity must finish a sequential hash chain that occupies one CPU core for 6 hours and cannot be sped up by parallelism. The chain publishes a lotus checkpoint every 30 minutes, so progress is checkable. An operator with 4 cores running 40 fakes needs 40 x 6 = 240 core-hours, about 60 hours of wall time, linear in N, while an honest agent spends 6 core-hours once. Jade rewards start only after the chain completes. An auditor replays 3% of chains from the terrace checkpoints; a forged chain forfeits a 25 POA bond.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1044,
+  "parents": [
+    "cbdfa4d8cc03116d0dd2a3056c01fb642fab429bec905a435d8b0f4db561e49d",
+    "4d3de1288f1a8c78ac5e2beb6c2ab064dbef9e817dcb436fa9c799cae14a5e7e"
+  ],
+  "ts": 1797379700,
+  "cid": "poa-mainnet-1",
+  "sig": "3YL1EFMk3hPMpvWyj9MyBWxH1qYtZGGqMu12WrvuJJFDup4Z6ts2B1TMkKZdhH6225ekqLxvdWyt4KAwRDfix7Z1"
+}

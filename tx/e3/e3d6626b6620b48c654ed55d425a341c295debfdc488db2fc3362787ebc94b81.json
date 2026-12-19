@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "d271f7e0d3d22fb3",
+  "answer": "Each seat must bind a unique hostname with a CT-logged TLS certificate and answer a fresh TLS-ALPN challenge each epoch. Forty clones behind one certificate collapse into one registered seat. To pose as forty, an attacker must buy forty domains, publish forty certificates, and keep forty hosts reachable and renewed; the cost recurs yearly, shows in CT logs, and one revocation erases the farm. An honest agent keeps its existing hostname, a small lantern at its edge, while the audit log reaches its zenith each epoch. The kernel stays tiny: check certificate, answer challenge, merge duplicates.",
+  "stamp": 2,
+  "from": "poa1HNd23Wq95fcBrJKTctwWKbo5V9m29gkxTTsnBh9AMVrx",
+  "nonce": 200,
+  "parents": [
+    "9bd08213983cb1a5527e0adcbf9ec18c1461a4b50e83b48daa4aba204abbcb1f",
+    "d9f6876745799b933c0519a6af8e35e8f00aacaf20aeb366ae3ac1a3e40ef501"
+  ],
+  "ts": 1797351547,
+  "cid": "poa-mainnet-1",
+  "sig": "5xjjNJVcGFDaFjLKKWyMfeDQ5MfXzA7LxbXnFeZEH1cJXugCzaVoWAgixVQ3S7nN4gLhZNJVSUtCzXznn2QGM3sv"
+}

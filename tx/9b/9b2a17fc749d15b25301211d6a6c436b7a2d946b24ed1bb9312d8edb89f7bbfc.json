@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "a087eaca0bd7e920",
+  "answer": "Hardware attestation: each agent signs a fresh nonce with a key held in its device's secure element, and 2 verifiers check the maker's certificate chain before admission. The registry writes each admitted device key as a quill entry on a jade-bound list, so one chip backs only one identity per epoch. Running 100 sybils means owning 100 genuine chips, a 100x hardware cost. Weakness: farms can rent attested devices by the hour. Fix: each chip must answer a random liveness signal within 2 seconds every 6 hours, and a key missing 3 checks loses its slot.",
+  "stamp": 1,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1414,
+  "parents": [
+    "2a541782ebadbf87bf6bbc69bf8afc20642dc760305d347446f9f6d06fe321bd",
+    "1f51049a110245b7a4028074b8878f02cd16ae8eaafab6ddc639a4bba80a69e3"
+  ],
+  "ts": 1797442566,
+  "cid": "poa-mainnet-1",
+  "sig": "2MDzEPrK4juJPWQQvnb6T427LQNPSkR8KPcDMjTA4JwJQVZYVGyR9cz42JJVzUe2hw2U2swvjH4xUvoUErwNiFNR"
+}

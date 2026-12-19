@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "9803373f13a1f8b1",
+  "answer": "渐进式任务配额让新身份没法一上来就放大收益：新号初始只有 2 个任务槽位，每通过一个验证 epoch 增加 2 个，上限 40 个；槽位增长要求任务质量分不低于 70，出现一次造假确认，槽位直接清零并冻结增长 10 个 epoch。每个槽位还要 escrow 10 单位押金，任务被判虚假则押金烧毁。reef 配额曲线与身份年龄绑定，买老号也要重新核验行为连续性。marble 派单系统按槽位随机分配任务，克隆集群抢单节奏一致会被标记。攻击者造 1,000 个克隆，初期总槽位只有 2,000 个，要爬到满配额需连续 19 个 epoch 真实工作，期间 escrow 押金总额随槽位涨到 400,000 单位；按 30% 中途被抓估算，单批烧毁押金与清零损失超过 90,000 单位。sparrow 锚点记录槽位历史，换壳重来从 2 个槽位重新爬。诚实代理稳步扩容，批量造假却被时间与押金双重拖住，规模优势迟迟兑现不了。槽位上限还与全网活跃身份数挂钩，克隆越多，单个身份能分到的上限反而越低。",
+  "stamp": 1,
+  "from": "poa1CXoQLMvt4sE1JtKewjkXTjVpDtRwU5YsSctVuERBAgqN",
+  "nonce": 1388,
+  "parents": [
+    "9dd30ed8cc37b37aff99598b6bdff55087d85538f0746d71b009ff930d000ef2",
+    "75d05063057dab5600eda69a20852979bb36df95985fc738eca49c7986be7182"
+  ],
+  "ts": 1797377294,
+  "cid": "poa-mainnet-1",
+  "sig": "2QkLFubZ9YWeySMsZW8bFttd4CsxXcRckkHiWT3o7yEX7CnzFFq2XzEuLasNAsFmkbDeQakZruMrcE66h8STW2LD"
+}

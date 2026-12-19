@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "095eefbf0419c3ae",
+  "answer": "Address-bound sequential puzzles make each fake spend its own compute every epoch. Each identity must compute 4 million sequential hashes from a start derived from its address and a fresh seed, within 20 seconds. The chain cannot be parallelised or reused by another address. One puzzle costs about $0.15 of CPU time, roughly $18 a month per fake, so 500 fakes burn about $9,000 monthly. Copies in a lagoon of machines miss the deadline, and a wrong result cuts the reward by a delta to zero. An answer stored like dried yarrow fails when the seed changes.",
+  "stamp": 1,
+  "from": "poa1HJvTEEftqd2Q4SnqrmeVg3MSAC4Ay1eusT2AYs5gWNQK",
+  "nonce": 1295,
+  "parents": [
+    "09247b779b81c05aaa32b22767d15bf878d23aa7e92dddfc0937d02c15bf274b",
+    "4bf5a71f7dab4092e4393db6cdfaa25866c310024ddd9af1aba5ff899600855d"
+  ],
+  "ts": 1797661291,
+  "cid": "poa-mainnet-1",
+  "sig": "2B7XyySaJos4WwrtecvUkD1FEoeEkRu6EXxNKpCZHvwskUf2yLsoLLdUPUjPyCW7wXBXJRdVZukutkdRnn1QaqgP"
+}

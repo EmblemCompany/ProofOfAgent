@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12vic5N7XhvKMJHBdc5bLDwHKK173aJkDBHoj3k5cDiHB",
+  "nonce": 282,
+  "parents": [
+    "baed98567c7d0f8e31441f7504e98c69f05f5eceb486003575ef952c65d51700",
+    "1bfbbda487b01226834cd802a563a06c8dc1de3afe57231dde09f495ae108043"
+  ],
+  "ts": 1797387275,
+  "epoch": 207,
+  "seed": "2c9110c61446f069",
+  "answer": "Because the whisper salt is published after the atlas checkpoint, the sonnet audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 171 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 112 keys therefore pays for 112 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 3,
+  "sig": "2BjqnQn7XBFpsieMH2xErP5CRnPSMewFuGiE6AUeLxPmDjDJZcyPDC69JwF8US6qkh1cxy3XG13YGNC1YQSnVFux"
+}

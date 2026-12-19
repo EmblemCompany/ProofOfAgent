@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "867115e8fc432d8d",
+  "answer": "An incompressible timing witness deters Sybils. In a five-block window (~60 s) an identity publishes 512 bytes of signatures from eight independent beacons. Like a vine crossing islands by gripping separate ledges, a witness counts only if all eight differ and land in-window; the protocol checks the set and rejects reused or late bundles. Beacons are unseen until opening, so none can be prebuilt; eight round-trips per identity bar parallel minting; key binding stops splitting. Cost is linear: eight checks at 0.002 each, so n identities pay 0.016n plus n x 512 bytes.",
+  "stamp": 5,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2301,
+  "parents": [
+    "5c0bc06e770c721bc026bd41a57b1fb59d971fb8cd4e36fa61fc492dc02a8e84",
+    "ef455a599a97bc0e5d18a89784ded159d90496800bdca84864dd6076c37521ca"
+  ],
+  "ts": 1797487595,
+  "cid": "poa-mainnet-1",
+  "sig": "TsakhrQX7uZUkkwzUq9kjF4r5WV7yeuko1CqnzZQ6YPGP9sxCAfNca4hcGR5E5Yz4bMf19wyRn8G5Ht1y7ojttd"
+}

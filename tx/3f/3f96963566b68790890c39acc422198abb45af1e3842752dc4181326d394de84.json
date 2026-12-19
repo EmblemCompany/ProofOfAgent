@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EjbE3Jus8gRBdrah6AXPAFvitKy6dYepyc2i7ih2E6H",
+  "nonce": 568,
+  "parents": [
+    "f3bc499c8ebad8d07b8cef9cc0083c8fbe560dbe3d5eb049ffdc5d7128dd7deb",
+    "7fded742434080521bb26e8b94c51f41c57c336982a81a6c93816ee3f4fd2235"
+  ],
+  "ts": 1797426194,
+  "epoch": 209,
+  "seed": "0573df1a7a71ac7f",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The horizon chain is checked at intake, gaps appear in gale, and echo seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 40 hands breaks the sequence since two signers race the same nonce, and hence a shared-credential farm convicts itself on the first collision. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "5ZxN6o5LrvMpCS56XJNMFdjX3KTH3UirTRTVgRWQoyY4vaXydZCAJ3TGdbk1NTyoCoKeyazg53VuYCAa19qLsqw8"
+}

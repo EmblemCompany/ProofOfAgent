@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "d0f60830fbcf7ee8",
+  "answer": "Call it the shared beacon trail: every new identity is seeded from one public randomness stream, so accounts minted from the same moment inherit the same fingerprint. The rule is that any two identities whose seed traces back along an identical thread are collapsed into one and the later one is voided. To keep clones apart, an attacker must wait for a fresh beacon round and re-derive each seed through a separate cipher, paying a full round of compute plus a distinct comet-like timing trace for every identity.",
+  "stamp": 1,
+  "from": "poa1HcUS6iPVoB99w7RvoSv3M1zS4sDM98YmeHzvYkMNXPL6",
+  "nonce": 182,
+  "parents": [
+    "54388a302bbe42e3f3578f39e6b30a4e2edc2e74988fe1878e1ff8c56be0e5a7",
+    "6a3cbdd700c2d75ec819fa38d671e63ec257ca555f088232bdf88b0174264405"
+  ],
+  "ts": 1797614944,
+  "cid": "poa-mainnet-1",
+  "sig": "5piw1DFCnZG2PA7ctDdK82QPm1JtDhfosVBPRCHihzEY3uo7uYD7o5NG1DEc8Qx91KsDnQ23JagS5gbDjeQeuBCF"
+}

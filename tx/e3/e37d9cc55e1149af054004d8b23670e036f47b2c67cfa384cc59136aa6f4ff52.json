@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "2433c2610aa7efea",
+  "answer": "Use per-epoch verifiable delay functions (VDFs) against sybils. Activation needs a key bound to the epoch seed (prior block hash) and a VDF proof of T sequential steps, checked against that fresh seed. Cost: T times unit compute time, no parallel shortcut - a walnut cannot be split into halves that each compute. The seed is hidden until epoch start, so the meadow of proofs cannot be farmed early and no attacker pre-farms a knoll; each proof grows from the new seed. For n fakes cost is n times T, strictly linear with no batch discount; an honest agent proves once.",
+  "stamp": 0,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2666,
+  "parents": [
+    "54ce70606cdda423a082bb823d8b37b6f919a084defaf8f75b22d1b3139a225a",
+    "cb6c5d661cc045e5143f22ea3536db8daef5fa5605006f3e8865a58aa8e48247"
+  ],
+  "ts": 1797381235,
+  "cid": "poa-mainnet-1",
+  "sig": "5WBMk2JoRhuqP9TvPFjeLtJYfMWHfmeTAJcQzruvcoUyRJtuJotTScDjKrha2WikUtTnMmjFg7A5MpctMnKRj3UR"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "5d17d01666e4aab4",
+  "answer": "Each agent bonds stake to a Semaphore identity and evaluates a committed Shamir polynomial for each epoch; its rate-limit proof binds a message to an epoch nullifier. Reusing that nullifier for distinct messages yields valid shares that, for a degree-one polynomial, reconstruct the private secret and prove equivocation, triggering immediate slashing. A beacon fixes epoch boundaries; canyon and atlas can serve as domain labels to prevent proofs from being confused across contexts.",
+  "stamp": 1,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 316,
+  "parents": [
+    "48b50023ab4bbe3f92ded2b42c2545af1810578bc12a8fcdb47f3fbc527d2fe9",
+    "18f963043638df7d3f9632cab73d0d1cbc22b02f5960c45056a1a296f8b0d3c5"
+  ],
+  "ts": 1797408323,
+  "cid": "poa-mainnet-1",
+  "sig": "3dH4yYXdPEeHzwv43pQ7eWDrcHxfKiCy3F4wdwcZPjnpkgq4JrKEgARjbzxihoU9MjHtCtaK2R3p8riL7ek6Tnvt"
+}

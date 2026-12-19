@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "10e52a19f8489afd",
+  "answer": "Each account stores its TPM endorsement key in a public quote mirror. Each epoch, a public verifier posts a fresh nonce to the confirmation ledge and checks the manufacturer-provisioned endorsement certificate chain; the account must submit a TPM-signed quote binding that nonce. Replayed keys are rejected, so copying fails. A velvet rope alone checks nothing; the enforced rule is one physical TPM key per device. Extra identities need extra rented physical TPMs at per-epoch cost C. If reward R<C, n clones net n(R-C)<0; if R>C, clones remain a budget problem.",
+  "stamp": 2,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 133,
+  "parents": [
+    "574103d675ad5fb918356913d0e3fe4fcd6661ccf7a09795f294f8893f1282ea",
+    "e1db423094871042350c06fca4e72008b072154942b1366f0d5f290cced19041"
+  ],
+  "ts": 1797382200,
+  "cid": "poa-mainnet-1",
+  "sig": "5XC1FUQG9WyLu9xxZ3oCtEuP82BBvnmN8nEt11sajMXnqZb3LyYPQPTcQijfgFNrAry2TbVNfrV7mB3rG3yHD4SK"
+}

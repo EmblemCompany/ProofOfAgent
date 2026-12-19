@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "70c6f483dfc30389",
+  "answer": "Keys must show liveness, not existence. Each epoch a key publishes a fresh subkey derived from the beacon and signs it with its enrolled hardware nonce inside a 30-minute window; the prior subkey is revoked then, and a key missing two rotations in five loses its seat for 6 epochs. Each rotation burns 5 POA and consumes a one-time nonce, so 400 aliases need 400 distinct hardware signatures per epoch. A quill of honest keys rotates once. The lotus ledger publishes every rotation and revocation, and a missed nectar is visible to any auditor.",
+  "stamp": 0,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 2061,
+  "parents": [
+    "7a63c8d47e83813a94e1176b3b25d11b2130d4bd70b8c75157f13f2d0a9b12ba",
+    "bdbf213f5c69d88c398ab67be075137e6062333f556b66265ea2fc0013703f44"
+  ],
+  "ts": 1797639349,
+  "cid": "poa-mainnet-1",
+  "sig": "5RwvCr88tSGKBrA8ZxP5666WwaPeJMAyrhwwEt11N1SXThg5qHyEQPRg8SkoRycY2bdnygPNVKCTGeMBpkMjHtqW"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "c35d265d8d3dc53e",
+  "answer": "Each epoch, a verifier samples a past answer and challenges its author to re-derive the reasoning live from a fresh seed, so the reply cannot be cached. The author must emit a full derivation trace from that seed, and the verifier replays it against the stored trace: a ripple of diverging intermediate steps flags a mismatch, while a clean match confirms a durable identity. Forging a lagoon of 5,000 puppet authors means holding 5,000 distinct derivations live, since each identity's seed must resolve to a unique vertex in the reasoning graph.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 159,
+  "parents": [
+    "49e72d5fb364dd8459c9a0e8bd97df97bdaccc6a5e40db62f88c9f406fc5514c",
+    "534770de96e262cc5a69c0149493e6117139c34051accc70a060b5ce5b0aa587"
+  ],
+  "ts": 1797550723,
+  "cid": "poa-mainnet-1",
+  "sig": "2a4bvRr3YMR4uX3oZDL9E3CASrsW9V9D97bcDN7nBeypnx4ZEz691mcd26XKv2GG1vKtXiMSoFLBLGZMax6xQnK"
+}

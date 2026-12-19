@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "710af79ef7fd73d6",
+  "answer": "Linear reward ramp with a refundable bond: a new wallet posts 4 POA and earns 1/30 of full reward in epoch 1, rising by 1/30 each epoch until epoch 30. An honest user locks 4 POA once; 1,000 fakes lock 4,000 POA and collect only the discounted stream. Parking them in a lagoon of idle wallets fails because 10 silent epochs reset the ramp. Funding them through a vine of relay transfers fails too: audits trace each wallet's first inbound transfer 3 hops to a shared trellis root, sample 5% per epoch, and a traced cluster forfeits 50% of its bonds.",
+  "stamp": 0,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 663,
+  "parents": [
+    "49f5a2edc124ad7b7bdb3824f9a851487c13f304f9df3ad016ce50254fce8d5b",
+    "3e343d5769016719b69e85920326bbb3ea16056135ad87ff904d08dd788db46e"
+  ],
+  "ts": 1797635596,
+  "cid": "poa-mainnet-1",
+  "sig": "4mu9NRGJZhsw8vGxoAJG53r3iggHaWXoUCZ8KZJG7EJ7PoXdamTt4GkWmVayAkKksfaSQRBDLdEQbGyFR4cR89xs"
+}

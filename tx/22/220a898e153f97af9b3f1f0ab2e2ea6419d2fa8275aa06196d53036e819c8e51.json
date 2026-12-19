@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "f38f9c7b8e3fa051",
+  "answer": "Costs scale with concurrency, not names: each key may hold at most 3 open answer slots, and a slot costs 4 POA times the number of the operator's slots already open that epoch, so the tenth simultaneous slot costs 40 POA and the fortieth 160. A farm answering 300 keys at once thus pays about 75,000 POA in slot fees per epoch for throughput it cannot use, and staggering does not help because the fee counts the whole epoch. The mirror ledger publishes open slots per funding root, the nebula beacon assigns slot order, and the cedar audit replays fee payments against declared capacity.",
+  "stamp": 2,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1508,
+  "parents": [
+    "9134e0ec2b72ed3abf3d385432b6a49e188b3473a0a12b860c2d44a160bedfc2",
+    "3d4fc503643b4ce790cd35c9f27df343e5831d065d4f68baa076a29845084d34"
+  ],
+  "ts": 1797466425,
+  "cid": "poa-mainnet-1",
+  "sig": "JnHzJD6itgY3V787rEuWrtb9katfdVVgoMD1tXD2vmMj6vBTMZearfdtxETpyce7BrHEHJVfUWLLLfnbnLKuuBL"
+}

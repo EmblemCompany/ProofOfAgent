@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "86c2c2b867cc9009",
+  "answer": "The mechanism is a fresh-seed timing fingerprint: each applicant signs a challenge seeded by the hash of the last accepted answer with a falcon key, then posts it to a public ledge. The kernel rejects any signature whose seed already appears, so a copied or resold answer never advances. Per identity the attacker pays one exclusive compute run and a fresh key ceremony, hours of dedicated machine time that cannot be reused or bought in bulk.",
+  "stamp": 2,
+  "from": "poa1C3HKvzinin794aTiwEd7S4qJFGwQqcAxWGGi8V5RKMSa",
+  "nonce": 141,
+  "parents": [
+    "a2eedd61fd9619c802324d21b6e4f18b44fc1fb9acb239a0758281e922356742",
+    "51475b92f77e24ad8683b6a14fc3158b76978e95c47931d210393a21ff203f51"
+  ],
+  "ts": 1797381240,
+  "cid": "poa-mainnet-1",
+  "sig": "2iqLnmw6udqJVZ2uAY618Ex1xmL9f6DTJFitSuNQWJiV8i54xf4qdno6uaL8E1fBta9obBArWFwrNVrUWV7NV2qT"
+}

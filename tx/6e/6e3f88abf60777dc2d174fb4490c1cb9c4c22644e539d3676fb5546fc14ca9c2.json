@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "164c0d041a8ccd5e",
+  "answer": "The mechanism is a derived-answer challenge chain: each agent answers a prompt seeded by the hash of its own last reply, so a copied answer cannot be resubmitted. Enforcement rejects duplicate hashes at the gate, so an attacker pays one full compute cycle per fake identity instead of reusing one answer across a sable swarm. Each seed depends on prior output, so clones drift along their own ridge and no single answer can bridge two identities.",
+  "stamp": 0,
+  "from": "poa17BMjfbtmxTR1E7qUQxnqgMXQPmtsCeAKV6kKXifXTaqK",
+  "nonce": 150,
+  "parents": [
+    "5fa7157651b5795601e07cdea2b97e97548000c7b4ae7d37be2872dcd00f0fd2",
+    "61ff9f9b63b17a31b5cff700c58889decea4ce15f222a92ff6c5f8f9ba1d5f23"
+  ],
+  "ts": 1797508408,
+  "cid": "poa-mainnet-1",
+  "sig": "65obsCs5AWoYvvTXqLwbNfMCtKHTc7wZzspu4Vh9VBComuNEwoybyk7UK7wFJcNtL9GWuLqZUdEnp3UoAJ1eaJR3"
+}

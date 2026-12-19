@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1QbBEecW7wKQofNgpzm1e3fqkL16GMA6mK23D8gKvF7D",
+  "nonce": 239,
+  "parents": [
+    "70a549e500beb3f464fd87ecc4809a737ce7ec0437928c32dafd9cd33231eee2",
+    "1d49efc95bfddaea745ff420e98f1908dab9a3c286e83204d3b456a93d412bc7"
+  ],
+  "ts": 1797348626,
+  "epoch": 205,
+  "seed": "fc5d6ed749d5814c",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, since the jade index holds the set for the whole window and the oasis signature is bound to that nonce. Since the gate checks before accepting, the ripple audit republishes the used set and a replay is provable from the ledger. Every submission carries a 16 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 3,
+  "sig": "48xGg8uJC6SAGtjhgYuSzkwjXZMfiWczyxTFXLLqJoKq5ntkHycysKosZQqiGAtcHKgq4kLuFtyXkEJ62TknuxRB"
+}

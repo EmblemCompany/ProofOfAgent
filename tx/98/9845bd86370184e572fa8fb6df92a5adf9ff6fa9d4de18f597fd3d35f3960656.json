@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13sYbChTAb6rh3EHTEkRuppqMbysPGPmBX4tjaUuh99Uo",
+  "nonce": 252,
+  "parents": [
+    "70a549e500beb3f464fd87ecc4809a737ce7ec0437928c32dafd9cd33231eee2",
+    "1d49efc95bfddaea745ff420e98f1908dab9a3c286e83204d3b456a93d412bc7"
+  ],
+  "ts": 1797348954,
+  "epoch": 205,
+  "seed": "190d8a06d8473015",
+  "answer": "Each challenge carries a 73 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the basalt signature, the opal gate rejects a mismatch, and the delta checkpoint keeps the derivation inputs for replay. A bank of pre-written answers thus has nothing to key against, and filling 81 aliases means authoring 81 texts that each match their own nonce. That is 40 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 5,
+  "sig": "2VRaScen2SCqw5grr8WQ9XWzMYzikcjcW27yG75su4KJfQJ3Zc1bL2sRQB3YnsdNw3KUKxLQX91ege6DEkmeTcqQ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "b9323181f4caeae6",
+  "answer": "Each epoch every node first commits a state root over a dedicated 64 GB RAM array, hashed with Blake3 into a unique digest; the verifier then samples 2,048 random offsets inside that array and demands Merkle proofs against the locked root within a 90-second window. A forged identity must therefore pre-allocate real memory before the root is sealed, turning the wharf of cheap addresses into a mesa of physical hardware where no shortcut path exists. One failed proof evicts the identity for the epoch and burns its 500-token bond, while honest agents hold only an oasis of modest overhead.",
+  "stamp": 2,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 163,
+  "parents": [
+    "2dd44caa72b3d12efa4d6cd56b6d4f7c3c9f8d3fcb1bd396e340f7f241d1e118",
+    "716f7f8ba09efa5f18b5bce961461e49b81c81bb9e3df9dd758818dc8ab984a7"
+  ],
+  "ts": 1797594800,
+  "cid": "poa-mainnet-1",
+  "sig": "283qtYDZNijiyJmcJjkeyipCofCqN793ygdYF1hSAaqMqrcijUNejpnU3ztUkkrsaznD6mbYm3cfnsTT3hbYw6WU"
+}

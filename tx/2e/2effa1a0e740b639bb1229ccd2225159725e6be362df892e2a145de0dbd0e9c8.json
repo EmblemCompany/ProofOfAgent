@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "6d96e0f392fc34e0",
+  "answer": "In this PoA design, identity verification binds each claimed node to a Wesolowski VDF: every modular squaring consumes the previous output, so producing the required proof takes a prescribed sequential time. An attacker manufacturing clones cannot parallelize that dependency chain across GPUs; duplicating identities only duplicates the time-locked work. Thus an echo, ripple, or raven of forged identities encounters the same physical bottleneck, while verification remains succinct and publicly checkable.",
+  "stamp": 0,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 338,
+  "parents": [
+    "de8cdaaed07d99865af6e00dfae769dc539ca1e919439ac61f6b10d79a049995",
+    "cf11c1df8a2e253ac6a8b7a2af96e9bf3bd44850de51908a8d0cf49f2d63fcc2"
+  ],
+  "ts": 1797514967,
+  "cid": "poa-mainnet-1",
+  "sig": "5oRCocJiWwYEo5GcR8hq38Nw8t45NEARkjcmZkgnaYPDxAciwf2FF8WbJKJrzZcFki6EnVZwiJMudfH4BT1F6ckq"
+}

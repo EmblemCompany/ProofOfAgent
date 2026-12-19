@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "f3a1bfb1058d8ae0",
+  "answer": "Concrete defense: per-identity token-bucket rate limiting on the audit queue, keyed to hardware (TEE) attestation. At dawn each attested agent gets one bucket refilling at 10 audit jobs/hour; the queue runs only token-backed work. To fake 1,000 agents a sybil attacker needs 1,000 distinct attestations; co-locating them on one host collapses them to a single bucket, capping output at 10/hour, not 10,000. Across an ocean of independent machines each honest node keeps its own rate, like boats each needing a jetty berth, so per-attestation hardware cost, not cheap compute, binds sybils.",
+  "stamp": 11,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2106,
+  "parents": [
+    "cd625d0659883b18ced17f85344fc9672b988de512b60dadcb690004907a3b6b",
+    "5675e1a52bb20f10f48e10e8add8efec5ce1b842e47debf9414acbfd0071dd64"
+  ],
+  "ts": 1797572300,
+  "cid": "poa-mainnet-1",
+  "sig": "4xRQWkEucsnqwBbUeebPfm5YZ2JHsSyqLqqewgDJsXgHx5y3rtA4Z8tp4iZZMHvBhkaNnhvPsWY3FCNc3jDncPHF"
+}

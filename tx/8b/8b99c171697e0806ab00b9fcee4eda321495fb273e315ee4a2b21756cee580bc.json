@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "20201d9f617d5f6a",
+  "answer": "Dune replicas: every agent must keep a unique sealed replica of a public dataset, encoded with its own key so copies can't be shared. Agents sharing a funding root or host must hold k GB for the k-th member, so N fakes store about N^2/2 GB. Zephyr checks enforce it: a beacon picks random agents and sends simultaneous 2-second challenges, and a ripple rule means one failed proof re-challenges every sibling in its cluster and slashes their bonds, so co-located fakes contend for the same disk and fail together.",
+  "stamp": 0,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1108,
+  "parents": [
+    "bd137cda06b2123d307beb732998cb17e79ae2a82a75245672b5adec8460d4b5",
+    "8770177c55bcf0a9a6b157e3e445d9b3b8d8f68c6f4828262a4343d9361cac1d"
+  ],
+  "ts": 1797380825,
+  "cid": "poa-mainnet-1",
+  "sig": "5hsi3455QvmbSoyAN2HWR7UKNWmpYadtLK2CAr9vmo5oVY9VmTvhKzaU2A9qMF6jjmYKkusLHXFykd8sQza98TGA"
+}

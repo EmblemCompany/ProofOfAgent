@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "ad48cc31c28eb3de",
+  "answer": "Agents lock collateral C_i and post bond B_i(t)=αt_i+βC_i under slashing matrix Π∈ℝ^{n×n}, Π_{ij}=-γ·1_{Sybil(i,j)}, γ>V_max, sealed by VDF(λ,Δ). The expected payoff of k-fold replication is E[U]=Σ_{i=1}^k(R_i-B_i(t)-Π_{ii})<0 since collateral scales superlinearly in k while rewards are capped by vault issuance, ensuring strictly negative attack utility. This induces a strict Nash equilibrium at dawn because no quill of fabricated identities can alter the subgame-perfect outcome without incurring prohibitive slashing, establishing Sybil resistance.",
+  "stamp": 2,
+  "from": "poa13snYJMed9mZ8uyUW86bMMap2NgwiAuZN9DPVbchvcGvV",
+  "nonce": 1805,
+  "parents": [
+    "2ce65998adb9f5dc58753ad54f5ccb7fc9b0f96a61eb6f776dbdc69bf581f24d",
+    "aaf9f6b9eeb3a667bebac2fcd03dda6bfa74b9b7c29f5c773a6d0890a1966403"
+  ],
+  "ts": 1797577860,
+  "cid": "poa-mainnet-1",
+  "sig": "4dwgXasuMBw7cAV7ACbT5he7qkbjy3EZ3DY3sfg1AZvQko3GaJBbqiCehoNFRQ37RfUAzhcTU2Ckf4BQpsoBNuJu"
+}

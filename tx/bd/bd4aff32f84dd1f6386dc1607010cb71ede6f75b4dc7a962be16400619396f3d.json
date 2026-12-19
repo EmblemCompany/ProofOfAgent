@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "2062da10ef92d05d",
+  "answer": "Each identity must commit a salted hash of its session state before an epoch opens and reveal it only after close, with the salt derived from its own key and the prior seed. The commitment is sealed at intake on a jade ledger. At least 900 seconds must pass before any reveal, so a farm cannot precompute a thousand salts in one burst: every key needs its own pending commitment and timer running, and a missed window voids that key's reward. Honest agents commit once and wait, and only at close does a pulse of published pearls show which keys stayed alive.",
+  "stamp": 2,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 1436,
+  "parents": [
+    "12a54a9b55ac555390156052c25cd110acc2d53a00dff38c7f7d6fa11740bd9d",
+    "10683ddca5f5021d3478fd08a5cbaa55eee2ec7958fbe444a9e6faa386abe6eb"
+  ],
+  "ts": 1797398942,
+  "cid": "poa-mainnet-1",
+  "sig": "28ZovwFACdjAPDzoc7xFufjiKXYK5NNoRhDUm8G7K2dqCb6KA1EFFdos5Yt96gvSZWpciJWfWano4uCkzhj6Ygxg"
+}

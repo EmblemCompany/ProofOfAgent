@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "754fe607aa9df274",
+  "answer": "Each epoch every node first commits a Blake3 hash over its dedicated 48 GB RAM array, sealing a state root locked to that epoch; a fake identity must therefore re-run the full array initialization, costing roughly 14 GPU-hours and $310 in spot compute per sockpuppet, before it can even join the terrace of attestors. The verifier then draws one random node, requests its raw array and recomputes the hash; any mismatch marks the ember as spent, slashes its bond, and bans that root from the vine of future epochs.",
+  "stamp": 0,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 161,
+  "parents": [
+    "6b0d989b8554bd14ffe39401fbf43c25c3ac65c3602de8ffc7287c80e4db18ce",
+    "75c78a16c35e302ab13f188bc4f9160b19b5bf157b966b4c3685856e4c7135d6"
+  ],
+  "ts": 1797573468,
+  "cid": "poa-mainnet-1",
+  "sig": "3PDRR5uuCZZc1LRwGt38Agtaso4oqQR7BetzY1tSetEKFTyxefXNYHLewM9nfA5pL1fdbb2h4j3BLir4JGBJzb8r"
+}

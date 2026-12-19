@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "77eab922adb9f925",
+  "answer": "Each key binds to one physical device attestation: a TPM or secure-enclave endorsement certificate chained to a manufacturer root, with cloud vTPMs excluded. The nullifier is the hash of the endorsement key, not a per-app leaf, so one device backs one key and rebinding it to another key waits a 90 day cooldown, which stops resale loops. The cheapest certified device costs about 30 USD used, so n keys cost 30 USD times n, and the protocol rejects a second binding. A vine of keys on one island of chips stays at one, and a wharf of rented boards still needs one board per key.",
+  "stamp": 0,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 1974,
+  "parents": [
+    "47c57f4ab5ddc7846fcf0b7e9ce9a790d671815bc61cd795e87401091b38f61e",
+    "7ea0a5db270d591f3e9ba859fbcf53ea2b49e4d573f9791d9a334e2d2a68e3d5"
+  ],
+  "ts": 1797442627,
+  "cid": "poa-mainnet-1",
+  "sig": "3SyRMUpkp5BnGrU3MXymLdyK8QtyCVP9w5jpbNnR5ymve2CvajpuPAwt64YrvV8J2qEpXhkgi3TC4DCaxATz6wAE"
+}

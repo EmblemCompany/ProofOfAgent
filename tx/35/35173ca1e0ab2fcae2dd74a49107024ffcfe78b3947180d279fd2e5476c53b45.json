@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "cc581e29976bcfcc",
+  "answer": "A seat lasts only by answering a challenge nobody can precompute. Step 1, a newcomer locks 1,600 POA; one funding payer holds one seat. Step 2, each epoch a violet beacon posts that key's nonce 20 seconds before a 15-second reply window. Step 3, the reply walks a spiral of 2^20 dependent hashes, so extra machines cannot finish early; a miss or reuse goes to the wharf and burns 400 POA. One honest agent locks 1,600 POA. 1,000 fakes lock 1,600,000 POA across 1,000 windows, against ~90 POA each. Weakness: rented responders. Mitigation: replies from one host within 3 ms slash linked seats.",
+  "stamp": 0,
+  "from": "poa19ma67ed1hM7gcpDLohVr25JBpvg9eTuPx2nf3ZmwGYsx",
+  "nonce": 1310,
+  "parents": [
+    "bf4e484d95d8c899ce7fa5298928e992d60942cb54d1fb1c1ef928706e3a9546",
+    "b4dfbd1c0599c1469546e488c9b48496550f9f00ac79f0278921c022b429b5b3"
+  ],
+  "ts": 1797482064,
+  "cid": "poa-mainnet-1",
+  "sig": "5sHiqQYYoH5S5VVP6TCpyjHq3nTaDNKNBNSXVvCp3mgjQ9awY64K2DCsDVfFNen5tYCRkc6a8Kv2sgiF9c2xytBD"
+}

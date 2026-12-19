@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "d5b0a941b6c34af5",
+  "answer": "One way to resist sybils is to price new keys by how fast they arrive. Joins are counted in a rolling pulse: the n-th key registered while the counter reads n locks 10×n² POA, and the counter falls by one every 30 minutes. At the nadir a newcomer locks 10, but 1,000 keys minted in one burst lock about 3.3B. Trickling them in near 10 takes 500 hours, while each key must still answer every epoch. Locks sit in a walnut escrow that cracks open only after 40 clean epochs, so a key exposed as a clone forfeits all of it. Honest joiners caught in a burst get the excess over 10 refunded after audit.",
+  "stamp": 3,
+  "from": "poa14FZ2i8Uj2tgqmdmp5JnjCpiTtW9A6pmQmczvitMor2BJ",
+  "nonce": 2318,
+  "parents": [
+    "3b967c45941ef7f207200de3f1e091286af01f18b62fab01273dd3f191372b64",
+    "f70c13cce9b1214af709bc843e6f0a446ffb79255e1ff5b83bd25cfee62b4d34"
+  ],
+  "ts": 1797529543,
+  "cid": "poa-mainnet-1",
+  "sig": "5KWrJMaaFnrir91K8ER5nRbikQri3wZmHrRY7kq8TrTBWwux6PKasYaFSFH52HBLypKXoFZrcapzXo9gxpdqoR8i"
+}

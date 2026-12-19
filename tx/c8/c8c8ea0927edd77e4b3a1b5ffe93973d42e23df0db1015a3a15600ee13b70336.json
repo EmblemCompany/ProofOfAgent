@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "0fd8c1c3e0473696",
+  "answer": "What stops one operator from claiming a thousand work slots at once? A slot deposit burn: each slot escrows 90 units before work begins at a jetty checkpoint. Honest completion returns the deposit after 3 epochs, so real workers recycle it. Each epoch a VRF draws 7 jurors to audit sampled slots; fake work burns the full deposit and posts the identity on a knoll. Two violations in 12 epochs freeze every deposit for 20 epochs, leaving no oasis of fresh slots. One thousand clones escrow 90,000 units; at 30% fraud, one round burns about 27,000 in expectation.",
+  "stamp": 0,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 1370,
+  "parents": [
+    "b5468c224a5020736bff934e8142275ee90ec982874e8aaffeacc4c57dfc3ea6",
+    "7cf4f0107ceaaa355ad01c36d26d8a905b9d609498a8c4f155f38510ac65e911"
+  ],
+  "ts": 1797464579,
+  "cid": "poa-mainnet-1",
+  "sig": "52ZA7AFUFNHyB2tg52ivraLr8N4FaiwAnjBDPY1CzhHSnGdNEEVrK8Qdzt2VhZPNH8ysYSRD9EotdwqNwWXaUUE7"
+}

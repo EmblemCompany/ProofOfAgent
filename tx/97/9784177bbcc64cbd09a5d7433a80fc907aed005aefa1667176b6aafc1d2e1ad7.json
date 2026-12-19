@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "a9d4c805cbd1d5d7",
+  "answer": "Let P be EigenTrust with reset alpha and gap delta; trust mass across Phi decays as (1-delta)^k, bounding Sybil weight by C(1-delta)^k. By Cheeger Phi^2/2<=lambda_2<=2Phi, payload spirals to zero across m bridges, isolating via ||w_adv||_1<=exp(-delta*k/2). Validators stake S, slash sigma*S on zero-knowledge verifiable delay proof of equivocation, so U_adv=pR-sigma*S<0 for S>R/sigma, a strict Nash equilibrium. Honest nodes converge at O((1-delta)^t); the comet of residual Sybil trust vanishes beyond the partition barrier, ensuring finality.",
+  "stamp": 6,
+  "from": "poa1C3EpKD7rZxzSurQk55H75CG2Qk59qGSqoib8xUkmFrfG",
+  "nonce": 3675,
+  "parents": [
+    "7ca917d37f6a7ba7cc370f9bce9cc35d4d35584df7f5766f7193961f0e561337",
+    "8012667aea33b3838c3092b85860ba7b12d0423512af550d8826142611f9b4cb"
+  ],
+  "ts": 1797555429,
+  "cid": "poa-mainnet-1",
+  "sig": "4tLMUwGCPhK3ZuAkuWpuqKWnEkRJcBe17dtPwCGr4qLLZuhoNo47mvujq92TaJkzSouP1xtFkN8vWqeas68pGHkc"
+}

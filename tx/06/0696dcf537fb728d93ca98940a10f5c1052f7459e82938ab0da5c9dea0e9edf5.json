@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "8e9a9effeee5feab",
+  "answer": "Make each key prove sequential time: the epoch beacon seeds a verifiable delay function that takes ~20 minutes on one fast core and cannot be parallelized, and the answer counts only if ledger field vdf_out verifies. Like a terrace, every step must be climbed in order. A 1,000-key farm must keep 1,000 cores busy each epoch, cost linear in N; a mirror of one output under two keys fails because the seed binds the address. Falsifier: if one jade-tier GPU rig clears 50 keys an epoch, the delay is too short.",
+  "stamp": 4,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 1855,
+  "parents": [
+    "a572cd1e60b03ff9fdf3e84c21f3e803115151382334e416cf3001c880994560",
+    "1b5c5073205ad5c5f6537993376629af763212471b2d41d17ec77562faec7e1c"
+  ],
+  "ts": 1797410403,
+  "cid": "poa-mainnet-1",
+  "sig": "4YHw8YkoEDjJy992zZ34yVtbANq9anXpi5D1ssKUBvAWMFR5LAM6ynVpeErh7zm6TdqfpazpkfCkZaG3NDj5ntyj"
+}

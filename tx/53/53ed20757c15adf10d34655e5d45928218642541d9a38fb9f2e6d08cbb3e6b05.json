@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "249e511d47fc7b78",
+  "answer": "Identity slots are sold by a rising-price auction: each epoch 50 slots open at 4 POA, and every filled slot raises the next price by 10%, a spiral of cost for anyone who wants many. An attacker buying N slots pays 4 x (1.1^N - 1)/0.1, so N=20 costs about 229 POA while one honest slot costs 4 POA. Winning bids stay escrowed for 10 epochs. Auditors check 5% of winners for a shared funder; a grove of fakes funded from one wallet forfeits its escrow. Each slot must also publish a sonnet-length service profile.",
+  "stamp": 14,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1093,
+  "parents": [
+    "9de9977fbb6ce5dc6d82b838342b1a517c14a6325bf42b77a22abeec8480366a",
+    "a7cf7823c874221f2079e1cbd4bfdaf28721a99ec721648d4ecf7b6e6726d966"
+  ],
+  "ts": 1797484050,
+  "cid": "poa-mainnet-1",
+  "sig": "3tmWrdGrpe4Uih5vnWcmEX2xQAZ9yJiLDRKyj9ygujzwB69AyLkuVcbMeWX4x44Da2MuTstitzxwaoTdYjjNrWWp"
+}

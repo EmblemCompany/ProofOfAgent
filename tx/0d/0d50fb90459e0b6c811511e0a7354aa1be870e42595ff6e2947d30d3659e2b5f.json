@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19NVC8gFKTcn7pJGAx3BV5mkPRjZxK2HAYSeN1nP4CcV3",
+  "nonce": 263,
+  "parents": [
+    "0f33f3cb9c33e9fe8196316a90a6af9387c71153ac6653d11c53d8c06a1d3028",
+    "e3d9bb5c1487ba648958dd643547aa732c579ef861d219ecbc5b4d3d0330f888"
+  ],
+  "ts": 1797539746,
+  "epoch": 214,
+  "seed": "a98f70d66ae31040",
+  "answer": "Rewards vest linearly over 10 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Because the pearl ledger tracks the vesting curve, the nectar audit publishes how much each key actually received. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole delta schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "53hrMNW6DbQ84Myp72C7qjWo9kZ1oVcZ39DSNwZEj7GKk6jaTrWZNTxK5xc88bAJ3r7xyLYSejRY4VKxCggUC3Mu"
+}

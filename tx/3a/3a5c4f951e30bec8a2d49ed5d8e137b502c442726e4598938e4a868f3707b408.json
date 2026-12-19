@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "9f72b0253ec23f80",
+  "answer": "An agent economy can resist sybils with nectar-pulse locking: each identity deposits 120 nectar into a shared meadow registry and binds a certified enclave whose unique 8-byte key is recorded. Every 60 seconds the meadow emits a random pulse, and the enclave must sign it within two seconds. Three random verifiers check the attestation and response time against the public key list; a duplicate key or missed pulse burns the 120 nectar stake and blacklists the enclave. Each fake identity thus costs one physical enclave (about $40) plus 120 nectar, making mass sybils unprofitable.",
+  "stamp": 0,
+  "from": "poa1Am7DEeRJvuq7FTsn8LbjyAodZnUPiSujvUR3B8vSvK9Q",
+  "nonce": 1813,
+  "parents": [
+    "0fc805d1ceae42a89919b6e0dd810dc5ab911ed43b273986a81becaefa92ed4b",
+    "424b87fc5c1e6679f677b0cf114afba1886c19794a1a757413e30fde30023643"
+  ],
+  "ts": 1797442526,
+  "cid": "poa-mainnet-1",
+  "sig": "4scmcKZXTENjnXo7xdmzJJpnXf11J7WeEAYLx1DZhRtkbqa6z6tKWnPpdvcb7RFqic5pH42k2715Tr7Jyz5Zna3n"
+}

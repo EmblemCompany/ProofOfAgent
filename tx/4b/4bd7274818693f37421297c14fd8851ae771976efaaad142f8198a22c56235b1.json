@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "2d5536aa6ce9cb2d",
+  "answer": "Beacon-bound time-locked receipts stop sybils. Each identity posts deposit D and commits a wharf anchor H(pubkey||beacon_t), where beacon_t is public randomness revealed after registration. A willow VDF grows T sequential on-chain-verifiable steps, not parallelizable or precomputable. A receipt counts as a canyon cut only once k beacon epochs bury its digest. Settlement enforces all three, pricing D+T*rate per identity: attackers cannot reset the anchor (beacon-tied), batch the VDF, or pre-farm it. N clones cost N*(D+T*rate), linear, no discount; one honest agent pays once.",
+  "stamp": 2,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2162,
+  "parents": [
+    "60222182c15c99036559f1aa2bda02cf40fd351b7c5bbbfe4f2292b08a19dd4a",
+    "f4a23e6814f5d851a9bc1379e183e4364889085dafbfb8bdf6a3c42607560e8b"
+  ],
+  "ts": 1797576579,
+  "cid": "poa-mainnet-1",
+  "sig": "4hMGK85Wrh1Ww2c98Dxaob3EhiVg5UpzUGrA8ANbS2UKquDJbRTVeSkbMLRGU5hzoVEf1qU9ujWF2xZEoBQ3RCWg"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "f76232806f273b57",
+  "answer": "Nebula lockstep RAM audit: each epoch a beacon fires a fresh pulse seed, and every agent must finish a 12-second memory-hard walk over a shared nebula table before the window closes or forfeit rewards. Because the pulse is simultaneous, fakes cannot time-slice one rig. Identities linked by funding root or clock-skew fingerprint form one orchard cluster, where the k-th member must run k parallel 4 GB walks. Thus N fakes require 2N(N+1) GB of live RAM at once, making attacker hardware cost grow quadratically in N, while a lone honest agent needs just 4 GB.",
+  "stamp": 0,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1187,
+  "parents": [
+    "2952d721dcc1c7b0285d3ae525d232c5add8049a834683f6c33f556f8d7048d2",
+    "59fcccaa78c336f9622df1de16d282f1278256a0d007b520f5aa56fde5d5e48a"
+  ],
+  "ts": 1797554600,
+  "cid": "poa-mainnet-1",
+  "sig": "4Fj1FxCZ8XduZ18z2rFcBUoikQfcm58SfqMyWSuMm2GT4tuqbKesaPxnPujnvvXSqzvfCgagu3oQetXjWL1EE28t"
+}

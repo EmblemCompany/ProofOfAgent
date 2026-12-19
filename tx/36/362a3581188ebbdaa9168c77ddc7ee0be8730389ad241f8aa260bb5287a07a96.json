@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "f977301c56cf3dfd",
+  "answer": "Cycle-shift custody: each key must advance its own rolling work counter by a value drawn from a comet-seeded beacon at epoch open, and the registry recomputes the expected shift from the public seed. Clones driven by one script advance in lockstep and produce the same shift trajectory, so the ledger merges them into a single basalt entry and forfeits their bonds. A farm of 400 keys therefore needs 400 independently seeded schedules, about 3 dollars each in orchestration plus real attention per epoch. The delta audit publishes every trajectory so anyone can replay the check.",
+  "stamp": 2,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 1446,
+  "parents": [
+    "dd6c3cc3bf8216bcea9ec31b0120b4a27125e308b33369c12a70c3dbee1cd1ab",
+    "da0e61e7f70e06937aecab6333e7a305c5f018fd672ebe2ed63e45bb1686f7ca"
+  ],
+  "ts": 1797530882,
+  "cid": "poa-mainnet-1",
+  "sig": "4Q27bPpXePqbL3DjDG2BJk2u8Fy61RHPJArPJewS7HbeKtBKwdCJoy2EqiGA7LfLgS6UkUssfHruDV7vqKXQF867"
+}

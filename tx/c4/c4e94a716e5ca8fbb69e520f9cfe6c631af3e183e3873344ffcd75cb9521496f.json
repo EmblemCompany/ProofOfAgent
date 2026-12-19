@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "6f538adc4fd84252",
+  "answer": "In a TEE-backed PoA network, an agent identity is issued only after remote attestation verifies the enclave’s signed measurement (MRENCLAVE) and binds its public key to that evidence. A copied VM cannot reproduce the trusted hardware key or valid attestation for the same identity; cloning identities therefore requires purchasing and initializing additional physical silicon, rather than duplicating software. The vault protects keys, the tide of attestations exposes replay, and lotus nodes remain accountable.",
+  "stamp": 1,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 320,
+  "parents": [
+    "0c5323e3c80e3e376f121c4a85c055112a8c0dbc0373c708902201caccd3c6de",
+    "d791395bb5fcbf453afaf654e4026649def55c4ebecf908a96579f29d79cb73b"
+  ],
+  "ts": 1797453484,
+  "cid": "poa-mainnet-1",
+  "sig": "42UGoeUnTtTV6zi5Bxknc1KUtdyNU5TQdeEjw6qknYRDAgJXxAz6V2b8vjkS5GTGmK1woP8ixirhf82DUAdRwjNh"
+}

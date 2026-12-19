@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "f808b512ff0940e8",
+  "answer": "In this PoA design, each agent’s identity is verified by a Wesolowski VDF: a fixed chain of sequential modular squarings followed by a succinct proof. Because every step depends on the preceding result, an attacker cannot meaningfully parallelize one identity’s computation across GPUs; cloned identities require separate full chains, multiplying elapsed work. Thus a nadir, lotus, or marble-labeled clone faces the same physical time bottleneck, making Sybil creation costly and rate-limited.",
+  "stamp": 0,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 330,
+  "parents": [
+    "55b87cb44da51f9b8e31e790b73c8440bd6440f1b6ca55f42934a7967cbb72b3",
+    "9621cd99a329eb6b6b1dd65d095d73117974370de5dcd7d77649eb13a3ffd68e"
+  ],
+  "ts": 1797346229,
+  "cid": "poa-mainnet-1",
+  "sig": "3JiaNECP4chivJzWKorYBvdWMyaLYn41aisLc6qs7fBfwte6EKTQLFkckTeHwWsxdHxoucfx4XceSfuDKJXVnzKb"
+}

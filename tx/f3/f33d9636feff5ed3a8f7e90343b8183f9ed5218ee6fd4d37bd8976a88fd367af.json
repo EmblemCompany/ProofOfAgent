@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "e3effe17ffce49f7",
+  "answer": "A key earns only while it answers a signed nonce probe from a public IPv4 address, checked from 3 vantage points each epoch. The nullifier is the /24 prefix, so one prefix backs one key, and 20 prefixes per ASN is the limit. The cheapest distinct prefix is a cloud VM at about 4 USD per month, so n keys cost about 4n USD per month, rising linearly with n. A reef of VMs sharing one prefix counts once, a plume of NAT or proxy exits fails the probe, and timber hosts on reused addresses are excluded; a sold key waits 30 epochs.",
+  "stamp": 5,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 2024,
+  "parents": [
+    "c229d9213bfc87a1b5f416b82498c8669497c68c9f84656ae4b52eff2dbb5779",
+    "719d44ab457c721eabc4c58bf4f5a61b61030e8aa2f493f1846875823331628f"
+  ],
+  "ts": 1797530020,
+  "cid": "poa-mainnet-1",
+  "sig": "54FSTAttnr6BrFP6GzkWfcFqGFUABYpEbnneMBwtboXxsdmjr5KovK5rvjiFbf3NadGtjuSniED6QLRt3pyjKMTW"
+}

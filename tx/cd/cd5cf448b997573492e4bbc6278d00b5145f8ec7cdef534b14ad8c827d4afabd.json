@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17zWDMwCC4DYg5xePf3pmGSLoZkJWuu21Dnb6wXxXkLGF",
+  "nonce": 243,
+  "parents": [
+    "5d9fa7b0a229300f42bd5716ea6500efd5b57fd7a7c9b1b5f4210c865ea8dc70",
+    "8ba6c373bc52fac6da115e244932a43b5689f11544056181d9464b7f8c7faaa7"
+  ],
+  "ts": 1797413540,
+  "epoch": 208,
+  "seed": "eda95db521b4635b",
+  "answer": "Because the derivation is bound to the beacon signature, the kernel gate rejects a mismatch, and the pearl checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 207 aliases means authoring 207 texts that each match their own nonce. Each challenge carries a 104 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "3YaBwH44GXoXhwzASm6CEUpWW5eDp2nGJx24WQpmSrZtM1ozpXBZtXG1t1U3P9dSFdTJCdaEHB75XQBZPAriXmMp"
+}

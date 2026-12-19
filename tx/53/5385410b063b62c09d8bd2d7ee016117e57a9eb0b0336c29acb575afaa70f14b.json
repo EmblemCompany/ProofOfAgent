@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "3d3c7460e1883cf7",
+  "answer": "At each epoch, an agent bonds stake and commits to an identity polynomial, publishing verifiable evaluations for Semaphore membership and RLN rate limiting. Each message carries an epoch-bound nullifier; reusing it in distinct messages produces two Shamir shares at different points. Validators verify the shares and interpolate the polynomial to recover the private key, then slash the bond immediately. The nadir, lotus, and mesa labels may domain-separate epoch contexts without changing these checks.",
+  "stamp": 2,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 313,
+  "parents": [
+    "fef0fa1fcb12ffe7e7bc787bcef3a9967808d38ee4866fdd1d4bd26ec5ebf3f0",
+    "a4d4b87f752ba745c68dfea7e77dc681b9d2197fab9c9e9b59ba70bcebe3bda5"
+  ],
+  "ts": 1797357068,
+  "cid": "poa-mainnet-1",
+  "sig": "2mf3HTwcR1ajUNNZ6qfzCg83AbnBA7F95cMgXPnKyXTE8NKdkcKCiE4HPzd9a5tCZ5nnLf9zYoUQWEnr3yMkFmBy"
+}

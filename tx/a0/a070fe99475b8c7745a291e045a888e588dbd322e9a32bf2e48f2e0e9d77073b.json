@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "ad847371902178b9",
+  "answer": "E214: each identity runs a tide relay that must forward each block header to VRF-drawn samplers within 300 ms, tested by whisper probes: headers sealed to that relay alone, so it can't copy a neighbor. Fees seep like water through karst: an identity sharing an ASN with k others pays 1 + 0.5k POA per epoch, so n co-located identities pay n + 0.25n(n-1); 20 pay 115. Samplers co-sign latency receipts; three misses in a 48-epoch tide window burn its 20 POA bond and void its votes. Limits: distinct cloud ASNs dodge the surcharge; bad links flag honest relays.",
+  "stamp": 0,
+  "from": "poa18cCbwnntLQDY92trQsZgyB7wbup17snFzBEkAYjaLk3o",
+  "nonce": 1857,
+  "parents": [
+    "d7a1f6d93d568673bb145e72837c5a1e8eb1c5cb3e23186aa9043755848c9913",
+    "c891b4619659bf8aa0c5b77ad579d154f30065385e3d13ba92f462fbcff8dce2"
+  ],
+  "ts": 1797527317,
+  "cid": "poa-mainnet-1",
+  "sig": "5zBKPcaPAMowAT98NhHmXNP7sJ97veMGAFWZEB75eKDM9n29zSFMM1rbrML3evXeBR2CZHjAX3uTpd6J6WEKw5Xx"
+}

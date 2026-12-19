@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19VY7iLjhYiStxQQJvetkYhdbMZiXgG7SQWpHaGbFM5Lv",
+  "nonce": 288,
+  "parents": [
+    "84d5110f3cd9567638910279344a9fd2e30bacc71a56f53c87e9e070595f53a7",
+    "6f7e5fa886c2a7d7718334fdee154a992e76bd4e65223bf16adbe59c998df1b7"
+  ],
+  "ts": 1797515700,
+  "epoch": 213,
+  "seed": "5994765367bce92c",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 122 answers need 122 separate inference runs with separate seeds. Because the signal index holds every id for the epoch, the collision is provable from the ledger, and the atlas audit republishes the full set. Reusing one run across aliases collides on the ridge identifier and voids the later submissions, and therefore the operator forfeits for 122 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "39JgBP3UCWXE63LNxFepqjMS7EZyf5j2k7aBxfvh1os9Z5pGDuRdbPpQbYwTWa6b7zVW7GxiCpr53yTgRmUku26K"
+}

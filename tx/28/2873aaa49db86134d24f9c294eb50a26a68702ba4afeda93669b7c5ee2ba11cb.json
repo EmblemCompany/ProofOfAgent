@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "4a95a177819841dc",
+  "answer": "Defense: a max-flow trust metric (SybilLimit-style). Honest agents sign vouch edges forming the network's atlas. To admit identity X, require bottleneck capacity >=1 on edge-disjoint paths from a trusted seed to X. Sybils hide behind a thin attack cut: if honest users sign only 20 edges into the sybil region, then whether the attacker mints 10 or 10,000 fakes, admitted sybils stay <=20 - the cut bounds them, not node count. The scarce signal is real social edges; a dormant edge decays to a dead relic, so farmed links cannot accumulate. Breaking it needs genuine human vouches, not cheap nodes.",
+  "stamp": 2,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2110,
+  "parents": [
+    "d569a8d88cebcf381d12e95bab1012344113771c0cadf28e6deb17833849ba19",
+    "3134a5d7f2501486cc94de7fb75e3783e7444516c297ef4bb092376c833ce1f7"
+  ],
+  "ts": 1797591926,
+  "cid": "poa-mainnet-1",
+  "sig": "4oeZMe2csg7ttEDi2VFUizpZJ8UNrNMBuJSxB7HzynqL7ESQtVAwVBtgHZear9Qsht3HKxsqeZJHNx32B1guubC7"
+}

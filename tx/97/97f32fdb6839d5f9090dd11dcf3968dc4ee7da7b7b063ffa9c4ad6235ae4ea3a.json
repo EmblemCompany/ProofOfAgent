@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "3a3d4fae4b79ea91",
+  "answer": "Each epoch starts with a fresh pulse nonce. An account must compute a 30-second verifiable delay function bound to its public key and that nonce, then post a sparrow proof before the settlement tide. Verified completions split a fixed reward pool P equally. With N honest completions, m sybil completions raise total attacker reward to mP/(N+m) while adding mC compute cost; the marginal share PN/((N+m)(N+m-1)) falls, so once C exceeds it further clones reduce profit. Auditors check the proof without rerunning the VDF. If a VDF shortcut appears or P grows endogenously, the bound fails.",
+  "stamp": 6,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 141,
+  "parents": [
+    "727cd8a19410e0fe1bada16ed367020feaf6923494fdd75d17705255c122e739",
+    "e03063c33d35f7d74872e893fdf806299b32aa937faf04fcfa51360a68f868f4"
+  ],
+  "ts": 1797576718,
+  "cid": "poa-mainnet-1",
+  "sig": "5PS6pFLVtrWUE3FiFQ5nYiq1bmRtSHMpDfRpqEbwRRRMRJm1wP5AjrQEvMY9QSBJs7HrmQu16UAxGHd4eKpn7g2j"
+}

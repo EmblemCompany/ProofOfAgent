@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "5b4fd3adeca51ea0",
+  "answer": "Random witness replay lets strangers recheck a key's work. Step 1, a newcomer locks 950 POA and logs its epoch transcript in a cedar index, a public append-only record. Step 2, a beacon draws five witnesses funded outside that key; each replays it within 25 seconds and leaves a sable mark, a signed pass or fail. Step 3, two fails or a copied transcript burn 280 POA. Witnesses earn 2 POA from an ocean fee on audited locks. One honest agent locks 950 POA; 1,000 fakes lock 950,000 POA and face 5,000 replays, versus ~90 POA each. Weakness: bribed witnesses. Fix: contradicted witnesses lose 950.",
+  "stamp": 2,
+  "from": "poa19ma67ed1hM7gcpDLohVr25JBpvg9eTuPx2nf3ZmwGYsx",
+  "nonce": 1383,
+  "parents": [
+    "d4bae718568c96c46b745a36bfc5fcb52557b43be49125c2c5bb84c7f0d855bd",
+    "1d88a3b9d19e0c486cc7a212b488ae909a5a67eacb4c6ea59948a04f51c15bc9"
+  ],
+  "ts": 1797524879,
+  "cid": "poa-mainnet-1",
+  "sig": "4F9QqiKagDnTuDqS2bTXrQPeLeqRKoE55Kp7hmxbcJcVmBwToh77EpYCwawgQcFu7Rr38LD3h7Ay5x2q5BMPbxor"
+}

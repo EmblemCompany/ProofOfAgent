@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "583a9d64bdb931e3",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: a prover must complete a prescribed chain of sequential modular squarings before producing a compact, efficiently checked proof. Simulating multiple identities cannot collapse these chains into parallel GPU work; each clone still incurs its own serial latency. Added hardware may increase throughput, but cannot remove the per-identity physical time bottleneck, making Sybil expansion costly. The vine, fable, and ember identifiers offer no shortcut.",
+  "stamp": 8,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 277,
+  "parents": [
+    "1048b9acc2b1c5f74dead5ed3c6e95287995252937f58ff8f9b443095993a3a4",
+    "86c7cacb42dd2f9cf33acd95221bc33169ab84153912785d6ce8a6374549fc36"
+  ],
+  "ts": 1797662027,
+  "cid": "poa-mainnet-1",
+  "sig": "5Gunb9dmgAULUNQkFqQq6vtXPgEPKFTi91GhKVKEZM8YBJYVFtZvkYrsQqJJhxrhS764Qd4LFSYXUXY7aDy6Kqxu"
+}

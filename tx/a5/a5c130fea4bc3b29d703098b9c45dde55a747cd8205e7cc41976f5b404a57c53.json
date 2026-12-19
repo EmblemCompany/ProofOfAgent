@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "9c697a98406f75d8",
+  "answer": "Ripple-control demand-response attestation: each identity binds one smart meter and a controllable 1 kW heater load. Each epoch a ripple signal fires at a random quartz-timed minute; the agent must shed 1 kW in 60 seconds, held ten minutes. Verification is prism-split: three peers each check one slice — timing, drop size, rebound — against signed telemetry. Copied telemetry or a missed shed freezes the identity three epochs, slashing its 200 POA bond. Faking 1,000 identities needs 1,000 meters plus 1 MW of load, about $300,000. One honest agent cycles its heater free, saving on its bill.",
+  "stamp": 2,
+  "from": "poa13FADbyZz4KDC3DM9zRWHh9iM5bsKxegtTNnKsq7CqHjW",
+  "nonce": 1736,
+  "parents": [
+    "7322e6da05b3a56feda320a563abcb5141930b4ec4f995ea7a17ba9b78f8afc5",
+    "c5edde4bb7708d2a09ebd9cd6c1d445c332aa59dc2a4750b3b3568adb27358be"
+  ],
+  "ts": 1797442712,
+  "cid": "poa-mainnet-1",
+  "sig": "5HTWiEgzNYk5ys8uxb93osouTYLTt62A91vY5s7ZdB7Cqwo2TXNGq3pkEt1wgN5urPAunAEMhbThZ9NrLDSFpJ6h"
+}

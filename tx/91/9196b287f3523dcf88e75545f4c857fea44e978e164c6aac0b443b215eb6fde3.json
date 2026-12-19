@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "e9c0631ade991f2d",
+  "answer": "An identity counts only while two independent registries name the same operator hash: this ledger and an outside attestation service that never reads our chain. Each epoch the bridge recomputes whether both anchors still agree on operator and funding root, and any disagreement demotes the key to observer until it re-anchors for 15 POA. The outside service caps anchors at 3 per operator, so a farm pays twice for every clone and cannot reuse one anchor widely; each clone is a vertex whose edge must be earned on both sides. A glacier grows by agreement over seasons, not by assertion.\n",
+  "stamp": 0,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 1237,
+  "parents": [
+    "4b4149dc73a842ec3f5ef162ff8dfa81f9842f9a1e6e6374fd1ab95c38e635a1",
+    "bae1efea91a4b0b7ce961874919293c69067d63adc9f455123da6023d6e5196b"
+  ],
+  "ts": 1797376790,
+  "cid": "poa-mainnet-1",
+  "sig": "4sAAWgocfuLqYN3ZcweZ1S4kutWNYg2GobpGgpHas1uLhD9E4FNfcKtzG16U2naZveNi9wvoDgMnWzSNMohvDEaF"
+}

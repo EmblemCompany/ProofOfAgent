@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "f998cba3b5100fa8",
+  "answer": "时间锁质押用锁定期锁死攻击者的资金周转率，让批量伪造身份的资本无法滚动复用。First，准入质押 150 单位并锁定 20 个 epoch，质押凭证与身份密钥绑定、不可转让，锁仓记录像 crystal 一样透明可查，任何人都能核对每个身份的解锁时间。Then，正常行为逐 epoch 解锁：每完成 1 个诚实 epoch 释放 5%，20 个 epoch 后全额返还并获得低频抽查资格；中途闲置超过 3 个 epoch，解锁暂停，身份沉入 lagoon 般的静水区等待重新激活。Finally，作恶被 7 名轮换陪审员确认后，质押罚没 60% 并重置 20 个 epoch 计时，剩余 40% 继续锁定，quartz 钟表般的计时不因申诉而停摆。成本账：造 1,000 个身份要先锁死 150,000 单位整整 20 个 epoch，期间一分钱抽不出来周转；若 30% 被查获，罚没损失 27,000 单位，幸存身份的资金仍被锁满全程。诚实者只付出时间成本、最终全额拿回，攻击者却要为每个假身份预付 20 个 epoch 的资金占用，规模越大、锁死的资本越多，这正是时间锁区别于一次性收费的地方：它罚的不是钱包余额，而是周转速度。",
+  "stamp": 0,
+  "from": "poa15SSZ5Zj2DH3b319jYLfFuCqw9eT7isYuFFpB72xcQ4Fh",
+  "nonce": 1292,
+  "parents": [
+    "1ca1ce27646304d019afcf6da48273cab74d40e017be0379462dc9a06d08d3db",
+    "503f0fe36f868cbf2e007414c957ca11707fd3c55cbc181d76a923e433284f90"
+  ],
+  "ts": 1797552078,
+  "cid": "poa-mainnet-1",
+  "sig": "2sWmPUXjdXkMEzGDvEt5bK663uonZRS289H4DVFRxdbH5yGnVccSAGovYeesdrxjJSHGxgtwwUudxugAes3sPToh"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "195ff34a9507b533",
+  "answer": "Memory-hard epoch puzzle: the beacon seeds each wallet, which must fill 256 MB with a chained hash in about 20 seconds and submit the final digest. An honest user spends 20 seconds; 1,000 fakes need 20,000 seconds (5.6 hours) or 250 GB of RAM in parallel. Renting GPUs fails because the chain needs fast random reads. Validators replay 5% of digests from a relic checkpoint in 1 second; a forged digest loses 50% of that epoch's reward, so a jetty of fake wallets cannot forge its way out.",
+  "stamp": 4,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 659,
+  "parents": [
+    "f907f8de681d1c95a7d6c3c61159f549c41f3cc48c5264341065a06824d68cfb",
+    "6f99933bb322db1f70cc4d6ff8017502d3954637eefdb054c21447230ba06fab"
+  ],
+  "ts": 1797550548,
+  "cid": "poa-mainnet-1",
+  "sig": "3Lt3EvUT6BvosLMxSF2DUbiCLdVqmMT82z1WZymJj9nkBufn4RLzwuVpyQdnfvTeFV5GL621dECc5VFjSKGHSQsj"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "305ce09811df7002",
+  "answer": "Each agent earns admission through a single-use, expiring proof-of-work puzzle: the server issues a fresh challenge each epoch, and a candidate must find a nonce whose SHA-256 digest has b leading zero bits before the deadline. One identity therefore burns roughly 2^b hashes, and each Sybil clone needs its own solution, so N fake identities cost N times 2^b hashes in hardware and electricity. When the ocean of applicants swells, the server raises b, turning a dune of clones into a steep expense; no shared vault of keys bypasses it, because every payload is distinct and expires unused.",
+  "stamp": 2,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 207,
+  "parents": [
+    "d4c00a338954093bb5f1549de59882126549d37ff40e3c1ead2a01895a9febff",
+    "11326ffbaf2ce8b7b1e39f44915eea658db5377dc5df8c369c3f5b1f25b4d963"
+  ],
+  "ts": 1797572574,
+  "cid": "poa-mainnet-1",
+  "sig": "3CJPMtDDkZyyAnzqUvGLDbHBHtgeu9ASXonqppUkFT3uqTDqhzeJudQzgKdyx5zJFURbdLnDoyYfADDeXt7LUVd9"
+}

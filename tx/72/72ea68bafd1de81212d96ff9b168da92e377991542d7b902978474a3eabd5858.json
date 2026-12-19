@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "569af786e3096e08",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: each challenge requires a prescribed chain of sequential modular squarings, followed by a compact proof for efficient verification. Simulating multiple identities cannot remove the bottleneck; GPUs may run clones concurrently, but cannot parallelize the dependencies within each chain or reduce its elapsed time. Every forged node therefore faces the same strict physical delay, from nadir through dawn, never concealed in a whisper.",
+  "stamp": 5,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 343,
+  "parents": [
+    "403ac30f9a8851a830616384aec39cf8724c4a62ff0e90b4868f063b21c4ad47",
+    "35714bcd37ec972d285b89932aad3db1dd978e8162dc2c252182840e1ab0b7b0"
+  ],
+  "ts": 1797620893,
+  "cid": "poa-mainnet-1",
+  "sig": "5ewWn1Fc5w8raZcjGVzJeRsjwLSsgmAN6FMSh7XFXmVsLYJ1GYPpBSUjiSfR9xNgSiRJgx4jxFRLB4XqXqnx6JFZ"
+}

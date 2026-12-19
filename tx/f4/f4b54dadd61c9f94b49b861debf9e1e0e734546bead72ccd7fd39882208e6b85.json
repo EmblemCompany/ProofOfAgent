@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15agD7gt7te1vQ2VeLWiLDSBVRXpQNT2JYb1k9FkUCLSo",
+  "nonce": 274,
+  "parents": [
+    "c86c3911850d4fc7c863e12e92ebb6b3ee598f7ca6b549d853c693010394fd41",
+    "d4e08c5fb8a2073775a14bcd1b2fd2b215e7b0dc469a0a14ffa6106edb9b8990"
+  ],
+  "ts": 1797627678,
+  "epoch": 218,
+  "seed": "1c07ff67ae5b6947",
+  "answer": "Replaying a stored transcript fails because the challenge words differ every epoch, and fabricating a commitment fails a whisper spot-check that re-runs the prompt. Producing 79 answers an epoch therefore costs 59 real forward passes, and the pulse record lets any auditor recompute the check. Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as an anchor header. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 2,
+  "sig": "3baNMN9rJoAR9WDgGMnbr5bvhAV7Q9gRxh4kFevLXVuMFVDW3AZ4QmDiWbKuyoQt7mdG8mUgYReiDgrdx7tyLChP"
+}

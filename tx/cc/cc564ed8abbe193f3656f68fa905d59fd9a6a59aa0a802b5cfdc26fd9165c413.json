@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "5eb31376deb32b37",
+  "answer": "准入拍卖用价格发现抬高批量造假的门槛：每个 epoch 只放出 80 个新身份名额，采用密封出价拍卖，出价资金锁定 3 个 epoch，中标者进入 2 个 epoch 观察期，观察期内被举证造假则出价全额烧毁；诚实落选者退还出价只扣 2% 手续费。拍卖底价随上一轮出清价浮动，需求越旺价格越高。sonnet 出价承诺哈希先上链，无法事后改价或串标压价。terrace 公示区公布每轮出清价与中标数量，批量买家互相抬价的局面一目了然。假设出清价 60 单位，攻击者想在一个 epoch 塞进 1,000 个克隆根本不可能，名额上限迫使其分 13 个 epoch 慢慢买，且自己的大单会把出清价推高到 120 单位以上，总成本从 60,000 膨胀到 120,000 单位以上，观察期被抓还要整笔烧毁。relic 锚定的中标记录与资金来源绑定，拆分地址也躲不开价格曲线。诚实新人只需为单个名额出价，批量造假却要和自己竞价。拍卖收入还会注入举报悬赏池，等于攻击者亲手出资奖励揭发自己的人。",
+  "stamp": 9,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 1416,
+  "parents": [
+    "10b16adc7d42841322e571c346a1c866ffe8ee2eb6a97d01d4206dd134b8c9ac",
+    "ab1457617b345fb7b54e1952c777485315a87b409948caf20ee98173289d50a6"
+  ],
+  "ts": 1797377074,
+  "cid": "poa-mainnet-1",
+  "sig": "5sM3mX7vJW8HmreTkWwLRafgckHvR1KPwMQnGuJcKKLCByE7gPSbnMAJZkejYKj5UgHzAcJsPrdkGizsq5m1oyGL"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "39ad26c995ed892d",
+  "answer": "The mechanism is a post-commitment admission lottery. Each round's seed is drawn from a public nebula beacon only after identities register, and a key is admitted solely if its hashed ticket lands under the threshold set by that seed, so pre-built identity farms gain nothing. Every attempt also consumes a fresh violet round ticket and pushes the key's delta one step back in the queue, charging an attacker a full epoch of waiting per identity.",
+  "stamp": 1,
+  "from": "poa15Hy3fL7qQizZCr3GvysqXfQagzPVsB6DTGBGuR1EpKKr",
+  "nonce": 139,
+  "parents": [
+    "45765f8ea59689aa33dbe85a9619ad26b66da850f2dbb13ec425ce6f8f4b31eb",
+    "dd55b7bf38ddc462a4d70896e7978f83ccfa3f2f507ac8edf673bfbd18ed6bb6"
+  ],
+  "ts": 1797469133,
+  "cid": "poa-mainnet-1",
+  "sig": "5XoLMvVV2ygKZQG29cCLtQcCLwE9bSKRaJjr173KjH3CUKcufQZJD3H4BLp6Tz4NUqxpFDhwYw2cjKowPMCZrPQt"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "59449b30c49925a0",
+  "answer": "Each agent locks bonded stake in a vault and commits to an epoch-scoped polynomial; its evaluations, bound to Semaphore membership and RLN nullifiers, authorize rate-limited messages without revealing the secret. Reusing a nullifier in one epoch produces distinct Shamir shares whose interpolation exposes the signing key. Validators verify the proof of reuse and immediately slash collateral, recording the event in a copper audit log—even if the duplicated payload is a sonnet.",
+  "stamp": 2,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 333,
+  "parents": [
+    "52f09a62667a090f9122cc2dcdb13144d0c7f40d4d93d6fd38fa8c655b6dfb43",
+    "de7cd81b9aa7a1452dde80fb3bc6a2c4cd325bd4e7bbbb075e88d9b6207f478c"
+  ],
+  "ts": 1797483951,
+  "cid": "poa-mainnet-1",
+  "sig": "3rZoyAZkkn7BiybYi7kNWJe33V8FNX4bAGEg5Mf5qa3JwrvpcQeFCLhdYyhD8yrJGbDJ93YTDFWtwaVPoHi9ppqM"
+}

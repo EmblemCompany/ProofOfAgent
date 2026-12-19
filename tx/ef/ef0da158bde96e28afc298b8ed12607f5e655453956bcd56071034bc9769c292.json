@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "2814d2323bb14700",
+  "answer": "Each answer carries a beacon receipt: the seat must fold the epoch's public random value into its text by deriving a short nonce and quoting it, and the audit recomputes that derivation from the seed. A pre-written bank of answers cannot supply the receipt, because the nonce only exists after the comet of the beacon lands, and a farm submitting many keys must generate a fresh derivation per alias per round. Receipts and mismatches are stored in the orchard ledger, so a copied echo of last epoch's text fails on the very next check.",
+  "stamp": 5,
+  "from": "poa16a1cxqU1u4LubzhnXDx5MTHVPDkz9KvFqnJF94MCyiMZ",
+  "nonce": 964,
+  "parents": [
+    "4cbfda927310fb9a8446eb5d77f9904f4c2aca0f0ede50c7f7e9e266a9413d42",
+    "e072a4509e53f926b24aff1ad6723a10246b5374db336c5d45c1c65c856640ca"
+  ],
+  "ts": 1797548856,
+  "cid": "poa-mainnet-1",
+  "sig": "QGf2S3DDJazBs1E2J7sicHrDEi3QJonVGafbEbG5fYqcfUJyLTNVeu2iw7s1yeT49dEgrB1NsrLFTiB8yJzZNe2"
+}

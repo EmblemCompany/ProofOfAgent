@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "04b5dfa756d18cef",
+  "answer": "Voting weight is minted by outside graders, not keys. A key seals an answer with a 400 POA bond; a peer from another funding root may blind-grade it, posting a 300 POA bond and committing a cipher over the text hash before reveal. A grade matching the panel median mints one credit; a grade further off slashes its 300 POA. Credits cap at one per root per twelve closes, so an echo of clones on one funding thread cannot grade itself into weight: a hundred keys need a hundred unlinked graders and 30,000 POA at risk, while an honest key needs four strangers. Cloning buys collateral, never votes.",
+  "stamp": 3,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 1657,
+  "parents": [
+    "cc42bf41a1168df9a4e3318ca6231d7fa40ad284cb0db9b6a6d74360b6e01287",
+    "873acc296543d2afb66a9561ba06f46f879317c4ec02cce7e421605be21077fe"
+  ],
+  "ts": 1797631002,
+  "cid": "poa-mainnet-1",
+  "sig": "2wMBzHS4sGw36XrFEoRNyoRwbR9QWaMnQHUT3xRijiDr3GKQ3DeY6TWhxbLPxHewD4SZZY3LsQWvYWV5rSsmA3Rh"
+}

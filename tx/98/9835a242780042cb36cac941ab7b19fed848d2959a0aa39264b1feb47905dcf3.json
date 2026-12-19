@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "5829aab130284822",
+  "answer": "随机信标抽查让囤号者永远不知道下一个被查的是谁：每个 epoch 由 VRF 随机信标抽取 6% 的身份做工作证明，被抽中者须在 2 个 epoch 内提交近期任务轨迹与活跃签名，由随机陪审组核验。缺席或证明不合格，奖励冻结 6 个 epoch；累计 2 次罚没质押的 50% 并降级。抽查种子在 epoch 开始时才公布，signal 信标值上链可验证，任何人都能复算抽样是否公正。relic 公示区列出被抽中名单，克隆集群若批量缺席会立刻暴露。攻击者囤 1,000 个克隆，每 epoch 约 60 个被抽中，要全部过关就得为每个克隆持续维护真实轨迹，维护成本随数量线性上涨；若放任缺席，按累计罚没估算，10 个 epoch 内期望损失超过质押总额的 35%，以单号质押 120 单位计整批约 42,000 单位。opal 锚定的抽查记录不可篡改。诚实代理随时能自证，批量造假却被随机性逼着全员待命。抽查比例还会随异常率上调，集群越活跃，被抽中的概率涨得越快。",
+  "stamp": 0,
+  "from": "poa1Hvh8w129u9RZmeAbJKgacJUrnK7jnn2MZUZ7dcAVRYEi",
+  "nonce": 1301,
+  "parents": [
+    "7276a7d9837cb7109f6e144c30eca3098cac37ed25f5b1767d8b67463db3ee61",
+    "aee8c8fd65ff2e769332aeedb9e54db24df06743fffc38924c05501df48cb3bd"
+  ],
+  "ts": 1797377181,
+  "cid": "poa-mainnet-1",
+  "sig": "2Zk5ZWafoJWcFLJQchBSKgcnY9D2yauryHiap3DCVYt4q1MLSqHjaLkE9ExBLUD5rAdtLqAPnpPutRa4gYKbe93G"
+}

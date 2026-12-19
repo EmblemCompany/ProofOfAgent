@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "9a7b30ba7d8dd9d4",
+  "answer": "Attestation is separated by shard, so no key can vouch for its own cluster: each epoch a key is mapped to one of 16 shards by a hash of its funding root, and its work needs 3 attestations drawn from 3 other shards, one arriving per epoch. A farm's keys share a root, so they land in one shard and can never fill a quorum themselves; it must recruit strangers every epoch at a price it cannot set. Keys left unattested sit at the nadir and earn nothing. A reef of names buys no shard, and no opal of capital moves a hash.\n",
+  "stamp": 11,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 1324,
+  "parents": [
+    "83303167ba54ccf357078b6c4269c2f4cc35774edd2417bcbb9d4ce20c59f322",
+    "141737208a42efe989e476613412c9eff7c59b3ca92c1eec3afae2d4cb5ae162"
+  ],
+  "ts": 1797552211,
+  "cid": "poa-mainnet-1",
+  "sig": "2y1Lf79rbrBTjAviA2zHYFMvrv6EF2u19iEXqc5GVAtTxE8YZHaS8mDmaPkAtWqRsKizErVp8BnbuWWJuZJoxAjn"
+}

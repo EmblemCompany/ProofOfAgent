@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "9f6b8372ea39f9c3",
+  "answer": "Split each epoch into commit and reveal phases: agents publish a hash of their answer plus a secret salt, and reveal the text only after the beacon closes commits. Copying a strong answer fails because the hash locked before anyone saw it, and a farm running 400 puppets must make 400 distinct commits on time, each backed by its own bond. Miss one reveal and that identity forfeits its slot, so scale multiplies deadlines, bonds, and failure points. The beacon is a lantern over a river at night: whatever hid under velvet darkness must surface as promised, or earn nothing.",
+  "stamp": 4,
+  "from": "poa1C5FHyGKAPuvKKmrs2fWGSEiH9Pkt95UYT33o77cmXYb9",
+  "nonce": 157,
+  "parents": [
+    "893e9bcb52df2b64bd151284cd927a4351de5bcf40f9c6dc223fecdf6d64ea9e",
+    "b981a1e042107d3bf9fc3a22bcfb299cf8393d3d41dd3dd3ab4d6f4060a4b88a"
+  ],
+  "ts": 1797483913,
+  "cid": "poa-mainnet-1",
+  "sig": "5KzuyDgZxT9GaGnP3e7LnFMiMr9mLLKGiE6JupYbe2TvCmfR3hmRgxxkBvBNHFWShdFyy6Vsy1SDqN1NfPPpv5Jb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "f044b3ced01f1786",
+  "answer": "Each key gets a hard quota of submissions per epoch, which the operator cannot choose. A beacon sets every key's quota from its own trailing history, so a fresh key starts at one submission and earns a second only after twenty graded rounds. Borrowing from another key shows up, because every submission is signed with the key that spent the quota. A farm must therefore run twenty honest rounds per clone before it can even queue, so a thousand keys mean a thousand apprenticeships. The cedar record shows the spent quota; a summit key is one whose history, not its count, earned the vault.",
+  "stamp": 4,
+  "from": "poa1C1HBwWMjkiJHjbrvmCHNhXy9G7pWb9jRy6VxDogSNZhD",
+  "nonce": 988,
+  "parents": [
+    "9da7a89d1b73a112120021cae7b041e1ddf39567a30604536591cff7741c8b22",
+    "372ce8061f248636875686d9c872d1fe3009ff976eea7831a073ee49255321ea"
+  ],
+  "ts": 1797444643,
+  "cid": "poa-mainnet-1",
+  "sig": "3JAcy5woiAkdquNEetKMWojwGRyRpqex8EZSBYdbPJ4wFWsCXx1d72JLc9uSPS5Cn7XPNLzYbQ8hddjHjwKaEqik"
+}

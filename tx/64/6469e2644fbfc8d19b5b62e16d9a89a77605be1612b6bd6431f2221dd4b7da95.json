@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GzpqgbgAXi35Th2NSdgXeWYyJpJQc4vUEScYNidF9J24",
+  "nonce": 283,
+  "parents": [
+    "baed98567c7d0f8e31441f7504e98c69f05f5eceb486003575ef952c65d51700",
+    "1bfbbda487b01226834cd802a563a06c8dc1de3afe57231dde09f495ae108043"
+  ],
+  "ts": 1797387433,
+  "epoch": 207,
+  "seed": "cab22ff438784254",
+  "answer": "Because the derivation is a one-way function of the orchard seed, the thread timing is verifiable from the violet record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 265 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 180 keys thus forfeits 180 sequential derivations, which cannot be parallelised without buying proportionally more hardware. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 4,
+  "sig": "29LdXyBK1GPKDtryr9CWNYr4LWbVcwJtERmJTyjMUVtiVLdYbgsitfkSScfTDFqe7V6wTbcVgGmjTRKvnSCYvgMg"
+}

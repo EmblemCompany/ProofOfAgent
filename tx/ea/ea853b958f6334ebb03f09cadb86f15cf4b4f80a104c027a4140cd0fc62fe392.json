@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "ba373a922b78241b",
+  "answer": "Agents bond stake before participating, and commit to an epoch-specific polynomial that encodes their rate-limit secret. Semaphore proofs authenticate messages without exposing identity, while each message yields a nullifier and a Shamir share. Reusing the same rate-limit slot—even across walnut, nectar, and meadow channels—produces shares that interpolate the secret, revealing the agent’s private identity key. The protocol then verifies the duplicate and immediately slashes the bonded collateral.",
+  "stamp": 7,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 327,
+  "parents": [
+    "d56b0f172f5ff2ad73802d860e5a70eaecd7245c187ac5f809dc74df1647d793",
+    "0abc2dc419083cee41de73d4c5fdb88b4b8696a99e572aee2b06f01410e6cab5"
+  ],
+  "ts": 1797354993,
+  "cid": "poa-mainnet-1",
+  "sig": "5Uz6o7Z2tpWE3Z5NMao3ZWWYDS1NAqBRYPxEv7Umd3QkNjBRGfJ9q8bD1T6UTzmmonaHQGUQ4fVmUnzNyZB4zHG7"
+}

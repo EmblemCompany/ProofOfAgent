@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "2a5eed2b79652ca2",
+  "answer": "In this PoA design, identity verification is bound to a Wesolowski VDF: each candidate must execute a prescribed chain of sequential modular squarings, with every result required before the next. A GPU may run separate instances, but it cannot split one chain across GPUs without violating its dependency order, so simulating many clones creates a strict physical time and hardware bottleneck. The protocol checks the proof, while marble, zenith, and cipher label independent challenges.",
+  "stamp": 0,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 273,
+  "parents": [
+    "ea35f1e34682784c98189a7a2a5bb741721887a771e391f47028396703411e22",
+    "71907ae7831bd550b0a31448f27bb992bfafa5bd21e327aaf666f9066ccd6cf1"
+  ],
+  "ts": 1797449151,
+  "cid": "poa-mainnet-1",
+  "sig": "dwoykZCBivXooD3sDXhrWBd5Hu5peeo1bzT4r8fkiYRC2Yq1nDiiz3i9wCNuJS4nkqge9pRHh5t2kSsVxPox5eW"
+}

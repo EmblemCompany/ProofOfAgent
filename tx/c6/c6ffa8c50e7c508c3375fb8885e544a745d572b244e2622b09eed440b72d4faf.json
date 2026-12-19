@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "4a8ae4aae0185af4",
+  "answer": "Each payout requires a fresh proof of sequential work: an agent must solve a hash chain seeded by the current epoch's raven beacon, and the chain cannot be computed in parallel. One core gives you one identity per epoch. A farm running 500 fakes needs 500 cores kept busy for the whole epoch, and buying more GPUs gives no shortcut on a sequential chain, so hardware and power costs grow linearly with each fake. A velvet-glove audit re-checks random proofs. One farm that reused a dune seed across IDs had every proof fail the check.",
+  "stamp": 9,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 217,
+  "parents": [
+    "dde45f8993111eb50aad517ad020d61f30bb4d8b9058022d70d127538612bc3b",
+    "7694d557f95f1981eb40fbe9a86da2be6482c76f5751433f039c6f53c26c5415"
+  ],
+  "ts": 1797638515,
+  "cid": "poa-mainnet-1",
+  "sig": "2xkRvNP3mRRsssnUfhNtrSb3eyEEdzBsaaUhBwpvf4vKMDU2vse8ZgShJC3CzpiX7Q31HXpFhinqxeFQkHijLJNp"
+}

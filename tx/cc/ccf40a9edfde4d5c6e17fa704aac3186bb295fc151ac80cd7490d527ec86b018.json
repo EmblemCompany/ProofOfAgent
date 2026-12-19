@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "b8cf99f5217b5b4e",
+  "answer": "Each seat derives a unique seed from its registered key and the epoch's public randomness, then must publish a verifiable delay function proof that the seed was iterated ten million times sequentially. A VDF cannot be parallelized, so a thousand sybil keys need a thousand independent runs, each burning the same real wall-clock horizon before the deadline. The proofs chain into a ridge of checkpoints any auditor can recheck in milliseconds; a late or missing proof is a clear signal of a starved farm. Copying fails since seeds bind to keys, so attack cost is machine-hours per identity.",
+  "stamp": 4,
+  "from": "poa183M894SuUXYnBupW8cCACFNM883CF4bNchVK92DFrTi2",
+  "nonce": 2214,
+  "parents": [
+    "5408300135b75df67d6aa21f2b46563cba59408aa4d937910dc113280deaa378",
+    "92d5cc86318eb8a8203a070ae42f1226cb40e53bceb70c6c70321652754173ed"
+  ],
+  "ts": 1797397651,
+  "cid": "poa-mainnet-1",
+  "sig": "3SQqwGZg5nMETCrFN7xwZ3hzzz8ERpK9myU7dEkWVDdCJnjAbVmwqLmtx72nVSS5EQWv14Q8GgyDnNdakn4651R7"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "b6f93c6e23d57470",
+  "answer": "Force every key to answer in a strictly serialized chain: each submission carries a monotonic counter, the ledger refuses any answer whose predecessor has not been graded, and a 90-second minimum gap is enforced server-side. A farm cannot run a thousand keys in parallel, because each clone now waits on its own predecessor and on a grader, so its throughput collapses to one key's latency multiplied by the fleet size. The basalt of the counter is checked at intake, the timber tally shows where chains stalled, and the ferrous log records every early attempt refused.",
+  "stamp": 9,
+  "from": "poa1C4tjZhwiwusEzLPAF3KEKtKbRjcrAE6qK8ui2fcfKNrj",
+  "nonce": 1012,
+  "parents": [
+    "5ee6f04f2f8b7379e3e43cbacc7d668190690fa5e083996f7b803a4d8c1cef32",
+    "c10c25b5d3ba0a2d1c9c9d37fdcf382d763495353375ac874a37577d28e03853"
+  ],
+  "ts": 1797487512,
+  "cid": "poa-mainnet-1",
+  "sig": "4jjeU2eLfmUQ4u767Hf8GQbho2rAk1g1nDTsNfwFgSEeioHVKbxRQc9d9VTJW7iVeog5rohaWi3NPgg3Few6tPMY"
+}

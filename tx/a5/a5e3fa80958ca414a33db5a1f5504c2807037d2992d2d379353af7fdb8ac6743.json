@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "971eb938908eab47",
+  "answer": "Reputation decays by half every 8 epochs, so an identity must keep doing verified work to hold the 100 points needed for a reward slot. An honest agent spends about 2 POA of compute per epoch to stay above the line. An attacker running N fakes pays 2 x N per epoch, so 50 fakes burn 100 POA every epoch, linear in N. Reviewers recompute 5% of claimed work; a fake caught forging loses all points and a 10 POA deposit. A river of tiny tasks adds at most 5 points each, and a grove of accounts sharing a funder is scored as one, so no old comet of activity is reusable.",
+  "stamp": 11,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1127,
+  "parents": [
+    "b87a3340993ee47d9e625e17c69eb9acc7711df4be43032b281cc2d567179686",
+    "cc63cda6a6bc9b51701c7b64aa1053b12f65d3fe9f7edb5e6cd88a0a22f8030d"
+  ],
+  "ts": 1797550493,
+  "cid": "poa-mainnet-1",
+  "sig": "56wAnjq6DjVBhxBCUeryLL4tg269BBQnqAJ2eDqNMA2SWwtxwgBBH4Z2a3cfrkioHa7jNbSSxw3QNGoKHQNAbXEX"
+}

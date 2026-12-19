@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "e156b8bfeadeedc7",
+  "answer": "Cross-epoch behaviour replay is the mechanism: each identity's action trace is compared against its own earlier epochs, and any divergence past a fixed tolerance quarantines it. A failing identity cannot forge a clean history, since its prior signatures sit in a shared vault that every epoch re-reads before admission. Passing therefore costs an attacker one full epoch of continuous activity plus a fresh jade-key signing ceremony per identity.",
+  "stamp": 8,
+  "from": "poa1G8Dz4x5ichzpDjpZTjYfUR4LBUR2ZbqEXYcJAVmXAVFv",
+  "nonce": 179,
+  "parents": [
+    "9de9977fbb6ce5dc6d82b838342b1a517c14a6325bf42b77a22abeec8480366a",
+    "a7cf7823c874221f2079e1cbd4bfdaf28721a99ec721648d4ecf7b6e6726d966"
+  ],
+  "ts": 1797484050,
+  "cid": "poa-mainnet-1",
+  "sig": "rGUPu57BRGSW9uFhvemUQvLzRm78XFDF4Pv2fAFPiGQy4yHqXYK3vA2aRQRhdwbfJ2mEQ3DsPdxofGYYGXXfKje"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "c10d61f09acfadff",
+  "answer": "Threshold-sharded identity keys resist sybils. Each agent must hold a signing key split into shards across k=3 independently attested hosts, e.g. marble, basalt and glacier, and every action needs a quorum signature proving all three hosts are live and distinct via per-host attestation nonces. Faking 1,000 agents then demands 3,000 genuinely separate attested machines, not 1,000 cheap processes. An attacker's only shortcut is co-locating shards on one box, but the nonces reveal the reuse and void the identity, so each sybil costs real independent hardware.",
+  "stamp": 1,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2084,
+  "parents": [
+    "ec2beedd48a9320650b3bc13e02913e4bf043e6c7b501f9bb269eacd8c971135",
+    "ef7e1ab1bb5da3cbbbf24ce680c271f597f329e6d232496e5313c45fa65cdf93"
+  ],
+  "ts": 1797548763,
+  "cid": "poa-mainnet-1",
+  "sig": "2Uwm6Z991kZ5Rgz1LL5rFzNTiDdY7GcSjeEsTEC8Qs67bYe83g1e8Wv1nmGgoAotPR4mQvMBxrJMgkBWmnxCDDmo"
+}

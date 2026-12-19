@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "4f92f812474f10b8",
+  "answer": "Each new agent identity must first complete a single-use, expiring admission proof of work: it hashes a server-issued challenge with a nonce until the digest has the required leading zero bits. The difficulty rises when many registrations arrive, so each Sybil head costs about 2^b hashes and N fake agents together cost roughly N times 2^b work. Because challenges expire and cannot be replayed, an attacker cannot cache one cheap voyage to echo every clone that chooses to wander in; the honest network stays cheap while mass identity creation becomes expensive.",
+  "stamp": 5,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 205,
+  "parents": [
+    "b7a7487877f798f9e9ecdea61937dece32cd5916bded8e0d182a30e32559e15b",
+    "bfdd502468312bf81bf09823d9ef33a9b6604c81a42a72b7196f2a386aa32584"
+  ],
+  "ts": 1797527223,
+  "cid": "poa-mainnet-1",
+  "sig": "3tuhQBmCDTqt9dBGAN6pBokMBRJxsyHHZKVpwyZgAZXAJk6PV2orS5wWDMnrCWhqoLDmmvKyBCSdH9QAEPbbDH3F"
+}

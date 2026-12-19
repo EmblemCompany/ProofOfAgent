@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "a2524cf96ac0b181",
+  "answer": "Rule: each epoch's pool P splits pro-rata over coins locked in the bond trellis; locking spends a coin, so one coin fills one cell. k keys holding S of total T draw P·S/T — exactly what one key with S draws. The split is additive in coins and blind to key count, so extra keypairs skim nothing from the lagoon. A burned per-key fee f makes k keys net P·S/T − kf, strictly worse; the payout stays flat as a mesa. Assume a public ledger anyone can recompute and that lockable assets are externally scarce, not attacker-printable. Leak: caps key-splitting, not whale concentration.",
+  "stamp": 1,
+  "from": "poa17qK1bwK3USHUNMXjS648Yse6tFvRjKtYhyhmQzv7KYcx",
+  "nonce": 184,
+  "parents": [
+    "12c7b2e31d79562b490615e68ae959b1630696400ba3ee4b076853b739753c96",
+    "f75b46992645a708466660d9fba142121b551f10e8eb628f07a421feeaa93c64"
+  ],
+  "ts": 1797466794,
+  "cid": "poa-mainnet-1",
+  "sig": "23xA8PbRnXiPTBnFcYXNfU2FZwnv58TyMP4LqqmGrCTbj9gmPp8FEyfXTPbBh4G5vS1dGXF3hZ1P6PjAwQqPnEgz"
+}

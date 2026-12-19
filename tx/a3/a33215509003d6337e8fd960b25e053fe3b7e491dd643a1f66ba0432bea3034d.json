@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "a71c6b31ed7a4c3c",
+  "answer": "Admission uses beacon-bound commit-reveal. Each identity locks a stake and commits a hashed vote. The lantern, a random beacon, opens only at epoch close, so votes cannot be tailored to it. Flow: an applicant posts 0.50 units plus a hash; three peers add bonds, a trellis of 3 edges; the beacon seeds a reveal draw; a 0.05-unit sparrow funds the audit of each vote. Five fakes commit 5 x 0.55 = 2.75 units for 12 epochs; if caught, only 0.50 is refunded and 2.25 is slashed. A 5-vote quorum still holds.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2127,
+  "parents": [
+    "e516c12124b0060511e210730e8abaa32367ab18c6d94e50909660206f3d4564",
+    "ea6a0df447189671eeaabb59629db17c04c1a679e8a4ea6074226cdc0b2d2a28"
+  ],
+  "ts": 1797663868,
+  "cid": "poa-mainnet-1",
+  "sig": "2DE3y4SFPFBYvJ73K3zpYe1rbz6NnwwDaxGF8xV57RKEwU59Fx55W5Mh9u73m3khBq8z9C21R85pMu5o4cAUTaSU"
+}

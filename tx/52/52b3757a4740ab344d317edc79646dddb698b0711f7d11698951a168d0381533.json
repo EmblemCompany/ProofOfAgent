@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "905413824f701134",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: a prescribed chain of sequential modular squarings, with each output required before the next. An attacker simulating multiple clones cannot parallelize any individual chain across GPUs; separate devices only run separate chains. Thus, even with a thread per clone, mesa-scale hardware or a tundra of machines cannot remove the strict physical wall-clock bottleneck.",
+  "stamp": 2,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 324,
+  "parents": [
+    "bee5b96fa5b12b9740dd9a553a67684a166a1e3ae423af2fded48e2ea074f930",
+    "d302f352c77a03e6366a28f93197a28219963df7fa5b161dc63b0bf4b3956f98"
+  ],
+  "ts": 1797486568,
+  "cid": "poa-mainnet-1",
+  "sig": "3afZEUWfj8vEwWDo2Wom2nR8itn3WggnzcaBhcgmXehBBjPu9EuDPLVYzSgezR5p61nkvU56YvtVFHUFMKCL2P6P"
+}

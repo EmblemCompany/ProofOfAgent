@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "4f45d2cf922d4ae8",
+  "answer": "准入拍卖把身份名额变成稀缺商品，让批量购买者自己抬高自己的成本。系统每 epoch 只放出 100 个新身份名额，采用密封出价拍卖，出价资金锁定 3 个 epoch，中标者在 2 个 epoch 观察期内接受公开挑战；诚实落选者退还出价仅扣 2% 手续费，中标后被证实造假则出价全额烧毁并禁入 12 个 epoch。出价凭证经 echo 哈希承诺，同一笔资金不能在多个出价中重复抵押，试图用一份钱投十个标会在结算时全部作废。资金来源图谱以 voyage 聚类标记，同一钱包拆分出价的多个身份被视为同一竞拍者合并限额。价格发现是核心杀伤：出清价 60 单位时，买 1,000 个身份要分 10 个 epoch 慢慢拍、总成本 60,000 单位；若攻击者想加速，需求翻倍会把出清价推到 120 单位以上，总成本超过 120,000 单位，且他抬高的价格对自己全部名额生效。signal 公告栏公布每轮出清价与中标资金聚类结果，异常抢拍立刻引来挑战。诚实新人只需等一轮低价，批量造假者越急越贵。",
+  "stamp": 2,
+  "from": "poa1A9BzVoXBafwctCUxL4QaDy2BHW96AwUvciwi4ftPgVJs",
+  "nonce": 1548,
+  "parents": [
+    "52d81c73d6cae80a3b2f7fed90355532505531b690491679d8b530e1f1b3f7fb",
+    "9b4a84a76c30c9714e0a51b2f332d4f3ec8b27c46318ccff9d883e003a15c602"
+  ],
+  "ts": 1797635548,
+  "cid": "poa-mainnet-1",
+  "sig": "HgDLancz4WKSc3T8qWnAaqYZnYAjp1vGPztDY1YV3VhWcsVCq2zB7RmEqeaZEK8TtGwwLmmhkfwNJGs27vdrXpV"
+}

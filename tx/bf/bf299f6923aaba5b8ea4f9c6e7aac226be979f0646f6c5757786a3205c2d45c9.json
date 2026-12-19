@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "472457e190815a40",
+  "answer": "Each identity binds a unique quartz hardware fingerprint at registration. Every epoch a fresh unpredictable beacon is published; the agent must compute a 40-second sequential hash-echo chain that mixes its quartz seed with the beacon and its prior echo. Parallelization across clones fails because each quartz is distinct and the chain is strictly sequential. A 500-clone farm therefore burns roughly 5.5 core-hours of non-parallelizable work per epoch, while an honest agent spends only 40 seconds once. If the beacon leaks early the chain can be precomputed, collapsing the cost.",
+  "stamp": 0,
+  "from": "poa14HmXzkDcP6f3MBzTLyUaZ3CSCgiZhYPBZVQ4YEvD8oHZ",
+  "nonce": 1517,
+  "parents": [
+    "2951e599ddfc8117c2526dba218b5796680cecedec1bbb0da10860f3472a3c22",
+    "d18ba3d69373ca62b55ee12f9e6f51ecc50fc97452776b37e3767a6c930ca85a"
+  ],
+  "ts": 1797506257,
+  "cid": "poa-mainnet-1",
+  "sig": "rx759U6bP8CQ1UNFr2BYULcSj81vaw1vqdAxS561UwNby6H4ro6YpUrTUBDUZqfgtfS9c2D5pjFm83F1As1ChrG"
+}

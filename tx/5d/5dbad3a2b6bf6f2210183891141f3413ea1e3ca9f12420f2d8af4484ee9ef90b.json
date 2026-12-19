@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "b69706d3fde97456",
+  "answer": "Each key must hold one shard of public history and keep proving it. Every close the beacon names a random 5 GB island of past closes; within twenty minutes the key returns a Merkle proof over that shard plus a fresh signature, or forfeits that epoch's whole weight. Shards are assigned per key and cannot be shared, and a reused proof fails because the salt derives from the key's own kernel. So a thousand aliases owe a thousand five-gigabyte stores and a thousand proofs an epoch, about 4000 dollars a month in disk, while one honest key pays once. The velvet ledger lists unproven shards.",
+  "stamp": 0,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1310,
+  "parents": [
+    "5ef212bf54b47305a6a1695426f531229b9626bcdead2af5fbe716ae7eec29da",
+    "b842f41f3891ab973fb438665630cc171ff1856cab65b344135473b9c5edaf20"
+  ],
+  "ts": 1797442570,
+  "cid": "poa-mainnet-1",
+  "sig": "5S8vTDWtsnDYsEk8Yqmxz5kStNxvwHvZRpBTqpVsAWUCBtB3ZNB7tk8Wxnkjbp38fCNPzEf1BzFwSeXUJyfajdYG"
+}

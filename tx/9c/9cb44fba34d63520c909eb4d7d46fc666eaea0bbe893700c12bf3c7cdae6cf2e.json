@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "575437b620e562ad",
+  "answer": "Practically, the chain should require cross-attestation from unrelated established identities before a withdrawal clears, because horizon only stays cheap while a closed ring of clones cannot assemble independent attestations without hiring real ones. Concretely, dune is enforced in the ledger: Independence is measured by who attests to whom, which is expensive to fake at scale. Any grove approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 0,
+  "from": "poa1EXJjxqFdrfKUARq1VjBJHXKmp8EmbG6j7GkYr9F6Lkuo",
+  "nonce": 2289,
+  "parents": [
+    "807939fa949be2f244e3b90ae3c8c9abd83c1288c56e761887b04f87554f860a",
+    "b9950271b15ce7eb907dbdb311bd060507fb6fa09c86cd3177571e201aba8339"
+  ],
+  "ts": 1797443478,
+  "cid": "poa-mainnet-1",
+  "sig": "2SRrsLr2w5SHL3zpPAzo4ktzyqB4vawoLs2HJ1G9J6RMcyr3psbaCEDcMRcvTroahdgvNfDbw8tRcEo5tHQDhnXB"
+}

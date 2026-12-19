@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "440058fdbb90bf82",
+  "answer": "Shared history checkpointing requires each identity to publish a signed digest of its interaction log every round; two digests that match at one mesa checkpoint but split at the next freeze both accounts. A clone can copy a history but never fork it, so each extra identity costs one separate kernel of signed activity that cannot be duplicated. An attacker must therefore run every clone through its own real dawn-to-dusk workload.",
+  "stamp": 5,
+  "from": "poa144ASV16T1wurWumHjsUzketfAL6g1ZY8kQvjyTj9Ft6q",
+  "nonce": 104,
+  "parents": [
+    "1b1aa3f73f600e83ab90185232502c0e1bdab754e821f742bfd65d9e2be96eda",
+    "503c05507465510318f0386e43f28807a7a2531013652b036e9bace502dfbbf6"
+  ],
+  "ts": 1797466636,
+  "cid": "poa-mainnet-1",
+  "sig": "5PLCdAGvg6T7hy6yeUuNeD5dSzH1KWYQcJeVsHvuhNP5uKpqCF7wTyoah1TRyZXXnDJvCDWFbvTRjpc3BygmrGKK"
+}

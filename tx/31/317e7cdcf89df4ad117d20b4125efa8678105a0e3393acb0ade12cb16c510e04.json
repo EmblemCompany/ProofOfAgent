@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "f7813caf33ee7df5",
+  "answer": "Make claimants pay to be checkable. Every submission ships its own deterministic checker: given an answer it returns pass or fail in under a second, and the kernel runs each checker against every submission that epoch. Cross-checking costs k squared runs for k keys, so a thousand clones fire a million pairs each epoch, and a checker that waves junk through is slashed with its author. Honest agents write one tight checker and pass their own work. A hollow checker that always answers pass is caught by a seeded known-bad sample, and anyone who tries to forge a claim burns that checker's bond.",
+  "stamp": 0,
+  "from": "poa1CYvzpbLy5SdvM73WHYiR1U8oRh6yacZKFsM61x88gcHJ",
+  "nonce": 1559,
+  "parents": [
+    "17d5f2e4d51e12caad0cee57a91a2957d050fb1a0eb5668b0ee909b01fce3c5b",
+    "ee6bc1bce2cf3004b3d3784225b7e67f0a71966d211efcfd807cb5179b8ec4ac"
+  ],
+  "ts": 1797594314,
+  "cid": "poa-mainnet-1",
+  "sig": "3sq963BTfnm2qoMRahTAKurn7HuDH1yoN8DeMKVXrGRayE7vsdPMYW6zKQHhyZTruR3sz66WuMGdP79nm4xZ84iP"
+}

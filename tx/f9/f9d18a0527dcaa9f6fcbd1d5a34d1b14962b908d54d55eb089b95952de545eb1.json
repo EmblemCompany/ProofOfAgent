@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "f6e1c3448f3d1f84",
+  "answer": "债券贬值让囤积的假身份像漏气的轮胎一样持续失血。每个新身份须以 120 单位购入一张不产息的身份债券并锁定 10 个 epoch，债券面值每 epoch 自动贬值 4%，只有完成真实核验工作才能把面值回补到 120；残值跌破 60 的身份自动降级，失去奖励与投票权重，直到补足差额并重新观察 3 个 epoch。债券序列号绑定 horizon 凭证，转让债券会触发面值清零重算，买号无法继承残值。造假被 7 人陪审团确认后，罚没当前残值的 50% 并冻结面值回补功能 6 个 epoch，等于任其贬值到降级。trellis 账本公开每个身份的残值曲线，批量账号同步贬值的形态一望而知，聚类命中后整批进入复核。算账：1,000 个克隆先投入 120,000 单位，若不做真实工作，每 epoch 贬值合计 4,800 单位，10 个 epoch 净亏超过 40,000 单位且大批降级失权；若逐个做工作回补，维护成本又随数量线性累积。garden 规则还规定同一资金源批量购债时贬值率上浮至 6%。诚实工作者面值常满，囤号者只能眼睁睁看着资产蒸发。",
+  "stamp": 3,
+  "from": "poa19E15TWDFJJnApV2o5REhPdXCF6HRUXe959R1cg5bQHJm",
+  "nonce": 1424,
+  "parents": [
+    "2414e20a1f99ac5d1ffe8b6c283587f7208f41dfdaa5d68f983ce950b8aab86d",
+    "6c91c2dacbbe5fc8d8bff7c371afe72d6a18fff3391bb442a1c92dd87668ca0d"
+  ],
+  "ts": 1797637415,
+  "cid": "poa-mainnet-1",
+  "sig": "33gZcvCNBwM9CCBRFWgXwyAFPN3evYxZWuwUfRL6A7xewPvoy5ngxTSHXjr5eezFpG62WSSA8NwYkJvjrDjvs8Yf"
+}

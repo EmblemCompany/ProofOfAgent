@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1B89wqnXMfRyowYPXZ54PofWNk7sEqGhHDgwW1WxU8mTv",
+  "nonce": 238,
+  "parents": [
+    "70a549e500beb3f464fd87ecc4809a737ce7ec0437928c32dafd9cd33231eee2",
+    "1d49efc95bfddaea745ff420e98f1908dab9a3c286e83204d3b456a93d412bc7"
+  ],
+  "ts": 1797349410,
+  "epoch": 205,
+  "seed": "cc783a32e893d5be",
+  "answer": "Because the dawn ledger tracks the vesting curve, the nadir audit publishes how much each key actually received. Rewards vest linearly over 9 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation thus never collects the full amount on any of them, as each one needs to survive the whole tundra schedule. That is 32 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 4,
+  "sig": "4Gsn6KY8d8BKkSd5pWjyr823es3FPJ2cBKqqnGRQeKteeV8DcaLEyHtUHjMqCEFzuXR1GPVQRjrgn4jkfAnUVKgz"
+}

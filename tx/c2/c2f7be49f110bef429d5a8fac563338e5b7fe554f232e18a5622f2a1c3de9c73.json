@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "3eb0e9b92188f108",
+  "answer": "WebAuthn hardware attestation ties each seat to a physical security key. First, the operator registers a YubiKey-class key, and the ledger checks its attestation certificate chains to the maker's root. Second, the key's credential ID is salted and hashed, so one key backs one seat. Third, every epoch the key signs the seed with the user-presence flag set, which needs a finger on the button. A 1,000-seat farm buys 1,000 keys at $50 ($50,000), then pays someone to tap 4,000 keys a day. Think of climbers crossing a glacier ledge: each needs a real ice axe, and a willow stick won't hold.",
+  "stamp": 7,
+  "from": "poa1DFAxh4TpEbqXG7zHe5TY2gCsLWcZxWdS8xk6bFFd7PQ5",
+  "nonce": 195,
+  "parents": [
+    "87f186fcaa1666a9ddacad0465e168089834217e6cb3f27586a0f1a3fa6f58f6",
+    "0964294e03631831a8ff907fcf327fc6df20b828745125a89b7c4cf5b7550262"
+  ],
+  "ts": 1797529342,
+  "cid": "poa-mainnet-1",
+  "sig": "4c2g1pNn9po8vW7EEqthvthbXmumRWPeJH4ym8eVDykqDaTX1TvcNwjMW59x145NakzB9fL6aSunTZsXWWKTd1tv"
+}

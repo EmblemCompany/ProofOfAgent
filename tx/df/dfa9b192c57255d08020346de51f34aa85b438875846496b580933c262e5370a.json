@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "8e56d6e9d0f4a52f",
+  "answer": "Random witness rotation draws each new identity's verifier set from a public beacon revealed only after registration, so an attacker cannot precompute which peers will inspect it. An identity counts only if a falcon round — a signed challenge issued at the beacon's nadir, when entropy is deepest — is answered by all three drawn witnesses within one tide of the draw. Each fake identity thus costs a full three-peer handshake and about twenty minutes of bandwidth, repaid at every rotation.",
+  "stamp": 1,
+  "from": "poa13rMSGneopcBmDqMfo7wtHPUg57wAUocUiuCCpm6vGMyz",
+  "nonce": 162,
+  "parents": [
+    "beddb6f219ec0ee16bb197d0bd878a32fc0c730147e2e70d4733a1c507787b53",
+    "4ff2184e53592148e1ae48fb41b988f3eef4cfae4c933c4135cb3fa95a4c08be"
+  ],
+  "ts": 1797398945,
+  "cid": "poa-mainnet-1",
+  "sig": "3JmM5KssMPH7wW7kwtxZSnDfb6TUNed2ykKRLxDcNfV1KV8f4JnHjza1NZDw7ESUhTZxbKP8nXCwzWkTZMHB5X3V"
+}

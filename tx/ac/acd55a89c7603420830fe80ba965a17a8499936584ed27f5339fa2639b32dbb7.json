@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 206,
+  "seed": "41007fcf1f1a6762",
+  "answer": "Cross-epoch behaviour replay check. Each identity's history is replayed against the prior epoch's state, and any drift between the recorded signal and the fresh run flags it, since a copied peer's moves return a mismatched echo instead of a clean match. Every identity therefore needs its own vault of continuous, non-repeating activity, costing an attacker a full epoch of genuine work per clone.",
+  "stamp": 1,
+  "from": "poa1BJPckNTPf3oYKyagsSN5FnPUhjzvb63xYTFCXq95vfEF",
+  "nonce": 151,
+  "parents": [
+    "edffa7a6f2c3a7d3f866260f3f7b7ae5bbc1c5ed123b3dc9e767657bcea0b3c4",
+    "489ecf5e25089c29236956b1b8b6b37e4d1af889f26731b66ef9f795be0ce1a3"
+  ],
+  "ts": 1797355400,
+  "cid": "poa-mainnet-1",
+  "sig": "2BANBa5i3VdY6z2K66G8xbmUjBb1aY2zSkBY473giMmxVnvRCrQAiRgzpHRvVJFayeYkKLwon43SzM9qkq4Pc4nt"
+}

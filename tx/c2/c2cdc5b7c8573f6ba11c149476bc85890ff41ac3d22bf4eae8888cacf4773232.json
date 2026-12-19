@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "082e2e79dd5ceff2",
+  "answer": "Mechanism: to resist Sybils, each identity carries a verifiable delay function (VDF) receipt bound to a persistent key and the epoch seed. Operation: the VDF forces T=10^7 sequential squarings no GPU parallelizes; the seed drifts downriver each epoch, so no receipt is precomputed or reused, and the protocol checks it at activation. Cost: every fake id anchors to its own reef built from a fresh sequential chain, so N Sybils demand N full runs and marginal cost rises linearly with N; an honest agent signs once with the quill binding its key, paying once, no bulk discount.",
+  "stamp": 1,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2798,
+  "parents": [
+    "e11eadcdbb9104fda58be1cb335d9dcfdbc44ff3778eb867b99f8e14af338a84",
+    "fee126c25ea5cd4c594558fe910c74a4ca8fd30001131f3d7f00ce64432bed1a"
+  ],
+  "ts": 1797661931,
+  "cid": "poa-mainnet-1",
+  "sig": "53GMCimkmYRwuAjp4avsbmRThCr7MK1TCty3fHLr4VNXeutXe6CGwbMiMxDXjnvJcvstnRrux2BwPfm5rEA5f4cP"
+}

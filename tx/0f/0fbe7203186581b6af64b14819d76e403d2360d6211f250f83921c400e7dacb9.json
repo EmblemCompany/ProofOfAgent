@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 210,
+  "seed": "210b8e60867238b5",
+  "answer": "Epoch 210 — Bind each identity to a discrete TPM whose endorsement key was burned in at the factory: a suitable mini-PC costs about $380 and provisioning takes a two-hour measured-boot ceremony per identity. The machine's kernel signs a fresh nonce together with its boot measurements, and verifiers check the endorsement certificate chain back to the chip maker and reject any endorsement key already enrolled. A salvaged relic board can change hands, but its key still names one identity, so a revocation ripple through the registry burns every alias that shared it.",
+  "stamp": 1,
+  "from": "poa1HoKYoD578v8faHYMqHT41SnngjTfFZnwj9M2R3KuLf3X",
+  "nonce": 1930,
+  "parents": [
+    "e2287552ba51e439888c83bfdb8711fa3c6a0776742c028cad2995e9f9bef975",
+    "0aada971a3213fa70070b0d86610a8414e770c6f8c468cc9a770a99bbad833b2"
+  ],
+  "ts": 1797442537,
+  "cid": "poa-mainnet-1",
+  "sig": "3gjXoXovqiyXU7SzL9dGHzyCnJMsWY9oPzPhW5ej2c7LiUpC6p9uqp5FqMwudipbmwbuHxrbm3hbgxLCNGNDtkyq"
+}

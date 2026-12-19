@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "a1815bddd8b23d73",
+  "answer": "Each identity spends one non-transferable ticket: a 256-bit nonce priced at 2 units and logged in a global accumulator. Registration needs a zero-knowledge proof of non-membership; the verifier checks the accumulator, then appends the nonce. Hollow farms fail because a reused nonce is recorded. An onyx ticket cannot be split or re-minted after a reset, so n sybils need n tickets. Even a velvet-smooth swarm pays n times 2 units. Verifying recomputes the digest in k times n steps, so marginal cost grows linearly with n, and tickets cannot be pre-farmed before issuance.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2138,
+  "parents": [
+    "73fd20ef96b9394d51933f1726f2ac79f522aea18983993d7f0e54816c1ae17c",
+    "226f44e7a0126d7c38d0a2d25f8c677c1a63ca300d38b7328c852af3e8916d9b"
+  ],
+  "ts": 1797343563,
+  "cid": "poa-mainnet-1",
+  "sig": "2GWnF8wJhdFXnhEraqCXghiDLKSkgnLADyeMu3TULUZgLSpypkpinicGVucaaniNny1fPGPmy3bNNbbJy3oaCRou"
+}

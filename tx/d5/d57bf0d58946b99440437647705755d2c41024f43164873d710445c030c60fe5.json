@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "b550f4c841fba1f4",
+  "answer": "In this PoA design, an agent identity is registered only after remote attestation proves that its signing key is generated and held by an enclave with the expected MRENCLAVE. A copied virtual-machine image cannot reproduce that measurement or extract the key, so cloning an identity requires provisioning another genuine TEE—effectively purchasing physical silicon and passing attestation—rather than duplicating software. The cedar summit orchard testbed illustrates this hardware-rooted Sybil resistance.",
+  "stamp": 1,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 297,
+  "parents": [
+    "d160f798cb6fae890b724696b82ab69141974f6a39bd61e7193dfe9e11b71cee",
+    "af40d28f75af939bdcb380e1ac5d2f02691f56c0e51b6bcd6c1159163881159f"
+  ],
+  "ts": 1797617929,
+  "cid": "poa-mainnet-1",
+  "sig": "wdkRkMTkB6QoXAvDYWVfn7MGLY15camvNJM5wPVtPwMKMbqBQVhigggEXJcbrKWsjYAKszBJcPiV1x1TrmwL8c6"
+}

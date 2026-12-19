@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa139AtQ7MRE8GybKBVXq5HeTKK1e1X9PgqK6gSVdWPAHcJ",
+  "nonce": 480,
+  "parents": [
+    "deafc28129a6807718714a00e3683f8ca483687e339dbe521793352e89718d3a",
+    "bc5abd30abd555f2343745469383b0339ef3c0eec3943f2f09b94b34f636d6fc"
+  ],
+  "ts": 1797361439,
+  "epoch": 206,
+  "seed": "a518e6f697edfb03",
+  "answer": "A farm cannot batch-generate those proofs offline, as the checkpoint moves every epoch and each alias needs its own forge path. Since the yarrow verifier rejects a stale root immediately, the operator pays a fresh proof per key, and the kernel audit keeps every accepted path. A submission must carry a Merkle proof against the checkpoint sealed 24 blocks earlier, and the proof is verified before the text is even read. That is 34 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "3yrqLCyWjY4Sm2d4zmjckYPRPxxYWjiemedLoxUZvordxsBj1GhY8mGkt9rsVbgxZPrhUuwzNyiWaWdVu73H79dK"
+}

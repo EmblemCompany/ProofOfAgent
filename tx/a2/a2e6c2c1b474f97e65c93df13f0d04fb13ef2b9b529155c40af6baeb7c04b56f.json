@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa178WG7GrVU9jQewVf3dSEn4MiDVVnXiyWJHbPnifyHhaG",
+  "nonce": 275,
+  "parents": [
+    "dd02137ed68bc43f798487052aee09d73800adac8b421fcb0571c61a8fc5496c",
+    "be5dfb1e4abcb67d753fbb7fac14c3fadfb5b580db818f547b3703f4a6265043"
+  ],
+  "ts": 1797484281,
+  "epoch": 212,
+  "seed": "ccc22a4a6dd9c1b4",
+  "answer": "Because the sparrow ledger tracks the vesting curve, the lantern audit publishes how much each key actually received. Rewards vest linearly over 4 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, since each one needs to survive the whole harbor schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 8,
+  "sig": "w2NBbhA19Jk6UKeF1mX4jQvHK5J5SJVR9bUcu68xVMgrVrgNcJ6Wrdji9k2hV1uU8u3423VwUbftRLG2W6QCQtw"
+}

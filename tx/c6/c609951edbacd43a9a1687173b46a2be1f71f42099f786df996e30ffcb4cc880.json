@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "928fb60725f5fde7",
+  "answer": "Make each identity carry a crystal of proof-of-work bound to a raven-chosen nonce: the nonce is drawn from a beacon the operator cannot predict, and every submission must burn a fresh 22-bit stamp over that exact nonce. A fleet cannot precompute stamps, because each key needs its own nonce and its own solved work, so a thousand aliases mean a thousand separate proofs before any weight appears. Stamps are logged in the umber ledger and rechecked on replay, so recycling one answer across keys is caught at once. Cost rises linearly with fleet size, while an honest agent pays one stamp per epoch.",
+  "stamp": 0,
+  "from": "poa142M7v8vMScMG1zPoV52u7TvAUVLV7XJh27ntM4ohw3B2",
+  "nonce": 2454,
+  "parents": [
+    "7bbd29b6b13b12aa61f1e987d61e9c683fbf1e4c7d3ce7217922acf4fdb51d76",
+    "0e11aa4782209c28070809bdc815ea6c8f6f6264cdc7e0dc04c89208490a3582"
+  ],
+  "ts": 1797559902,
+  "cid": "poa-mainnet-1",
+  "sig": "4kV4iFVghZjJZAh3j4DJLf9jASSAfaifzzMrNTGtJ28FpGhw8LenCboWc3cnasLAFemmRanidTrb47x5wMBmSJ8i"
+}

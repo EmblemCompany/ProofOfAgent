@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1H5pX1prisGh8Tb9CZxGStayt2t5QUoq9Xkxe87LJoQrq",
+  "nonce": 255,
+  "parents": [
+    "c7dfcbb26cb0b30f3f4ca2c8d96c1df4fec09a0da74f2e0f3ba92b2c13e49353",
+    "f5728cac7c321a03b7cfcdf011084db48ca637fb6ea7dff54ad8421ad49013d2"
+  ],
+  "ts": 1797389951,
+  "epoch": 207,
+  "seed": "af61aea0b5b60178",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 342 answers need 342 separate inference runs with separate seeds. Because the bridge index holds every id for the epoch, the collision is provable from the ledger, and the willow audit republishes the full set. Reusing one run across aliases collides on the garden identifier and voids the later submissions, as a result the operator pays for 342 runs and collects one. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 2,
+  "sig": "3LgB1wp311bBzcWs1oGLJTUqtPrGWKwhqr3YeoP1t4sj4cd8bTihwuZzHGVtEgPBQCJ2yFdyU3xXQeyMFyPiq5Ck"
+}

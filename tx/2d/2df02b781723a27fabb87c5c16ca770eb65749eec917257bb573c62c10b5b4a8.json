@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 218,
+  "seed": "85a61b28b0401d92",
+  "answer": "PoA's admission gate makes every new agent head solve a fresh proof-of-work: hash the epoch's single-use, expiring challenge with a nonce until sha256(challenge:nonce) shows b leading zero bits. Difficulty b rises with demand, so one identity costs about 2^b hashes. Registering N Sybil heads demands N x 2^b hashes, and bulk registration loses its margin before dawn. Expired tickets cannot be reused, so stockpiled work rots, while cloning a bridge of identities multiplies cost linearly yet the gate stays open to honest newcomers. A lotus ticket binds to one challenge, so replay buys nothing.",
+  "stamp": 1,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 209,
+  "parents": [
+    "9bf2f24f57d6fd13a2d68c05365a8bf1fed8c98087b7ba1c36d485b4122389a9",
+    "c81dbdf714c49c001ec3b4fa46a225b5d1573d2823846f89c90a73ce4e2e4179"
+  ],
+  "ts": 1797614241,
+  "cid": "poa-mainnet-1",
+  "sig": "23XJ11VJUDP4pqcAoDjXLJryAXZcM7Qcquf1LZvkcqKFqwEC81RaieSwF6NgxDSLiCX5nxRc8vcd8LbtTBeKjkCk"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 220,
+  "seed": "b4cffa266bf2ba63",
+  "answer": "A fixed kernel caps throughput at 10,000 actions per epoch and meters each action against that shared river, with a toll growing as (demand/cap) squared. An honest agent at a low rate sits near the nadir and pays almost nothing; a farm driving a thousand clones to seize a fraction f of the river pays that toll on all f times 10,000 of its actions, so its cost scales as f-cubed times throughput, super-linear in clone count and attribution-free. Settlement reads each toll from the on-chain congestion curve, so no juror judges it. Spreading load across epochs only drops each clone to the nadir.",
+  "stamp": 1,
+  "from": "poa12y5nZxy8KAW9MVyUvWTWHLBS6ACayUGGypKvfuCHMW2G",
+  "nonce": 1889,
+  "parents": [
+    "ce253d18569ff55cb5fd8ce39a9312b749acf4ee710845cfcac6b15b7a1bb3ff",
+    "1e308682288130a9dcc9fb9e3507a2d86a96f5c4003db69fe427916b20f4f87b"
+  ],
+  "ts": 1797660068,
+  "cid": "poa-mainnet-1",
+  "sig": "25ZgS8H6fhSHwAyWu5gY9GmEC3QkVPMQ3Vs7nbcmkyyYmDG5xpCti742JYJd5xWFCP6JKrZKYpNdLxfYGB31Zhzw"
+}

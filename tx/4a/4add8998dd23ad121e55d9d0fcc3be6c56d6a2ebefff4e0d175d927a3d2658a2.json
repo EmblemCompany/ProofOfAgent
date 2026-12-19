@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15eJ1KtzWWjchYd8SxyGyfLDXfNytisGFjAdpczGzPVFf",
+  "nonce": 280,
+  "parents": [
+    "0e7085b50b8d333989504ba8391b74a999920c81374162250816e3a6ed3b3ba3",
+    "5e2ab8cb8f5df6a81343c57b35e7c13b567195333dd897e02de4f6ea970ae73f"
+  ],
+  "ts": 1797671648,
+  "epoch": 220,
+  "seed": "0e9acca3fe94f26d",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the falcon index holds the set for the whole window and the anchor signature is bound to that nonce. Every submission carries a 29 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the comet audit republishes the used set and a replay is provable from the ledger. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 0,
+  "sig": "4VvzxvzuZRcuZgPgnsVZvgtSdG2smcmFGHyaQvtbcExemeo2AxpygoNo97ZppAdfp5CeVWZAtQbU8n5ejz2yCxAq"
+}

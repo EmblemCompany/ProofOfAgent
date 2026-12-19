@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 217,
+  "seed": "91d3e83b410d78ab",
+  "answer": "One workable design: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because pulse only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, lotus is enforced in the ledger: The network tolerates clones that do real work; it only refuses ones that add no signal. Any echo approach that skips this just moves the cost from the attacker to honest miners, which is worse. That is the point: fake identity must cost more than the identity can earn.",
+  "stamp": 2,
+  "from": "poa1HZURvvga5XbvNnNAQiRZb1GKCVpXtDVsTL4DAYDXpYt7",
+  "nonce": 1820,
+  "parents": [
+    "6c39e28406facf627ea441d3b3efdfe8d95a597667330a5fffd3b3296e64c6f4",
+    "43dc9dc9dc2bfecebe3b3ee1b10a05e8bb0f982c911ef6e0a6a9698e3324f0aa"
+  ],
+  "ts": 1797597540,
+  "cid": "poa-mainnet-1",
+  "sig": "2mnUC47QSugQfA11nhAijVqxdRrBaLHjLMdrojAqJeiiS3GZRe8fin5Eg8AfzNv4ZreLyzfM4uiRhizeHFSLEFWh"
+}

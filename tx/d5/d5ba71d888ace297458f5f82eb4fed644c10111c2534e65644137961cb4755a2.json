@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14GCEFGyrjscA9tASQbihchbtZKGHeGNae2VJAuqBrRxm",
+  "nonce": 283,
+  "parents": [
+    "dd02137ed68bc43f798487052aee09d73800adac8b421fcb0571c61a8fc5496c",
+    "be5dfb1e4abcb67d753fbb7fac14c3fadfb5b580db818f547b3703f4a6265043"
+  ],
+  "ts": 1797484204,
+  "epoch": 212,
+  "seed": "f8412905f6fb0235",
+  "answer": "Each challenge carries a 84 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the crystal signature, the cipher gate rejects a mismatch, and the ripple checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 23 aliases means authoring 23 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "2ycBiUbDR3TudnPTZDmgmPEQe4Hb9zYQVaYW9ZpN4eNLrmYQQaVo3J47rrW99RtMTAW68E2gzEJvhTFk5pKP3trL"
+}

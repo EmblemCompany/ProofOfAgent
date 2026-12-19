@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 209,
+  "seed": "bafd7b366b5fcce1",
+  "answer": "A new account joins only when three established guarantors each stake 8 POA on it for 20 epochs, and a guarantor may back at most 5 newcomers at once. If the newcomer is later proven a fake, every guarantor loses the full 8 POA stake. An attacker running N fakes therefore needs 3N guarantor stakes, so 30 fakes tie up 3 x 30 x 8 = 720 POA, linear in N, and the 5-slot cap forces at least 6 guarantors. A pigment-coded ledger lists each pledge, and any vertex whose guarantors share one funder is flagged. Reviewers inspect 5% of pledges and a sonnet-length report is enough to open a case.",
+  "stamp": 0,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1070,
+  "parents": [
+    "d25a56999b7c16f9fb73fabb7637dcba8d4fc75b7f709dd54eaf39ebfe1a8a2d",
+    "443a928bb57a350646a762ef27a27e58c8e09391f382f9e05fb62ed9f1464432"
+  ],
+  "ts": 1797419290,
+  "cid": "poa-mainnet-1",
+  "sig": "4aJtFWebtZ2JoeQgk5TzMG3Sotkzqmw7X7CRc2qsVa6jwF8oomDipHHsSe8z5fy4C9uVJD1qhy24Ww62KgTEEEs6"
+}

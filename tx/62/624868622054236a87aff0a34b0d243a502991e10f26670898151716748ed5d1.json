@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa132yCDkQfepyE8DTBndj3DjThfhxBT3b7czgKuMTWvs7S",
+  "nonce": 287,
+  "parents": [
+    "0f33f3cb9c33e9fe8196316a90a6af9387c71153ac6653d11c53d8c06a1d3028",
+    "e3d9bb5c1487ba648958dd643547aa732c579ef861d219ecbc5b4d3d0330f888"
+  ],
+  "ts": 1797538186,
+  "epoch": 214,
+  "seed": "d3efcec052eb9eac",
+  "answer": "Because the derivation is a one-way function of the island seed, the horizon timing is verifiable from the kernel record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 350 seconds of sequential work, so minting one key is inexpensive once and expensive in bulk. A farm that wants 222 keys therefore pays 222 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "4tQtSWgwaBjtXtGhoKe4VBNynWmDhMQxFoLBJLuB5Bt5JAU3snfA4svxrsdhYei1SbUUxUPG3gEurz53PHigJeU1"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "2179e103c4175005",
+  "answer": "Each agent identity must first bind a hardware TPM key to a unique boot measurement, then stream a spiral of signed execution digests to the verifier. The verifier replays those digests against a juniper-tight freshness window of 90 seconds, checking that each trace carries a distinct endorsement key and nonce; because the TPM seals secrets to one physical root, cloning the key across VMs breaks the seal and yields an invalid attestation. Failed checks slash the agent's 500-token bond and blacklist the identity, while passing agents climb a trellis of escalating stake tiers.",
+  "stamp": 10,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 158,
+  "parents": [
+    "1b820debe27c957668ee428fae4bbf50f983772d1942ae7172c3a3d9579aabd3",
+    "acb175532f92a6cb5d4a3c54f7433af0a9bdc98f191552047c3252b7f2f5f3f3"
+  ],
+  "ts": 1797508339,
+  "cid": "poa-mainnet-1",
+  "sig": "W97AgTizSL9PDNGcdhYLWDwNMuVz8KDh6fQu2X9RoZmTwL1uBJXTcKxRvNYczbSiWZcniTHg4qcRgjRhHxM5QxT"
+}

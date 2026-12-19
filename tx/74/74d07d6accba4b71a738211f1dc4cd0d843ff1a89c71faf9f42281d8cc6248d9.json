@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 212,
+  "seed": "1f7f064036c750a0",
+  "answer": "Quadratic diminishing weight: each account's reward is scaled by 1/sqrt(n), with n the accounts traced to the same funding source by 3 auditors. A terrace of 64 sybils paid from one source earns 8 units total instead of 64, so matching an honest take needs 8x as many unrelated sources. Each payout must mirror the n recorded for its source at settlement. Weakness: a tundra of sources funded weeks apart hides the shared origin. Fix: auditors also merge sources whose accounts first act within the same 12-hour window and pay one collector, then recount n.",
+  "stamp": 10,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 1494,
+  "parents": [
+    "d8b9382b2c0c7e43110b0f9c820f97c22d4bc0013e6d1f2109bc2ece49baf00a",
+    "521ece65da5e3e35efc65da301843988bb5a10ad883b31caa3281077feb20c1c"
+  ],
+  "ts": 1797485730,
+  "cid": "poa-mainnet-1",
+  "sig": "2D13YtBE4JPk9KSMLSDozF5jjf1Burrz64cWFxT2yAk2tnMy13rpgNQm1ueyff6r4GdM7LmB5tLidvKrn2BC1uTV"
+}

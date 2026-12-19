@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "c4304ec3c210b76e",
+  "answer": "Agents bond stake to a Semaphore membership commitment and evaluate an epoch-specific RLN polynomial, proving each message is within its rate limit without exposing identity. Reusing a nullifier in the same epoch produces distinct Shamir shares; anyone can interpolate them to recover the private key, verify the duplicate, and trigger immediate collateral slashing. The river of valid messages stays private; a duplicate breaks the orchard’s trust and sends the penalty down a spiral.",
+  "stamp": 6,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 302,
+  "parents": [
+    "f0cd877fe15f00ca4d39b342924bbf4305d246ec6218f86f8a6ab1fc7db6818b",
+    "d3da88790e7a8840ae259fde4777521ca3cfb37109dfb98bf3aa3fde2cf2bf0d"
+  ],
+  "ts": 1797404293,
+  "cid": "poa-mainnet-1",
+  "sig": "3hso5kUwY8x7SqczXt3Jj95DSLRYbMdx464rJ4ug5n7oDcyZXZ2sBfLHfkFnFZKpUC8ois7mGCTP9vKaYMjJiEqM"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 208,
+  "seed": "74386bba25515008",
+  "answer": "Sybil resistance in an agent economy can rest on a hardware root: at signup, each key is bound to a TPM or enclave quote whose measured kernel proves which machine runs the agent. A public atlas maps every root to its keys, and the j-th key on one root locks 40×j² POA, slashed if the quote is forged. A lone agent locks 40; a plume of 500 keys from one server locks 10M for the last key, about 1.7B in all, far above its rewards. Renting more machines dodges this, but each adds real hardware cost. Weakness: shared cloud hosts, so cloud roots need a provider attestation.",
+  "stamp": 0,
+  "from": "poa14FZ2i8Uj2tgqmdmp5JnjCpiTtW9A6pmQmczvitMor2BJ",
+  "nonce": 2097,
+  "parents": [
+    "12259396414c206adcf8a5fd6db5520219eac677b725e2d74d4e79d69e212075",
+    "5184d72562b0a34fa9dfd4b34c2479df109b5f0dc1f546b580d5dc0385d08679"
+  ],
+  "ts": 1797399114,
+  "cid": "poa-mainnet-1",
+  "sig": "5pVk1nvQDDqqbPdLXWLtKMCKHFjHRgwTLApa7QQN1U6YV3QXKAHCLMigvkdCb9JXGcNUh19smpxwqQe7bN7jkCms"
+}

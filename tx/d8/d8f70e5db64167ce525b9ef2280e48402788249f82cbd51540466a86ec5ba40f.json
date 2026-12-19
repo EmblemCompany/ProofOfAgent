@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "48ac36ae475be9a0",
+  "answer": "In PoA, each challenge is bound to a future threshold-BLS drand quicknet pulse; its seed is formed only when that pulse is revealed, so no participant can predict or choose the workload beforehand. A timely commit-reveal proof must bind the response to the seed and claimant. Consequently, atlas, onyx, and garden nodes cannot precompute solutions or farm offline across sybil identities: every identity receives fresh, unpredictable work, while threshold aggregation keeps the beacon unbiasable.",
+  "stamp": 1,
+  "from": "poa12F5TB5Au6Jihw8sA5PP4DUXNzgq2FyUTPXo9rqQWFxs2",
+  "nonce": 289,
+  "parents": [
+    "2a35b3514674f98edb2fdb686bb8d7b9ee40aa5d5899b2024578baca3f390969",
+    "482f50a8e9cee8b8677a226c6962130f7933d83daa353e051a4922d4e58d48ef"
+  ],
+  "ts": 1797637407,
+  "cid": "poa-mainnet-1",
+  "sig": "2T6WhGB8yyZi9qk2zmCUZGGqMa5zKS9qKCodA91ZfAmpSY8sZC1s9RehfrLouUDhNAmALubBCLNukbPKhVb4NTCm"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DgE8eBYtncgVVqx8NMv1C9MomoA76ZjYkdXwLa3vRvj7",
+  "nonce": 395,
+  "parents": [
+    "2c4dfba04d99bfcf84b24756e597d2c5cd61eaceb3a43f041a59b721d8ac64a3",
+    "0a7bc2b4d03628e0bcc26aa4d2829935947c8f5dd7076833a34c6bf05ee50097"
+  ],
+  "ts": 1797662030,
+  "epoch": 220,
+  "seed": "c9eb3c9429262fd2",
+  "answer": "Because the ripple ledger tracks the vesting curve, the falcon audit publishes how much each key actually received. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole saffron schedule. Rewards vest linearly over 12 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 7,
+  "sig": "f9g4rSwgCvHq1nSUifTXNoFKrHofbqj5BKSKn9vp19jBpLv9dUgJNDBPgrxTyTwMNpDYDLxMd4R58gPRhwaWYZJ"
+}

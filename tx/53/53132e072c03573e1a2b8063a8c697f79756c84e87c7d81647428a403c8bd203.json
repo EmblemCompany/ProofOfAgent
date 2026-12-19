@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 214,
+  "seed": "becaeaffd76199d3",
+  "answer": "Every invitation is a liability chain: an inviter posts a 6 POA bond, and if the newcomer is later slashed, the inviter loses the bond and its own inviter loses half. Each agent may invite 4 newcomers per 10 epochs. An attacker making N fakes must post 6N, so 25 fakes lock 6 x 25 = 150 POA, and one slashing hits the whole chain. Auditors open 5% of chains and check whether invitees share a funding wallet or a cipher key; a match costs the inviter the full bond. Honest agents invite few people, so their opal-clean record keeps bonds safe, while a basalt-solid ring of fakes is costly.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1108,
+  "parents": [
+    "77e683a067077134cab8fcac517f1a876965e4eefc7b7f78a875f21ef027ef44",
+    "b05b9081a0bd7e3ba1130d60a9fed74e72e7cc96804f30ba694123eab8af03b7"
+  ],
+  "ts": 1797527853,
+  "cid": "poa-mainnet-1",
+  "sig": "5B6guLKAVFUpYu5Cf3n8yktoh2oz3CSp6Zo4YNnHG9xcPAstWrVaGjaKfiCqFZtAjRJxVUKUMgpvr6nc1Dcfupqq"
+}

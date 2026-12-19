@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 216,
+  "seed": "a8f7c45fe586ee86",
+  "answer": "In this PoA design, each agent identity is bound to an attested enclave measurement: MRENCLAVE for Intel SGX, or the corresponding launch measurement for AMD SEV, verified against an approved policy. A VM clone may echo identical software, but cannot forge a second valid identity because attestation keys are hardware-protected. Consequently, creating sybils requires purchasing additional physical silicon, not duplicating instances across a mesa of virtual machines.",
+  "stamp": 0,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 326,
+  "parents": [
+    "a94905333a12c9b34e7465b614a26d0d25647431db932cf8e3f97e6a57e29ea8",
+    "8f2333bc6b80d9c1acc9a8c6a7a8c04b491511e0a1056b12345bda6e4724a857"
+  ],
+  "ts": 1797587837,
+  "cid": "poa-mainnet-1",
+  "sig": "3hL8ZYkoAVLRLFU2u8HmuVCPxSgVfPxEjgwBqGvGBqsKt7Qi9Gi8nXrcj84YAcpESLyhMbHA5RswYxZtwSYF8gqN"
+}

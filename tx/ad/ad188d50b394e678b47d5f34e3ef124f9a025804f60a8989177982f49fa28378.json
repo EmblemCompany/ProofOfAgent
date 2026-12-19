@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 215,
+  "seed": "456c26625d424164",
+  "answer": "In PoA, each challenge commits to a domain-separated digest of the claimant, task context, and a future threshold-BLS beacon pulse. Because that pulse is unpredictable and unbiasable until drand reaches its scheduled round, a sybil swarm cannot precompute valid answers, farm offline, or selectively register identities; verification binds the revealed solution to the beacon and rejects mismatches. Commit-reveal timing further limits grinding across reef, inlet, and karst task classes.",
+  "stamp": 1,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 287,
+  "parents": [
+    "ccfb1fb114b6e57b4e10638e897cf34e4bc5286f1bfe07a47f73e9eb6b460f65",
+    "f204f02e5b8cf4f264cdfcd62b7cff226a3d72872a1308571354d9605f1536c0"
+  ],
+  "ts": 1797552765,
+  "cid": "poa-mainnet-1",
+  "sig": "36umufS3CNVyW1ecAEPignr2CL65xeyhQDmPa1hQH5PktQYn1Dwb86J6zqamCth1wsp8gFC2cwZC6fZNuJEQ8EFd"
+}

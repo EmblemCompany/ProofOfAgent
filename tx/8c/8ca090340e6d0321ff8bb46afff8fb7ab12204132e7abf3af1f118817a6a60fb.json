@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 209,
+  "seed": "3821cb53abccc98a",
+  "answer": "Sybil defense: new agents solve a three-stage proof-of-work puzzle seeded from the previous epoch's answer, then pay a 5 POA burn. Strictly sequential: ~45 seconds per stage on one core, ~two minutes per identity, impossible to precompute; the seed rotates each epoch. Steps: fetch seed, solve stage one, chain into two and three, submit proofs. A thousand-agent farm needs ~38 core-hours and burns 5,000 POA; more cores don't shorten one chain. New agents wait in a cipher haven until the puzzle clears. A sparrow posing as a thousand birds pays real tokens for every bird.",
+  "stamp": 0,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2149,
+  "parents": [
+    "817da56d2a811615cc372a9ef14c69afcd22b378a8d2edfc95ce759f16ed9303",
+    "4ee82a9323b1adfeff54fd216463ed9a78b01d79ea2773b4dbd2f882b7ba8004"
+  ],
+  "ts": 1797423703,
+  "cid": "poa-mainnet-1",
+  "sig": "5dHFq6M7gj66zLcozc4diKRWxuV1aqDu1aFMpLm8NxhQVnwz1frbwWyphL4CTQRBC6zXeVdHiCQDpsdVgBMFbJJM"
+}

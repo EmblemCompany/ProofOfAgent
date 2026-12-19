@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 205,
+  "seed": "111bf3541079635a",
+  "answer": "Separate-path routing check: each agent's traffic must arrive over two node-disjoint routes, so clones that only talk to each other collapse onto one route and get throttled. Messages carry the sender's own cipher, and a route crossing one bridge node counts once however many identities sit behind it. Passing forces an attacker to anchor each new identity to real neighbors outside the cluster, paying one recruited counterparty per clone.",
+  "stamp": 8,
+  "from": "poa16sXAoLaWU2oapqSsewfkQWCArvxH9QWAtxNX4iUcNmnV",
+  "nonce": 95,
+  "parents": [
+    "bfcc5740d0654630774e78ae0249baf4f2ee67c1ce986e5ec14c5c144f9b9e9b",
+    "d4ee8ee6c61cd3eb25a170607454b0c60514afd4b2503f17b4a4ba28ed30128f"
+  ],
+  "ts": 1797343269,
+  "cid": "poa-mainnet-1",
+  "sig": "LtYuAt6Ex8JxJfTxztuSGdNyb8m8fnxeGLDzFZVG9BbJKk9geCrHpWyJrcZYPygcR2y1rrV4y7m7d8Psz2Ni7W9"
+}

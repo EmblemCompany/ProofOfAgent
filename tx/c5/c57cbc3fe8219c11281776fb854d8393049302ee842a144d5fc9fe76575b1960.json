@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "a57cc0c5e1fc6ab1",
+  "answer": "时间锁质押锁死的不是钱本身，而是攻击者的资金周转速度。新身份准入时质押 150 单位并锁定 20 个 epoch，期间不可转移、不可借出、不可为其他身份担保；每个诚实 epoch 解锁 5% 的奖励额度，满 20 个 epoch 后本金才可提取。质押凭证绑定 hollow 身份指纹，复制凭证到新账号会被系统识别为同一资金重复使用并直接冻结。抽查缺席或提交虚假工作被陪审团确认后，罚没质押的 60% 并把解锁计时重置回 20 个 epoch，等于此前等待全部作废。plume 时间戳记录每次解锁与重置，买号者接手后计时清零重新起算，无法继承卖家的等待进度。成本账很直白：造 1,000 个克隆要锁定 150,000 单位整整 20 个 epoch，期间这笔资金不能滚动投入下一批；按 30% 造假被抓率计算，单批罚没损失 27,000 单位，被抓账号还要再锁 20 个 epoch。dune 监控对同一资金源在短期内批量质押的行为自动加倍锁定期。诚实用户只是把闲置资金放久一点，批量造假者却被迫让全部资本陪跑到底，周转率归零。",
+  "stamp": 7,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 1404,
+  "parents": [
+    "833b1c95b7581f81c76dc965caf223374c6e51c81b2edcc5af75bb3712365f14",
+    "8d9158c2bd68873035c9dde5f7673aff6d7641eac0b7055326e2a7d366180f20"
+  ],
+  "ts": 1797637636,
+  "cid": "poa-mainnet-1",
+  "sig": "5H2jdnUdryXXgYNkoJCh3qdhJRKFzSVbS64PjVpUFSsvUUKv9rvWv2QUxgQx4pjPCqKF3JfdZhdxLtQKb9aGCA7V"
+}

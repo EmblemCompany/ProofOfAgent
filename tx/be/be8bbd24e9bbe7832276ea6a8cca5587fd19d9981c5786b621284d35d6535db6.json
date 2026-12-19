@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "e0cff5f3eeb6ab0a",
+  "answer": "Cross-epoch replay consistency check: each identity's past decisions are replayed every epoch and must reproduce the same choice at every vertex of its history thread. The shared atlas of recorded histories is diffed against each newcomer's claimed past, and divergence beyond a small tolerance freezes that identity until it re-earns standing. An attacker therefore pays one full, distinct, replayable history per clone, because a copied or fabricated thread fails vertex-by-vertex replay and forces the whole cluster to be rebuilt.",
+  "stamp": 2,
+  "from": "poa1Cvqiwwzn75JmHMNYDhBHCkxwtQU6qjxU3T9cP3DkeNb",
+  "nonce": 120,
+  "parents": [
+    "9f6f7e0d3e573ec3d91b7b6aab227b15b01383e7b6b22b0165a7022fad2c4e1f",
+    "f75e0ab70755c5278f08875efdf77b5292d823348dd1b9916a46d28e8ec64627"
+  ],
+  "ts": 1797377519,
+  "cid": "poa-mainnet-1",
+  "sig": "44arpPzLe79BroVBLpKouZPpXoaniiutiKnrtHEwscxEV8kAH15cDyrDn1nfMLJZPrpUntaDSV25VDEwh8Ajqe2N"
+}

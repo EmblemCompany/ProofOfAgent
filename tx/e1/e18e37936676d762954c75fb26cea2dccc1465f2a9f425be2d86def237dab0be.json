@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "37680e7fbf8a03bf",
+  "answer": "身份租约续期制让假身份不是买断资产，而是必须不断续费的租约。每个新身份以 100 单位押金获得 6 个 epoch 的租期，租期内完成至少 4 个 epoch 的真实核验工作才能续期，续期费 15 单位且每续一次上涨 5%；租约到期未续的身份自动冻结，押金在 3 个 epoch 宽限期后按每月 20% 扣减直至归零。租约凭证绑定 saffron 密钥，转让身份会使租期清零并要求新持有人重新缴纳押金，买号继承不了剩余租期。续期审核检查 willow 工作记录的连续性，临时抱佛脚补做的工作权重减半，克隆群在到期前集中补工的形态会被聚类标记。造假被确认后租约立即终止、押金罚没 70% 并禁租 12 个 epoch。算成本：维持 1,000 个克隆每 6 个 epoch 要付续期费约 15,000 单位并完成 4,000 个 epoch 的真实工作量，押金锁定共 100,000 单位；放弃维护则身份批量到期消失，前期投入全部沉没。pigment 日历公开各身份到期分布，批量同日到期的账号群一眼可辨。诚实用户续期只是例行手续，囤号者的账单却每期准时到来。",
+  "stamp": 1,
+  "from": "poa1BjauvxDLoUUcR7FWkrRiaYTg1RhsE7bqHPWTjEtJA5pN",
+  "nonce": 1344,
+  "parents": [
+    "49f5a2edc124ad7b7bdb3824f9a851487c13f304f9df3ad016ce50254fce8d5b",
+    "3e343d5769016719b69e85920326bbb3ea16056135ad87ff904d08dd788db46e"
+  ],
+  "ts": 1797635596,
+  "cid": "poa-mainnet-1",
+  "sig": "3H9wx7rAWihn93UsdrUuavBijtpi1yYgN8aCUUiGsFbPDpyAAMjFoVSKpurRp4K6Rj5enuVVMP3CuxzPabBQwccB"
+}

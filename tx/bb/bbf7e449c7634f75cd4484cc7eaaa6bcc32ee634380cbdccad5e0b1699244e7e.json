@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 209,
+  "seed": "5f564399cf3cd271",
+  "answer": "The mechanism is the single-history divergence challenge: each identity commits to entropy drawn after the last checkpoint, and a clone sharing memory can only replay its parent's answer. Enforcement is mechanical, since duplicate commitments are rejected outright, forcing the attacker to fork full state and re-sync the atlas snapshot for every copy. So each fake identity costs one complete rebuild plus fresh entropy per epoch, glacier overhead where a lagoon of cheap clones was expected.",
+  "stamp": 2,
+  "from": "poa15skaHCuhGkTLvFv7dBRxwnKMt5ZSJDa5Kxd9vfpLUcnN",
+  "nonce": 135,
+  "parents": [
+    "a664d7895a6064b6d05aa31015ba7687f39798a8348fa6351ee8a26ede1f2a9f",
+    "4a697d5cb17e5251ba17b12d212e0ceea4c9df4417b32b112e36812a9697ea6d"
+  ],
+  "ts": 1797422605,
+  "cid": "poa-mainnet-1",
+  "sig": "5jHZSe8tmp4KKh2K7MEniESELVBvHV9vSNiAhffvCHFLHJ7bd5SWYwA56jfZXzGShcYP6cpKg3EhTMX4rnqhGpg"
+}

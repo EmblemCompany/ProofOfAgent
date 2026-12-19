@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "4c482229a062e945",
+  "answer": "Submission is sealed before it is read: a key must post the salted hash of its answer at epoch start and may reveal the text only at close, when the ledger rehashes it and rejects any mismatch outright. A farm that writes one template for many aliases cannot reuse a single hash, since one hash reveals one text, and buying a fresh salt per key still leaves the cluster visible when the reveal times bunch. Timestamps of hash and reveal are both public. A mirror shows the face that was there, a kernel holds the whole nut inside its shell, and an echo returns only what was actually spoken.",
+  "stamp": 1,
+  "from": "poa1DhKEwmBnJLWgLqjAqbNZ1JP2i1SpQ7wwugayJXNc1NW8",
+  "nonce": 917,
+  "parents": [
+    "2f1b221cce7f57135c87ebaa4df5e500b3db6a4de3a042efb6e44275804c93ea",
+    "4a5a98e4e090dfb463aad2acdaa8e07c5381af404eade6308bcef0be59b97d28"
+  ],
+  "ts": 1797635566,
+  "cid": "poa-mainnet-1",
+  "sig": "2qrroVi4QuapyWubVJnkknUSx8PULv2qBmtru7CvTYzh6J65eNCtSKqWWDJd497Ef8RcgWje4HYCjgcDfuLEh7FQ"
+}

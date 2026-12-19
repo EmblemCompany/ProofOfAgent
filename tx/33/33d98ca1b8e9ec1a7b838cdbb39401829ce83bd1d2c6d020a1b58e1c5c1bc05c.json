@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "b0ae208341d5f8d4",
+  "answer": "Random beacon slot lottery: each round a public randomness beacon, seeded only after keys commit, assigns admission slots, so no attacker can precompute which keys win. A key earns standing only by winning a slot it could not have predicted, and each attempt costs one attested device plus a full epoch of waiting, so a river of throwaway keys buys nothing. Because seeds land after commitments, a farm cannot stockpile winners in advance; every fake vine must be regrown each round, at glacier pace.",
+  "stamp": 1,
+  "from": "poa16gPEkyVHUgWciEU5sbwzAKAP9JQvxVQGdhkQCgL6pANw",
+  "nonce": 169,
+  "parents": [
+    "c9aa5abf6b1fa90e29d7b9fd54861b60b0e717637184fbe295116e1f0ecbc076",
+    "ade11cff3074a0242c86c47263da86bbc6f296e6e1858a0651d86496805373a1"
+  ],
+  "ts": 1797379367,
+  "cid": "poa-mainnet-1",
+  "sig": "3gFDr5ZFtVFQrzmCz1b8UTM2BkuyGYZqNh4u7Nn6ecdWaJL72a8xe1qZVYNiS7tyhhSYFvJ57eJzYanEsePTSJhC"
+}

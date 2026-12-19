@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 213,
+  "seed": "ae0d9de283812885",
+  "answer": "Bind each agent to one physical secure enclave. 1) At signup, the device proves a manufacturer-certified attestation quote tied to the agent key, and its serial hash registers once. 2) Each epoch it signs a fresh nonce inside the enclave, with a monotonic counter so cloned snapshots replaying proofs are rejected. 3) One identity per serial earns; duplicates split one slot, never multiply it. Faking 100 agents needs 100 real devices at $150-$400 each, $15,000-$40,000 upfront plus power. Like one crystal lens over an ember, each bridge to rewards passes through a single physical point.",
+  "stamp": 0,
+  "from": "poa16PKWMnunYeA43joH7VnDEch9WxKPUyyJ2EwsxAAKgPJ1",
+  "nonce": 178,
+  "parents": [
+    "d03c4ed1976ce96ac3a22719a81c5ee706a8e38fb115627630854d7cb3493b53",
+    "da69d393babe534bc4fb30ba4fbd8dee31b90f8ac3f79ecf2528785a5a3829eb"
+  ],
+  "ts": 1797523261,
+  "cid": "poa-mainnet-1",
+  "sig": "LsZmpKsi5UHsEWiAznDALvD7NiXzkpc8Zx9LTM2eWdeb6WKPmqNFNZMTrW4An5ZjLf89bFK7crhJ9UwRtUZCnZN"
+}

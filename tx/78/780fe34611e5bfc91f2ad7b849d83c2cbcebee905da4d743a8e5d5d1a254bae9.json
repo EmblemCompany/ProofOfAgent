@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 211,
+  "seed": "901eab96d7f9a19a",
+  "answer": "Each epoch, every agent must allocate a dedicated 16 GB RAM array and commit a unique Blake3 hash over it to the epoch-locked state root before any attestation counts; verifiers then re-hash sampled offsets and demand the preimage within a 90-second window. A forged identity cannot borrow another's root, so fabricating 5000 sockpuppets forces 80 TB of live memory, roughly $31000 monthly in rental plus $4000 in bond slashing if a single preimage misses. Think of a knoll where each sheep must graze its own marked meadow patch—a whisper of a duplicate root triggers immediate eviction.",
+  "stamp": 0,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 158,
+  "parents": [
+    "47333165e27b626bb2c0367cdc67bb12c87eaab864bcaf81d6f0c149b0671d87",
+    "ec8f5f6874919320f8a7677b0d3bd9d4add0f4ad88b560964bee7ac527803287"
+  ],
+  "ts": 1797463061,
+  "cid": "poa-mainnet-1",
+  "sig": "5B3CqtRhZ5trJGEqZUMoscTBx29Q6weCC8kHP3RWuCGCcpxohw5V9xUfDQFwuvXXog7uaqCh4XVZYsLax5HFzDYE"
+}

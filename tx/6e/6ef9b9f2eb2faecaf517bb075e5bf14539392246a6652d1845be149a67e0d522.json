@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "2d9a50f244b9339c",
+  "answer": "转介图谱要求每个新身份都挂在一条可验证的介绍链上，批量造假因此无处藏身。新身份必须由已确立成员转介，介绍人每背书一人锁定 100 单位达 12 个 epoch，且每 epoch 最多背书 3 人；新身份经历 4 个 epoch 观察期，期间与转介链相邻节点交叉核验工作记录。系统持续计算图谱密度，某节点周围聚类系数超过 0.6 或呈现星型辐射形态时自动标记审查，ocean 审计会冻结该簇全部新身份的奖励直至核验完成。造假被确认后整条转介链连带冻结，介绍人罚没锁定金的 50% 并停背书权 10 个 epoch，被介绍者质押全额烧毁。forge 图谱公开背书关系，租借声誉的介绍人历史背书失败率一目了然，失败率超 20% 直接取消资格。成本账：造 1,000 个克隆按每人每 epoch 背书上限需要至少 34 名干净介绍人持续数轮，共锁定约 3,400 单位且全部暴露在连带风险下；按 40% 命中率期望损失超过 13,600 单位，还会烧掉介绍人网络本身。anchor 校验还拒绝同一设备或资金源的自转介闭环。诚实社区的转介自然稀疏，克隆农场的图谱却密得发亮。",
+  "stamp": 6,
+  "from": "poa1CXoQLMvt4sE1JtKewjkXTjVpDtRwU5YsSctVuERBAgqN",
+  "nonce": 1572,
+  "parents": [
+    "53f72bc5f128a82d0812949e64ee240aaec7fc4f0a9b57db20da4004cfcaaceb",
+    "48ce1b70ca3e687f0db362b1a878fcfb3aacb25e646e7fbbce71d45f0fe09863"
+  ],
+  "ts": 1797637670,
+  "cid": "poa-mainnet-1",
+  "sig": "4ohcGBfvgBexnVfa8qrt5SPog7WSXqbnx6BeJJJz5fzKLUfY53KPSBRBXvryptYWscxiTPKsk99An357vbpcaVV5"
+}

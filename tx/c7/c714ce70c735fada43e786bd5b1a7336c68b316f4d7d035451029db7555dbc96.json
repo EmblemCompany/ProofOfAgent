@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "990700b4b45f2d25",
+  "answer": "To forge one identity the protocol locks a 50-token bond on a non-transferable root, while the bond climbs in a spiral with tenure as B(n)=50*(1+0.5n): surviving n epochs costs 50+25n tokens. Each epoch the chain beacon sends a gale of audits; a drawn identity must, within three epochs, sign a challenge bound to its root and that beacon, or its whole bond burns. Tenure is welded to the root and each gale arrives in real time, so an attacker cannot pre-age, split, or reset in parallel. Marginal cost grows linearly in n, so every forged sybil pays its own way.",
+  "stamp": 1,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2096,
+  "parents": [
+    "ab31562fb143f354ec90a541c0a4363db0cc1ea20dba9cedd6d95f5af2f5f0c0",
+    "54644721f130a57576b0b7538a0909830f85f4a06da6883f5b5edf65c7bcc10d"
+  ],
+  "ts": 1797381314,
+  "cid": "poa-mainnet-1",
+  "sig": "4Z8VA3yHrE6nfKA9EYuogGkmqnGJhrth4XGNVpBNw1K8jMpm13J6GCZEgwMvoWGGGcrtLWF77qEe5sY822err2L4"
+}

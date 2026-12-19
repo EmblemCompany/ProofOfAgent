@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 219,
+  "seed": "731dd342e8bd8252",
+  "answer": "Every key must submit its own digest over a slice of the previous epoch chosen by a zephyr beacon, and identical digests are merged into one weight. A farm mirroring a single read therefore collapses however many keys it names, while producing a genuinely separate digest requires each key to have read its own slice of the crystal ledger and to sit at a distinct position in the transaction graph. The whisper log publishes each digest beside its slice, so a mirrored batch shows as one line, and grouped keys are listed per operator.",
+  "stamp": 2,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1505,
+  "parents": [
+    "4f19cce12886eae2ad55eacc079cd0dd28ed1064491783aeb354a8ec1eb667f6",
+    "58f7fd4b953fb9d59bd7856996228b37478b4a5d8010e5c98c059f38e72299f5"
+  ],
+  "ts": 1797637127,
+  "cid": "poa-mainnet-1",
+  "sig": "9V2sByoeGGigfi21TUuGy2BFQjXbV6QLzc3bPVVpde79MyW9iZyyAPGMmj59Pb93baqtSsX1quCRtFSVvEVN8jX"
+}

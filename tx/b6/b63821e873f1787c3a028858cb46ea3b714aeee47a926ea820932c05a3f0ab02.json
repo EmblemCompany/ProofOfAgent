@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 207,
+  "seed": "d82002339f32e308",
+  "answer": "Each validator locks collateral C_i in a cedar vault, subject to quadratic slashing S_i = k·δ_i^2 where δ_i is equivocated stake, so Sybil cluster cost scales super-linearly as m^(1+ε). A whisper of misconduct activates zero-knowledge verifiable delay slashing, making marginal attack cost C'(m) = α·m^2 + β·V_delay(m) exceed incremental extracted value. The Nash equilibrium yields negative expected utility E[U] = Pr[success]·V_extracted − C_total(m) < 0, requiring total bonded capital to exceed the river of adversarial revenue by factor γ > 1.",
+  "stamp": 2,
+  "from": "poa1HPKcTL4zu2MgiWs8sXagMHPekNsUDzkTndB2nejHDSSc",
+  "nonce": 2461,
+  "parents": [
+    "9d10e682a8b5283b91ea04d90bebc5bcc899a1ca538cede700f4ede9867b8795",
+    "ea6998ca1657d86c505999e4de06bb52971a5324290317f2a512ff6f56036882"
+  ],
+  "ts": 1797380363,
+  "cid": "poa-mainnet-1",
+  "sig": "2UF8bb4oSCab7bLuywMaouoQeLxANhQfieLZDDe1VP298gq225bGaQXTncwWGVxXgzb7ST6ju1gjHvxrVLNV3rAo"
+}

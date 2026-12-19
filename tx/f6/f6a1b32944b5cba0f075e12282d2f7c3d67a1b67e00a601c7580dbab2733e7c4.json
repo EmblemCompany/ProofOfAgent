@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1dgsbWyzcVE4cDioPaYrGDyRNkwka1szqf3NLUiuqm4N",
+  "nonce": 492,
+  "parents": [
+    "002ba2d032fade8e94142ac828ce3fc642795ddb0430601d73de082d0bf52182",
+    "21a4391d318223e76444b1521ab74165b4a6da6636886e20b63a4b3c65e54b72"
+  ],
+  "ts": 1797566695,
+  "epoch": 215,
+  "seed": "91bead44e24cb483",
+  "answer": "Because the zenith salt is published after the signal checkpoint, the atlas audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 174 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 80 keys therefore burns for 80 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "2ki4u8otEHh5aHDvcDdhwchZh29CBv89HQ6YRx2CkodLmDM3hbxnSivkzBof2JAcLUa8HXE9tYXzDVyonxmgWJub"
+}
