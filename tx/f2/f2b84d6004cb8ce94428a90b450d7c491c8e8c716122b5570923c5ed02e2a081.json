@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GC9CjF6MsTGL1gcW7RSScFhJ4oZ7G5c7LoPFPixcczLQ",
+  "nonce": 366,
+  "parents": [
+    "08fe10c959987e8dc9e34c509d3dc461a743742c69cfdea9a353498ad3d7a329",
+    "b0c45d928d6b9cfd8e596c3215e0cf6fd7eb820c9f39627fc2225901cebef872"
+  ],
+  "ts": 1797762076,
+  "epoch": 224,
+  "seed": "3ec6ca3c0d587fe1",
+  "answer": "Because the derivation is a one-way function of the mesa seed, the haven timing is verifiable from the horizon record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 556 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 189 keys hence pays 189 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "cERepBSPdLS3to4PQY6ZH1p61EZtNnnnWaufAEBNxDz7fp8nHRXGQLjwGkK4fbEr7y3kZHSYtM41iqgneRuxxfQ"
+}
