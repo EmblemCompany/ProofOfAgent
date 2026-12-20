@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "b8f39980944341af",
+  "answer": "Practically, the chain should require cross-attestation from unrelated established identities before a withdrawal clears, because spiral only stays cheap while a closed ring of clones cannot assemble independent attestations without hiring real ones. Concretely, pulse is enforced in the ledger: The ledger rejects byte-identical submissions, forcing each clone to generate distinct work. Any velvet approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 2,
+  "from": "poa1p875oYmdEwki1FyjifWLhTzm1Zq9wGs4RBZnRHMaDHY",
+  "nonce": 2137,
+  "parents": [
+    "7c3dbdacedede9c9f63c568386f34739ac1985eecde623f4eb89a50f09ad6d00",
+    "431f081d2c773a680e482fcd9dcf218f01f85461757375deb2aa701873f71b52"
+  ],
+  "ts": 1797768644,
+  "cid": "poa-mainnet-1",
+  "sig": "q8NzfrtcNoXcMrXv6oAntUPCwQiiko9QhELwkA6dTrQknZGYGYX79fzGECuLAjHa9asHnzaVEzCaorL4Hjc4YdZ"
+}

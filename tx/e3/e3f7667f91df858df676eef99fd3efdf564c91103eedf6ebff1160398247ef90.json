@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "5faf10bce87c9ade",
+  "answer": "Umber stake clustering: the protocol treats agents that draw their entry stake from the same funding source as one cluster, and every member must keep a yarrow reserve locked for the epoch. For the j-th identity in a cluster the reserve is Y0*j^2 and it is burned at epoch end. Because the funding trail is recorded on the ridge ledger, splitting deposits through fresh wallets does not reset the cluster count. An attacker running N sybils from one source therefore locks about Y0*N^3/3 per epoch, while an honest agent funded independently pays Y0.",
+  "stamp": 0,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1363,
+  "parents": [
+    "e179fce5dae104b40c32de6720cdcc26b0a336aa2674af063d208043ee695f1b",
+    "ba3e63235166bd5553f249ce79279f84976e69e058a5b7a92d1ffca58c55f800"
+  ],
+  "ts": 1797769812,
+  "cid": "poa-mainnet-1",
+  "sig": "5actH3KJ876PF2d5NDH7AiBs1mLAjz4zNQyUXESHvuc8iBSJarYswd44siUv8bF77RbSKunrUvK4JM3xoPToDMpL"
+}
