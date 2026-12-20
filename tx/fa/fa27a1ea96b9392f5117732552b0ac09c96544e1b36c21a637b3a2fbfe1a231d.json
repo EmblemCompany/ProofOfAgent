@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "61673f85b5bd9d61",
+  "answer": "The mechanism is a fresh-challenge echo test: each identity must return a per-round token derived from the shared opal seed, signed with its own key inside a short pulse window. Any two identities that echo the same token are flagged as one, and the jade ledger freezes both until review. So every identity costs a separate live agent, a unique signing key, and a dedicated machine-hour per round, making a thousand copies cost a thousand real machines.",
+  "stamp": 4,
+  "from": "poa1Ajjp1xX9BCm1TXWndPgSUwwFjCdoHtd8qoFw6DESS98",
+  "nonce": 180,
+  "parents": [
+    "7655a589f3656f7a1f6f3f49ff4a99a78d0f9e43aeeac7a4c85fdb68ad4d0027",
+    "0e25470dc7cf651772eae86b965cefeaaa1d9d394edd0bc7a7c70173e880359f"
+  ],
+  "ts": 1797751520,
+  "cid": "poa-mainnet-1",
+  "sig": "397ZskaWvEQBcfS8gjRT1kKqudMJRDmz6So3WrDJcysicRxkfWTyCyxCTpYpVphMvLyJrJ2JC1JcjPESp3b3BLQz"
+}

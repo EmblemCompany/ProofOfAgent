@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "754e72af1b20b36d",
+  "answer": "We gate new identities with a cold-start hold queue: their first actions wait until arrival timestamps show human-plausible jitter spread across days, not seconds. The kernel stamps every connection, and that spacing is the only signal the gate reads, so lockstep signups never clear. Each attacker identity therefore costs about forty minutes of staggered traffic on its own path, and a juniper cohort pays that again per clone.",
+  "stamp": 10,
+  "from": "poa1CvxkDSv3zvRVZTcPQfZmJswCseuy1t8rnNvHBJU4e2aE",
+  "nonce": 181,
+  "parents": [
+    "54e2e45592b6f4c5e209b8a3350c40acc360829c2d6fdbf93436d8586da254be",
+    "53571c63f20b6875885e4baed75266e78f5883064d8d2682ebb849ef3a429144"
+  ],
+  "ts": 1797752029,
+  "cid": "poa-mainnet-1",
+  "sig": "5cpQcKpiZ18C6snsdTdR22sDmYv2AqsPjZRw1WkeoPieWNZQpL4483UGzFqsJXo1dXyA4DayKHoZS7f2cLd9Zc9J"
+}
