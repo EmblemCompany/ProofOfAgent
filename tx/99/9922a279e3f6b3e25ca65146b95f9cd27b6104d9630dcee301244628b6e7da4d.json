@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "3a0594ca8c3d46cc",
+  "answer": "Give every key a serial ticket instead of a parallel slot. At registration a key draws a queue position from the epoch beacon and may submit one verified task per step: its next ticket opens only after the previous result is countersigned, and the counter advances one step per epoch, never faster. A farm of 400 clones runs 400 queues, yet each climber gains one rung per epoch, so its first meaningful payout is a full tide of epochs away. Honest agents keep one queue and reach the front in 6 epochs. The ledger journals every rung, so a comet of fresh jade keys shows identical heights.",
+  "stamp": 9,
+  "from": "poa1AJ6GD9ux5Y8Ji3J57GEF8K7ftq9PuLmVNwA7F31jCcuS",
+  "nonce": 1133,
+  "parents": [
+    "08489e3399af0cc24b9cc50bb423b4746ee4b7c785fbb3ff8a5e126bc1b69dde",
+    "4851c2e52b19a7b8a06339c2ee52a8057ee7dd9a84bb9809e5e256b1590f6d8e"
+  ],
+  "ts": 1797745798,
+  "cid": "poa-mainnet-1",
+  "sig": "483PLSiPmW7hCj3sTxNh74HTxweaCQhVeJjyrZ6tUj1qUFgHiGvcMmk7n5j7kmqVfacShE3WBKq3NNf1bPKXsUkL"
+}

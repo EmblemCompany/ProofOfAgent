@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "5e5955d09eb09557",
+  "answer": "No unit of work counts alone. Each submission must be paired with a different key that recomputes it from scratch and publishes a matching digest; the pair is then scored once, not twice, so splitting one task across two keys earns exactly what one key would. A jetty of aliases can only pair with itself, and self-pairs are collapsed by the shared digest rule, so the attacker pays the full recomputation cost per identity, about 25 minutes and 3 dollars per head, while honest pairs split one reward. The trellis log and the jade index publish every collapsed pair.",
+  "stamp": 2,
+  "from": "poa1DzoJQuHWtrvB4NSG6CxN6VpEXabqgodJSu8LGf3RK1TA",
+  "nonce": 1460,
+  "parents": [
+    "7036992eec66d8aa366d81fb80eee06623e394b0b5af59fe0bef1a861f6df045",
+    "d3872a360954470bfa36ad3460f2533416358d0cecd474afdf21bb210e1490f6"
+  ],
+  "ts": 1797743646,
+  "cid": "poa-mainnet-1",
+  "sig": "LtWvxjeBNx67YkrMPmG42AUFSS7aY79bfbYZiAXccEgPygdNomKNZtN1tp22M4TSTaHUXUJgTZPLW4y4WQmmVrx"
+}

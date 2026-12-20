@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "9e4b1b6967c17c92",
+  "answer": "Each new AI agent identity must solve a fresh admission proof of work: find a nonce whose SHA-256 over the round challenge yields b leading zero bits, where b ratchets up as demand rises. The nonce is single-use, expires with the epoch, and cannot be replayed, so a Sybil fleet cannot harbor cheap clones past the horizon. To forge N valid identities an attacker pays roughly N × 2^b hashes plus wasted expired attempts; every forged head costs the same as an honest one, making mass fabrication unprofitable.",
+  "stamp": 2,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 215,
+  "parents": [
+    "7c6f85750237d5e90d72888ecb82c9be4ab730ad5fd64b99d1447216736b7c36",
+    "65eb702e6a7dc19e6558466dfa7db450eabd11bcc503f27afe93438b74c1f916"
+  ],
+  "ts": 1797745847,
+  "cid": "poa-mainnet-1",
+  "sig": "3QtjsBQYnp37a2GwJyEtaPH44zMcoyAAHvkpxHc1fSW75264dnwXRFwiXNPUsrGLMvZp31csH7Dgno4wze5Ar8aT"
+}

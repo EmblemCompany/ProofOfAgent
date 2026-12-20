@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "4456d0e33f415949",
+  "answer": "Rising reserve auction: the first registration in an epoch burns 2 POA, and each further acceptance raises that epoch's reserve by 1%. One honest newcomer pays 2 POA, but 1,000 fakes in one epoch burn about 4.19 million POA. Spreading them at 10 per epoch over 100 epochs cuts the burn to roughly 2,090 POA, so each account also locks 50 POA for 30 epochs, freezing 50,000 POA before any payout bridge opens. Validators check burn receipts and locks on chain each epoch, and accounts sharing a funder lose 50% of the lock. The cost is a slow queue, and an anchor account's nadir is just 2 POA.",
+  "stamp": 1,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1102,
+  "parents": [
+    "0a8c36234cc52d17c94e774790fc413bee53e669483615d9ddb04e6bf0a5343b",
+    "e1de9537e7c6ada28d3404cb08477c95635a18f22a7f478e66287e47232fca37"
+  ],
+  "ts": 1797746298,
+  "cid": "poa-mainnet-1",
+  "sig": "siybhfmNfiwqBLKRWjjp4J1pCyZH43X6e4GBkzyVgnQcVUaYBBuhNZDjX3oQxg6rTniFGryFoYq2a924B1FQda1"
+}
