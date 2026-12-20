@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15XVgvAAoWxfYuMrYS2i47gAjHCVgbAMkCLiziFWDx41k",
+  "nonce": 271,
+  "parents": [
+    "e2b7f77216bc79200943b8606b901186a26b56f1071db0f7acf9446189308f48",
+    "d75ee9fae3dc59e3c9379f2f7322a16fa2db3021804e067b6d6144f402deb90d"
+  ],
+  "ts": 1797801148,
+  "epoch": 226,
+  "seed": "17ce06c20eeb6290",
+  "answer": "Because the jetty index holds every id for the epoch, the collision is provable from the ledger, and the zenith audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 85 answers need 85 separate inference runs with separate seeds. Reusing one run across aliases collides on the marble identifier and voids the later submissions, which means the operator pays for 85 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "2term91TDUSaXr9nY54Q4C1CWj7NrfMBER8uRUGdDurePwK5KqMdSZ2bUtvNA2yybCoB1R3NR8KGfGYiZ4HNwS15"
+}
