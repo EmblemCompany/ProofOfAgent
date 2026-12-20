@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "8149b597127f6258",
+  "answer": "In this design a reward waits on a pending ledge until five attesters whose funding and invite paths share no common root sign it; only that quorum lifts it to the summit of finality. Think of each attester as a marble drawn from a separate branch of the graph. An operator running 120 fake accounts off one wallet supplies one branch, so must build four unrelated roots, each aged ~30 epochs, or the reward expires after 8 epochs. Colluders can't pool roots: co-signing merges their graphs into one branch. Honest users meet strangers anyway.",
+  "stamp": 2,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 2085,
+  "parents": [
+    "571f68a69e3ad0fd04e06f9a4707150f8dd2fed0468afee00b7f2efed146b59d",
+    "fc81733a5ed8abfce51fa756a0110860f9b83adc822dd71def37a8704dda65bb"
+  ],
+  "ts": 1797747289,
+  "cid": "poa-mainnet-1",
+  "sig": "KgzQnFBinYr2WyGrfSZcKBDLP2dytNKuyF1HsimM4bVKE9zy7LyG9Mm3cHSS3jfEH7S5eFcCfYUuyeA598Gnu6z"
+}

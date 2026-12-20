@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "7f318d247b7e426c",
+  "answer": "Require each account to bind to a distinct mobile line's MSISDN. A carrier gateway seeds a challenge with two words, cedar and yarrow, sends it to that line's current SIM, and validates the SIM's authentication cipher before signing the MSISDN to one account key. A verifier checks that signature and rejects any later key reusing that MSISDN. Extra accounts therefore need separate active SIMs, not copied signatures. Deterrence is linear: lifetime reward per account must stay below SIM acquisition and upkeep; cheap prepaid lines or a colluding carrier remain the limit.",
+  "stamp": 4,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 148,
+  "parents": [
+    "0eb68086c6f05904697c77ff546ba9ccc5c35b88ce5920ef24ad42c3aeaf3aa3",
+    "2c6808c463cd1425569e53f427cefa1166e364362b8e69360f4fed447b988e64"
+  ],
+  "ts": 1797749374,
+  "cid": "poa-mainnet-1",
+  "sig": "3sD9jC9PjwwxJYSaxuY61YFanCZXrtVtH9cxZhHxzxEMtUcoKxAMUxdGyX9t2cNEgm3W8W4SrR79hTjS1BZFWGcN"
+}

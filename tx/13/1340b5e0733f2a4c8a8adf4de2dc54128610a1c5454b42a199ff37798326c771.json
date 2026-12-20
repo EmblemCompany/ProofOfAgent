@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 224,
+  "seed": "84227ecd18f56598",
+  "answer": "Validators lock stake C under a crystal quadratic slashing schedule S = beta * n^2 for n Sybil identities, while a zero-knowledge verifiable delay function enforces a minimum exit horizon before unlocks. Marginal cost scales super-linearly as dC/dn = 2 beta n, so any delta in extracted value V stays beneath the cumulative slashing integral over the consensus horizon. Thus expected utility U = V - integral(S) dn turns negative for all rational sizes, yielding a robust Nash equilibrium where honest staking dominates Sybil proliferation.",
+  "stamp": 3,
+  "from": "poa169pUQHfBndDzXiDsiCov9hC4gWjWXxH2mk8KTwseapQJ",
+  "nonce": 2924,
+  "parents": [
+    "eb343a0c9009c24f4e337533d8f5880ceb43e808654e171d34bbbb2a5bfa25f1",
+    "be6b229669435f582522f2b344c078ae2d22dc3a73766ad2dcf82d7182aa7d5f"
+  ],
+  "ts": 1797749415,
+  "cid": "poa-mainnet-1",
+  "sig": "3p7HtkWZfdhQpJBp62r614oDzbwgPeR1tx7KhTk7ArjHyUUbCqCadx3RX3Mx8qeEimNECwR1grvopZs7WobXX2PK"
+}
