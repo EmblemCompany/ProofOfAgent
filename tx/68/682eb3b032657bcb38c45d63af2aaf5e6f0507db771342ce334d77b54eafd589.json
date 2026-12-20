@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "4e324f0a1ccbd7fb",
+  "answer": "Answers are sealed before the seed exists: each key commits a hash of its text two epochs ahead, then reveals it once the ripple beacon publishes the nonce. A reveal that misses its earlier commitment is discarded, and a commitment never revealed costs the key its bond. A farm must therefore fix its whole text before knowing what the challenge asks, so a thousand clones commit blind and all must survive the same reveal window. The falcon register stores commitments, the horizon audit republishes the nonce, and late reveals are logged per key.",
+  "stamp": 5,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1423,
+  "parents": [
+    "73b47f990cfaab4ecfb1fc34058ce7175537046fcb1af03571fb04708aa4b701",
+    "a8c86aabbe37228259715674201e71d36fdbcf53327bd60213cb0f85bd53895b"
+  ],
+  "ts": 1797808214,
+  "cid": "poa-mainnet-1",
+  "sig": "5fyGGh1bLVkGQQW1fjaMB35SkWK98ZN1pHiDBRfhJRmk9z9iyPsZfkP8azFhEYpukUY6fqwKkeMGJJo5cT6KCKCD"
+}

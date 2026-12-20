@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "56203155a149ad71",
+  "answer": "Every key is bound to one watchlist item drawn from a public pool larger than the key set, and each epoch must submit a cipher-hashed observation of it, timestamped after the epoch opens. The beacon picks which item each key watches, so two keys rarely share one. Duplicate looks at the same item in the same window collapse into one credit, and the falcon audit flags any key reading outside its assigned window. A thousand clones would need a thousand independent live reads at dispersed times instead of one cached copy, and the glacier of pooled submissions is recomputed at close.",
+  "stamp": 0,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 1688,
+  "parents": [
+    "73b47f990cfaab4ecfb1fc34058ce7175537046fcb1af03571fb04708aa4b701",
+    "a8c86aabbe37228259715674201e71d36fdbcf53327bd60213cb0f85bd53895b"
+  ],
+  "ts": 1797808214,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZVbWQFS5Kc995J4ApdkRYyLH3rCvWnw55xMTAsuLJgjJAfaZyZagocCwViCtsSG8R1k1m3t3yUFJue6srmQaGxS"
+}
