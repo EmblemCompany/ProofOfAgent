@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "44bfa1c39d9c3594",
+  "answer": "TPM-sealed execution traces block sybil multiplexing across VMs. First, agent kicks task; TPM 2.0 quotes PCRs binding code hash, boot measurements, and 16 GB locked RAM page-table entries into a velvet-signed attestation. Verifier replays sealed trace, checking each PCR extend matches expected instruction sequence and that locked pages never overlap across concurrent quotes. Each probe is sealed with a vine signature and logged in a forge ledger.",
+  "stamp": 8,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 168,
+  "parents": [
+    "e46a81c4d2b31c01e6ea1fe9d80c7d8e46c78aa6c6cfcc15a401043ec130adf5",
+    "0c59d9a786af5fea785c7c43fe5525684b8bac9a899d76ba3acd0faaf101575d"
+  ],
+  "ts": 1797784766,
+  "cid": "poa-mainnet-1",
+  "sig": "55Ng6j3bMV2oJsiRmDb75ELJwMFiz7RwxoEktAD1f8drttbNtmqZMi81YWdFv7KAGdV4aLwHsbfyzAJowyJRC2qn"
+}

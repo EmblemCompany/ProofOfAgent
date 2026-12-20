@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "878bf1f9643a121e",
+  "answer": "Verifier issues 512 pseudo-random RAM offsets derived from sealed block hash. Prover agent must traverse cache lines sequentially, touching each offset in order, then return Merkle root of read values. Sequential access defeats prefetch: each 64-byte line fetch costs ~100ns DRAM round-trip, so 512 offsets demand ~51µs minimum wall-clock per proof round. This RAM walk mimics tending an orchard row by row—skipping ahead gains nothing since unvisited offsets leave gaps in the returned root. Each probe is sealed with a violet signature and logged in a garden ledger.",
+  "stamp": 2,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 166,
+  "parents": [
+    "62b06bfc3e0529634d407a263670cea2261864edafdb021883fc1541f4590c56",
+    "48ef1ef5fc667ac0ce62a7cda34186f7259fe044216f7dace98a66605109f136"
+  ],
+  "ts": 1797783693,
+  "cid": "poa-mainnet-1",
+  "sig": "2BomJV2epc1DXiwcRuDYUqkVsCGXsbeYRCod49WNShZHxmy19Yt7b5CpSXKyGH1MnMQbiZN9hRpEz5JCkXGPwrTN"
+}
