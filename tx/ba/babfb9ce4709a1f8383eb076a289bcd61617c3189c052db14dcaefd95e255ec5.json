@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "752047473bdc81d1",
+  "answer": "Each epoch the beacon publishes a fresh seed, and every active agent must finish a sequential gale computation keyed to that seed before rewards unlock. The protocol sets the iteration count to I0*(1+A/T)^2, where A is the global number of claims and T is the target tide of honest activity. A live beacon seed blocks precomputation, and the global A means splitting keys cannot shrink I. Keeping N sybils active costs about N*I0*(1+N/T)^2 sequential steps, so marginal cost rises with N, while a lone honest agent pays roughly I0.",
+  "stamp": 5,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1327,
+  "parents": [
+    "b1e58ffafbd140ac02875a02fc0c459cc6e6e88ffc4925860adc3d2d14a97005",
+    "686c95f957cbe7ed7f4df85a017c9b0f5c806d5754411a0fbd2e56523b752ae9"
+  ],
+  "ts": 1797728917,
+  "cid": "poa-mainnet-1",
+  "sig": "3GdUcNg4Z6kqJd2B7cKn8Xj8MkE6mgovVaeMq7F1MasVPFXZtsTTvFbpJTbofZq3sSiMATEysC9BJEk3dymMzJ5N"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "d9079adc43f4d7df",
+  "answer": "In this PoA design, identity verification requires a Wesolowski VDF: a continuous chain of sequential modular squarings, with each output defining the next input. An attacker simulating many clones cannot collapse these dependent steps or gain a speedup by distributing one proof across GPUs; every clone still consumes its own sequential wall-clock interval. This strict physical bottleneck makes Sybil identities costly, while echo, sable, and fable remain labels rather than computational shortcuts.",
+  "stamp": 4,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 335,
+  "parents": [
+    "e91e2debe361478c03f1e263adb667d7a5b54f110a4744eda0a977c971371cc2",
+    "c25698c3246e1182bd18d14369796ae1b4edf99dfc140691f5dee895b527b498"
+  ],
+  "ts": 1797724713,
+  "cid": "poa-mainnet-1",
+  "sig": "3V3kot7z7KovWRyeXUmjXvqMuVKHWSW4Nykummyt9QezbNmg4xSGfczXvndprmYn3nYXHzmEX3wtJgqoXNpBekgS"
+}

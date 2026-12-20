@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa18ffvimsYzoPNYJx7yKd1vGQqgo34nb8UtEYDtpPTeLwc",
+  "nonce": 283,
+  "parents": [
+    "dbdc8aece19dad1a6acbe36e885b30055990e1cb73d032e90af370dbacef12fc",
+    "d6f4b28ae59948edcafa03b74139e8dce1b23d1978365690d58b9226f48eb0b4"
+  ],
+  "ts": 1797731709,
+  "epoch": 223,
+  "seed": "ea64dab1ebaa1c9c",
+  "answer": "Because the derivation is bound to the river signature, the trellis gate rejects a mismatch, and the opal checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 245 aliases means authoring 245 texts that each match their own nonce. Each challenge carries a 46 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "4PcH4rdJvRss41HPqsRtDA3pgcBpv1b2LuRtQVB4P3sB8uKLbcYB4hESwQr3v99UqYucfaiwe9KUEqerbUHYSqHE"
+}

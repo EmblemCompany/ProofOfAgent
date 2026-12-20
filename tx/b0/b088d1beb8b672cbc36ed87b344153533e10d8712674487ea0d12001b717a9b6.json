@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1ThmFt8LSZPjT22K5B5dc3oTo5ZbzJxC7c1mb7KDX3Wo",
+  "nonce": 355,
+  "parents": [
+    "22c181556772a8150f9579c84f5ae0a16f71b93ba97861a1dc000a01ed6a9fe6",
+    "da1595efd4a5a444f9669d82fac59136571f43b7e42d9a96a88ef07553eb858a"
+  ],
+  "ts": 1797723887,
+  "epoch": 223,
+  "seed": "6ce53f1c79ef0157",
+  "answer": "Because the gale salt is published after the atlas checkpoint, the quartz audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 247 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 91 keys thus pays for 91 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. That is 30 dollars per alias. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 5,
+  "sig": "3obBXo41Y4FVHdfNkE26ThAq3yG58xtMghT8PcvACXSXH5mJWgFBpHGqSjM9KkgiuGb6CTGi384nnChSUTy9uHd7"
+}

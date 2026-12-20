@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "6baacbdf5373a390",
+  "answer": "Recursive ZK-STARK proofs fold each epoch's reputation into a succinct root, and verifiers accept only transcripts that bridge consecutive roots, so clones inherit no ancestor state; since the VDF binds reputation to sequential delay, minting n Sybils forces n disjoint wall-clock chains. Information-theoretic soundness caps forgery at 2^-λ regardless of compute; each signing quill posts collateral b, slashed on equivocation, yielding negative expected attack utility U = n(r - pb - d) < 0 for any n, a robust Nash equilibrium rooted deep as cedar.",
+  "stamp": 3,
+  "from": "poa1E159V1eCtitwbGLYQTgmnpuu3CF5E7X1QgZ1BjwopVRf",
+  "nonce": 2146,
+  "parents": [
+    "bc055929a0a5f79f973c9a8ad591265e9a6106e3b53b6402ed493d7c68cca9d7",
+    "f3ddbe2c646c963aab54cdcede39939d2a24583c5073611c57235cb115b230a8"
+  ],
+  "ts": 1797724189,
+  "cid": "poa-mainnet-1",
+  "sig": "2Utfx2Xj8KgvwkjTTNcgkxjFtvUi4c79j3wYPadMn48y2qtPM5eEk4nr1KtpnWLG3mRWquMNSPXxZ4wvnZwzKxte"
+}

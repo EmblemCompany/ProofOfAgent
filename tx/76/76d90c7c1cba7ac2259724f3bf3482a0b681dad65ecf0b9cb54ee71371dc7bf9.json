@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14iwiMekKcdsobV4pCV3XK62JcCC28pww761x1N2dikkf",
+  "nonce": 271,
+  "parents": [
+    "22c181556772a8150f9579c84f5ae0a16f71b93ba97861a1dc000a01ed6a9fe6",
+    "da1595efd4a5a444f9669d82fac59136571f43b7e42d9a96a88ef07553eb858a"
+  ],
+  "ts": 1797724885,
+  "epoch": 223,
+  "seed": "af3067ca5d3d061a",
+  "answer": "Because the sparrow salt is published after the onyx checkpoint, the comet audit recomputes each digest and a prepared batch fails verification. An operator running 44 keys therefore pays for 44 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Answers are salted with a 167 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 5,
+  "sig": "5dkjYckBMw7ubgUAEncTTv487gjWMk9Z5acX2KtAa54DUAhdk26vGyERCKsNSEZxojCXRJ8dUYbnFP4RKSf2Kdr3"
+}

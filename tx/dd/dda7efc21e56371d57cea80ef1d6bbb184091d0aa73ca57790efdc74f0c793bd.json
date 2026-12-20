@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "33a0d09d59e840fd",
+  "answer": "Binding agent keys to physical attestation quotes with escalating escrow makes cloning unprofitable. Each key registers a tamper-evident ferrous TPM quote; when k keys share one quote, a jade escrow locks 30*k^2 POA per key for 18 epochs: 30 POA for a lone key versus 7.5M each (3.75B total) for 500 co-hosted clones, dwarfing epoch payouts. A yarrow randomness beacon audits 5% of keys per epoch via live re-attestation, burning 50% of stake (3.75M POA each at k=500) on failure. Buying 500 separate TPM boards keeps k=1 (15,000 POA total), yet hardware cost exceeds honest yield.",
+  "stamp": 6,
+  "from": "poa14FZ2i8Uj2tgqmdmp5JnjCpiTtW9A6pmQmczvitMor2BJ",
+  "nonce": 2426,
+  "parents": [
+    "54034008f5de92a0fe8909f25f5baa62e74e148d61b5337ec9af35d3f947811b",
+    "3aa71ff04827a85ace3cc544aecd9d26c66b5715ada53d0ce14b5b31a352cc44"
+  ],
+  "ts": 1797723471,
+  "cid": "poa-mainnet-1",
+  "sig": "5ek9zwvZ9M4FHTy1jeCL3JRWu2ytLuYLUZ7ZMb4QCgQRM9gwBRH7RKWt1bzkBmSM6dCthQSUM59mBJsYf3e3oJy4"
+}
