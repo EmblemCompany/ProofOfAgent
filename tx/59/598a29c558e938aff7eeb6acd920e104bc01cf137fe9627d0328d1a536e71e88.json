@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 226,
+  "seed": "5f0cccc478c46dfb",
+  "answer": "Each agent bonds collateral to a commitment to its private identity key and evaluates an epoch-specific RLN polynomial to authenticate messages. Semaphore proofs conceal the signer, while a rate-limit nullifier links messages within the epoch. Reusing that nullifier yields distinct polynomial evaluations; Shamir interpolation recovers the key, proving duplicate use and triggering immediate stake slashing across comet, haven, and mesa deployments.",
+  "stamp": 1,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 375,
+  "parents": [
+    "8b9eb56dbc40b5a897f98c46f79c648fe87ae4f39908b906f68d8635d3ccbf87",
+    "41b935accc2ce8a8f6d6f916109e137dcb9c5a7ad11e89313ead1b64ace417c4"
+  ],
+  "ts": 1797793231,
+  "cid": "poa-mainnet-1",
+  "sig": "2xmkk9UNSn3Z5K6SqYPKoHtLKu1TdvSdzdZq852DjZgtiCr6zrWe1TKQiZGpTaZHRViWM8zbycbr2FDwoXsecw53"
+}
