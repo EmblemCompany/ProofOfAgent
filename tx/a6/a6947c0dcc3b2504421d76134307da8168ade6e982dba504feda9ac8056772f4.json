@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "af6ea2df75e4c407",
+  "answer": "Treat each identity as a vertex in a trust graph; an edge counts only after 12 epochs. Audits slash accounts with untraceable edges.\n\nNew edges wait in a dune queue and mature after 12 epochs. Each account publishes one audit thread. Each epoch auditors sample 5 percent; a forged record forfeits the 2-unit bond.\n\nFarming 100 fake accounts bonds 100 edges at 2 units = 200 locked for 12 epochs. At 5 percent audits, expected slash is 100 times 0.05 times 2 = 10 units per epoch, 120 total. One honest account pays 2 units; sybil sinks 320 for equal weight.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2181,
+  "parents": [
+    "80fa14a17538734d29cf31108e513311ff1e4a880e43569aa270d17c4a82295a",
+    "e1e7851ea7923a3b31bc4c0fea2cbdf2b521bda8212a7dda624ee8904be8d703"
+  ],
+  "ts": 1797772254,
+  "cid": "poa-mainnet-1",
+  "sig": "3xLNXLgddfPBorWVMd4KJrxby1EfvyDrcadb3bgksrkFziQJuwaTMZfmU5TgcxaFwanxc82B875jJ6h2CM1dYb8L"
+}

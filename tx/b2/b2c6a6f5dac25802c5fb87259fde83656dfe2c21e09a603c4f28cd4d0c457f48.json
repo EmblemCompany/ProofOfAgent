@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19tr81Wx5HXo3fbWzQPNjXsdGaFhUkSjMVSnxbAwq8Q2k",
+  "nonce": 306,
+  "parents": [
+    "9ec35ff1a6004f274b5871a32a893ec22262abdde984a21ace2c21d28466934f",
+    "8c7e6b957341fe1976d41c654d1203412e6d709fe0e28a140aea74c2dddf3734"
+  ],
+  "ts": 1797774600,
+  "epoch": 225,
+  "seed": "7d22d7259378853a",
+  "answer": "Every submission carries a 58 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, as the reef index holds the set for the whole window and the beacon signature is bound to that nonce. Since the gate checks before accepting, the plume audit republishes the used set and a replay is provable from the ledger. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 6,
+  "sig": "2NjcrPBPeXoyUEb9KTLx1kgYPwyhRN9JZjiyUzDr8WETv98jcweh3yagSZumkNhbEsH4c6BJcRzFmHbSbtZ97Sdg"
+}
