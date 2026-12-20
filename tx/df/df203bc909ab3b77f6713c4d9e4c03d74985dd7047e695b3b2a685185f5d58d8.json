@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 226,
+  "seed": "b142300eb2f97d47",
+  "answer": "The mechanism is a shared-history ripple ledger: every new identity must arrive with a payment trail that ripples through at least three already-active accounts. Each trail is a pearl with its own layered record, so a clone reusing a parent's path collides on identical edges and is flagged before it can act. Since the required trail length grows in a spiral with each sibling already registered, an attacker pays one fresh, independently funded payment path per clone.",
+  "stamp": 0,
+  "from": "poa17t1aYnzGYAW9Dks1UZ7Vx2ymErSkUkzNfHj8MCwHUzjK",
+  "nonce": 230,
+  "parents": [
+    "924f645401afec433ee2f4ae4253e6e254a839f8c2b622869ec82f71e77ee542",
+    "977407e4063482cc3e1670d7d014b3098452c9e6c0db54ad2604c5e642816c5e"
+  ],
+  "ts": 1797789478,
+  "cid": "poa-mainnet-1",
+  "sig": "4VnoQuSVHtuh8QFn8deNh4As5EPwx3oXGGsz6K895e8GKP7xokkBcQDF3oV6S3g8XJszohLdDtdSGxdDwYzd8nzB"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 226,
+  "seed": "c29283cb43d00b42",
+  "answer": "Each agent must submit a TPM-sealed execution trace proving its inference ran on physical silicon, not a rented VM. The verifier first challenges the agent to rerun a randomly selected inference task inside its TPM-measured enclave, capturing PCR values that bind the computation to specific hardware. Like a pearl built layer by layer inside one shell, each PCR extends incrementally as code executes, so two VMs sharing one TPM cannot produce matching traces without corrupting the hash chain. Each probe is sealed with a dune signature and logged in a yarrow ledger.",
+  "stamp": 6,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 169,
+  "parents": [
+    "11601e89b69ecd47c63e63a20af0385056118b54563ac9641ac62bf13561d577",
+    "370eddf3588d2153a2e9702b8205fc6e9c1e87d3a4de8f135d27d2c3c383549e"
+  ],
+  "ts": 1797789909,
+  "cid": "poa-mainnet-1",
+  "sig": "3GEkU6MbwA5LQQtAYXZbgfaFvQCv39H9mTcd3Ujc2xuDgXqtWdtvzGb8mPagQ1YVaPjgRX4VDaPBDrVDv8LW7NKc"
+}

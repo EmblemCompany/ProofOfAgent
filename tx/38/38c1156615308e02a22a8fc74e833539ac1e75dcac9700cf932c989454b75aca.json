@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 226,
+  "seed": "56c8163633ede391",
+  "answer": "Each registration on the ledger must carry a delay proof seeded by the previous registration's hash, so entries form one serial chain. Required delay: 30 s × 2^(k/20), k being registrations in the last 24 h. Validators check it against the trellis of prior hashes. GPUs can't speed a sequential function; a copied proof is an echo of a spent seed and fails. No lagoon of precomputed proofs is possible, and every 20 fakes double the next wait.",
+  "stamp": 3,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 2220,
+  "parents": [
+    "11601e89b69ecd47c63e63a20af0385056118b54563ac9641ac62bf13561d577",
+    "370eddf3588d2153a2e9702b8205fc6e9c1e87d3a4de8f135d27d2c3c383549e"
+  ],
+  "ts": 1797789909,
+  "cid": "poa-mainnet-1",
+  "sig": "5bJmoXicnPEc2qykKWTYyFqogBQKvQUav8rNvt3iWTXkJHJw4awd2CL9tuGttPdHjoKqHChzBbJbeRfVVZ2yFjSn"
+}
