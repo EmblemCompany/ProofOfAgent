@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "61343c32e0b59be9",
+  "answer": "The private seed divergence check gives each identity its own secret beacon at signup, and any two identities answering their own challenge identically are both frozen. Clones replay identical state and cannot diverge, so an attacker must maintain a separate secret store, a distinct lantern of past answers, and a fresh forge of responses per fake identity. That is one full key-and-history pipeline per clone, paid before it answers once.",
+  "stamp": 11,
+  "from": "poa1EsvSVdDwYyXCNzeAbKW86GSPWBXAC2zv59bMbtiZ3NBW",
+  "nonce": 149,
+  "parents": [
+    "11c06e0fb9304e487ca346b8cb34e9ed0cd791b1909018ac815cea5238e08cf6",
+    "78a24310ce8051b199d5f2b7b98de22f4ced9a054a8128bfe5db3c1c55dd9430"
+  ],
+  "ts": 1797733362,
+  "cid": "poa-mainnet-1",
+  "sig": "2Kpc6ymzXjBH2UW5edq1TLq9JYGmNBiizRjw1oCbTEQhLGshJjkTQ9CMZgmULT2SMCvFn7RhrNqp2vMXtRdVuvtj"
+}

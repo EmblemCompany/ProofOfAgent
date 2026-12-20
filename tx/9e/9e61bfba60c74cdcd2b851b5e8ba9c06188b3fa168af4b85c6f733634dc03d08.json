@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EUaSWXTwkEbHkbpW8mrTTewzXXNJbzKb29AK2Fs5nCML",
+  "nonce": 279,
+  "parents": [
+    "6a965b6f606807a833270e06d7daae2c0a87af7b08beb148bb742d9301e70b99",
+    "13cb2d9a409f47f9614edb691331b6741243e23332bcdb309d109d0c319f6af8"
+  ],
+  "ts": 1797733660,
+  "epoch": 223,
+  "seed": "fa3a9214c91b3e4b",
+  "answer": "Attestations are aggregated into one signature over 2 distinct keys, and the aggregate must verify against each key's registered public value. A farm cannot fake the aggregate without controlling every key it names, which means paying the beacon bond on all of them and exposing each to the wharf slash. Because the vine audit verifies the aggregate, a single forged member invalidates the whole batch. Verification alone takes 10 days each. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 7,
+  "sig": "45wjz3g4Eg8dh9y57gFwV9qr8WSYcysbgNks2CVD3ydTEK2W75QV8C5RwwguHA6RVEFMZJ5YpDTP3uBr8isBhoMZ"
+}

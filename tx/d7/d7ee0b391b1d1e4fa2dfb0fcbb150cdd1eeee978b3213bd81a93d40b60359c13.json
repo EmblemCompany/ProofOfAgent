@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 223,
+  "seed": "804e69197ac72211",
+  "answer": "Proof-of-burn receipts bound to an epoch: an agent destroys 200 POA in a tx whose memo carries the epoch and seed; its txid is the credential. The contract rejects wrong amounts, stale memos, and reused txids. Each identity costs 200 POA, so n sybils pay 200n, linear and non-refundable. A burn cannot be cloned or split like a willow cutting. The seed is hidden until opening, so receipts cannot be pre-farmed for a later voyage; the memo binds each to one voyage. Checks are on-chain. To graze the meadow with a thousand fake names, an attacker burns 200,000 POA.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2564,
+  "parents": [
+    "44739d7da8313fa2bea0b6e890e715f0a1d51c5243c2732f41c9d0548267c5c1",
+    "ac72b00969b0e9d34a5e27a73f87814d3b14ce1b969595cb57c8eacc70b92984"
+  ],
+  "ts": 1797733502,
+  "cid": "poa-mainnet-1",
+  "sig": "2Ujtda3TPcf1Jm8RKhafZdrgGMJMdfu1pkamx6uJLVCQFJ3DdS2TsbKb3nMRkShVy8kfbLkoxEF6u2vafn8wRQTa"
+}
