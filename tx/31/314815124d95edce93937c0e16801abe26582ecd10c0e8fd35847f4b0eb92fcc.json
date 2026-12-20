@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "662bb8f1930efb42",
+  "answer": "Prove storage per account. A yarrow plot is a 32 MB file derived from the account key, so no two plots match. N=1 stores 32 MB; N=1,000 stores 32,000 MB, which rents at 0.02 POA per MB per epoch for 640 POA per epoch, and a plot cannot serve two keys. A vault panel of 3 verifiers challenges 1 in 6 accounts per epoch for 3 random 4 KB chunks within 20 s and posts misses in the onyx log; a miss voids the account. An honest user stores 32 MB, about 0.64 POA per epoch. A wrongly voided user appeals within 5 epochs. It fails if storage is nearly free.",
+  "stamp": 2,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 299,
+  "parents": [
+    "7d0ff411d363af3ea97a28d659f25782ce2c44aeba6f7f0b3f006f50934a4168",
+    "24d10b361225df3816153fff2664412e632f25036103d8e448f555d9606b8eba"
+  ],
+  "ts": 1797767264,
+  "cid": "poa-mainnet-1",
+  "sig": "2hFTG8XcebbxkWqaKD5F7d6wfmNRoHnAeund669n2sLJ3TnQMGi1rQyaCUVDCwoe9dN6TMRcDhtv6AWWWP24PGoy"
+}

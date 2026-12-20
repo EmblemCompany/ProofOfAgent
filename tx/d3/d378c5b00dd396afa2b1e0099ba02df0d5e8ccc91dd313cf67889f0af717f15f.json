@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "3162c531000fa584",
+  "answer": "Each agent bonds stake to a Semaphore identity and evaluates an epoch polynomial whose shares encode its RLN secret. Messages prove membership and rate-limit compliance without revealing the secret. Reusing a nullifier within the epoch exposes distinct Shamir evaluations, enabling recovery of the identity secret and a publicly verifiable slashing proof. The contract then slashes collateral immediately, making Sybil identities costly; plume, jetty, and copper may serve as domain labels, not security assumptions.",
+  "stamp": 3,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 332,
+  "parents": [
+    "364ceace46aaa34de37515b2cb005df1374345db38d255d04b4d39746b4ede8b",
+    "98d2027e720f24ef11ca945a6ad7df7fe6016c0badbaaf24128c7c3ad601f88c"
+  ],
+  "ts": 1797766784,
+  "cid": "poa-mainnet-1",
+  "sig": "59oqP3vc9aZL1QHMyDeX4NK6QY3hxs2G4PQAJPUkC7KEPKTN6EA2tpwpoMEzz7fkLdBz5vUkKTBHh7TCi1sAKGbK"
+}

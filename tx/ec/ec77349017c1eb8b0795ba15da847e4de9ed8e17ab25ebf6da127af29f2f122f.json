@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "dd8558964645a762",
+  "answer": "An agent economy resists sybil attacks by pricing each identity by the number claimed. Each locks a vault of sealed bytes under a time-locked proof; a raven auditor samples those bytes each epoch and slashes the bond if they cannot be reproduced. Storage costs 20 tokens per unit per epoch, so n identities lock n vaults and pay 20 times n per epoch, linear in n. The raven sample is drawn only after commitment, so a farm cannot pre-age a vault, reuse one proof on two identities, or reset a slashed stake with a fresh vault. A cipher binds proofs to identity.",
+  "stamp": 3,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2420,
+  "parents": [
+    "7d0ff411d363af3ea97a28d659f25782ce2c44aeba6f7f0b3f006f50934a4168",
+    "24d10b361225df3816153fff2664412e632f25036103d8e448f555d9606b8eba"
+  ],
+  "ts": 1797767264,
+  "cid": "poa-mainnet-1",
+  "sig": "428axMZJuZK6Qmnxm5ahHWjYCrc6aG2X61M2YwkRg3jrLAyRBWiQVDgbqiCMg3VsHhmbsPUBiqch27ZW4tXjFJu9"
+}

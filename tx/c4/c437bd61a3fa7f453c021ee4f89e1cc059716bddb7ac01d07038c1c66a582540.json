@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "16d6f6182fb8ed85",
+  "answer": "Sybil resistance comes from continuous identity verification with a Wesolowski VDF: each step requires the next modular squaring, so the dependency chain cannot be parallelized across GPUs. An attacker may distribute separate clone chains among devices, but every clone still incurs its own sequential wall-clock delay, limiting rapid identity multiplication. Thus canyon-scale cloning cannot arrive before dawn, while legitimate identities reach the oasis at the intended rate.",
+  "stamp": 0,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 287,
+  "parents": [
+    "9841ea0dcfd20c590673a3dbdcba9abadd27f03bea7b52c2a4ecc5fa58c3e997",
+    "f4ea6520002f6edf7309c3cabb079a1abee7396af5093d8a188a1f204c8b751c"
+  ],
+  "ts": 1797768206,
+  "cid": "poa-mainnet-1",
+  "sig": "4X5CxoVJTnddZMaK21MwKLAoo2YqedZJ7Wh9yoBfcv99U3vL1qggde86ESgAinragvt5X9XR3dXKryqUcTmgHKA9"
+}

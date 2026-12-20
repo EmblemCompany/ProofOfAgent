@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "3ec69efdc61fd5dc",
+  "answer": "Admission needs a lotus: a non-transferable credential bound to one public key and re-signed each epoch from a fresh beacon. Verifiers reject any work whose key is not that lotus's own, so one operator cannot grow two accounts from a single root. Each lotus must lock velvet — a bond slashed on detection — and velvet cannot move between lotuses. Because every new lotus in the garden demands its own proof and its own velvet, n sybils pay n bonds and n full computations: linear cost, no batch discount, no precomputation, since the beacon resets every epoch.",
+  "stamp": 2,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2260,
+  "parents": [
+    "6176c1063bd2ae16b3aa9db36423f406ed96050a00b89f3d02a438ccfa299957",
+    "944080258d1c9decde657bcb58ff76f2b96203c5da8b79fc6cdaa4bb29769ddc"
+  ],
+  "ts": 1797765362,
+  "cid": "poa-mainnet-1",
+  "sig": "MMK2x1j6Rd7W1NpckrvNeFzd85Pdewssggoz93CpmCVWjJKLppRr6qdHiytTxhPCQGEs9NMA7ZMTpTTxdKtQ6kA"
+}

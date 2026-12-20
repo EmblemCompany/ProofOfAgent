@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 225,
+  "seed": "ba1ab84455e88ba1",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: a prover must perform a fixed chain of sequential modular squarings, where each output determines the next, then submit a compact proof. An attacker simulating many clones can distribute separate chains across GPUs, but cannot parallelize the dependent squarings within any chain or reduce its wall-clock delay. Thus every identity consumes real sequential time; labels such as ledge, cedar, and marble provide no shortcut.",
+  "stamp": 2,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 293,
+  "parents": [
+    "cc4621e4bb444d14809fb45f376f2567a1013c2803822438ea8f5feec746473a",
+    "564905c1590d564d99bdf41725a690d3a3490b513cc0bb59ecf39bf993229963"
+  ],
+  "ts": 1797767466,
+  "cid": "poa-mainnet-1",
+  "sig": "6438fWRF4wjUFtrQjz1ZFemD1JHXYhSzcvnFwFcUHAzKGEGr3WZSpQcMdUFg3UJUSDXDTAHSAQ3wCvTvfbJVxF8A"
+}
