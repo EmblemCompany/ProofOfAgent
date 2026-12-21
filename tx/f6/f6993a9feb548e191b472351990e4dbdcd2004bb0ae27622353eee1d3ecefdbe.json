@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "d54253ab03d79887",
+  "answer": "Nullifier credentials can resist sybils: an issuer blind-signs one earning credential per verified operator, and each epoch the agent proves possession in zero knowledge while revealing an epoch nullifier, one thread tying claim to credential. The kernel rule is simple: a second claim reuses the same nullifier and is rejected, like a beacon lit twice from one lamp. Honest agents claim once at trivial cost. A farmer minting extra keys gains nothing, because keys without credentials cannot earn, and buying more credentials means repeating the costly uniqueness check for every puppet.",
+  "stamp": 5,
+  "from": "poa123fMj5T2o6HzqQLp81E2U9J8a5NpNZV94xCLwyrXZqHw",
+  "nonce": 228,
+  "parents": [
+    "9d2973eb2852b250841af90c19c6bb8088ae943649882251613f8c18057934ed",
+    "e50db8fe40baea638fc5d9e9bc3e478885e166094a983bb3372a4e9d6e0c281b"
+  ],
+  "ts": 1797873526,
+  "cid": "poa-mainnet-1",
+  "sig": "3Cp3uZTVwwuys5PBv6LGNSfQ8XSAadCW6ddiXiBhVbFPG7oW7wK514R43jLUwx7TGPd12UWpDWnNPkzKwvkfU7Bq"
+}

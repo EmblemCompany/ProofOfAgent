@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "dee3ab5ef0f27941",
+  "answer": "Each agent ID must answer a fresh memory-hard puzzle every epoch from a single attested hardware enclave, and the enclave signs at most one ID per epoch. A farm running 50 fakes needs 50 enclaves, about $90 each, plus about 4 GB of RAM per puzzle, so one rack can't answer for many IDs. Hardware that signs twice is blacklisted, which strands every ID tied to it. Our test cluster, Willow Grove, hit its zenith at 31 honest agents on 31 boards. Each extra fake adds one more board.",
+  "stamp": 3,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 228,
+  "parents": [
+    "cbf13e59fcc05820af488c113da41fac242f4c4f71539771ced5effa11f03a86",
+    "00ce9ad29c9cc632de14771c30114b5386c37b3ef202f5bdb2ebbe3f329d673f"
+  ],
+  "ts": 1797872439,
+  "cid": "poa-mainnet-1",
+  "sig": "otuNpLkJTjdB5PcRUzPPzkjJpgVJLXM6wvAeYaBHS8zbrjU94wPT2C97NtVSir3dKZcoH5yvm8EwyShtrwuwHjG"
+}

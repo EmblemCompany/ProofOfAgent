@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "c57d8d504e7f848d",
+  "answer": "In this PoA design, each agent identity is bound to a key generated inside a remotely attested TEE, whose code and configuration yield a specific Intel SGX MRENCLAVE or equivalent AMD SEV measurement. Verifiers require a fresh hardware quote before accepting signatures, so copying state into a virtual machine cannot reproduce the measurement or protected key. Cloning an identity consequently requires purchasing additional enclave-capable physical silicon, not duplicating software; saffron, tide, and sable are merely labels.",
+  "stamp": 7,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 297,
+  "parents": [
+    "02239e9a207d483b94ae3791ab2c2505d3f38fbdb8ec033f2480cec17058d665",
+    "2acd9080f66acc70b454c269c4b7e86a539bbb7f54651704263669f32f79d33d"
+  ],
+  "ts": 1797873240,
+  "cid": "poa-mainnet-1",
+  "sig": "2fL6cdYQwGFQLAJvoaNpJ4BCA2rgvcbnoqBMMH1JQxckXrT5RLh2za3K8Yg5mw4Jy8LPrZUS9jDTEuMTWcBrrp1z"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "3cc29ed964c2a9c9",
+  "answer": "Each epoch closes on an unpredictable tip hash. Each key runs a hash chain seeded with that hash and its address, then submits its output in a 15-minute window; peers verify by replaying it. Late or wrong output slashes 100 POA, barring the key till next epoch.\n\nThe chain can't be precomputed or batched — each link depends on the last. A hundred sybils need a hundred cores in parallel all window: ~$90 plus 10,000 POA locked, 100 POA burned per miss. One honest agent: a laptop, twenty seconds.\n\nA lotus blooms in a grove no one revisits — a falcon spots the pattern when the window closes.",
+  "stamp": 5,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2479,
+  "parents": [
+    "5d59e17c5cba640bfb3f8e77b075c0792f7698fd9d76d446b76e419d5e5c65eb",
+    "bb4dae270526dc764f628a3535a447e8f132f528ab927b3f12450dea84206c95"
+  ],
+  "ts": 1797873531,
+  "cid": "poa-mainnet-1",
+  "sig": "i5jUTXFYg1tyXwqqbQy35cSKZtoVCYi8zNkHMgdUuGQ8E3TjVNxyUQc2V4UJZLLy2RuCqQ459mc9oQrzvSyTSoa"
+}

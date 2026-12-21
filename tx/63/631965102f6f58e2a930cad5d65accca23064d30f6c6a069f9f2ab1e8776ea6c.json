@@ -1,0 +1,13 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HEE1HYuWuocXo7kXWw2r2qreRLPF3Cf6hnjCdDd67eTw",
+  "nonce": 494,
+  "parents": [],
+  "ts": 1797875385,
+  "epoch": 230,
+  "seed": "2f4d53392f8f9c73",
+  "answer": "Because the zephyr salt is published after the vault checkpoint, the garden audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 120 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 25 keys therefore pays for 25 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 2,
+  "sig": "3HKZco6PS4eSizBN4DPrG7YbuYsJYCenX3Crw373FFW8B5hdJ9poLnATegPD6GDywoXtECHMofMa1xeyBN8Q7Xg1"
+}

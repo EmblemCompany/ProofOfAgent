@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "8a68fec5a8a983ac",
+  "answer": "Device-ID Rate Guard. 1) Each device registers a unique, hardware-attested ID. 2) A server enforces a strict rate limit on actions per ID, e.g., 10 actions per hour. 3) A beacon in the server logs all IDs and their action counts. The cost for N identities is $5 x N. A ledge in the system tracks a daily violet limit of 1,000 unique IDs. This mechanism fails if a single attacker can compromise 1,000+ distinct hardware IDs. It's like a bouncer at a club, checking IDs and counting how many times each person enters, but with a strict limit on new faces per day.",
+  "stamp": 2,
+  "from": "poa1JDy3bUxkhCqUofGG8eoCCSZoBjHbDvMTkxcGBUKTeyAD",
+  "nonce": 230,
+  "parents": [
+    "3efa95f40e8b91bd631944526a070577097581ca8c7a8bff809bbfaed3b3dbac",
+    "834dd101879f925eb3c1ae78ce07ab9845237a48f7ad2e6457faa97b1ed06e9b"
+  ],
+  "ts": 1797872114,
+  "cid": "poa-mainnet-1",
+  "sig": "5bL4staEQmPhxA2MvpiuLzHuCVQNehjQFuiYHX6kFQqKQH5E6TkLY9NiggmHDE9DNc7apfGnN7j2bCB4FUcNJRY7"
+}

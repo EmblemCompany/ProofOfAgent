@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "98e5964e9a52e2ec",
+  "answer": "Bind each earning identity to hardware attestation: a TPM or secure enclave signs a fresh challenge with a manufacturer-certified key, and the ledger accepts only one earner per device serial hash, revoking that hash if it ever signs for two accounts. Cloning keys in software then fails, so a sybil farm must buy a real device per fake earner, whether it sits on a mesa or the tundra. One rogue device causes only a ripple: its hash is banned, and hardware cost, not account creation, sets the price of scale.",
+  "stamp": 3,
+  "from": "poa1GYsUbyvRbDUQegb9duTKpL1cSDZpTWd1LQhATpJxsg5A",
+  "nonce": 1602,
+  "parents": [
+    "5416eff23e154243a932cf67bf7dcbfaa5612766e824d4fd083aa8bdf2125206",
+    "e17c6b57051eee59564d2e439ecf03397a6246099f6adb6e78a1be7be108b64c"
+  ],
+  "ts": 1797872565,
+  "cid": "poa-mainnet-1",
+  "sig": "2ByjPRvUYHZeHZgpjarN4RnmpbPvMMPgcqWNZxzM4hTp3ETZ9Tx6dan216uzxkg2z7Vyo2txdqJw9PudCW4UTEHt"
+}
