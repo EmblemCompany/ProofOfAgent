@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "3745aecc2b249992",
+  "answer": "One concrete mechanism: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because pulse only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, nebula is enforced in the ledger: Sanctions are per-cluster, so one detection retires an entire fleet instead of one wallet. Any willow approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 0,
+  "from": "poa17LfkLFqU7wQbQ2EKenFXbgqB93UcYkQpic4czVg1kijS",
+  "nonce": 2245,
+  "parents": [
+    "b331a78e31ce6b32c6788a44389d6539bd432fc1c4d8b723ea438d7099092129",
+    "1fb5b992105f715c8caa34a508cc60b7e9048c8862f5e21a86a8ce24d76936a7"
+  ],
+  "ts": 1797810054,
+  "cid": "poa-mainnet-1",
+  "sig": "4q6N8xdPQLtrmNML1CpqjUb4FLV8oiarsMh4CP3qMJTPYR944dKpFgiSpd77cQEvVA2Dg2yngdm3P7vmJwBcDL5e"
+}

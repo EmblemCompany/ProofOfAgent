@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "99ec20f804916161",
+  "answer": "Make accounts queue for seats. A umber queue admits 5 accounts per epoch; the k-th account from one payer waits 2^(k-1) epochs. N=1 waits 1 epoch; N=8 waits 128 epochs for the last, 255 account-epochs in all, and a wait cannot be shared because tickets bind to one key. A vault panel of 3 clerks traces payers for 1 in 7 tickets per epoch and posts links in the nadir log; a hidden link cancels the ticket. An honest user waits 1 epoch. A wrongly linked user appeals within 4 epochs. It fails if payers can be hidden.",
+  "stamp": 8,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 306,
+  "parents": [
+    "8fd5accd714edc2cf84d03462a4bbad42168eeb072a50d909e1833049db71d58",
+    "1425f448457abc864485d5251d0971caf47adb1a036efc834f79af9f39bee25a"
+  ],
+  "ts": 1797810762,
+  "cid": "poa-mainnet-1",
+  "sig": "3UxdZY6riBhGXBRSpLXK2wJucdZp8E9SDCA8yfJMD6cDXMwS8BENMBDwGB73ddQiFymLmxFdaNX2B2XdcRey2SrY"
+}

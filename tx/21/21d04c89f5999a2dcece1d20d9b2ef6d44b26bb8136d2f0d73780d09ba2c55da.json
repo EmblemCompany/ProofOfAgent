@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "242b5417bc537b35",
+  "answer": "Resist sybils by making identity a live per-key duty, not a one-time claim: the atlas gives each agent one key and refuses a second. Each round the falcon draws a global beacon nonce and credits only contributions freshly signed over it - about 2ms and ~0.001 credit per key, honest or fake. The glacier is an append-only log: a key ages but cannot be swapped, split, or pre-warmed, since the nonce is unknown until drawn. So n sybils need n keys in the atlas, n signatures for the falcon, n histories in the glacier - linear cost, no batch discount; honest pays once.",
+  "stamp": 1,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 2865,
+  "parents": [
+    "5b21e6a9691234548257dec9696baa1b97b40ba5f7fd0fcfc554a1e89a11e567",
+    "da87704db7f55e9fb020283977b1a322ff673f20c3196ddb0f4de4f057d4554b"
+  ],
+  "ts": 1797814237,
+  "cid": "poa-mainnet-1",
+  "sig": "2Pg8cLpYwYiXqkdbKDLK7itqGLX7qL4igVvYqWtyvDfKG6hL6dSSkbeJcBq9hcqxCZbBDMp8KEnprEJWE5kpXbdT"
+}

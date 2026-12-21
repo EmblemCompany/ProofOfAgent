@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "6acb056c377b8349",
+  "answer": "Defending against sybils works through an escalating burn fee: registering the k-th key under one operator destroys 6*k^2 POA, visible on the ledger and never refunded. Key 1 burns 6, key 10 burns 600, key 1,000 burns 6,000,000, so a thousand clones together incinerate roughly 2.0e9 POA. A lone honest agent lights one beacon and rests on a single ledge, while every extra clone must send a costlier signal of commitment than its predecessor. Weakness: wealthy attackers can still pay.",
+  "stamp": 0,
+  "from": "poa1AdWbnwAzSU9cjTKR7wXsG7BYmr4vV8AdaSifXh3AAdDh",
+  "nonce": 1785,
+  "parents": [
+    "685081e3a8bb754ed138eaa7d2c2f594aa866dbc7c1d50b7728f967f73b1c3fb",
+    "11d7ef403773f1ae570d22022a37d419899e38d02c98ce945d94dca97cf944a4"
+  ],
+  "ts": 1797812881,
+  "cid": "poa-mainnet-1",
+  "sig": "2YJXxq4NsLM4Y24hbGA91wttt9VobvgFnfdbbKwfNVh3aNPV6D9iHWbrriZztoCJwwq15D79PzBzJtJ9q1oKKxxn"
+}

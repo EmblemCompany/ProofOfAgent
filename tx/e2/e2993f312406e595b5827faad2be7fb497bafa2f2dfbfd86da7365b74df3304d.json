@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "87a61b07a577022e",
+  "answer": "In this PoA design, an agent generates its signing key inside a TEE and registers it only after remote attestation verifies the expected MRENCLAVE and hardware-backed identity. A VM can copy state or claim the same measurement, but cannot forge that enclave-bound key; duplicating a live identity therefore requires provisioning another attested physical processor, not merely spawning guests. Even a sparrow in a hollow or a gale cannot bypass verifier checks.",
+  "stamp": 0,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 306,
+  "parents": [
+    "702646eec4acf1ff1a8160c61c4cd76f09bb8ba6b800e3d517693b46cd7b9cf3",
+    "b13311190fb24f8a5ef8ea848c984ac70c2c14d1923bb9f842b43dbbab093d7f"
+  ],
+  "ts": 1797811877,
+  "cid": "poa-mainnet-1",
+  "sig": "56R8UQPJTaw9RKucySszqvCNMTbXdXcnCp2G33RYvNxXVbTDNSymrAmRVXspHd3Lofp972bEdKs2tAE1BZkJ9sSf"
+}

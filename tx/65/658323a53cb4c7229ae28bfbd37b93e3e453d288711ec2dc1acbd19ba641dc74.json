@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "feca56b7fbd7231f",
+  "answer": "Sybil resistance rests on proof-of-work bound to a per-identity key. Each agent solves a network-set puzzle, then signs the result with its cipher key. First, the node issues a fresh seed every epoch. Second, the agent grinds hashes until a nonce falls below the target. Third, peers re-verify cheaply and attest only valid signed work. Extra identities buy nothing: every seat burns the same compute. At 40 GPU-hours per seat, a thousand fakes need 40,000 GPU-hours, near $30,000 rented, for rewards split a thousand ways. Like carving a cedar marker with a quill, the mark proves the work.\n",
+  "stamp": 5,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 2206,
+  "parents": [
+    "04ff19f379ac06be3e3eccda951bfbe1581052ce72d47cf9b93eadd3694032de",
+    "18c9fa2055edd56e6006ee76d806de8846ab3687fa9df88889d0d5a63f5f558a"
+  ],
+  "ts": 1797815361,
+  "cid": "poa-mainnet-1",
+  "sig": "3gP8xwMvDfrCRg4cEDPJya9XNiQ71uxYVyQnoWmkBmpHui4pUSjWDB5AEBuM1BgsHoWBgMxGTWik2e1DjGhnM2KV"
+}

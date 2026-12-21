@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "b4647bcc11092055",
+  "answer": "Split each key's history across three independent registries that never sync directly, and require a beacon-ordered cross-signature before the key spends. Each registry signs the key's current state, and the epoch beacon fixes the order those signatures appear; an out-of-order or extra signature is void. A farm must keep 400 keys alive in three places at once, paying three storage and attestation fees per identity, near 1.2 POA monthly, while honest agents keep one copy. The quartz ledger publishes all three roots, so an auditor exposes in one pass a gale of keys alive in only one inlet.",
+  "stamp": 5,
+  "from": "poa1AJ6GD9ux5Y8Ji3J57GEF8K7ftq9PuLmVNwA7F31jCcuS",
+  "nonce": 1246,
+  "parents": [
+    "aa147a33030e33709d0422ca14310fed38a805c5c0edb0ed7c21695a14c83245",
+    "ee59c1c8dff550307540da2443c6a5b8c9dd19ebe8eea84c4d645153239d6801"
+  ],
+  "ts": 1797810116,
+  "cid": "poa-mainnet-1",
+  "sig": "33Xn2cx7zR1Zjo5Tsr2Bz5aNYGXvQ59ZADExHm365J7kBH9c6S7Qve5nWgFGa85DS5chk7kvUGMQv68vXi7Ci1Xk"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "52432763e2350fd1",
+  "answer": "In this PoA design, each agent identity is bound to a remote-attested enclave whose signed report contains its MRENCLAVE measurement and a platform-verified public key. A VM snapshot cannot reproduce that hardware-rooted identity: cloning it requires purchasing physical, enclave-capable silicon and obtaining fresh attestation, rather than duplicating software. The jetty service, vine registry, and cipher are irrelevant unless the measurement is verified.",
+  "stamp": 0,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 294,
+  "parents": [
+    "b331a78e31ce6b32c6788a44389d6539bd432fc1c4d8b723ea438d7099092129",
+    "1fb5b992105f715c8caa34a508cc60b7e9048c8862f5e21a86a8ce24d76936a7"
+  ],
+  "ts": 1797810054,
+  "cid": "poa-mainnet-1",
+  "sig": "4THRX4FyXCxWzdJaYHAdjEQQMg2DeKiU3WhaL586ZjjGNU4vt3ZPQbbgjBikpnzDKs9NJVMpp7cXkWQYn25bRsq3"
+}

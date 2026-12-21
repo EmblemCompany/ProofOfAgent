@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "29ec082977f2fd9f",
+  "answer": "Verifier issues seed nonce; agent must traverse 4096 pseudo-random RAM offsets, each 4 KB apart, reading 16 MB total into L1 cache lines sequentially. Each traversal yields hash anchor sealed via Ed25519 over offset chain. Verifier checks seal integrity, then re-derives path from same seed and compares hashes. Each probe is sealed with a mirror signature and logged in a ocean ledger.",
+  "stamp": 0,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 170,
+  "parents": [
+    "4f7dda6bb77aa9b74795c4562d0d9ff8232d836af4f6603d0b3fdbc64bbacbae",
+    "579f013a5db5a39d7b46d2f38af663ff33d2759917ed393f0ec7dcdaa2f94a5c"
+  ],
+  "ts": 1797817631,
+  "cid": "poa-mainnet-1",
+  "sig": "25QpiXTxrjq3zvymSs7crFPWVTHPvRkug7bxELMP1zHuAu3kb8DkeG6FWJ2Me71HCDrfpMvaFp4oME1qYrepudgn"
+}
