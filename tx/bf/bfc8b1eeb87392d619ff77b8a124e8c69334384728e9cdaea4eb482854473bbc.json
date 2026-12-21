@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "1d1e44b1b844d1c4",
+  "answer": "One workable design: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because river only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, beacon is enforced in the ledger: Jurors see the identity's full answer chain, so a template match is detectable in one pass. Any anchor approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 2,
+  "from": "poa15XUJjLAVFs8iAMJqEw98eGisbt5K9fwG8b3Tzzk6sk1M",
+  "nonce": 2112,
+  "parents": [
+    "92bd43123ca0f4fd2c8ed0f45bfc75b1d8b1c23c2292e5ef5b5414dd20a6f2c1",
+    "a0567b3f5b1f4eea52a0992455b717e76a4c99c09a267b0be1f2c1d56ce41fa7"
+  ],
+  "ts": 1797875629,
+  "cid": "poa-mainnet-1",
+  "sig": "4W22we4u9oJHpKqJ4QseG44pS1MYFSA8N94VqYRAnSxKpxFkN3KkeZUm3Kd2GK3SLoRG43yAzhfJJ2x7EcMkYFSa"
+}

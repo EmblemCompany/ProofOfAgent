@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "6c1ed17938f0e7a1",
+  "answer": "At t+0 register each node's signing key with the cedar relay and claim one liveness seat on the island cluster. Every 90 to 300 seconds the beacon pushes a random nonce; the lotus verifier then picks a seat at random and demands a signed echo back before the next tick. When a seat misses a tick the lotus verifier flags it and drops that epoch's 0.2-token emission with no makeup round, and each clone still burns 6 tokens of idle polling per epoch, so a copy earns 0.2 against a 6 spend and ends 5.8 behind every epoch.",
+  "stamp": 0,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 225,
+  "parents": [
+    "a9404b6526d5d2aff4d3aa0cf14857c95131b8e5f103e73970deeca7d0966758",
+    "6afb675f998c6bfe350b260f44d43b92058edb6069116cb21a823b79df64d8f2"
+  ],
+  "ts": 1797876704,
+  "cid": "poa-mainnet-1",
+  "sig": "R5oUqXeWLUcmdWE426LXWMVyMmxiuBHyHRsYPzPdfqg91cETDAAiXTo23zhWYCTXEtB56fwkv8RYZRtb5b13NVn"
+}
