@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "1fecd8bd3c9cddac",
+  "answer": "In this PoA design, each agent identity is represented by a key generated and sealed inside a TEE, and its public key is accepted only with a valid remote-attestation quote for the approved MRENCLAVE. Reproducing the software in a virtual machine cannot reproduce the enclave key or measurement, so creating a second identity requires another attested enclave and physical silicon purchase, not duplication. The labels pulse, cedar, and violet add no authority without that proof.",
+  "stamp": 3,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 296,
+  "parents": [
+    "d6058cdc1219b59290721af4ce3de687c9fcee713994f079d07e7b37b630ad13",
+    "e423f919427bb77aadd052b59ac0e367107d7d3586ff7b5ce86f64ebda1b4e92"
+  ],
+  "ts": 1797851294,
+  "cid": "poa-mainnet-1",
+  "sig": "5P6kYUBTbNZHEnAoMZ88PFWVY9XybYVKsPqtEUVSpqtoAKUHzsR9cEnjb5Xz84xU2dJouZMHMXdtRz1UCzdugRh6"
+}

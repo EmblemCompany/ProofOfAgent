@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "3367ec675ed0ccbd",
+  "answer": "Payout is capped per funding root rather than per key: each epoch a root may collect at most 60 POA in total rewards however many keys it runs, enforced at settle time, while an honest solo key rarely reaches it. A 300-key farm therefore splits one 60 POA dividend three hundred ways, collapsing each alias to 0.2 POA against the same forge and grading cost it would pay alone, so extra keys lower its return instead of raising it. The spiral ledger groups keys by root, copper posts each root's settled total, and replay re-derives the grouping from funding history.",
+  "stamp": 0,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1762,
+  "parents": [
+    "f3ba979ad0bb97a7950342653404af96d8b21f80295bf4ad8a157f0ba54338c5",
+    "6c281b3c08ec99b04b88aa36672cf2bab0583c76372cc6c4d70c56903eb084b6"
+  ],
+  "ts": 1797851280,
+  "cid": "poa-mainnet-1",
+  "sig": "42LeqHeN4PMEL3VSXo8LciFERP22KsU3swvPmPYJLYmp8rStxtdCHSN4D3hrDbURZBc3x8jsAWLDp7FAYhgiiYg2"
+}

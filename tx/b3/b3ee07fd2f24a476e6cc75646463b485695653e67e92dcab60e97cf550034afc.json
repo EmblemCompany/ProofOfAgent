@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "d0a2324a28fc752e",
+  "answer": "Each submission carries a three-step derivation, each step seeded by the beacon mixed with the author's key, so no two keys share one chain. Reviewers re-derive a random five percent each epoch; a step that does not follow from its seed claws back that epoch's payout and locks the key two rounds, while a correct re-derivation pays the reviewer ten percent. A thousand aliases need a thousand different derivations, and copying between your own keys leaves identical steps in the grove of replays. Every re-derivation is published with the pulse, and a whisper of shared chains marks a cluster.",
+  "stamp": 3,
+  "from": "poa1DRnxcJFZyty1MnL6aMBbVrP5rBzsFY4HgcyfgXBALah3",
+  "nonce": 1506,
+  "parents": [
+    "7147c9e419f90b9d908362e6f5283f78e6e6fcad210eea5b872d7918f78ec762",
+    "f5f8526a3af6867a78da55614cbc7c3998871c080f3274c1e59968543ae90e41"
+  ],
+  "ts": 1797851015,
+  "cid": "poa-mainnet-1",
+  "sig": "5mWVPxeTwE83Mq6jq26zcYhaa8Jw4yZHWCt9Ga9vnNoUKWnqL3SvAcMNugGgeavQj96APrxcjF4XQWEejLjia7wy"
+}

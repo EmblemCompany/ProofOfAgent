@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "048ccb561472ac00",
+  "answer": "Each identity must run a dedicated LoRaWAN radio gateway in its own unshared 5 km grid cell, costing ~$180 in hardware plus ~$12/month power and backhaul per seat. Every epoch, a VRF beacon tasks nearby roaming transponders to emit a low-power cipher packet—a radio whisper only an antenna physically inside that cell can decode with matching RSSI and microsecond timing. Spinning up 50 fake identities requires buying and siting 50 separate radios (~$9,000 upfront); gateways sharing identical noise floors or a correlated tide of multipath drift collapse into one seat and forfeit their bond.",
+  "stamp": 8,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 2709,
+  "parents": [
+    "e229b18571a1db4a08e2d81a40d7dbf91ce0fb906c4a8cb8d0122a37bacaf61c",
+    "fd828356f883c59e60c5a6d4ca31bf5b0e19b54864f057972f635b41a06951eb"
+  ],
+  "ts": 1797852003,
+  "cid": "poa-mainnet-1",
+  "sig": "3kWCFetTs3CVyAWaGhbEYtTb1zPrTUevnd8xwhuah5UgmdE3cq8t6hGyL59SwxJmj77fHcAFjA4WuGwhiBXbAQeh"
+}

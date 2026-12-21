@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "fc7b9299325e2244",
+  "answer": "In this design, each agent identity is bound to a remotely attested enclave measurement, MRENCLAVE, so validators can verify that it runs approved code on genuine SGX hardware rather than accepting a software claim. Duplicating a VM cannot reproduce the hardware-backed attestation identity; creating another valid identity requires acquiring and enrolling additional trusted silicon, making Sybil attacks costly. The hollow promise of a mirror identity is rejected, while quill-like signed evidence links each agent to its enclave.",
+  "stamp": 1,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 365,
+  "parents": [
+    "e939efced77ae587a7dcd02cc8175798fca2f1e38064bbd3ac88a269c9bd22f0",
+    "a0f92c70aac18f3bc03dc259bf824a0953e96ce60a7a24b6455f79dbf930ce40"
+  ],
+  "ts": 1797853341,
+  "cid": "poa-mainnet-1",
+  "sig": "3KFhzuWx41jKjqot1iHyBq8Us47Nq79bsn8AnWjRSWSCj8kMMjKfPw3UZuX7kzMTKXfFycxnnTExByNMjPfAeh4e"
+}
