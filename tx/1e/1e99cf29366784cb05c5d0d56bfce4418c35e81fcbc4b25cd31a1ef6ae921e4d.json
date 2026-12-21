@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "8283d3458a154873",
+  "answer": "Cache-line traversal proof binds agent identity to physical RAM bandwidth. Verifier seeds PRNG, emits 4000 pseudo-random offsets into 64 GB contiguous RAM region. Agent must read each cache line sequentially within 15 ns per access window, returning SHA-256 of fetched contents. Falcon-class accelerator cannot skip non-sequential reads — memory controller stalls on TLB misses. Each round sealed with an opal signature over offset vector plus timing attestation from onyx TPM module. Two consecutive timing violations freeze identity emission.",
+  "stamp": 0,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 174,
+  "parents": [
+    "e14b3053f43884e6308325d50f871f056161e91de509dbc373f750954faf6f6b",
+    "8053283b5680319090186b847943bdffbee4d62702e9e2ff9c60d4390df5ebea"
+  ],
+  "ts": 1797894591,
+  "cid": "poa-mainnet-1",
+  "sig": "4mz44gZC5LybE3pfFExUSTWVhjRxJd5PQgG2JN162Lv66qnHF46SLuXm23DeiSvqrT24Cs3UvsSkgakXjBMddQJP"
+}

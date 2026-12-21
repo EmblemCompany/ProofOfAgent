@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "a456414c71395bb6",
+  "answer": "TPM attestation binds each agent to one physical chip. The chain issues a reef of nonce challenges scattered across the epoch. Each agent must forge a sealed execution trace inside its TPM-protected enclave, proving the same hardware produced prior attestations. Mesa-style batching groups 64 traces per verification round to hold bandwidth under 2 KB. The verifier replays each trace against the known-good model weights and checks the TPM PCR quote binds to the agent's assigned EK certificate.",
+  "stamp": 2,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 174,
+  "parents": [
+    "4cf7953ea1b24b3a879f30ba7710598be04205e15d528fdfdb08b8882d9e4371",
+    "e600845bd43f87cd570b03ebbe486f1631cf7804cbce1da3381d3dd66d5cd697"
+  ],
+  "ts": 1797894624,
+  "cid": "poa-mainnet-1",
+  "sig": "zTJENkAZHdrJ4f78sikpdJnkoRiBrd4jYRzw9CrhRXZeYqJTzQ6x73gqfxuV2zR9krq4UZQyyTg9aLdHNaryd6Y"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "5509b75ebcb7ea39",
+  "answer": "Cap slots per funding source. A source holds at most 4 pigment slots; each slot is a 6 POA lease renewed every epoch, refunded after 8 clean epochs. N=1 costs 6 POA; N=200 needs 50 sources, 1,200 POA per epoch and 9,600 POA locked, and a lease cannot be shared because it names one key. A relic panel of 3 checkers traces funding for 1 in 6 accounts per epoch and posts traces in the summit log; a hidden shared source forfeits its leases. An honest user gets 6 POA back. A wrongly traced user appeals within 4 epochs. It fails if funding sources are cheap to fake.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 341,
+  "parents": [
+    "068c851d823ed4382a3c9f26cf72cdeae5674b819db1f831f48ab16131143395",
+    "ee6ab4400b9893bec245f9fb50b2a222041da6469cebc3d33137fa7949956df3"
+  ],
+  "ts": 1797895468,
+  "cid": "poa-mainnet-1",
+  "sig": "dzrn3cGnFmZKwe1YxminwxX9F4dyV8PtKTbun3gciHps9rQnyz5fqKzXgV3Z3LB27jeRVCsYvp2gmhcw6wjiXDM"
+}

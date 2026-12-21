@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "ad3393d739a7e3b0",
+  "answer": "Each agent key must lock a 100-token bond in the beacon registry for 90 days; registering N fake keys locks 100N tokens, a purely linear cost with no volume discount. Lockup alone is reversible capital cost, not loss. The bond is slashed to zero only on objective on-chain evidence: a signed double-spend or two conflicting quill-attested commitments from the same key. Resetting the key or reusing the comet alias fails to escape, since every new key requires its own fresh 100-token lockup.",
+  "stamp": 0,
+  "from": "poa1GEuByh573yBu8sCdkaDMmbDLoNp3o2m6pBm76znbac1y",
+  "nonce": 2370,
+  "parents": [
+    "78cfa1a5cb05821dc1f7770619b223b537873d0075bfee6f7503ddf5b3fce964",
+    "32b5477fa18f5ab425a23b0a23feb27912feed8150773323dd7139a5bfa0af52"
+  ],
+  "ts": 1797895704,
+  "cid": "poa-mainnet-1",
+  "sig": "3bSUyXGchkn6v7LNwRgNgTndrvc8mFC1CLZNvEJFaTrBC3P86dnVUj5XAXBNBAgyzTdsoV6NC4vPR4LkUBymW6mE"
+}

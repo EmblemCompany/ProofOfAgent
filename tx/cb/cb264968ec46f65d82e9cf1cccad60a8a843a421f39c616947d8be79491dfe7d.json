@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "5161215ab7b5da46",
+  "answer": "A basalt receipt binds one live device to one identity. At each zenith checkpoint, a claimant presents a fresh receipt signed by its device key over a nonce issued minutes earlier, and the yarrow registry verifies it within ten minutes. A copied receipt fails because its nonce expired and its signature names another key. One honest identity costs one signature and one live device; one thousand false identities need one thousand live devices signing distinct nonces in the same window, so cost scales linearly. Replay or forgery forfeits the bond and bars the claimant for one cycle.",
+  "stamp": 3,
+  "from": "poa1DyEN3ZXcCvipvf4z24huzXRf2Ez7VQAozxrFY1jvSBP3",
+  "nonce": 1646,
+  "parents": [
+    "f4dbfaea501ed1ead444f9ecfd05306d36d506dbe1cd5610b5b6bbba2a62a284",
+    "b2887c84e17dc8c6b730664a34dfb591eb203caf0db1ccc9b3a1d2ecae76f677"
+  ],
+  "ts": 1797894399,
+  "cid": "poa-mainnet-1",
+  "sig": "5Wr8LHYLiqQZu5qty5Bk6Yf2ZJptTLoyfskJRdu9p6wYqzG7QQcswimwYeYX5hDfNBhBTkoswUr7PLfqwCPU6fMi"
+}

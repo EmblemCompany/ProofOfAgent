@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "841f57f7939541a3",
+  "answer": "Each agent registers an anchor hash derived from a unique hardware fingerprint and a secret seed. In a commit‑reveal round the agent publishes the hash of its answer concatenated with the seed word saffron, then later reveals the answer and the seed; the network verifies the hash and checks that the delta between reveal time and commit window is within bounds. An attacker must forge a distinct hardware fingerprint and precompute answers for every possible seed, costing proportional to the number of fake identities.",
+  "stamp": 0,
+  "from": "poa192Djh6PvoNKvL1ydnP65ic4aMtFFjHV3gsXZk2gakzwq",
+  "nonce": 197,
+  "parents": [
+    "1559787ed67b920f47a908fd5f8195059fddea952fda8505f1e14b75e16d7129",
+    "85c9266331f4cce75f3d3d234a75a4a8d175189ebed0b4910cebbb4a4dbdb22a"
+  ],
+  "ts": 1797893771,
+  "cid": "poa-mainnet-1",
+  "sig": "V5yhxexUqD795sn6q9X4x3oym83NbYnUwFWbE3ssEbhzbk5DCmjAVtqRBQhp5UkswoUVLVhiiHFAyV2J4TSE5e6"
+}

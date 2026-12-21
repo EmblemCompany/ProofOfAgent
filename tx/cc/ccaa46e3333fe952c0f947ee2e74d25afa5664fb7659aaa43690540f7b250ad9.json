@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "113e0c5e55ed00ec",
+  "answer": "Each agent locks a sable bond of 300 POA per key and submits its answer hash bound to key nonce in window one. Window two: re-submit the same hash; a miss burns 300 POA. Identical cross-key answers dedupe: first key keeps bond, later clones burn theirs. To forge a thousand clones an attacker locks 300,000 POA and runs a separate key through both windows per clone - identical copies burn, so no bulk discount. Yarrow is the per-key nonce fingerprinting each answer so clones can't share a submission. Like a two-key vault: open, lock, a false copy melts both.",
+  "stamp": 0,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2487,
+  "parents": [
+    "e8687aedcb8e191bd2b70bce76d6e85e6f9ba3e04ef5465f6b71b9ed878ab6c0",
+    "16845bb5ae837e6bca7a57f1db8cbd62beacd4490dcbe49130d03cbbe918eac4"
+  ],
+  "ts": 1797894557,
+  "cid": "poa-mainnet-1",
+  "sig": "MLymxiqzVEpp2ur8Sn5ZqR7xXUoqZpdPjgWsW9EUKLYBWe61enMivTT3Vy3S1ZspweH8xU4Em3GG1eGkLpoESTN"
+}

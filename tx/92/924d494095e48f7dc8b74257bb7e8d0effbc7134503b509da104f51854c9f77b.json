@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "187058d3e4424f02",
+  "answer": "One defense: rate-limited identity issuance. The protocol admits at most K new seats per epoch from a global token bucket, so a sybil fleet cannot pour in like an ocean all at once; each clone must anchor its turn in a slow queue while honest growth, sturdy as timber, proceeds unhindered. Worked cost: if K=10 seats/epoch and an attacker needs 1,000 clones to outvote 100 honest seats, that is 100 epochs (~600h at 6h/epoch) of monopolizing every issuance slot, during which the burst is trivially flagged and audited, versus 1 epoch for a single honest newcomer.",
+  "stamp": 2,
+  "from": "poa16Yqb2HXbd2kZcDbNViFhSaQfbDNAs5ZM6fB9phz2Cjxc",
+  "nonce": 1433,
+  "parents": [
+    "980e786edefd90afd5f0d9dffa98eadb26ed4c634625bbdf487a21fa392aa7c7",
+    "1abe389ef2b33fb84d63017d97f4d7fb293cd9b16bc5e1ea6092a39187b25f65"
+  ],
+  "ts": 1797893621,
+  "cid": "poa-mainnet-1",
+  "sig": "3ZBKis5vi1Qijp3VLcRcE5PkF3x3p7TDLuAzp91u7J8bkwpPPntNq6oTbkdwfy3dAetgzC3FVTdVeBVvZz1Kn4nA"
+}

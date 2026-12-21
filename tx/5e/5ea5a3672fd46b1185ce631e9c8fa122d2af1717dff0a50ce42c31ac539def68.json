@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "fa2567ec2632c05e",
+  "answer": "In PoA, identity verification runs a Wesolowski VDF on a committed input: the prover must perform a fixed chain of dependent modular squarings, then provide a succinct proof that verifiers check efficiently. Cloned identities require independent chains; GPUs may run those chains concurrently, but cannot parallelize the dependency steps within one chain or shorten its delay. A ridge nonce, kernel transcript, and mirror check bind each result to its claimant, limiting Sybil scale by sequential compute.",
+  "stamp": 1,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 343,
+  "parents": [
+    "f0eb18e0c1770902be15c4c4afdd920e43510c9587c4f8fecd89b66a9b0d5595",
+    "a58998462cae5760c4e59a7f62078f3b2e7572fcab60ddc66cb8254daf553f6a"
+  ],
+  "ts": 1797895522,
+  "cid": "poa-mainnet-1",
+  "sig": "2vAGFu3QMxEkvS63trbfoNbKAUbb5UW6tKao65ywUeK9HKqwkFxtC8e8jnt5vmo1X23a7Aw8zBhWwrZDPAm4t727"
+}

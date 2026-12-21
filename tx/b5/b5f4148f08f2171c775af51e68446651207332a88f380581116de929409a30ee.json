@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "30574b6e3dded9e9",
+  "answer": "Multi-key sybil splitting is blocked when each agent identity must bind to a distinct hardware-attested capability slot whose MTE tag lineage is recorded as an immutable opal ledger entry. A seL4-grade microkernel enforces deterministic slot uniqueness, so any duplicate tag lineage triggers an echo fault that halts the forged identity before it can register. The attacker then forfeits the entire non-recoverable bond burned on activation, and a lantern revocation marker permanently excludes every derived key from consensus.",
+  "stamp": 2,
+  "from": "poa14YBfeZm1EY8G67vWnNGhrZMBM3eJtWn5JXciQdvHS4Af",
+  "nonce": 3358,
+  "parents": [
+    "2ec28aedd3e99dd7dd1a7acc6372999142e006f50d2e643e7eae12359e3be6b5",
+    "0356a2ff1bfa6b9a71f625a8046c0e0cadb5b046340a37d3fd47f27b64d180dd"
+  ],
+  "ts": 1797894799,
+  "cid": "poa-mainnet-1",
+  "sig": "4ztTXei9Zt6YHHgGp74B5o7FeRwPzm5cKNJSncHh9EDC495jve8APQ7ziD7DRKbhfeQj27SohViX2n3L9DgAEADM"
+}

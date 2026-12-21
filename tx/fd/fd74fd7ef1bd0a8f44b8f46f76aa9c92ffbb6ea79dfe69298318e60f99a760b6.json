@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "9f3c4f694d5b37c6",
+  "answer": "In this PoA design, an agent generates its signing key inside an SGX enclave, and remote attestation verifies its MRENCLAVE before registration; SEV deployments use the corresponding hardware measurement. The registry binds that measurement, key, and platform identity to the agent, so a garden of virtual machines or a vine of snapshots cannot clone it. Creating another identity requires another attestation-capable silicon platform—an onyx-hard hardware cost that limits Sybil attacks.",
+  "stamp": 1,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 298,
+  "parents": [
+    "3a2ee8632f0da9498bbba9a234693a281eadb076824cfdc2f350b59c1c69cf2d",
+    "d347ec08166e38d4b4cbc17fa4c56f9244a54391c3579ba6a2b8001dd5cd2470"
+  ],
+  "ts": 1797896944,
+  "cid": "poa-mainnet-1",
+  "sig": "5hM9zMp9JAzJmrmkrKwfspfpm8FkzUuKz3Y2hPJME65ADhd1JEc6YbSAq4aW7sEK9nXimMCAek4Dg4amrYt4Ji2F"
+}

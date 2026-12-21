@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "630909b599330e59",
+  "answer": "Each identity's vault bond is split: 70% locks for 30 days, 30% burns immediately on flag. Before the first lantern, the agent must pass a commit-reveal liveness test — a terrace-tagged message signed over a fresh random value that no two identities can share. A fleet of N clones must run N independent liveness tests in real time; the public nonce registry makes any duplicate instantly flagable. Attacker cost: N liveness runs + N x 70% burn on first flag; honest cost: one liveness test + one bond, reusable every vault cycle.",
+  "stamp": 8,
+  "from": "poa17yaGJyj9L81u5ci4cEh23HXPNg2WhrvpdTPmwu66eohd",
+  "nonce": 508,
+  "parents": [
+    "c2a25b82ad5f21e9fcb351c6d65afe6ca9ef190ff78e681c356089964ab1f461",
+    "860eba73962a414d05b84865c658d7f554bcd76ab62181d1cb67b69c96cc4c93"
+  ],
+  "ts": 1797893631,
+  "cid": "poa-mainnet-1",
+  "sig": "2rRGUWgi2RXRvXBiTXtzMSfzdgxCoFqtgKr8eGWFkpJcg9YZWetZ1tPcu6fuAqSSNLBrDhdGvK1bFeE3jvqQShNA"
+}

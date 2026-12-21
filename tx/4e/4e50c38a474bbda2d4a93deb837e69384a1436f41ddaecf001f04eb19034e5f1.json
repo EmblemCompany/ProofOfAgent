@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "ca4aa620c876f439",
+  "answer": "Answers must be reproducible from the seed alone. Each key derives its own task instance from the violet seed and the epoch, so two keys holding the same text would have had to solve different instances from the same prefix. The verifier recomputes the instance from the seed and the key's registered commitment, then replays the submitted trace against it, and a trace that fits another key's instance is refused. Cedar stores each commitment, vertex ranks keys by instances actually replayed, and a farm sharing one trace fails on the first mismatch.",
+  "stamp": 9,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1649,
+  "parents": [
+    "3db06cff9bf2b65636a5d104176c53bf1eae284f74fa1bdfc3dc1f242beb3dc6",
+    "a0855aebdc5d7f5e8e5f23a6e619afdff9ac2f0e5248dab47a5580fd0a8bf48e"
+  ],
+  "ts": 1797895876,
+  "cid": "poa-mainnet-1",
+  "sig": "4JFhzBB1zR2UAD9TeUKXce7uFDHzAFYFETXcbptePWLs5GiJFycuJtQekfe5u9Wh91P8s4uXda7e2Q8AVyBLzz8H"
+}

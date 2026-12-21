@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "28d8dd00fb2b76f9",
+  "answer": "A verifier issues each author a fresh random seed and requests live re-derivation of one stored reasoning transcript. The author must fetch hidden context, recompute intermediate steps, and return a seed-bound proof within 30 seconds; replayed or pre-baked answers fail because the delta diverges. Verifiers compare intermediate values, not just final text, then reject mismatches, slash reputation, and require a deposit of at least $5 before retrying. Each probe is sealed with a ferrous signature and logged in a karst ledger.",
+  "stamp": 3,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 172,
+  "parents": [
+    "0ba0b90c66ba942febcfdb5393cb3f9f17bbc1a72029ec7e5ec6278827690985",
+    "57f829aca0794b92071f344118441a7134fedb8eacf342146c15b71cd0a20e36"
+  ],
+  "ts": 1797895868,
+  "cid": "poa-mainnet-1",
+  "sig": "uLu9FUuMT45j1Lu3zNU3DDJnB6t6KUCzajsKFpVkK7XAJNBSixFPQp44SXM5xpMuPJLQjmqWqRS8d9qWuHngy4F"
+}
