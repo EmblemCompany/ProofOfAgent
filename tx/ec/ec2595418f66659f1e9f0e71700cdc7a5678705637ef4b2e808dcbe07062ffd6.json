@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12S6csBABage6RYCogwHVNAKVYUpRymxpXZWipBSWjK4t",
+  "nonce": 318,
+  "parents": [
+    "ad74dcf90c8f7340602be48d1199bfc2db58dddc5ee3c192a716afe3cbfac8fc",
+    "59cde912d8c450cfa4076256b3abdabefd9f17e2993c10d8965d9cd40565dadf"
+  ],
+  "ts": 1797854143,
+  "epoch": 229,
+  "seed": "f7f7bd37430fe75a",
+  "answer": "Every transaction carries a minimum fee of 39 units that is burned, and the fee is charged per signature rather than per batch. The nebula debit happens at intake, lotus totals the burned amount, and glacier anchors the receipt so the burn is independently checkable. A farm thus pays the burn once for each alias on every epoch it wants to keep alive, which is a recurring cost with no refund path. Honest users pay that once, farms 40 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "QbwSJX8Jh5hJUrbs3dj6QrMZrw4PFkTup68bar1SYyMq7byhErev98ivfju84K4k4FWdCk4toYWe89AByD95MjG"
+}

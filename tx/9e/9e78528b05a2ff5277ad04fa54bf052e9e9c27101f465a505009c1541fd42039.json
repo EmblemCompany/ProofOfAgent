@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1B8zhDRVRbi5inA2CB3wcC8XnFuarYqnS4qbdsxWHJca9",
+  "nonce": 297,
+  "parents": [
+    "ad74dcf90c8f7340602be48d1199bfc2db58dddc5ee3c192a716afe3cbfac8fc",
+    "59cde912d8c450cfa4076256b3abdabefd9f17e2993c10d8965d9cd40565dadf"
+  ],
+  "ts": 1797854320,
+  "epoch": 229,
+  "seed": "e5cac56f5e9dd4cb",
+  "answer": "Because the lotus derivation is checked against the anchor nonce, the pulse audit keeps the accepted values and a reused text fails on the first character. That binds the text to one identity's challenge, so copying between 126 aliases produces 126 mismatches and pays the authoring cost with no payout. An answer must include the first 14 hex characters of the seed it was derived under, and a wrong or missing derivation is rejected at intake. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "5Rjo3Ft1iicDQTnyfCLgYgSRjTbHqoc3xdK8n2uF2uwRzxj6zaTC4VXLSroGeofYG2ckMNVBMWsF4Jn58fai4q85"
+}

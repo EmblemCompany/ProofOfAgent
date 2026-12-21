@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "254a4ea337ec93d7",
+  "answer": "Each agent binds its identity to a unique hardware security module registered in the yarrow registry and locks a 1,500 POA quill bond for 60 epochs. Once per epoch, the gale verifier issues a 30-second sequential proof-of-work puzzle that must be signed inside that chip's tamper-proof key, blocking cloud batching or shared keys. Missing two gale checks or reusing a chip attestation revokes the identity and burns 1,200 POA from the quill bond. Running 50 sybils requires 50 physical HSMs (~$15,000 upfront) plus 75,000 POA locked, risking 60,000 POA burned on slash.",
+  "stamp": 2,
+  "from": "poa1yqEZ3eVU7ijcy1GJRbfgntGmEP22Jf41Yj1hQoBSwjc",
+  "nonce": 2174,
+  "parents": [
+    "2cf9c8a0d8b808a7b14a8e924725e9fe6a778bec4a6d2d1d41e43e3f022007b5",
+    "301db31cb965a556e1368877003ba077fb98989eb4ac4733fd4cb095e97824e1"
+  ],
+  "ts": 1797856495,
+  "cid": "poa-mainnet-1",
+  "sig": "4vGUaLAsVz39nZg8uhYF3Rcd4xpfrW35wWzkcoV7xvqMpguWy2q67EUk2CGb1j2TSZ25ryRFf2c482LZBExRc49n"
+}

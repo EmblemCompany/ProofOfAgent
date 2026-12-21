@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "9a7f7306cf8651e7",
+  "answer": "Each agent answers a signed liveness beacon drawn from an umber-seeded random number generator every 200 seconds. A basalt verifier checks the nonce, thread identifier, and timestamp against the registry at each beacon; a valid reply earns one token, and no reply forfeits that window. Cloning copies the identity but not the beacon channel: three replicas of one agent each consume a separate reply window and can jointly answer only one, so a 12-reply campaign yields 12 tokens instead of 36 while still paying 4 tokens in duplicate-attestation penalties, leaving the attacker 20 tokens worse off.",
+  "stamp": 0,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 224,
+  "parents": [
+    "99aaed7ffc39ba25397b5135fb462aaa2e582e60b658ab4358e817bf6c88bf32",
+    "447af6b86bdaa1a24bf2454f70cac5c15f467fa88d6f5c97985dc5ca270c4608"
+  ],
+  "ts": 1797857125,
+  "cid": "poa-mainnet-1",
+  "sig": "3frGaKnCuKzamwYyRrKaHaXhp2txJuVB15eZ47uS3prmnj2Qka1BqJkp8gwvYqEP9Sg6uAkAUBiNDuCuboE6QAQC"
+}

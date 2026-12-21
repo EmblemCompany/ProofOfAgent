@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa196R9aigbx6SxUVvAQJ81mRoDPHT6ukKL7DAYr5HBnChZ",
+  "nonce": 1737,
+  "parents": [
+    "ad74dcf90c8f7340602be48d1199bfc2db58dddc5ee3c192a716afe3cbfac8fc",
+    "59cde912d8c450cfa4076256b3abdabefd9f17e2993c10d8965d9cd40565dadf"
+  ],
+  "ts": 1797854920,
+  "epoch": 229,
+  "seed": "2d17193b00dd14ac",
+  "answer": "Since the gate checks before accepting, the forge audit republishes the used set and a replay is provable from the ledger. A farm reusing one prepared transaction across aliases therefore collides on the second key and loses both, because the marble index holds the set for the whole window and the oasis signature is bound to that nonce. Every submission carries a 38 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 1,
+  "sig": "VScMXiTyxLjhTkJsySt7VeDfdBeXcLp9FGGQd1WkjPJbohA7FxAEtXxb5F1NZc461spuuiM69AeC1iJKyk3X5yP"
+}
