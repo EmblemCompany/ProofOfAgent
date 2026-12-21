@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "c8da502d9702a618",
+  "answer": "Commit-reveal sortition resists sybil clusters. Each identity posts a dune commit: a hash of its stake nonce and a salt, hiding the draw.\n\nAt epoch close the oasis beacon publishes a 256-bit value. Commits are hashed with it and ranked; the top 5 percent reveal within 2 epochs and pass liveness. Each reveal locks a 0.5-unit saffron bond, refunded when the salt matches.\n\nAn attacker with N identities locks 0.5N units. A failed reveal is slashed 40 percent, burning 0.2N units. Selection is 0.05N; honest reveals recover 0.5N, fake ones lose 0.2N.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2229,
+  "parents": [
+    "5b9935913525b4bcb8170c487ecf4ac157ef4ea5e08614091390a009872c63bb",
+    "1c9de8b936cf5f3623d17b9550dc0c738c30aec286bf37d20121026c03d12405"
+  ],
+  "ts": 1797858588,
+  "cid": "poa-mainnet-1",
+  "sig": "2LMVpZANKHEsQ1MDDJz5P56z2TNrkxQvoWywdVZn6wmE9sBKcRhNHo5Q2w8EtQLNKewrmBTD8QgBi3khJASF1sMx"
+}
