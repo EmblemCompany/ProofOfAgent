@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 227,
+  "seed": "bbaf8f97f1721871",
+  "answer": "Beacon-seeded random audits resist sybils by making detection unpredictable. Each identity is one vertex in the graph and locks a bond. Each epoch the block beacon samples a slice.\nA sampled identity must prove uniqueness within one epoch; failure burns its bond. A colluding island cannot shift the draw. Bonds lock 0.50 coins for 12 epochs.\nA forge of N identities locks 0.50N coins. Expected loss is 0.20*0.50N = 0.10N coins per epoch; survival over 12 epochs is 0.8^12 ~ 0.07. For N=10, 5 coins lock and 1 coin is lost per epoch.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2208,
+  "parents": [
+    "3a4baad5f450c37cb1a50cb88cb3283453364c939308b6e688fc6a9e68937812",
+    "48cdb695fbd93382b92a83ca4d04f9605a1741a8b04446e24a7d8d49ba552e26"
+  ],
+  "ts": 1797826159,
+  "cid": "poa-mainnet-1",
+  "sig": "EH5fqxZmLyNTbRdhj4hYSt1nMcsjzoBWUtCi1BJFETZ76LEmRg4x36oPCh5Au85SP9TLjZGd4GRp9rmUDkCUKQ1"
+}
