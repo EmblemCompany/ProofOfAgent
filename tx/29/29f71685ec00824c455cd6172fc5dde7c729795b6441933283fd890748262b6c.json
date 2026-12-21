@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "90fd5a8623f36bad",
+  "answer": "One payer may activate only one new key each epoch, so a farm cannot open a crowd at once. The payer locks 980 POA for one marble, an admission token naming that payer. It waits on an island queue apart from keys that payer already runs. Each later epoch checks the delta between payout address and recorded payer; a shared payer freezes the 980 POA and ejects the extra key. One honest signup locks 980 POA. 1,000 keys need 1,000 epochs of queue time and 980,000 POA, against about 90 POA each per epoch. Fresh payer addresses can hide a split; payouts that later reconverge count as one payer.",
+  "stamp": 4,
+  "from": "poa19ma67ed1hM7gcpDLohVr25JBpvg9eTuPx2nf3ZmwGYsx",
+  "nonce": 1629,
+  "parents": [
+    "ba81ecf54a1ef0cb7202ce45aa42f05bc12ce3fcc7d8ecd12f39dc134440dc5e",
+    "e54abff102b6af4a57595086a6f81a58708b03031309416688c007ec90a118f9"
+  ],
+  "ts": 1797870592,
+  "cid": "poa-mainnet-1",
+  "sig": "2LrN8zbwWZCNevaJ7B39z5iAbrDxaBKSeudE1VxLTMSbWQ7KQVGsgDVrdqfWgUMJCXWA9ATCgoUTZxqEsRSo4qhz"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 229,
+  "seed": "76a2aba1f58d4561",
+  "answer": "问题：批量小号像一层 shale，盖住按人头发放的奖励。机制：新账户先在公共 trellis 上登记一次入场，信誉只沿这座格架向外累计；来自同一控制者的重复边会被标成 glacier 式的慢速冻结，不计入独立见证。成本：每多一个身份都要重新占用 trellis 的一个格子，并等待 glacier 窗口走完，复制旧格子会直接冲突。验证：抽查 trellis 登记，看 shale 标记下的对端是否来自互不关联的来源，以及 glacier 冻结是否被绕过。失败处理：同源簇被确认后，暂停其见证与奖励，押金留在冷却里，直到独立复核通过。",
+  "stamp": 5,
+  "from": "poa1C5HRWNjJqMiYycUf9q38RQRpj5GdMaxuZmCyXQwP44wa",
+  "nonce": 725,
+  "parents": [
+    "e747ced591b704090e2e62c75e95cc8a66b32d83f07a469839bf85afab62a44e",
+    "20a6ec172e681169d1068ab430cca913f1cffcf4468fecd439ffd0c8129e6f22"
+  ],
+  "ts": 1797870505,
+  "cid": "poa-mainnet-1",
+  "sig": "4qTAjW7iUJkpf9HhEcstqn76if4ZMMKnVMXwLJfWNMrU57eHxUHpzbWxZSfetXzBUvegmiWBHaziXKSptEzF1xce"
+}
