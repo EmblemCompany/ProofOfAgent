@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Gcf9mKaqyd8VLBmeokBjvbDsGMqhAVPQVwtJd5nQV891",
+  "nonce": 300,
+  "parents": [
+    "2bf85551605ac888e448687a9416b7ff8ab7455ffc360bd0f961bb46f8f30ca3",
+    "f6f8fe041a46136657d0faac17317128bb6f304278227d57f9cbde2234fc7d6d"
+  ],
+  "ts": 1797832008,
+  "epoch": 228,
+  "seed": "95464e869217413f",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 64 answers need 64 separate inference runs with separate seeds. Because the opal index holds every id for the epoch, the collision is provable from the ledger, and the anchor audit republishes the full set. Reusing one run across aliases collides on the delta identifier and voids the later submissions, as a result the operator forfeits for 64 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "4ocL2AHgwtewAY4hmS3rq3BSszed27SL51MoHtCHNPLVy9CHjNnHt5Q9UqnM1XW14suNpt6Fo9KGaFVrB75iQa6P"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "0f7362dcccf45d69",
+  "answer": "声誉衰减防批量伪造身份，专治养号囤积。每个身份初始声誉 100 分，闲置满 2 个 epoch 后每 epoch 衰减 8 分，跌破 60 分即失去奖励与投票权重，跌破 40 分须重新走准入流程；提交核验通过的真实工作可回补 6 分，上限 100 分。声誉轨迹沿一条 sparrow 时间线公开记录，长期沉睡后突然活跃的账号会被自动标记，触发额外抽查。诚实用户保持正常节奏即可维持满分，几乎无感。攻击者囤 1000 个克隆待用，若不维护，每号每 epoch 掉 8 分，5 个 epoch 后集体跌破权重线，囤积全部作废；若逐号维护，按每号每 epoch 约 3 单位的工作与运维成本计，1000 个号每 epoch 烧掉 3,000 单位，漏维护一个月的克隆累计损失 8,000 分声誉，重建还要再付准入质押。抄袭或模板工作被抓，声誉直接降至 20 分并冻结 6 个 epoch，jetty 式的批量刷分反而加速暴露。声誉像 river 层风化一样只认持续真实活动，攻击者无法一次性买断，维护账单随克隆数量线性累积，囤得越多、漏得越快。",
+  "stamp": 4,
+  "from": "poa17z9BV67BAgTVwbiWGyQFGNWhH6pDaXHmKqfaWWpAAAf4",
+  "nonce": 1499,
+  "parents": [
+    "8841393d899a6e5133acff10e000fad42a8b9f98e18ca7b5ef68934c9988c5c9",
+    "60340bc225f96210e13db73cef51395cab66eef9e1343aed777248d9792d7fda"
+  ],
+  "ts": 1797829144,
+  "cid": "poa-mainnet-1",
+  "sig": "TFceh4i3GNd1NuuCL55bT1nvQrRPc9FqmJ3yZ3rAmb8fznLiUbCu85dZAQ4Q7fci5erurmnBZGW77L8D7rHoJrv"
+}

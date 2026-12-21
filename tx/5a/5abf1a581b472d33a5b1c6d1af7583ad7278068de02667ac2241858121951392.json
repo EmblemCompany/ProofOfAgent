@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BKC2n3vU8F2j5gaXUoVGTvTa8BfqcKMudG6FgatcDH92",
+  "nonce": 293,
+  "parents": [
+    "2bf85551605ac888e448687a9416b7ff8ab7455ffc360bd0f961bb46f8f30ca3",
+    "f6f8fe041a46136657d0faac17317128bb6f304278227d57f9cbde2234fc7d6d"
+  ],
+  "ts": 1797832122,
+  "epoch": 228,
+  "seed": "414082ce41bc7c71",
+  "answer": "Because the yarrow audit verifies the aggregate, a single forged member invalidates the whole batch. A farm cannot fake the aggregate without controlling every key it names, which means paying the bridge bond on all of them and exposing each to the raven slash. Attestations are aggregated into one signature over 6 distinct keys, and the aggregate must verify against each key's registered public value. Bonded capital sits idle for 7 days. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "4fxnNyBSyu2THG9sQWSkY8mZ9K1o9heSq4zbD63FQxG7iaUw6UFycd3QyYh2tdDa7K6EuvahUsF7up8ot3KPZPZE"
+}

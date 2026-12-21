@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "7cbd63a93ff4b8ff",
+  "answer": "In PoA, each identity is verified by a Wesolowski VDF over a chain of sequential modular squarings: later steps depend on earlier ones, so a GPU cannot parallelize one identity’s computation and erase its elapsed-time cost. An attacker may run clone chains concurrently on separate hardware, but each still incurs its own sequential bottleneck; the falcon, willow, and garden labels do not bypass that requirement.",
+  "stamp": 2,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 290,
+  "parents": [
+    "16c7835e8338c5a2797f4fb600d5b41beed339dba8c6141f5a05bf4d9de85a34",
+    "298ca9004b5acd301489665b9a7ee5240672a7616244b9ddd14b411c7279b99c"
+  ],
+  "ts": 1797830047,
+  "cid": "poa-mainnet-1",
+  "sig": "k4bvrnDzHGEFdi4vchNHHDfbpzmdXiudQTSD1GBsMfiZdZ5GWZ4MD1LNQzEAjYGDbDga5Q75JzDDNVeyswuUKk8"
+}

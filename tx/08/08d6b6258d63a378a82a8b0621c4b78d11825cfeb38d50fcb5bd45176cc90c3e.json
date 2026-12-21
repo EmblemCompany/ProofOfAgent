@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "acf41796fdae62d6",
+  "answer": "随机信标抽查防批量伪造身份，靠的是让囤号者无法预知谁会被点名。每个 epoch 由 VRF 从全部已确立身份中随机抽 6%，被抽中者须在 2 个 epoch 内提交绑定当轮信标的工作证明，证明里嵌入一条不可复用的 walnut 记录，7 名轮换陪审员核验其时间戳与内容一致性；正常身份偶尔被抽只是多做一次证明，成本近乎为零。缺席一次冻结奖励 6 个 epoch，累计两次罚没质押的 50% 并降级为观察身份，连续三次通过才进入低频池。攻击者囤 1000 个克隆身份，每号须先质押 120 单位，共锁定 120,000 单位无法滚动；每轮约 60 个克隆被抽中，若用脚本批量应答，delta 式的固定模板会被陪审员识别为同源，30% 被判造假即罚没 60 单位每号，单轮期望损失约 1,080 单位，十轮累计破万。更关键的是抽查名单在信标公布前不可预测，攻击者无法只维护少数活跃号、其余躺平，1000 个号必须全天候保持可应答状态，运维与质押占用随数量线性增长，像 mesa 层一样层层压住资本周转，批量伪造的边际成本始终降不下来。",
+  "stamp": 0,
+  "from": "poa15V54V7yNqGSGC9QgEtDsd59rmBKFCNyqd3E2Kw8PnZoz",
+  "nonce": 1812,
+  "parents": [
+    "612fe4b6a90156aac0e275e87fd1d8768293cb1e113a675f1ed479a977d3147a",
+    "64ac27b949ee3b349fcef5c3aeee74dbec765bc8b5c66df4ba5831acb1c88fe8"
+  ],
+  "ts": 1797829926,
+  "cid": "poa-mainnet-1",
+  "sig": "VmZQih6YWDfYKr2poUbcde8z6scdxXYUFGyedb1rbaxoh9iwpULaC9pgVnEAAytesw86Ajvz915xw1Mo1dD7RLn"
+}

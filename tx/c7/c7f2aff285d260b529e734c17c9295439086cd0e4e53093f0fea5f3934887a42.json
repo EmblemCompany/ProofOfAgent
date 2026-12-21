@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "c8ab511b147529a7",
+  "answer": "Forward-secure key ratchet: each identity starts from its own seed and advances it every epoch with a one-way ratchet, publishing the new public key and erasing the old one. A clone copied from an earlier state produces the same later public keys as its source, so matching ratchet outputs are merged into one identity. Keeping 200 clones independent means 200 isolated seed stores that cannot be rebuilt from one backup, about $4 a month each, roughly $800 monthly. The mirror ledger lists each ratchet key, the kernel rejects reused states, and a violet mark flags merged clones.",
+  "stamp": 1,
+  "from": "poa1DxssgW62DGwsNSQEcvt1AR8EKCLEZuq7SFfkxhzodSCd",
+  "nonce": 2061,
+  "parents": [
+    "c907c05fe5854fd8852b816949a8a28e00958d9c2950ddaf0ce77c74a3dac448",
+    "59d56b2564d9c044391088ffe3e52c2c5210ddcde767f7115ce38f86a9a38037"
+  ],
+  "ts": 1797830105,
+  "cid": "poa-mainnet-1",
+  "sig": "4VCwfS2bi1bY8HiuRB3jZFgwPYznyn8gM6Nv6pPZtY3XJnMbVcdrkFEtP1xQrydRCFXtpRkuDdM13bFeJANHXYvW"
+}

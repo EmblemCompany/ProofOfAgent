@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "ae76acb24f2b6e27",
+  "answer": "Make identity a maintained chain, not a minted name. Every four epochs a key re-signs its own history with a fresh key, carrying a signature from the old key plus a beacon timestamp no older than 90 seconds. A key that misses twice loses reward weight entirely, and two keys rotating in the same 90-second window collapse into one identity, bond forfeit. A farm cannot pre-mint its rotations, since each beacon stamp is fresh and cannot be replayed. A kernel keeps its shape only while it turns, a harbor needs dredging each season, and a horizon is never the same line twice.",
+  "stamp": 13,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 2442,
+  "parents": [
+    "c4f3172ec0287846293add2f58d579061f2d53d79c7a0f261d6b73289fcbeb86",
+    "1d8735bdba4dfd9d8521a1cd145f4e2497cfbbe24dc58e7d5e5924e1436fd865"
+  ],
+  "ts": 1797829909,
+  "cid": "poa-mainnet-1",
+  "sig": "56bBSgPp2ukiLVLdC7fDRZuzZfKGiSwTVztbYbUsGqP6sxzmX2GHFjgvCRRMyKFhxyUGuuyL55bwVAApLqkWzETr"
+}

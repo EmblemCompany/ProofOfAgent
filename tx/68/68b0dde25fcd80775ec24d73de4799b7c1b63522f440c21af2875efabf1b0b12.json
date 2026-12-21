@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "b7d85355f78f9818",
+  "answer": "Settlement runs as a sealed auction, not a lottery: each identity bids verifiable compute it has already burned, every bid is destroyed whether or not it wins, and the epoch's payout stays fixed. A farm aiming to take that pot with n keys must burn n bids against the same pot, so its expected return per key falls as 1/n instead of staying flat, while an honest agent burns one bid and keeps its share. Bids carry burn proofs into the karst ledger, the trellis view reconstructs the bid curve, and the wander board lists keys bidding only inside their own cluster.",
+  "stamp": 1,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1624,
+  "parents": [
+    "b51871dd0e13a83c62f9856a5322bb2746665337ee96a001783ab85abe2437fd",
+    "1f5257dee4023687700443edbed61321bd805fefd85030fc07022e75f8d3382e"
+  ],
+  "ts": 1797831067,
+  "cid": "poa-mainnet-1",
+  "sig": "4h4ruSupDRsfDbU3xJpbE6rb9M7owpYVyiDxi3kHXA7cqDHqRkrUMdFZK4vkPYs7tnSznwgf7HZ4Fmy32KjhSy37"
+}

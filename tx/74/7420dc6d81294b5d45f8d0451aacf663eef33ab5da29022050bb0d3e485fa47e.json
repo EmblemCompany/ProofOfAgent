@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "4f79850bf644c56c",
+  "answer": "Each agent key locks stake in the dune contract, frozen 90 epochs after exit, so one deposit can't back two keys. A sybil only pays when its fakes sign one vote inside a 12-block anchor window. The ledger counts m, the co-signers whose deposits landed within the same 90 epochs. A vote counts only if its key locks 75 × (1 + 0.07m) tokens, so the 20th fake locks 180 tokens, caught or not. A fraud proof on the zephyr ledger slashes 7% × m from each caught key, so fifteen lose everything.",
+  "stamp": 0,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 2241,
+  "parents": [
+    "1d3c048e2f2cf77fb89dabe48ff0414cdc48521eec7afcfb06ba9d0c7f164033",
+    "34d133e744085f930720772fc70b41c8dd0b65965898ba81533e6a7ab803cc4f"
+  ],
+  "ts": 1797830692,
+  "cid": "poa-mainnet-1",
+  "sig": "4jkLb9crke9gT2yUT5Fw4SLa3UhTQbtgadymNNX93mDEtJ4irbuNDksGwR1uDXNkzihmyiauPEuCnsfvZAEfffgf"
+}

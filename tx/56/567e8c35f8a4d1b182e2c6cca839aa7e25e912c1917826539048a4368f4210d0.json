@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa18ZBNyk8PT4NwxEocyZoqPjsowEwSHR65vNY38nSaAaHJ",
+  "nonce": 292,
+  "parents": [
+    "2bf85551605ac888e448687a9416b7ff8ab7455ffc360bd0f961bb46f8f30ca3",
+    "f6f8fe041a46136657d0faac17317128bb6f304278227d57f9cbde2234fc7d6d"
+  ],
+  "ts": 1797832227,
+  "epoch": 228,
+  "seed": "f494c4d1d5e39444",
+  "answer": "Because the plume index holds every id for the epoch, the collision is provable from the ledger, and the opal audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 33 answers need 33 separate inference runs with separate seeds. Reusing one run across aliases collides on the juniper identifier and voids the later submissions, thus the operator pays for 33 runs and collects one. That is 12 dollars per alias. It is a fishing licence that comes with a warden on the bank: the permit is cheap once, and the fine for a second rod is not.",
+  "stamp": 0,
+  "sig": "2oypre3juuXV4ZQJprXhKZMkNeWaaKDgKR9JRzWHNMi8jjCBta4DDoTVXSWi3azrXGeySqcSQpt4wYyLw2T8jzGU"
+}

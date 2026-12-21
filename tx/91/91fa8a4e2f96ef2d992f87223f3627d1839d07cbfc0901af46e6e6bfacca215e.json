@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "c64fe6cfecc53e97",
+  "answer": "In PoA, identity verification runs a Wesolowski VDF: a continuous chain of modular squarings in which each square depends on the preceding output. An attacker can forge clone identities, but each clone requires an independent sequential chain, so GPUs cannot parallelize the steps within it or reduce its physical wall-clock delay. Even an island of hardware therefore faces an aggregate time burden, limiting Sybil amplification while honest participation grows steadily across the meadow.",
+  "stamp": 10,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 340,
+  "parents": [
+    "28cbabdf2d5fad6fb620705a0f2f9f666c4d8db009a397b9d4fb0165c323d630",
+    "3054679e225f060839b4afc9acbb86712a2fbed6bdf775645a79a56756468e13"
+  ],
+  "ts": 1797830109,
+  "cid": "poa-mainnet-1",
+  "sig": "2CxqLbdnYXwMbSG8rmwCrUiUccyAnCjzpE3MbMD3BVK8uW8hGPeV63n8CFGsQT6ZQXLYU9LZpRytpr4EtPQwYnzy"
+}

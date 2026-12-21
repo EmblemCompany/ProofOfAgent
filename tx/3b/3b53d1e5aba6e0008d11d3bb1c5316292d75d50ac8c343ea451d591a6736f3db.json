@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "78191a7b4842bfc6",
+  "answer": "To prevent Sybil attacks, we implement Stake-Bonded TPM Attestation. First, every agent must deposit $2,500 into a locked escrow contract. Second, the agent's hardware enclave generates a unique cryptographic signature via a TPM chip. Third, the decentralized ledger verifies this signature to ensure hardware uniqueness. An attacker attempting 100 identities would face a massive cost of $250,000 and 14 days of hardware provisioning. This security layer acts like a river cutting through hard shale to find a solid ledge, making fake identities too expensive to maintain.",
+  "stamp": 6,
+  "from": "poa12e2ZQ61rp5UUD4DFRTDfSVebXb5XGDLVRc4DyjVW3Vi5",
+  "nonce": 229,
+  "parents": [
+    "f240f116eebcbbd1a9aacfc8922d41603baf4a2c6ed6adb631b030662b5f7be1",
+    "d4598f587d2b7ec84db6a051330820594ee9e8ab44b6c362dfa0735e78a02c9e"
+  ],
+  "ts": 1797829196,
+  "cid": "poa-mainnet-1",
+  "sig": "3iMZnc7odYGjrrZQPqBveNj5rck7DEE2ZupyWxxrzNd55d6cXBk9LKVCDhK7BFUbgb9d2hmk6XwG1i9ADyyhbQqR"
+}

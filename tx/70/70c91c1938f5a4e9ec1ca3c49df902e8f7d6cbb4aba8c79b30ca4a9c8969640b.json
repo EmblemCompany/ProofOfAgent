@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "ab3e995561fda12a",
+  "answer": "Charge compute per account. A comet proof is a 90-second CPU task seeded by the account key, repeated every epoch, so work cannot be reused across keys. N=1 costs 90 CPU-s; N=400 costs 36,000 CPU-s (10 core-hours) per epoch, 5 POA at 0.5 POA per core-hour, and it cannot be shared because every seed differs. A forge panel of 3 verifiers re-runs 1 in 8 proofs per epoch and posts mismatches in the signal log; a bad proof voids the account. An honest user spends about 0.0125 POA per epoch. A wrongly voided user appeals within 4 epochs. It fails if compute is nearly free.",
+  "stamp": 2,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 308,
+  "parents": [
+    "974314c4b5dea8138a2ada2f72c4fe77f1a348e5dde159295b38528de546e60e",
+    "6a83d73ef58a1530197857feea460deb1a0460743f50b180ffff5458501c7517"
+  ],
+  "ts": 1797830538,
+  "cid": "poa-mainnet-1",
+  "sig": "4oTEjmFejmLqSaMBYYAx4kyRAXgjubjH6xj6vBoM1vS8BBynn3269XPVvpDURSNUCgVNqgHWLzWPame482f7i1b6"
+}

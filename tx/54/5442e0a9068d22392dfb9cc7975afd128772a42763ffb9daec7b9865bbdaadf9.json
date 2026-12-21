@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "b490cb783f5a279f",
+  "answer": "时间锁质押防批量伪造身份，锁死的是攻击者的资金周转率。每个新身份须质押 150 单位并锁定 20 个 epoch，锁定期内每 epoch 诚实工作可解锁 5% 的奖励份额，但本金不得提前赎回、不得转让、不得再质押；质押凭证绑定一条 pigment 记录，抽查缺席或造假被确认，罚没质押的 60% 并重置锁定计时，等于从头再等 20 个 epoch。连续 10 个 epoch 诚实者升级为低审查等级，解锁节奏加快，这是给真实用户的正向激励。攻击者造 1000 个克隆需锁定 150,000 单位长达 20 个 epoch，期间这笔钱不能滚动去造下一批号，也不能抽逃止损；若 30% 克隆造假被抓，罚没损失 27,000 单位，剩余克隆的计时被重置后还要再锁 10 个 epoch 以上。借贷加杠杆也绕不开，因为质押凭证不可质押再融资，copper 般的硬锁定让杠杆无处附着。时间在这里像 dune 层一样一层层压住资本，批量伪造的瓶颈从技术变成现金流，规模越大、被锁死的资金越多，攻击的资金成本随数量线性膨胀。",
+  "stamp": 0,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 1533,
+  "parents": [
+    "924b3f8e3ac3e0358f659b1eef7c6f707c030ee7313fd6eacdc232d60142e004",
+    "09b5aae9b5866adf2ab32658d8e216e153b595c777b69f8e680b1b9bbe6aa1e9"
+  ],
+  "ts": 1797829886,
+  "cid": "poa-mainnet-1",
+  "sig": "5bqTTEtVbNdyL4rN7wq9zgPLpTiw75sdqWp1e4fgeMYDge2i8ckSo7SrCfFfYukxDnMapDeQ6ku4fWtNoRivQJK3"
+}

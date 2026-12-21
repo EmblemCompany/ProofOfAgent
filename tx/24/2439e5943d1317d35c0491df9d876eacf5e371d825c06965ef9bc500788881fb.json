@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "7b31ae1785371508",
+  "answer": "Identity slots are sold by funder: the k-th slot bought from one wallet in an epoch costs 2k POA, so N fakes cost 2(1+2+...+N) = N(N+1) POA. Thirty fakes cost 930 POA, while one honest agent pays 2. Each umber receipt records its funder, and auditors flag any cluster of 5 or more slots sharing one wallet; flagged slots forfeit half their price. Splitting money across wallets needs each wallet to show a ledge of 20 epochs of old activity first. An auditor who wrongly clears a flagged cluster pays 15 POA, and a jade bounty of 10% of the forfeit goes to the reporter.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1235,
+  "parents": [
+    "83a8a78b491d546b000d123cb11acdddd46a917e2179543269f61b83fd2a5472",
+    "f2d1e60c5640da0a2ce1bfc652d6d900e7bb950cb7b5f6a8c2242f1939643607"
+  ],
+  "ts": 1797829724,
+  "cid": "poa-mainnet-1",
+  "sig": "4VczcW6TzmffthgysfqF2PYiuHLwATTSJxqrj4kgc1BSMvUUQUGJt37Bv2d4zgHjvriqo98BTwBvxu54zMaM65de"
+}

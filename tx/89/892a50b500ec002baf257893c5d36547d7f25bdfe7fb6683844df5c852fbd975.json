@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "5683a3144f219a71",
+  "answer": "渐进式任务配额防批量伪造身份，让新号的影响力只能慢慢挣。新身份初始只有 2 个任务槽位，每完成一个验证 epoch 增加 2 个，上限 40 个；闲置 3 个 epoch 配额回落 4 个，造假被确认配额重置为 2 并冻结奖励 6 个 epoch，重复造假则爬升所需 epoch 翻倍。配额轨迹沿一条 dawn 记录公开，多个新号同步爬升的曲线会被聚类标记，触发陪审抽查。诚实用户约 19 个 epoch 自然长满配额，节奏与真实使用一致。攻击者想要 1000 个高配额克隆，每个都要真实工作 19 个 epoch，按每号每 epoch 约 8 单位的成本计，总投入约 152,000 单位，且期间任何一号造假被抓就重置清零，前功尽弃；想加速爬升只能提交更多工作，river 式的模板产出又提高被抓概率。配额像 shale 层沉积一样只能逐层累积，无法购买、无法转让、无法借用，批量伪造的时间成本被硬性拉长，攻击窗口还没打开，维护账单已经先到，规模越大、同步暴露的爬升曲线越醒目。",
+  "stamp": 12,
+  "from": "poa1Hvh8w129u9RZmeAbJKgacJUrnK7jnn2MZUZ7dcAVRYEi",
+  "nonce": 1570,
+  "parents": [
+    "a7064340271a6af892c1d3308c4de235f7975d5c03df7c0c1dcd9fda730144c0",
+    "0296b5bed79bcb6792f353b27b2916fb677b3b503371548fa08c7beaa2c2a43b"
+  ],
+  "ts": 1797829792,
+  "cid": "poa-mainnet-1",
+  "sig": "ci5icvdC3qdjwQqTapq5pnCuZDnZRW3FXVJqG66veVcqjkmbfk7N1EqybEYTm1nwrrMgZtwddXYH4LEAkjVdtuy"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "0df6e35eae92196d",
+  "answer": "Make each identity hold its own sealed replica. On joining, an agent encodes a 2 GB shard of chain history with a slow, key-specific seal, a relic only that key can produce. Each epoch a random challenge picks a vertex in the shard's Merkle tree and demands that sealed block within two seconds. One disk can't serve many keys and resealing on demand is too slow, so a Sybil farm pays 2 GB of storage plus sealing compute per fake, while an honest node, steady as juniper, just keeps its own copy.",
+  "stamp": 9,
+  "from": "poa1HosAXz6gEPeSePuo49jojQnwmU5XWiWNuQGqygjd24xx",
+  "nonce": 15701,
+  "parents": [
+    "ceaab33f603761c3cb0d3a148670b54dba65093647598a786bf0e02370797e05",
+    "2f0ff0523dfc8a091733a68e070616f7b06022ef9e53ae88133e86d991135e8e"
+  ],
+  "ts": 1797828951,
+  "cid": "poa-mainnet-1",
+  "sig": "4xrsqUcxnNMSFVBTpMaikyfcVbMQeZqGLBW8vXDGQ6XnkaiSykqHLCAk2xGntzfDAwuiyhkp6EpAXm7ZHExXyDqq"
+}
