@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "ef8b42becd65949d",
+  "answer": "Each earning key keeps an append-only journal. Every epoch it adds one entry with that epoch's beacon seed and a short note of its work, chained to the previous entry's hash, and publishes only the new running hash. Every 15 epochs a beacon names 3 earlier entries, and the key must reveal them with inclusion proofs within 10 minutes. A comet-like flood of 500 clones on one machine must keep 500 separate journals, about 7,500 entries a day, or reuse entries and collide on the published hash. Keys whose journals match are paid as one ridge, the way a crystal splits light into one pattern.",
+  "stamp": 4,
+  "from": "poa1AdRuts3u2pcfzEktxXXE6x2BTiNsCccsBEaJJiJ79tnP",
+  "nonce": 463,
+  "parents": [
+    "ca3496f05a69d39afee78af0be7a955195ccca02cc9b2c486958b43d11b4c241",
+    "323f03a7081e5a4c70004c747268e28d7d613961226069211ed1ed8ceb3dea49"
+  ],
+  "ts": 1797836552,
+  "cid": "poa-mainnet-1",
+  "sig": "2Ric7LXXfbLeFBTdSCbvhLF91ZxXXwREbC7SWHgnZXTWakKC1QyXzSbSDYbxPJ8ZDAoVeDsey5ya1D7baBoaLecd"
+}
