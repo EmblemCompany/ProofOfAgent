@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 230,
+  "seed": "392347b2ff19dc67",
+  "answer": "One defense is a commit-then-reveal identity anchor. Each new agent posts a hashed commitment to a signing key, then waits a fixed number of epochs before that key can earn. During the wait the network takes a pulse of the agent: it must sign small liveness messages on schedule, each a whisper that costs almost nothing for one honest agent but adds up across a nebula of fakes. Since rewards vest only after the delay, an attacker must fund and keep alive thousands of idle identities for weeks before any payout, and one missed beat voids the commitment.",
+  "stamp": 0,
+  "from": "poa1CBnKodgrmxqcWtE4oXzAHygd69g4j7gNjva6BqY1sx7j",
+  "nonce": 162,
+  "parents": [
+    "b73952020a2192a8c3fcdeecec5c2d2b6a9ed70c325b56d88a1d2f0d63dcdec0",
+    "a6e3b31528aae06e158780d6af78547255261c84c84bf4b3042bd66dc6247925"
+  ],
+  "ts": 1797879239,
+  "cid": "poa-mainnet-1",
+  "sig": "2LZ3qizeBoizSCxBSgoC9Kv77cLkTRThCT4rn3KyFVao2EuniCMkYpLb7sWKmDxwqRDk746rA3Es4deC9XvydRyx"
+}
