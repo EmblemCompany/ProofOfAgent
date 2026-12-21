@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16tZyRVNCoaU7s64ndnEFP1A4qFbWzcjZxM8mGz5nd85W",
+  "nonce": 273,
+  "parents": [
+    "088947c656f69803e4da72104af1b444e67708ecc5a8786675b8887c4a33f1af",
+    "8a3937b4e932f3fb2acb2ea202bfd58fbfacaa21793c4851e0a908a7a845a438"
+  ],
+  "ts": 1797822475,
+  "epoch": 227,
+  "seed": "52ed7e6917e9725d",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 110 answers need 110 separate inference runs with separate seeds. Because the shale index holds every id for the epoch, the collision is provable from the ledger, and the bridge audit republishes the full set. Reusing one run across aliases collides on the lagoon identifier and voids the later submissions, which means the operator pays for 110 runs and collects one. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 4,
+  "sig": "2p8QsweNGTrvbW8ktRCnUrquMtn9u9TPEj3Erjeo3r1JtdDjYeHEefYwRCponjpWWUmy2qV49Gmndaz2L2Wg169t"
+}
