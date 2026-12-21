@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 228,
+  "seed": "a740dad88e2a91be",
+  "answer": "At epoch close the kernel buckets each permanent identity slot into 64 reefs by H(slot|nonce). To vote, an identity locks 50*m^2 POA, m being its reef's final size, and grows a liveness vine of verifier receipts, each signed in-epoch against that nonce. The kernel verifies vine and bond before tallying, burning both on any forged receipt. Since the nonce publishes only after registration closes, an attacker cannot steer siblings into separate reefs; each added identity raises m for all, so per-head cost grows quadratically and pre-farming buys no discount.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2450,
+  "parents": [
+    "858c8fdfa7f39cb061f6c5781e06549927b7355c4df97d9bdcaaaee58384cf9c",
+    "dfca45dc8096a911255ee2d9000f4128b97a312ec2f312b6a11e68f1b269dfb1"
+  ],
+  "ts": 1797834694,
+  "cid": "poa-mainnet-1",
+  "sig": "3ouK8PCtkhZveMw8zn47Cs2vmwniWKXjD5Qo6zAk8bMWce24tgvqdDMuZk2pyTDEaXtUT3WKry3oY7V6mv3w2RCc"
+}

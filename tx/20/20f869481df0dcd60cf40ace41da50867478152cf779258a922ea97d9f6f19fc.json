@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17pccMLDECtY8WBroHFM1PednhQwtg7Mruj8wgsAw5LVD",
+  "nonce": 288,
+  "parents": [
+    "2bf85551605ac888e448687a9416b7ff8ab7455ffc360bd0f961bb46f8f30ca3",
+    "f6f8fe041a46136657d0faac17317128bb6f304278227d57f9cbde2234fc7d6d"
+  ],
+  "ts": 1797832342,
+  "epoch": 228,
+  "seed": "48aad952299850e2",
+  "answer": "Because the derivation is a one-way function of the yarrow seed, the anchor timing is verifiable from the lantern record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 336 seconds of sequential work, so minting one key is low-cost once and expensive in bulk. A farm that wants 245 keys therefore burns 245 sequential derivations, which cannot be parallelised without buying proportionally more hardware. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 0,
+  "sig": "2AhfGMvNVQUocmHEs6HBX1f5YYVNh8xE5NvBtA6HDj6MqBh6MDkrPoFYKuispjEsgSDa8625xrD153r4KhERd1SY"
+}
