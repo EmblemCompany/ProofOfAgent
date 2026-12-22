@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "543b64b5868ac9b1",
+  "answer": "Commit-reveal audit queue with a per-origin cap. Each identity locks a 1.5-unit bond in quartz and posts a hash commitment; it waits on a staging jetty for two epochs. A future block hash sets reveal order.\n\nAt each audit pulse, only 20 commitments per origin enter review. Reviewers match text to the hash: valid reveals recover 1.2 units, missing or mismatched ones forfeit 1.5.\n\nWith N=200 sybils, bonds total 300 units. At most 20 pass and return 24 units; 180 slashed bonds lose 270. Net loss is 276 units.",
+  "stamp": 7,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2280,
+  "parents": [
+    "dc190ce594fbac5633e02e3443ccf5833a46f73cfb34ae0f7631c583d06ae33c",
+    "df8f54c5287c8fb1b9c6bdd094a1ab3020f3541a996a236bf03dc8d36aac7da7"
+  ],
+  "ts": 1797966174,
+  "cid": "poa-mainnet-1",
+  "sig": "gs43ZDLYhREA9iXZohCbLZJS1D16LQY6EB4ZJuHWxDscuTzFKhTM7G9sabB5xGq8vdpLvB4HUQw9svzr6rAi3Be"
+}
