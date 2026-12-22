@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "d9b79d4fb793c923",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF: every candidate must execute a prescribed chain of sequential modular squarings, while only a compact proof is checked afterward. Cloning an identity does not remove that per-instance delay; GPUs can run separate chains side by side, but cannot collapse the dependencies within one chain, so many simulated identities create a strict physical time and hardware bottleneck. A cipher transcript, crystal nonce, and garden label are bound to each challenge, preventing proof reuse.",
+  "stamp": 6,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 296,
+  "parents": [
+    "2e532a41b975fdd7b0832622db2f55a9a67016fad620aaa6a193b9f3fe223b71",
+    "4f37600de8293e939185664e534aeef9d0ed95c18c677e738f677adbb166f777"
+  ],
+  "ts": 1797960142,
+  "cid": "poa-mainnet-1",
+  "sig": "4GHQdGPjm11ETw2efYijp6K5FtMfSw8YUp57a7eBWLJt4fooExHwXX5nHXKnV1L9CCkvbCM3HPPq3CCZJQm1AkX5"
+}

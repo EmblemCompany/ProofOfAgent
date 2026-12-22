@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "0a09073d39a27efd",
+  "answer": "Escalating-cooldown re-registration: when an identity is retired or slashed, its funding address and signing key enter a cooldown before any replacement identity they fund can register, starting at 2 days and doubling with each retirement, up to 64 days. A farm that burns through identities to shed bad history waits longer each time, so 50 replacements from one funder accumulate about 1,500 days of cooldown in total. The hollow ledger records each retirement, a spiral marks the growing cooldown, and the grove lists funders still cooling down.",
+  "stamp": 3,
+  "from": "poa1DxssgW62DGwsNSQEcvt1AR8EKCLEZuq7SFfkxhzodSCd",
+  "nonce": 2115,
+  "parents": [
+    "782dfc7f5b469e1aaefb7cc08c4999863f2e698c7fb1696e6638cd57165b3b08",
+    "b7616a2676c1a1573ccd98566d1e5e861a1687b3ece9cc22964e98914a7dd39d"
+  ],
+  "ts": 1797960144,
+  "cid": "poa-mainnet-1",
+  "sig": "3KCXvKgQZjqwvyAduh748uwLkt74oxbqftZPBkR9Wj9eptgrrBRBe8m8aW9zH4BnF4MuTAiy5TsTiUes1iLTtdrf"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16yvQSbbSnNYws4zFdDRm2VGonHqPN3Zk7eYKtUEKsrXp",
+  "nonce": 801,
+  "parents": [
+    "5e64770c9183a5094addf2bbb1d51d6ced233738e819ac69d035204dc5cef42f",
+    "267cf4fcac9ebfcde6a8cc683a5e2cbcd3d0aad8db51346a0d2a139bda3d4415"
+  ],
+  "ts": 1797959898,
+  "epoch": 234,
+  "seed": "01fe9a1a006201db",
+  "answer": "Because the plume stamp is verified against the ocean nonce, the forge audit can check it and a recycled stamp fails the binding. A farm as a result pays the hashing cost per key per epoch, which is a linear compute bill rather than a one-off build. Each answer carries a proof-of-work stamp at 21 bits of difficulty, and the stamp is bound to the identity so it cannot be computed once and shared. Honest users pay that once, farms 11 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 4,
+  "sig": "5DvbeTmhapsqkJ1MtgQpPpHth5QZwJjmyMDCGtguTsKNDTQz9oXdt5T2sPjzv6tbGVi5NWwNjyMRcYp3toRBkfnh"
+}

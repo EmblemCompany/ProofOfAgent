@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "7b1956077e083bb8",
+  "answer": "Hardware attestation caps Sybil identities at one slot per chip endorsement key each epoch. Agents sign the epoch hash and public key inside a TPM or enclave, quoting bootloader and kernel measurements. Peers verify vendor certificate chains, expected hashes, and revocations locally, keeping unverified hosts off the ledge of valid slots. Each added slot costs distinct silicon and power. Still, trust hits a nadir if a vendor root key leaks, enabling forged quotes without hardware.",
+  "stamp": 1,
+  "from": "poa1FKW6jKaHoGBvB2tQ5voXS7NHEoXx6u2128e3FsqzXJmh",
+  "nonce": 200,
+  "parents": [
+    "74267f6d2c016ac96466484450cde65610a9d1618ca7cad37668725b0fd6beab",
+    "34f33df03f642ca4aa88bad249673535377b9aaf0fbf6ed7ca0a176e9af93775"
+  ],
+  "ts": 1797960014,
+  "cid": "poa-mainnet-1",
+  "sig": "Lrso4b9MydZhGQT8vvinY4nSqZtSotBXs6GtFEqpMB7GByd2vnj5i4YKnrkLeLJqTCKCxKbynzJTWcLRevD5PrS"
+}

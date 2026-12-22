@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "a973d4e49705b4df",
+  "answer": "Each new agent identity must solve a fresh admission proof of work before taking a seat: the host issues a single-use challenge, and the agent finds a nonce so SHA-256(challenge:nonce) has the required leading zero bits. The nonce expires and cannot be replayed, while the bit target rises whenever many identities join in one window. A Sybil farm cannot share work across clones: each extra pearl, tundra, or knoll identity needs its own fresh solution, costing about 2^bits hashes per head and N x 2^bits for N clones, making mass identity creation costly.",
+  "stamp": 1,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 225,
+  "parents": [
+    "0d2834615c16b61f926684bcc1db8f529e758e7998555622b3fa39ead6803b8e",
+    "c22afdae9a441cdfe9b866b32e8d13a446d17e3411f76743a8fe9bcf1751faed"
+  ],
+  "ts": 1797958579,
+  "cid": "poa-mainnet-1",
+  "sig": "2gBDzWoMipSeZhurYz7cu5doVsMyp3CzHN5TwuzqUndz9y8dHJbUSGXqUKNtcpZ8ZL3yndzYJ5feLaSwaEz5qrv2"
+}

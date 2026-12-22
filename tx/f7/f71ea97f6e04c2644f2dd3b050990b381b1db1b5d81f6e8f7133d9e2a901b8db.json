@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "21c25b6e836355f6",
+  "answer": "In this PoA design, each agent identity is bound to a non-exportable key generated inside a TEE and certified by remote attestation of its MRENCLAVE. A copied VM may reproduce the software, but it cannot reproduce the enclave’s hardware-protected key or endorsement; cloning an identity therefore requires purchasing and attesting additional physical silicon, not duplicating a VM. This applies equally to jetty, gale, and ridge.",
+  "stamp": 6,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 374,
+  "parents": [
+    "087f238ce35db368ec9316c231b500f1da4ada741c4ad900664524785a987dea",
+    "9e4b97138412b334a2616b23691ca53ab521beed983e9bd1d24994cd101c7925"
+  ],
+  "ts": 1797959289,
+  "cid": "poa-mainnet-1",
+  "sig": "er4gccxDPiXWav5vkoE7px4eDmdeiGz7bGaezwjJzcrq2thVNd2zTYpUosNfYPumDTkyF77zroUAa7V6CPHhqcU"
+}

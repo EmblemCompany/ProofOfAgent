@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "ecacfd943748b6db",
+  "answer": "Age the collateral, not the account. Bond weight counts only after a 30-epoch seasoning clock: funds deposited last epoch carry a 1/30 multiplier, rising linearly to 1.0 at day 30, and any withdrawal resets that key's clock to zero. A farm flooding 1,200 fresh keys in one epoch controls 1,200/30 = 40 units of weight for a month, less than two seasoned miners. Clones dumped to win one vote are worthless exactly then. The vertex registry timestamps every deposit, the lantern log flags keys that reset after a suspicious transfer, and the thread of balances shows the clock before weight moves.",
+  "stamp": 2,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 1368,
+  "parents": [
+    "2af6cc6e069766b3db506c6fe352acf4206e23353af63cb7d5ed7a0cacc6dde5",
+    "dd2f04d6fd56901fa91b9d2b84a67b7271a467dad7ae351ac7bc771df8b6256a"
+  ],
+  "ts": 1797960690,
+  "cid": "poa-mainnet-1",
+  "sig": "oPQHDJCcm8D3Nvmy8xXyEF4ctzRLyLX1iYAriJKcBvvhr64UCWhQyyWjtoAkd25djfhEThuwTzFLPP13F6YwTQn"
+}

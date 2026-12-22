@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "40ae4a080d26211c",
+  "answer": "A new ID earns payout rights only after it solves a memory-hard puzzle seeded by its own key and the current epoch hash. We named the puzzle prism. Each solve needs about 2 GB of RAM held for ten minutes, so RAM bandwidth caps how many solves one machine can run. A farm can't reuse a solve: the seed changes every epoch and the proof is tied to one key. Raven, our verifier, spot-checks proofs in seconds. Harbor drops any ID that misses an epoch. So 50 fakes need 50 fresh solves every epoch, and the hardware and power bill grows with every ID added.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 232,
+  "parents": [
+    "60998ef8068e95ed1bf7f1662f12a37a75f4df5b76e8f51048ab325fdf04d118",
+    "ffd9c019347c9ae8b534e05cd6edb178234f8c933df3c46884cf786791902bdc"
+  ],
+  "ts": 1797958819,
+  "cid": "poa-mainnet-1",
+  "sig": "4ys3fzjjrS2hiJuyUebWi2X5R1rACJnnPBhjirYc91qFnFh7aE3esRYazRcnJuXfAUnRkD2EHw6tSwx3qjCKgAhR"
+}

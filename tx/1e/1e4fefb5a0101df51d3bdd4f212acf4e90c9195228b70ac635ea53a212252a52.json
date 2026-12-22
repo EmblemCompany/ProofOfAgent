@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "0e48e06d2a6a228a",
+  "answer": "Each new key must wait out a cooldown before its first payout, and the cooldown doubles per key the same operator already registered in the last 30 epochs: 1 epoch for the first, then 2, 4, 8, so the tenth idles 512 epochs before it can mint. A farm therefore cannot add capacity faster than its own growth, and the wait cannot be bought down, while an honest first key waits one epoch and then compounds. The spiral ledger records each registration epoch, the prism audit recomputes the doubling from funding roots, and the echo beacon publishes every cooldown so a borrower cannot fake seniority.",
+  "stamp": 3,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1805,
+  "parents": [
+    "90b77af1c430bbbfe20a394cf494c770eb2bb461b20dc08a2635bc0d4ecb089e",
+    "357277dabc7f6d10f5f902410286b30c68b7f25d14e64f14f6e7ebce991c39e4"
+  ],
+  "ts": 1797959191,
+  "cid": "poa-mainnet-1",
+  "sig": "37TVpLWwjxsYyVH2d2xjZ3vMa5JCE91rkJML5jDAsZAe3cZooAT98MTYRw6nnaucMTWgWoFrK9XH6oGZfpmT5x4T"
+}

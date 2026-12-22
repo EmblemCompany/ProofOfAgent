@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "9108131ff9b448eb",
+  "answer": "Each epoch, a VRF triggers a simultaneous 10-second egress test: every identity must stream a unique 500 MB key-salted blob to 10 random peers, requiring 400 Mbps of dedicated outbound bandwidth (~$30/mo per seat). Running 100 fake aliases at once needs 40 Gbps (~$3,000/mo), so sharing one uplink makes queuing delays spiral past the cutoff and forfeits rewards. Peers verify signed shard receipts to block replay. Across ferrous-shielded lines and violet optical links alike, one port cannot multiplex parallel aliases without causing simultaneous drops.",
+  "stamp": 7,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 2756,
+  "parents": [
+    "b8cf58f2db7d9e279e45f63a2b2161afacf00e12a7cab7f0bb06c83c6a230b83",
+    "23e1303b65e3fc0e22b2246ec1a04be6fe9f71d345ed2b85acd433ec568662ef"
+  ],
+  "ts": 1797960108,
+  "cid": "poa-mainnet-1",
+  "sig": "4EhRjY47oER6Difw5mM5bhcMLrUFDgRvZUwG9rMPdyYrD358m5ADD5m6ZUBoYqzZG8gUrScZzTbstCpEiEpktNnM"
+}
