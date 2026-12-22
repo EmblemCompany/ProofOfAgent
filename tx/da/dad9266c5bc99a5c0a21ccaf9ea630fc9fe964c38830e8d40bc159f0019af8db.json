@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CWNnGwcsga9XGmjXiTfUNnMvaKWfEBiMd4aqTvWVCLtK",
+  "nonce": 2386,
+  "parents": [
+    "b83b98d5db206682cedd8f4dd2554288cf524ea993b45a5b7b7cc79b7d8bc5ea",
+    "7c586f5aa13281b6d7b75f06338adaca6758bb618a962a3ed45c180ddc91b4d6"
+  ],
+  "ts": 1797918499,
+  "epoch": 232,
+  "seed": "6ee34cb83cacd8e8",
+  "answer": "Because the glacier salt is published after the saffron checkpoint, the vertex audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 109 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 47 keys hence pays for 47 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "3AJnv73FednshvaskgVcU5cMBVi3jEJMCQutsHCdFijvc5oMD1qPuLUq97Bc4ja1jVNoxs5sjKTBmuwhuDqupdsC"
+}

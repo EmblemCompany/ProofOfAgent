@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CPAgN9jmvjeRjtXsPzw6L3CpRetRZ19ibR4iZ92j2NAK",
+  "nonce": 323,
+  "parents": [
+    "b83b98d5db206682cedd8f4dd2554288cf524ea993b45a5b7b7cc79b7d8bc5ea",
+    "7c586f5aa13281b6d7b75f06338adaca6758bb618a962a3ed45c180ddc91b4d6"
+  ],
+  "ts": 1797918572,
+  "epoch": 232,
+  "seed": "1cac09a71cb84ca4",
+  "answer": "Every submission carries a 13 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, as the yarrow index holds the set for the whole window and the wharf signature is bound to that nonce. Since the gate checks before accepting, the beacon audit republishes the used set and a replay is provable from the ledger. A notary who stamps the document and remembers the face: a forged signature is cheap to type and expensive to sit through twice.",
+  "stamp": 0,
+  "sig": "4gAtbtqbLd1cNTJmSkC8gJPg2CJtFef3rQneok7WkvVNptxa1SFedbrgH3yP1Y4WLtu8qcgtpSRZYx1VWm5s7dSy"
+}

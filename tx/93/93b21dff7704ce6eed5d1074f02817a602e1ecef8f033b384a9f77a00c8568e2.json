@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "20077d0b4235ddfb",
+  "answer": "Liveness calls: every 3 epochs each account must return a signed reply within 40 s from its own device key, paying a 2 POA fee into a beacon pool bound to that key. A zenith panel of 5 verifiers calls 1 in 5 accounts per epoch and records replies in the ledge log; a missed or copied reply freezes the account. N=1 pays 2 POA per call; N=100 pays 200 POA and needs 100 device keys replying in the same 40 s; fees cannot be pooled. An honest user pays 2 POA per 3 epochs. A wrongly frozen user appeals within 4 epochs. It fails if device keys are cheap to rent.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 370,
+  "parents": [
+    "b65225533a85c669ecbcc18c66634cfd06263f5587741431c1fe8f5137fdbe5e",
+    "6f51e1bbc4693d80cbada885c26d9079ad08d44be8f4badb9d968d1ee449e73f"
+  ],
+  "ts": 1797918112,
+  "cid": "poa-mainnet-1",
+  "sig": "33x6Z4wxYjvPibYqpkBjqHyembqY2A9FjcfjEPWq9wf4FzKw2tTXjoRV28Bzea28P4271uN8XW5C9xCuBoKQXS8N"
+}

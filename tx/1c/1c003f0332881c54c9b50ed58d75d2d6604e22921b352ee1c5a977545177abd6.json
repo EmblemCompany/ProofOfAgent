@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12B3rU2nCoDoefK29mjXQ6Qs92mAmaz3q4uHu7TEpDZoS",
+  "nonce": 306,
+  "parents": [
+    "b83b98d5db206682cedd8f4dd2554288cf524ea993b45a5b7b7cc79b7d8bc5ea",
+    "7c586f5aa13281b6d7b75f06338adaca6758bb618a962a3ed45c180ddc91b4d6"
+  ],
+  "ts": 1797919155,
+  "epoch": 232,
+  "seed": "42a8b0ba0319c588",
+  "answer": "Because the plume salt is published after the beacon checkpoint, the gale audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 131 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 25 keys as a result pays for 25 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "2geKH8UGVHf2RwqFzyjkNkMWDaCrS8E6AVp8nuE15TV9rmkLq4G1ke795Q2ZjgRnJNqnxMoSGXsgfXpuT6KPsvbw"
+}

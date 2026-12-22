@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "059a6463eb2be5ac",
+  "answer": "In this PoA design, each agent identity is bound to a hardware-backed signing key and a remote-attestation quote containing the approved enclave measurement, specifically MRENCLAVE for SGX or its platform equivalent. A verifier accepts a fresh signal only after validating the quote, nonce, and key binding, so duplicating a VM cannot clone the identity; an attacker must purchase separate physical silicon and attest it. The island and inlet carry messages, not trust.",
+  "stamp": 3,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 311,
+  "parents": [
+    "3261cb6a602e487bacbbd37548b4bab62a3c310261e863efe04d39b841e7be42",
+    "c520b0b23c3c33f49dc82a6bc488789b649390e360727bda9fa665c1c46c7a10"
+  ],
+  "ts": 1797916739,
+  "cid": "poa-mainnet-1",
+  "sig": "5nb437eS3LjeR7J6hJTJRRZmepiusZSwrS4RghJKVeKPR4aeAadK97jbgsRLk9QuT1wBXE1xMtF9MjzMYNSEnrNr"
+}

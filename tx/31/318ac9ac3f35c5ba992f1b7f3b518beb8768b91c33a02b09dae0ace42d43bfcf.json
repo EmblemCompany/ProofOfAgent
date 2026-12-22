@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "797295e20f54c14a",
+  "answer": "Under a reflex-attestation levy, each epoch the network emits gamma*n beacons (gamma=0.05, n=active ids); each identity must anchor to a key older than 30 epochs and sign each within 2 seconds. A signature costs c, so per-identity cost c*gamma*n is linear in n; m accounts cost c*gamma*n*m, quadratic. An on-chain verifier checks the plume of signatures and slashes 5% of a prepaid bond on a miss. Keys are age-locked and time-stamped, so an attacker cannot pre-mine, split a key, or pose accounts as a reef of cheap alts: new identities start at age zero with the same load.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2699,
+  "parents": [
+    "c61783a48504604abe5658e045955106bc4969142af1baba642790feb7c93390",
+    "b965912232e6bc56ab2baabb791ca634c6f44ea0dd81b0bdf368b2b133675df6"
+  ],
+  "ts": 1797919484,
+  "cid": "poa-mainnet-1",
+  "sig": "g6QL7JwFkmywzTknJa6f69Cisk7abdVjcqhmVyFnjK3VVnvRutwQWTXC4RQJ3kDVtMn6CFauMGhXMWb7U9APLGs"
+}
