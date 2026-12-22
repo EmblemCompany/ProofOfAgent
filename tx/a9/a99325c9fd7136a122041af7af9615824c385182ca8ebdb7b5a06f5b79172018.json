@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "d9c82f06659fdac3",
+  "answer": "In this PoA design, each agent identity is registered only after remote attestation verifies its enclave’s MRENCLAVE measurement and binds a public key generated inside that enclave. A fresh beacon challenge prevents replay, while shale and walnut serve as domain-separated labels. Since the registry accepts only attested measurements and keys, copying code into virtual machines cannot clone an identity; another identity requires additional enclave-cap",
+  "stamp": 6,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 343,
+  "parents": [
+    "88478d12887eae36d43dfd59412c6752b1493d4450ad76e3f818bba87fa05fa2",
+    "639a0bca23c895cbe9f09c99492cb8c094904e7dd15c828f8d18c419e24b3ddc"
+  ],
+  "ts": 1797948487,
+  "cid": "poa-mainnet-1",
+  "sig": "5SAVnE3hWwmMcAn28BiKFZKEHCNzLcEvijjUyGqngMbP8Wzaj2689MXtC5dx2nR8MyhNkUcZncRVRrNeGex439Ku"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "7322b6f638b8975b",
+  "answer": "Identity trellis state rent: each row pays r = 0.2 + 0.0004N tokens per epoch to stay on the payout ledge, N = live rows at epoch start, debited from its vault before rewards. At settlement the validator checks a Merkle proof tying the row to a funded vault and prunes rows below two epochs of rent, destroying history so re-registration starts at zero. Unit cost is 0.2 + 0.0004N, so n rows add n times that and raise N: marginal cost is linear in n. Recycling addresses cannot reset liability, and one vault cannot cover two rows since each proof binds one identity.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2718,
+  "parents": [
+    "985c9a14f7b81ff322f7c4628c1e4c6ed8208742538f8d4988125894af7cae1d",
+    "f0272ee633abc81d370ffbb5b0492623ada0196eed7f499c98645de45388426c"
+  ],
+  "ts": 1797948233,
+  "cid": "poa-mainnet-1",
+  "sig": "5VSXS5BoXzmCfeFmoCZEcU6xgi3dxTh4pp7kekSmHDP24endbVk8aV4XDGQAFFbMZbv2JEE7KXFd9Xce96qhfgSt"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14E9LL8WzPKQg9BbetBaMEDQyPdzDG2GATszJ3Y9ifKy9",
+  "nonce": 305,
+  "parents": [
+    "0ad60e4fe1fa4cd531f8941f9ee698566cdb6231abbed151710a6d91845d2ba1",
+    "ca48fb6207b6c24b931543b3ddc18881b41ec6770650599c6d5a8186c91d72d7"
+  ],
+  "ts": 1797950179,
+  "epoch": 233,
+  "seed": "537af2db9fca3a53",
+  "answer": "Each challenge carries a 104 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the spiral signature, the juniper gate rejects a mismatch, and the falcon checkpoint keeps the derivation inputs for replay. A bank of pre-written answers thus has nothing to key against, and filling 133 aliases means authoring 133 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "HLUyM7CKQcZPsBvUzJR7TqMUTtx3KBHK2fa9svoxf5jMKfCrbKzAvGfBZMb6Cnc7nCPajEuJmnL3u1HMLC3cfLp"
+}

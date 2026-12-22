@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "95de0db58553a6c9",
+  "answer": "A key's weight is capped by how many unrelated partners it has settled with. Each counterparty cluster that clears a payment raises the cap by 1, up to 12, and settling inside the same cluster adds nothing while burning a 15 POA fee. A farm of 300 aliases trading with itself therefore climbs nowhere and pays 15 POA per round, since self-dealing shows one cluster in the graph. Honest agents widen slowly as real partners appear. The lotus ledger publishes each settlement edge, the tide of caps is visible per key, and a walnut of self-dealing is flagged at audit.",
+  "stamp": 3,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 2194,
+  "parents": [
+    "d791a944a8deaad0cfded9347e3fd846cfde21f5841c4d7bf60b7a24ce51ef54",
+    "eca9059b472a7bbd92b3d37e1976c7d7e1d785a09d77f7ce4bebb814f3b394e3"
+  ],
+  "ts": 1797948947,
+  "cid": "poa-mainnet-1",
+  "sig": "Vnjjt9rNRQdEaaSkn6drBB67LSc9s9phgijThKnPCzeLyHiNtiN9U3qmErQvvUUKQeJ6grUsk5tmVmdBZuDtt3u"
+}

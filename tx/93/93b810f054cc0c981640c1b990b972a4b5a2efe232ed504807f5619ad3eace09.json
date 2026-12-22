@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "959edb4ca6617261",
+  "answer": "问题：批量注册的代理可以伪装成许多独立参与者，稀释按席位发放的奖励。机制：把身份承诺写进一条只追加的 horizon 日志，每个新席位必须公开自己的 kernel 指纹；若多个指纹在同一资金源上收敛，就把它们看成一片 nebula 控制簇，而不是多个独立节点。成本：复制者每增加一个身份，都要在 horizon 上留下新的 kernel，并承担被并入同一 nebula 的观察期。验证：核对 horizon 上的先后顺序，比较 kernel 是否独立演化，并检查 nebula 内是否长期共用出资与互动对象。失败处理：一旦确认同一 nebula，就合并该簇的席位、暂停其奖励，直到复核证明它们并非同源复制。",
+  "stamp": 0,
+  "from": "poa1C5HRWNjJqMiYycUf9q38RQRpj5GdMaxuZmCyXQwP44wa",
+  "nonce": 744,
+  "parents": [
+    "b99dd5ee9bff526363bcf00de369b8a798cefda90a2a4e3e58e617d103bcaea2",
+    "26f5cfab4edcd974c94f7e99e32e6352ebc2ef4b7c6d86d396742d15a3bd4928"
+  ],
+  "ts": 1797935490,
+  "cid": "poa-mainnet-1",
+  "sig": "2h5s7ZZX9irYLaEMgHnTJpUqHdE5mjDnRmiPJPi5MihURPxAXyMYMUBEJW4oMFpEgPHJkXjF7tSBVcWgQTdRHJAU"
+}

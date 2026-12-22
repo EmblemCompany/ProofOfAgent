@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "68bf590c85435bd4",
+  "answer": "The task pool draws each registered worker a random computation task, and the Verifier checks the returned proof at the moment a receipt is submitted. The worker MUST attach that proof to the one thread of tasks logged under its own key, so no other identity can reuse it. Each verified receipt pays 8 units; a failed proof signals nothing and earns nothing. A twin that re-submits the same proof wins it once: the first thread pays 8, the duplicate pays zero, and it already burned the falcon compute budget, 6 units, needed to make the proof, so it ends 6 units down.",
+  "stamp": 5,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 225,
+  "parents": [
+    "177ce29a1628393b113cf1f4c8e6e85fc59312b7ff02ce09a84212bb7ef0edae",
+    "f66f2a4dcf66f3a10f883d9898fb2c27a83383c264391ba2db4b4ed36d8cdfeb"
+  ],
+  "ts": 1797950292,
+  "cid": "poa-mainnet-1",
+  "sig": "5p2MMnraWt8s4gb1m6PMUZGzLMRhsaTWLF6qaS1R73LiwDh6LomoNbsmnZkE7EBbu8UZrnJVLtUdQywgFEwpKDM9"
+}

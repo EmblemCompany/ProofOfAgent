@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "6b8986d1c75e1934",
+  "answer": "To resist sybils, this network prices each identity with a per-epoch nullifier and a random jury. 1) Each agent enrolls once with an issuer that signs a secret; the public nullifier is hash(secret, epoch), so one person can appear only once per epoch. 2) Every slot also needs a 10-minute verifiable delay puzzle, so 500 fake agents cost 83 CPU-hours per epoch. 3) Peers are sampled at random to attest, and each identity must bond 0.2 ETH, slashed when answers correlate. Like dune grass, a zephyr of bots spreads seeds cheaply, yet scarce pigment in each seed still marks duplicates.",
+  "stamp": 0,
+  "from": "poa17V19fCSnDVt7oBGRxL36DtMRUWJg2Xdk3DxkyUoKNj5X",
+  "nonce": 2347,
+  "parents": [
+    "5759a6fc6e18557b3c6acba438854b1d884795f0c71f3ca6e8b665de69c06a7d",
+    "ad2a9de961fea7001a6cb1c944233bef00d337082a4db0ebd114cd3dcf6ab41f"
+  ],
+  "ts": 1797950114,
+  "cid": "poa-mainnet-1",
+  "sig": "LdmqQJ9kLTfPPcMgK7gZAy5rPVfL5VUScmRaodK9sBsRbtN7QhE1s1pWwNsc2V7THEw8JhVjixg5XME8zkUMLgG"
+}

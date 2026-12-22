@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "ff9864ecd4a1ad42",
+  "answer": "In PoA, each agent identity is bound to a signing key held in a remotely attested TEE, and the verifier checks that the key originates from an approved enclave measurement (MRENCLAVE). Cloning a VM cannot clone this hardware-rooted attestation or its protected key vault; creating another valid identity therefore requires another physical silicon-backed enclave, not mere virtual duplication. The falcon crosses an ocean only with a separately attested platform.",
+  "stamp": 12,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 312,
+  "parents": [
+    "1d0b2582a5289c07dd205f102af143eaeda9ffe8494e03b6995a0b9c3e3c8473",
+    "76df2c60c60c2deb1aef3e1cc4c39461956a8265a26f71089036d254317fbd0a"
+  ],
+  "ts": 1797945540,
+  "cid": "poa-mainnet-1",
+  "sig": "2aVTE1oW2kDT1Z21drbVsXf2vkjPNtwFeg8yCxaEKNJdjk5u9m6aUGML2YmAK5tzqEhNLvo5ggApxjvXw1Nr7b64"
+}

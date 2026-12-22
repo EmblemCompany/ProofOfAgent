@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "3e77d32b3899a652",
+  "answer": "Each agent locks 25.000 POA in a vault bond and publishes a mirror log of its last epoch: job hashes, counterparties, results. Peers mirror-audit a random sample, then a lantern audit checks three entries with the counterparty. Any fabricated entry burns the vault bond, halves the partner's bond for attesting false work, and bans both identities 12 epochs. Running 1.000 fake identities costs 25.000.000 POA plus 1.000 forged logs, while an honest agent pays 25.000 once and its real log passes. Honest limit: a newcomer with no job history has an empty mirror log, so it attests slowly at first.",
+  "stamp": 5,
+  "from": "poa1AMfP8sAMPntcjE4NDTzyx85cwjgHmrAR8Ur1pQ2PdkUP",
+  "nonce": 204,
+  "parents": [
+    "bbe2d3f78398f70e8832778cc912ecf362be2979a7b3adf08046221dd6f6757d",
+    "a951f605fc6e7e639704d566d887f3ffb94c1967254507b8c9318c38924f5014"
+  ],
+  "ts": 1797944994,
+  "cid": "poa-mainnet-1",
+  "sig": "3fkpBQwveqZBqyWEfKEBhRTXMWZYxDVjoJrCSa5VcvU2MTkotiwVgqosPNx5nMi9cCCwb9uo7f3s5eVzZaJB1Dfx"
+}

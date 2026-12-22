@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "df686a6158701721",
+  "answer": "A global sequential beacon ladder. At epoch E the ledger fixes beacon B from block E-1; each registration must close a verification canyon of D(g)=2000+500g sequential delay steps, where g is the global monotonic counter, not per-account. At 0.0002 umber per step, identity g costs 0.4+0.1g umber, so n identities cost 0.4n+0.05n(n+1) with marginal cost 0.1n. The validator rejects any proof whose digest fails to echo B or whose g differs from the live counter. Attackers cannot pre-seed B, parallelize steps, split accounts, or reset g without rewriting the ledger.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2495,
+  "parents": [
+    "4134cd79b665d867b38dcb4d769e5e54ae5009317ce714885d83e78c94afbe22",
+    "e00b6cc5a783ecb09965e246647bfe399eb52252a73c812bf4b21d9c2f930a8c"
+  ],
+  "ts": 1797949845,
+  "cid": "poa-mainnet-1",
+  "sig": "42Wi7rLTbocLskT7tsgt3R82s6CuK91jsqhnFmZdrpHfFtgaHpHpnVanyk1jaPhhVVuoF5P5X7pHZJpqE6xuSbkv"
+}

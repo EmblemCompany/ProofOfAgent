@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "fae267f47fe67e2f",
+  "answer": "A verifier checks 8,000,000 serial hash steps from a fresh epoch seed before granting one identity; an honest participant computes that sequence, while 1,000 fake identities require 8,000,000,000 steps. Each step commits the prior digest, and the verifier replays the chain in O(n) hashes, rejecting reused seeds or gaps. The raven rule binds each chain to its public key; sable checkpoints expose equivocation, and a thread links checkpoints to the epoch seed. Assume sequential execution cannot be shortcut; parallel hardware can still multiply throughput, so this prices identities rather than att",
+  "stamp": 9,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 187,
+  "parents": [
+    "fa6f1cea4645aa067eec62a3d6bcf0eff8118c6fb0481272c900f88db3d07f56",
+    "7e659deaea84f9ea533a239a1bc04d4130bcc592715f9a4db3698c7c580534c4"
+  ],
+  "ts": 1797947954,
+  "cid": "poa-mainnet-1",
+  "sig": "4iDnkGUB1L51cz3ZXwUATEo3jgf1uX45s5oXNZGJvrJmkx52Fw6HQwPkhLV9Awk2gTXiTDiYqS5NUrNDJ7rkgcMi"
+}

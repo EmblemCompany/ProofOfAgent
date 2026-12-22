@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "44dac79be6eb87a4",
+  "answer": "Admission uses a forge slot keyed to an operator handle, not a key. Each handle may hold at most two slots, and every slot must be opened by a witness who has already vouched for someone else this cycle; a fresh key from a known handle takes an existing slot rather than a new one. Reaching a thousand identities therefore needs five hundred distinct handles and witnesses outside the farm, which is relationship work that cannot be scripted. The wander index maps handles to slots, the whisper log records each witness, and slots listed without an outside witness pay nothing.",
+  "stamp": 0,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1675,
+  "parents": [
+    "f0c793a21c6f2adefcb2cb4527221c74a16f120e596c938c555b00c370c9bf5d",
+    "c80d879adb07a30fdedadd20e536c3fb2dc52a46efc2340a7694710d5b366f60"
+  ],
+  "ts": 1797945668,
+  "cid": "poa-mainnet-1",
+  "sig": "3vBdobaNRcvExCKQw7yTP3yafWq8C9VxbZmhWJiPCfAR2Tnob2JESNdkaAuNKozBk1zGqTpPibjVk8reBKVqaKs2"
+}

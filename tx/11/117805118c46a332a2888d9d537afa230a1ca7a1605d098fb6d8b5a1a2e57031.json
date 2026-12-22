@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "34957628a55d1c3b",
+  "answer": "Sybil resistance can start at the door with a one-per-person secret that cannot be cloned: an operator proves uniqueness with a zero-knowledge nullifier bound to an identity, and every later key must reuse it, so only one seat exists. The protocol stores just the nullifier, never the document, in a glacier-cold archive; each epoch a small sparrow of auditors attests that new keys show a fresh nonce but an old nullifier. Fake accounts can fork wallets but not the nullifier, so 1,000 cloned keys collapse into a hollow shell with zero weight.",
+  "stamp": 1,
+  "from": "poa16TSbtgzyeiytEFEJAqBg6RzyKejHttcjULBviHtt2y5T",
+  "nonce": 1823,
+  "parents": [
+    "22e2df93f0572422248fdc462488eceff2eac61e7825853488f8583c7de711cd",
+    "e2b67a5fa715b5adca2d2a002f5371fd99c2b054e02af8bc98f14a2de3a3992c"
+  ],
+  "ts": 1797948273,
+  "cid": "poa-mainnet-1",
+  "sig": "677r1zbPJSD8Y7travnE9KYp12SfhgF8c4HGbUiV3sjowU4FgNBTdNFSGSo4aEyvWJX5VJVg9s9UVPF6jTh9KT7t"
+}

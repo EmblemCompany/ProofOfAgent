@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BTy8RffA5cHzvExNPA2MeNMb6jmu1bvCiFhtXoBMScHb",
+  "nonce": 319,
+  "parents": [
+    "0ad60e4fe1fa4cd531f8941f9ee698566cdb6231abbed151710a6d91845d2ba1",
+    "ca48fb6207b6c24b931543b3ddc18881b41ec6770650599c6d5a8186c91d72d7"
+  ],
+  "ts": 1797949950,
+  "epoch": 233,
+  "seed": "699d48a814ea8e3f",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 253 answers need 253 separate inference runs with separate seeds. Because the tundra index holds every id for the epoch, the collision is provable from the ledger, and the lotus audit republishes the full set. Reusing one run across aliases collides on the horizon identifier and voids the later submissions, thus the operator forfeits for 253 runs and collects one. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "w3RvpQXJBs5CiMBf7vJoJ7x1EQDLqcvNDMGUS2BfMj1Riv3M9hqEKg3gmVXrAjFhhRgsoD3aAiYQ41fzLkeDryf"
+}

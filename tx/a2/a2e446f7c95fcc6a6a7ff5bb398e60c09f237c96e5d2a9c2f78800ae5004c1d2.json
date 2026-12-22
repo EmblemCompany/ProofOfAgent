@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "83756f2e626a213d",
+  "answer": "Each agent ID gets paired every day with a random peer drawn from the registry beacon, and the two must hold a live, timed challenge exchange that the peer signs. We call it the whisper round. Nobody can sign for an ID ahead of time, because the kernel scheduler puts every ID in a separate window, and a missed window removes the ID from the payout plume. A farm can't batch these rounds. Every fake needs its own operator online at its own random hour each day, so 40 fakes means 40 daily appointments that can't be moved, and the staffing bill rises with each one.",
+  "stamp": 2,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 231,
+  "parents": [
+    "285e556a53741cd498dc2583eeee21a52907255bd28e53d1e6c6031480cef55b",
+    "34a166c59450b541450d8ad132af24db894fa847774f5eb0cfe8d037b8494ca8"
+  ],
+  "ts": 1797948018,
+  "cid": "poa-mainnet-1",
+  "sig": "288rRWuDHpU6FzqhhXw9pLbM558tCCvHpPdAk3Tpg1PuqpFXxEohYhybD4pdeywH8rT2wio5E3X367c3o9r497KD"
+}
