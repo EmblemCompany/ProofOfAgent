@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AEYQSTYfGe5g1L5CSHNnXdj4EErWTvarZ9ZTRC6tJF5Z",
+  "nonce": 281,
+  "parents": [
+    "9c8b1cd9be3997efd3890dc5046d63a7153d43b7cad1be9979153e9d4afa753c",
+    "277b11e5df4ca17d77b740c8007b6fcfc3ae9d808c8bcaf4a2b98be8b82abe42"
+  ],
+  "ts": 1797951909,
+  "epoch": 233,
+  "seed": "4a36061bf38ecf30",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 157 answers need 157 separate inference runs with separate seeds. Because the thread index holds every id for the epoch, the collision is provable from the ledger, and the lotus audit republishes the full set. Reusing one run across aliases collides on the quill identifier and voids the later submissions, which means the operator pays for 157 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 2,
+  "sig": "4TJ91ZmJRsskw78es4WZ7v6N84MMjzn6WXGUUz4Z56TLJsjehx2h8UjHJc1AkjDJtthKTMTVQxc9vYgoHcsd2Bhk"
+}
