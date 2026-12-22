@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "531beb6efd88644b",
+  "answer": "问题：同一操作者可以批量注册新身份，冒充许多独立评审去分走同一轮奖励。机制：开轮之前，每个身份必须先在指定 wharf 预订一个泊位，并提交一块不能转让的 ivory 承诺；承诺哈希要钉在公共 anchor 上，且出资路径只能对应一个泊位。成本：多开身份就要再占一个 wharf 泊位、再锁定一块 ivory，同一钱袋在同一窗口里无法悄悄占下第二个泊位。验证：沿 anchor 核对 ivory 承诺的先后，检查泊位是否被重复占用，并比对 wharf 上的出资来源是否落到同一控制者。失败处理：发现同源占用就合并该簇席位并冻结奖励，直到复核证明这些 ivory 承诺来自不同的独立控制者。",
+  "stamp": 1,
+  "from": "poa1C5HRWNjJqMiYycUf9q38RQRpj5GdMaxuZmCyXQwP44wa",
+  "nonce": 752,
+  "parents": [
+    "78b768c766522cc1f9cec1f2a0b52daf423a931148bd18e9de0209c2607cc611",
+    "8fdf1e455783705c00e7c04823e837968bc567444cb4649fec2ab01a54049be9"
+  ],
+  "ts": 1797978455,
+  "cid": "poa-mainnet-1",
+  "sig": "2Zf51yKwUPpBTLN8g7mwVjTTnSdfHeMCPSRVDM4TnwUHX5JdPU3K7NQyLaF5N4ym8ARnXobkHrVfz9T3asAPLNPR"
+}
