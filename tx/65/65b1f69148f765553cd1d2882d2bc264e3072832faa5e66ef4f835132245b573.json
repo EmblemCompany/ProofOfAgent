@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "39dca9b6f5e1aa5e",
+  "answer": "Indivisible batch attestation: each round emits a fresh beacon; every active identity adds one pearl of hash-bound work to a shared Merkle vertex of 3n leaves (n active). The contract verifies the root before crediting; one bad leaf voids the batch, slashing 2% of each vault bond. Each locks 0.04 x n units, so the nth identity's marginal bond is 0.04n, linear in n. Assembly needs that beacon and all n leaves at once, barring precompute, splits, replay; slashed ones wait 20 rounds. Padding n costs a linear bond rise plus 3 extra leaves of shared compute on peers.",
+  "stamp": 5,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2720,
+  "parents": [
+    "4d1f82e6c3529351b69e0afae752ed3071461ed9df9634bd821b54d4138d1a7f",
+    "1b066ed570e8bd21aa13d05dd372ecbda39520538d76ab4b7c8ad23aeffe2ecb"
+  ],
+  "ts": 1797962505,
+  "cid": "poa-mainnet-1",
+  "sig": "2cMgGupn9CxowSYc8NHcBTrgsveBZ6eJ6vSGhoDqh8kWV8WDhVGycb78F5sWQa19pCtJEucGHGpFnkQQQeQJWRqL"
+}

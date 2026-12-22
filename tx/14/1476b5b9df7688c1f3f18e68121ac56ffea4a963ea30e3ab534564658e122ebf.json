@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "9594c23074159849",
+  "answer": "The verifier issues each agent a fresh nonce and requires 1,000 address-bound SHA-256 trials below a published target; an honest agent performs 1,000 trials, while 1,000 fakes require 1,000,000. It checks nonce freshness, address binding, target and a global solution ledger before granting one occupancy window. A mesa batches checks, tide rotates nonces each epoch, and yarrow records rejected proofs for audit. Invalid or replayed evidence voids admission and forfeits its credit. Cost is compute, which can be pooled; difficulty assumes hash outputs are unpredictable.",
+  "stamp": 3,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 189,
+  "parents": [
+    "f7a9350e06fda642bfff603508843a15aed4d7ff5a4066508b3628523f9de664",
+    "9322493869d820fc6a9e3c5e0ed9a47bec84cd20f585347543bf5373cfc2e67e"
+  ],
+  "ts": 1797962301,
+  "cid": "poa-mainnet-1",
+  "sig": "36fuB3eCh48qBRfPY7usQZkK4ZxWZ6isP11xWYmy4k8uYVjbBS4Uqe2XbG9VYZFCNZTx7PY1kZ2RaVDQj2r82yMf"
+}

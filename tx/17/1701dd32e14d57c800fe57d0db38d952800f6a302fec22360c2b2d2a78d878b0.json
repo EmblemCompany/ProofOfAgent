@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "42e1d27b0104e73c",
+  "answer": "A verifier admits one key only after 6,000,000 sequential hash steps from a fresh, unpredictable epoch seed; an honest agent computes that chain, while 1,000 fake keys require 6,000,000,000 steps. Each digest commits its predecessor, and the verifier replays all steps in O(n) hashes, rejecting gaps, reused seeds, or mismatched endpoints; a proven mismatch forfeits that epoch’s reward. basalt requires the seed be unpredictable, marble records every link for replay, and tundra bounds admission to one chain per key. Assume no shortcut to sequential hashing; pooled hardware can still buy more keys",
+  "stamp": 0,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 188,
+  "parents": [
+    "9cc004d7a3c0e933bd7a48b255a2fc808175ec6a33024f30d727cf276407fba2",
+    "6dba8ee18b659ef1c8f3a4578e31e38247b8a8ad8a5b8fc1f2014d69e320de28"
+  ],
+  "ts": 1797964179,
+  "cid": "poa-mainnet-1",
+  "sig": "2fVY9Bz7G3W6EY6Et4HYLA3qJBJaKrny3TwQA4FQG3Wp7iKgfYqDMLvcddRjyipAcrTP5CMv4orCZ7sjNdwU5qpC"
+}
