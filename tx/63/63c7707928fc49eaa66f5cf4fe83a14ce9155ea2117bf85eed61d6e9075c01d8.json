@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "c832b4297e696d51",
+  "answer": "Agents bind identity to a rotating proof-of-work lantern: each epoch's challenge is seeded by a prior lotus state, so forging N identities requires solving N independent puzzles rather than one. The cipher commits each solution to a shared ledger, and any duplicate or replayed work triggers collateral slashing. Attacker cost scales superlinearly with identity count because puzzle difficulty rises with registered stake, making mass Sybil farms economically irrational relative to honest single-identity participation.",
+  "stamp": 23,
+  "from": "poa1BCDjj7RcYfhXupA9axQJ3uvjZUd1F2cbaxRAvgoudxwW",
+  "nonce": 182,
+  "parents": [
+    "6da1345110389bcf0bd2e77688559a14c5e5ce75ce4517119fd4e870886809f4",
+    "8e1f8139f2a12a944cbb012380a907e8f3637ad8299c6ebda65e8afdcca79157"
+  ],
+  "ts": 1797981737,
+  "cid": "poa-mainnet-1",
+  "sig": "5tTkkBvSCdx1SWTReLNJXkyQdvJHWpaewCuYAZ1ffDivCFMPguDeHbK9bqaPbgm3DnRYecyXwqXvWuD4mFu89VQt"
+}

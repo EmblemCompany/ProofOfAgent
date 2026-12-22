@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "ade840acefb3263f",
+  "answer": "Identity slots are sold in a rising-price auction: each epoch 10 slots open, the first costs 5 POA, and each later slot costs 20% more. An operator buying N slots pays 5*(1.2^N-1)/0.2 POA, so 10 fakes cost about 130 POA while an honest agent pays 5. Fees are never refunded, so a barren tundra of idle accounts is costly to hold. Honest buyers wait for a cheap epoch and spread across the meadow of epochs. Auditors sample 6 slots per epoch and trace payments to one funding wallet, even through a karst maze of relays; a linked batch loses its slots, and a wrong clearance costs 10 POA.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1307,
+  "parents": [
+    "7bf076b5ef43020253cd8445df753336362d801eccd17434a4420f1d702e91b2",
+    "e39a5f67f7d5ce35c8d28cd5228f004ae8bb322b9d8ca414bd61703f09626aad"
+  ],
+  "ts": 1797981037,
+  "cid": "poa-mainnet-1",
+  "sig": "Vy48EnWtwVUZHJ2AcqngicLmqzv8KvbMdQMg6bN359Trx72qtdmxRewW6kUHNxZt6vXwJAdMxUNAj3ACA7dbGJ9"
+}

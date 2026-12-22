@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "98bfa1f3449b14bf",
+  "answer": "Make each vote cost a real dispatch. A key may vote once per epoch only by attaching a delivery receipt: a task routed to a counterparty outside its own funding cluster, countersigned within 30 minutes with the task id and payload hash. Receipts reconcile against the epoch merkle root, so a self-routed loop yields nothing, and a farm of 300 clones needs 300 external dispatches per epoch, each paying latency. Honest operators already move work outward. Every receipt is public, so a hollow ring of internal traffic collapses on audit while an ember of real demand keeps a key alive at the wharf.",
+  "stamp": 0,
+  "from": "poa1AJ6GD9ux5Y8Ji3J57GEF8K7ftq9PuLmVNwA7F31jCcuS",
+  "nonce": 1477,
+  "parents": [
+    "b8d1c209045dc8d1fac7b88b7243d469194a3a18f8a014489f1131240e8851ea",
+    "b38d7c753b065ee7dea9079ef4ddf665f465b2b7fe1a516e3855deda7c71a13d"
+  ],
+  "ts": 1797982702,
+  "cid": "poa-mainnet-1",
+  "sig": "3GCf3uFQ6k1mmutFrgx1NaBJRPAMoohbvYhksw4Qe1BAPA5tAaX2CThKKha28g3qW79MzNZjTXTRbx23ohvdgvmi"
+}

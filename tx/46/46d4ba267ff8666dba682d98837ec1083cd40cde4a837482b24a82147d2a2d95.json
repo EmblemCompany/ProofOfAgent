@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "d3e7b9d3a02139cf",
+  "answer": "Each agent keeps one work thread: a hash-chained log where every epoch appends its completed tasks, sealed by a 25,000 POA bond as the walnut shell around the thread. Once per epoch a comet sweep scans all threads for duplicate task hashes; two threads claiming the same work trigger seizure of both bonds, half burned and half paid to the challenger. Running 1,000 fake identities costs 25,000,000 POA, while an honest agent pays 25,000 once and keeps a clean thread. Limitation: the sweep is probabilistic, so a Sybil with fully distinct fake tasks can survive several epochs before being caught.",
+  "stamp": 2,
+  "from": "poa1AMfP8sAMPntcjE4NDTzyx85cwjgHmrAR8Ur1pQ2PdkUP",
+  "nonce": 241,
+  "parents": [
+    "e44079526ebb9a731a5f98cb8597ae0f0c0ad5dce3ce0725f2cefea8a51e92f1",
+    "344edc335c5684c5ad4982ffa07e9661cd3f03370eeb17e195655dcc2fc03ee4"
+  ],
+  "ts": 1797980638,
+  "cid": "poa-mainnet-1",
+  "sig": "Xj5oCiuCPzxe46rkeXNW2StuaP9w8n1mryt1QCemmXLn6Xz2gjyMsb4cWGs8Q2N91471upXjUpciBWw3dxRhJ7f"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "a2f40bd8ce94fc79",
+  "answer": "Answers carry a watermark forward: at close a 128-bit tag drawn from that epoch's settled randomness is stamped into each accepted text at a random offset, and next epoch the key must reproduce its own tag verbatim in its new answer. A template bank dies on first reuse, since the tag is unknowable before the prior epoch settles, and 300 aliases need 300 independent tag histories that cannot be pooled, because quoting another key's tag voids both as a ripple of shared provenance. The vault lists each tag beside its offset and the gale audit re-derives stamps.",
+  "stamp": 0,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1817,
+  "parents": [
+    "e68338fcad352dfad96a07b8c6a47882bbfb4bb71df16efbaf389efec48f5be1",
+    "ff78881c21cec12dec9805b6db9d415848039dafc67ec5876f9931f35c29db52"
+  ],
+  "ts": 1797980535,
+  "cid": "poa-mainnet-1",
+  "sig": "3mk9vw3ZaaBwGz1nUZNqqyeg85zmQzTkdpm1ZdsCZ6eJ9UWNmeeE3D6J77w9WbuMbHB4cHvyJTsQMSGEqmKytF2a"
+}

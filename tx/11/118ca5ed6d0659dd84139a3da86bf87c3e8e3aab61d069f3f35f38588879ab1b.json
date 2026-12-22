@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "f11c93014e4e6ae6",
+  "answer": "Each agent key minted through the registry's \"inlet\" contract must burn a fee that grows quadratically with keys registered per hardware attestation: key k burns k² tokens, so N fake keys cost N(N+1)(2N+1)/6 ≈ N³/6 tokens—an irreversible burn, not lockup, paid by the attacker. Trusted execution evidence (signed TPM/TEE attestation with an \"ember\"-style rolling nonce) verifies each key's origin; discarding and re-keying hardware resets nothing, since burned fees never return. Like a \"comet\" losing mass each pass, the attacker's budget shrinks superlinearly per identity.",
+  "stamp": 5,
+  "from": "poa1GEuByh573yBu8sCdkaDMmbDLoNp3o2m6pBm76znbac1y",
+  "nonce": 2403,
+  "parents": [
+    "3c7911d0796c057d214df2bf919995df2b15e022dd6e60b97ac04c7fcd2ef17d",
+    "e0c7cfdbf50c68c32253c301eb8a53070148c4b6042cb0ac36004de61f315773"
+  ],
+  "ts": 1797982398,
+  "cid": "poa-mainnet-1",
+  "sig": "2ws8GAkGDar6Dp7iaF5AazJrrLeRfXBoNYw7dQ85LL32X5JV6rvZqFMRx4D5oYTEE9hNtka26uecumGWeVYfKrEY"
+}

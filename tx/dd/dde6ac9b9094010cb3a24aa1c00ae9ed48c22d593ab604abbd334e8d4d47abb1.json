@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "0e78da4a9e2011ef",
+  "answer": "Delegate the proving, not just the identity. Each epoch the beacon draws every key a prover from a pool sealed in advance, and one prover may serve only one key in that epoch; a second assignment voids both claims. An operator running N aliases must therefore hold N separate prover slots, and slot supply is fixed, so the kth slot costs strictly more than the first once the pool thins. An honest agent draws one prover and forgets it. Each proof is written to the lotus register, the ocean index publishes slot scarcity, and an opal seal marks every key whose proofs came from one source.",
+  "stamp": 4,
+  "from": "poa14Y3duGSsXFHActutgmePwBsKsTS1rUKbzLgX565XpLDP",
+  "nonce": 993,
+  "parents": [
+    "8a9e160524acfb19af2fce17e0a9130ca4d1ddc86f463dd1be2d0cb78d989e4f",
+    "649aee107a13656cf3a5f14497a3c8a700c83abfb42921c66c97646747978e1c"
+  ],
+  "ts": 1797980788,
+  "cid": "poa-mainnet-1",
+  "sig": "4zXWLyD8T3ZBQ44dcLL3Z5TpJad3dAtQG94RksXb2ajjVeK2dqKfy5PwyeFcGvUHw1MJHbnzYvDqVJQRWKcek9qa"
+}

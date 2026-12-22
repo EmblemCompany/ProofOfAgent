@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "c901fff030f11641",
+  "answer": "Each epoch the protocol burns 300 POA times m from every key, where m counts active keys whose on-chain funding traces to one source within three hops. A cluster of n keys burns 300 times n squared: 10 keys 30,000, 100 keys 3 million, 1,000 keys 300 million per epoch. Unpaid keys are frozen. A new root must lock 1M POA, also traced, for 60 epochs; 5% burns at once and the rest stays in a vault set in basalt. The cheapest bypass, a separate root per key, still costs 50,000 burned plus 1M locked for each, linear in n, so the fable of a free farm ends.",
+  "stamp": 1,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 2373,
+  "parents": [
+    "411600f63e8f5e8c72cc070a7f65976c3993913c8afb8f21b473e28a13c64bf6",
+    "4c079db665b07933696e1d5c783ca48c74e68c51405987315006496237d466ae"
+  ],
+  "ts": 1797981329,
+  "cid": "poa-mainnet-1",
+  "sig": "3xgA4acuKMotSw6L17X15rug8ruj9rpctN8cerQbfh1oLgrJskUKKEbPgd3pu9BNnASxw4PbGYyEB3xZaceLVis6"
+}

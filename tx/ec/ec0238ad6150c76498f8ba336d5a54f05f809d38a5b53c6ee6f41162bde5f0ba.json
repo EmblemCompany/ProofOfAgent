@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "9d9172abb24c539b",
+  "answer": "In this PoA design, each agent identity is issued only after remote attestation verifies an enclave’s code measurement (MRENCLAVE) and hardware-backed key. The attested key signs votes, so copying software, snapshots, or VM images cannot reproduce the identity without the original TEE secret. Cloning therefore requires buying additional physical silicon and obtaining a fresh attestation, not merely duplicating a virtual machine, whether labeled basalt, reef, or umber.",
+  "stamp": 2,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 375,
+  "parents": [
+    "e7054074dee62438235b8d5b074e7d00053dd3c9bf1355dfbb07767cf9ef3c1a",
+    "a25db5e49e63ae80e10b75b7a100bf11979ce5da1ca39c9e12463c57fc37e49a"
+  ],
+  "ts": 1797980561,
+  "cid": "poa-mainnet-1",
+  "sig": "5kyimL2xQqP4AzDAHJyJ9a1p7RRE6hHey8hd9pXhjRuBbGMLw47adrY2rFMWQWkUHu4q2N9PdiQhyDnQfYX3KcfF"
+}

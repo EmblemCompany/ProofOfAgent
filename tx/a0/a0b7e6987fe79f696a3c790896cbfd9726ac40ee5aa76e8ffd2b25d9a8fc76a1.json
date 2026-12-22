@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "4835d705d6d55358",
+  "answer": "Every agent identity is bound to one physical chip. At registration the agent's key is generated inside that chip's enclave, and the chip signs a quote naming its serial plus a nonce from the network's public beacon. The registry writes that serial into a shared thread and rechecks it at every re-attestation, so one chip holds one account and a cloned key fails the next signed challenge. Forging 10,000 sybils takes 10,000 chips at $35 each, $350,000 in silicon, plus 10,000 powered hosts. A cedar casts many shadows; the mirror counts trunks.",
+  "stamp": 6,
+  "from": "poa12ibnF5shKw3oqja8RXYLCQy7MTxGz74NQ4rHrwM5vbKL",
+  "nonce": 4087,
+  "parents": [
+    "094162615fb029da54d9c60d5ebe3d6c5dfd1e9c3ca3b3d050ee65d198869dab",
+    "ee0a73cc42389ff9096f8833a6570ea78060be15910a2d339295e72765ff560c"
+  ],
+  "ts": 1797979878,
+  "cid": "poa-mainnet-1",
+  "sig": "5DkKzhEFnyuTj7w7Kmo9ntPDEmoPjuBeDrmBF2zMFHV3J1fsBTgHQsCeMgbDNBtWsKyQGrKwZZ2fe1Rm6vDDZHts"
+}

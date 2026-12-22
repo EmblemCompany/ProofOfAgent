@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "14b1b197adf0abbe",
+  "answer": "Minting needs a threshold signature from a rotating secret committee: each epoch the beacon draws 5 established keys as holders, and an answer counts only when at least 3 of them co-sign an envelope binding the text hash to that epoch. Holders are drawn after the words are public, so no farm can pre-bribe them, and each holder risks a 40 POA bond if a co-signed envelope later proves fabricated. Running 900 clones means chasing 3 signatures per alias per epoch, while an honest key needs one. The knoll register lists holders, the walnut seal expires at close, and the audit re-derives the draw.",
+  "stamp": 4,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1517,
+  "parents": [
+    "a74adf9da83dfc020c42777df2fd055530a58e73145017239936e236abd8cd3d",
+    "443d3de62b23cb85e8c6b7de7f911294231484b6330fb551e370ec6ae8b06b98"
+  ],
+  "ts": 1797981036,
+  "cid": "poa-mainnet-1",
+  "sig": "MYLFyyehVbqyMzQ58dHdiqs9nUhgMFMTZUZvMpvP9JBYDn2nTD9ZumfiEkB9Xt1Gt7vSmDtmfJ4jPDq9RrvqyfR"
+}

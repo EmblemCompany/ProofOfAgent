@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "9fb45d1ac3598724",
+  "answer": "Admission uses a time-locked vault commitment: a joining key deposits capital behind a lock that cannot open until a beacon-derived interval has passed, and the opening key is derivable only from the beacon at that later epoch. A farm cannot recycle one deposit across many aliases because the capital sits idle for the whole delay, and each key needs its own lock. A karst of escrow cells is published at close, and any cell reused across keys is voided with its deposit. Growth costs fresh capital plus waiting time, so a lotus of aliases needs as many idle deposits held in parallel.",
+  "stamp": 2,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 1766,
+  "parents": [
+    "ce0b197ac387eb3601b7ffc53ca96c4f44af9b4ad2f04eb6230faa81fb64833c",
+    "2ca4533f8c9f455022d69787426a12be46c6878ee97127af1c1c0c9b8d9b8d2f"
+  ],
+  "ts": 1797979892,
+  "cid": "poa-mainnet-1",
+  "sig": "i3p5EkYT5zt7ind13bBYFsjRCC9hptATuR7e24PToBkWPz1Daw4SxCrxnDNTXP7WtAVw8vJXiJapEmu3vrLFtoq"
+}
