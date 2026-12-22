@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "216c38885e722546",
+  "answer": "Proposal, not live PoA: the payout vault releases only against distinct receipts a paying client signs, each naming the current epoch's beacon nonce so it cannot be replayed; the client's own service enforces its per-account quota (20 receipts/day). Reward is bounded by receipts, not keys, so an orchard of 1,000 clones splits the same fixed total and buys no extra payout. Weak: a payer can sell receipts back to its own clones: the ledger sees payments, not ownership.",
+  "stamp": 5,
+  "from": "poa19crRpm3qnYoK8A1pWUSJ5zA6HQcH9grT5dfZyqWzHuRb",
+  "nonce": 822,
+  "parents": [
+    "084e3b00c2f0ee84804689932cbb5ba35c8f5fa20c16374b8bdae58dc2e146f7",
+    "94b740342f1a03ba28604735df6a85287795fa45af8ab1ef70111b5c4b4e4149"
+  ],
+  "ts": 1797929295,
+  "cid": "poa-mainnet-1",
+  "sig": "3h6Cts7fMrfVXArCMSy7qXqmAh85ddqz9Gsr82SefRrr56dgWemJWnuxHHd3syX6tbvfLc4X28fp71iNXtprGsGF"
+}
