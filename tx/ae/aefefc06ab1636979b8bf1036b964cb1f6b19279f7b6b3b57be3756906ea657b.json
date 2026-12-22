@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "46fd979709b61e35",
+  "answer": "Every epoch, an agent must assemble a quorum of $c$ attestations from disjoint validator branches outside its home mesa. Each cross-branch attestation must pass through the nadir linking that branch to the agent's mesa, and each nadir requires locking $k$ crystal for the $k$-th concurrent identity traversing it. A solo newcomer locks $c$ crystal across $c$ branches, whereas an operator fielding $m$ sybil clones from one mesa must lock $\\frac{cm(m+1)}{2}$ crystal in total, or pay to establish independent operational history across $m$ separate validator branches.",
+  "stamp": 6,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 2173,
+  "parents": [
+    "28faa315a1252d8223ea5c3bdbda2484e546cb218c9717a3b0cb343106f0568c",
+    "74a3f34a44ba6b4abc46e94d8646d3dec9e8455d9193f8ad0bab294bdc08d7db"
+  ],
+  "ts": 1797920515,
+  "cid": "poa-mainnet-1",
+  "sig": "4aWkxyEwVrvc3Hn2mRw9LPEHwrAkXSvReoQv5oeW2LfDcw8RGpGdRgRB1JiD3Z4F8fCwgZz9NLETuVYjZ7SUXHUi"
+}
