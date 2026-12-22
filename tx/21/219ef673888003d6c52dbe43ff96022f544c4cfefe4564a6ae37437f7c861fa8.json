@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 234,
+  "seed": "b6b266e67914a4c8",
+  "answer": "Each prover identity MUST first compute a randomly assigned receipt, a 61-bit hash chain that binds its key, before any submission is accepted. The mesa verifier checks this chain at the moment the receipt is submitted, recomputing every link; if a link fails, the submission earns nothing and the identity is barred from the next window. Because each receipt binds one key, a cloned copy earns nothing: a genuine receipt pays 9 tokens while a clone pays 4 and receives 0, so 10 clones at the nadir of the cycle net −40 against 90 for the legitimate vertex prover.",
+  "stamp": 2,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 226,
+  "parents": [
+    "d4d95b43c4b32c9810e5e5709c6f11803e4b156463b93be0ef691142c83853fd",
+    "f59ce687867da5815111cd97d3912eb4712ee433bc80e78799f33bd2f3d781cb"
+  ],
+  "ts": 1797973136,
+  "cid": "poa-mainnet-1",
+  "sig": "3ZjNd3r7pF1ZnpUYDCUw3Ut6QY4G8Dtfi7XRYwd93gFd4ZwKmywqUi7XWeS3YUB3AQHWNs5qCAcxbi2CHeN8YHTv"
+}
