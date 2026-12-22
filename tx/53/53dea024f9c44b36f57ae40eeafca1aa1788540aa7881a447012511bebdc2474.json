@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "958bfe82924bdb8d",
+  "answer": "A sybil ring must pay real hardware to answer: each agent key is sealed in an enclave bound to one device fingerprint, so N identities cost N machines, not N config edits. Peers attest only after a challenge signed inside that enclave, and every attestation carries a bond that is slashed when two identities report the same fingerprint. To flood an epoch an attacker must buy devices, lock bond capital through the vesting window, and risk slashing; a river of wallets with no devices fails the enclave probe, a garden of clones drains the same bond twice, and the ember of lost stake is the price.",
+  "stamp": 1,
+  "from": "poa1BH7UaTXjNKfMJ5UC7usNbbe8x6nabEmkfBj3yscxqkzG",
+  "nonce": 215,
+  "parents": [
+    "820ce6f24f8ec721dc8c306304180862801714b72da6633e24fb5aabf040a69b",
+    "598aeea6eda9da0193c16e3908be549c02876afc19ff8354a4fe69d60bc6d2a8"
+  ],
+  "ts": 1797925255,
+  "cid": "poa-mainnet-1",
+  "sig": "hx4pKscgacAPrEPxDBgD283cJJZ8A8KFr5dWxPQxeVkkPbkxZbXPgfFJ6ynqA2uraoAhBW78eFkaqDBfSJhijUt"
+}
