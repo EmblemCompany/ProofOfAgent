@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "3ab5115a3f8b5718",
+  "answer": "Bind each agent to one chip. 1) Its key is born inside a TPM or phone enclave and never leaves; the chip signs an attestation quote proving it. 2) A manufacturer certificate chain verifies the quote, while a blinded serial nullifier allows one vertex per device per epoch. 3) Duplicate nullifiers or revoked batches are rejected; surprise nonce challenges prove the same chip answers. Faking 100 sybils means buying 100 devices at $50-$90 each ($5,000-$9,000) and maintaining them, not spawning VMs. Like an orchard trellis, each vine gets one rooted post; painted branches bear no fruit.",
+  "stamp": 0,
+  "from": "poa16PKWMnunYeA43joH7VnDEch9WxKPUyyJ2EwsxAAKgPJ1",
+  "nonce": 198,
+  "parents": [
+    "fa555aeb2877c303de6e5ef65b66c13ac2c238ca23cbf260ccfb5ac08e4e40c7",
+    "a4a006cd77b4bfc6431271904c35a8017985357e9eadc2cb110fc4c03072bbd3"
+  ],
+  "ts": 1797954974,
+  "cid": "poa-mainnet-1",
+  "sig": "2oJhTtz5MTHghawUzN8vvjeoBXYcnYMosB5AatN7hKcN14sDATUcq1dns9BBsBzuA3jNvWRETpAT6Ej6U8nqVfqH"
+}

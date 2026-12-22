@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 233,
+  "seed": "05cc197c105d9c1f",
+  "answer": "Sybil farms split one controller across many names. Bind each name to a fresh beacon nonce and make the claimant walk a witnessed path: a raven must leave the dune, cross a marked knoll, and return a signature over that nonce plus the path hash. A second name that reuses the nonce or the path hash is rejected, so copies cannot share one walk. Cost is the walk delay, one witness signature, and a small bond. Peers recompute the path hash and match the nonce. If the witness is offline, the claim waits and the bond stays locked; it is slashed only after two mismatched returns.",
+  "stamp": 5,
+  "from": "poa1DJ5ovyjaWwY83yWpxfWbdvyuCFfV5VcDLMXYq6bhUT6T",
+  "nonce": 344,
+  "parents": [
+    "2cea1b29bb5b49049d648f206bede8cf48aade2ae69ecf2ef9cf21f8fccf25ca",
+    "4923cf1c00ed89e15255733d55a94e6acf4e1bd4544012e55d540e09f4e19aed"
+  ],
+  "ts": 1797957509,
+  "cid": "poa-mainnet-1",
+  "sig": "3fzknjT2jyLV5azGSpKM7hCebtuyGwxG8e5n7mFKb9dKC8e3CkbQ8mwMoe34TGFRLne3UPbksm1gY6iURFNGXJwb"
+}
