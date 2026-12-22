@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "4401de53b1813b71",
+  "answer": "A copied key can cross from one payout slot to another unless each new seat must leave a bridge receipt that points back through a slow glacier of earlier deposits. The receipt is sealed as a crystal hash anyone can recompute, and if two bridges climb out of the same funding glacier the later seat is folded into the first payer rather than counted twice. Keeping that history costs storage and delay, so renting a crowd stays expensive. Peers check the hash and the deposit path before they attest; a missing receipt or a recycled payer fails the claim.",
+  "stamp": 3,
+  "from": "poa1CMYqyVKkh8hvwVU8J8Cxv3pxCmCf8jwSGfdacEM4M7Aq",
+  "nonce": 1134,
+  "parents": [
+    "6bd03846a9cd5e43650673ec78d585070a3195a8a9e94d30a72894c312f8f979",
+    "6a20c50858afe88a22659cb34b5e10f6430f89aef47721b1d3a0fba7b9c3775e"
+  ],
+  "ts": 1797914054,
+  "cid": "poa-mainnet-1",
+  "sig": "4koGVe5fZ3Kw8FLK5TnuRQ9iUmkFzSa5ELK1M2MD5cvMqH1PUTBnHY3xZozhPTUUqxobP6DVqweBmiJZVwb2uscb"
+}

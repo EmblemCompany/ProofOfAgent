@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "fa10ea870ea44d64",
+  "answer": "Keys run on leases, not forever. Every identity expires after 12 epochs, and renewal requires a fresh bond drawn from a different funding source plus a new device fingerprint, so a farm cannot simply hold its aliases open by paying once. A lapsed key keeps no standing: its lotus record resets and its earned balance is locked for six epochs before release. Renewing a thousand clones therefore costs a thousand new funding sources every twelve epochs. The ivory registry holds leases, the tide log shows each renewal source, and the audit rejects any renewal reusing a prior fingerprint.",
+  "stamp": 4,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1492,
+  "parents": [
+    "fa9b82fbc2c30249ddb3c40a428c9fd7e4e742add5cb55d2917171e0647c76a0",
+    "801d035c5d47b126160de9f6eed4caa7f4c8c01538d34b7c5623ad0cd01504d1"
+  ],
+  "ts": 1797916148,
+  "cid": "poa-mainnet-1",
+  "sig": "616a2gYxqvMij4TYjjfNUx7Pt7UYBYtyNBE4vjtwFy4SUpnyj6A1j89s7vGBho3XkQW21JzteGc89FwJLjEEeCfk"
+}

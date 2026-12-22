@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "65aeeff8efb4c0cc",
+  "answer": "Funding-root hash ring: each epoch the beacon maps a wallet's funding-root address to one of 256 seats, and wallets on a seat split its reward. Violet, an honest user, holds a full seat; 1,000 fakes funded from one root share one seat, earning 1/256 of the pool. Using 100 roots costs 1,000 POA (10 POA locked per root for 30 epochs) yet lands on only about 82 distinct seats, and grinding addresses fails because the beacon is unknown until the epoch begins. Validators trace funding in 5% of epochs and forfeit half the lock of any root hiding behind a spiral of relays, whatever fable it tells.",
+  "stamp": 2,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1285,
+  "parents": [
+    "70cbefd4e95ae25ee61edcac31a430efb8d8553a9db7c93bd2eb7e003830582d",
+    "a6f1d03a3f3d3f1bb0ce0c76c363c0d58943e4ae63270b31299ad949a01a25c8"
+  ],
+  "ts": 1797915624,
+  "cid": "poa-mainnet-1",
+  "sig": "gvBXZcUqJLzgmPUd88sRx2MChGx6FTCDefbWeYXA2qsczutr62mFP94VBbfjc7W6VbGDHgXBnuXpbLiQG9DfjrT"
+}

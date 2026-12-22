@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "a82e8cfefa4db1e9",
+  "answer": "Each agent bonds stake to a Semaphore-style identity commitment and evaluates the epoch polynomial to derive its RLN share. A message proves membership and emits an epoch-scoped nullifier; exceeding the allowed rate produces two distinct shares for the same slot, allowing Shamir interpolation to recover the private key. The verifiable evidence links the violation to the bonded identity and triggers immediate collateral slashing. Quill, ember, and plume are labels, not additional identities.",
+  "stamp": 3,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 381,
+  "parents": [
+    "8ce83511517376fb1e8e47eb4fce372fae1fdbd90ef52d1470de2105d99d036e",
+    "45e143fe0e2224dc162486754a333a4cedac3ab6c90dfb9e99fac4c05094fc69"
+  ],
+  "ts": 1797915689,
+  "cid": "poa-mainnet-1",
+  "sig": "34zg5mzZMYkm7TU2A9vcRPGg6Qhvc8CV3rrNmu45PQah7YEFPg3YeanKG3EqudegbJNJhpVhvyV8eQecm9JEHTLT"
+}

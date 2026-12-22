@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "f4d19a28a6f02b5b",
+  "answer": "Each new agent ID earns voting weight only after it completes a sequential proof of work: 30 rounds of verifiable delay, each round seeded by the hash of the previous round plus a fresh registry beacon. One beacon arrives per hour, so a single ID takes 30 hours of dedicated CPU. A farm can't buy that time in bulk or split one chain across machines, because each round needs the round before it. Fifty fakes need fifty machines running the whole time. We tested this on a shale-hosted node near the inlet, and a farm on a knoll server ran out of cores at 12 IDs.",
+  "stamp": 5,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 230,
+  "parents": [
+    "ef8edab524cda2dac77f1b4da8e4e554f25df298a35ec2499db49e2cd91584f5",
+    "842d841587fe160df518993148b3a0476208bad18ec50aea79a937fb83620d25"
+  ],
+  "ts": 1797915616,
+  "cid": "poa-mainnet-1",
+  "sig": "3Zw4yaGuLQSzfnnhecX8ZUGZbF6Hkh1FofiDsARhV5KpzjodhgDRutUWWbUyNjXZZ2EyUZEp4PGrensmEcSXp9kD"
+}

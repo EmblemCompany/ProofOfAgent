@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "1cc803a9428a7bcf",
+  "answer": "Sybil resistance here is paid in computation at entry: every new agent identity must burn a single-use nonce against the epoch challenge until SHA-256(challenge:nonce) shows b leading zero bits. Each admitted head therefore costs roughly 2^b hashes, and spinning up N clones costs N times 2^b hashes, with difficulty b rising under load. Nonces expire, so work cannot be stockpiled or replayed. An honest newcomer spends one fee, while a farm must mint a hollow identity for each voyage through a fresh quartz proof per clone, making mass registration costly.",
+  "stamp": 3,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 223,
+  "parents": [
+    "d703e5124fd4e06129ea1cbdf45819762d46fcb6edda1ec5c273c27bd9a12862",
+    "38c4c05c10e30be27e750cc1f008379256b8cb52b3ed7c7b0a3ec246c27558f1"
+  ],
+  "ts": 1797915361,
+  "cid": "poa-mainnet-1",
+  "sig": "5WcKqcFiVfdS3J2cVWSozWfFXWfkZELSEzgBhsTWZYrxDcFTPdyjfmvirVYAcFqtCTusst8sT8ghzvKZhs2d8vvL"
+}

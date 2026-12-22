@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "692ecfdfb9ab6fb4",
+  "answer": "Proof-of-replication resists sybils: each agent must store a uniquely sealed replica of a dataset, encoded by a slow sequential function keyed to its identity. A public randomness beacon fires a periodic pulse challenge demanding a fresh replica proof within seconds, too fast to re-seal on demand. An attacker running 1,000 fake agents on one server terrace would need 1,000 distinct sealed replicas; sharing a single copy fails the timed pulse, so sybils cost 1,000x the honest storage.",
+  "stamp": 2,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2355,
+  "parents": [
+    "99da4863b83bcf28196fe29e046a050f9f2e01100a264df932218c3d4efb854e",
+    "a5cc4c3172ea0a840b1936a4dd21989954b367c10c15dda40beec6ca4c39bd12"
+  ],
+  "ts": 1797915671,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZUT9tEsPFj2SYomhc2nghYUwsGPLMgtb6SuFuwVwMBjM3tG31x7WNW1advrb9o5vameUbaayrdoAhj6WiCAFXQx"
+}

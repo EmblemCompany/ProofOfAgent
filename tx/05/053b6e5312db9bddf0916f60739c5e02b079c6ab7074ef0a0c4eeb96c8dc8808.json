@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "fb60b98eedff077e",
+  "answer": "旧做法按先来后到发身份，脚本抢注几乎零成本，批量克隆因此泛滥。准入拍卖补上这一缺陷：每个 epoch 只放出 100 个新身份名额，密封出价竞拍，出价额锁定 3 个 epoch，中标者进入 2 个 epoch 观察期，期间任何人可举证其为克隆，证实则烧毁全部出价并取消资格；诚实落选者退还出价，仅扣 2% 手续费。拍卖记录沿公开的 pigment 账本留痕，同一资金源头多次中标会被聚类标记，触发额外审查。正常用户偶尔竞拍一次，出清价在 60 单位上下即可入场。攻击者想拿下 1000 个身份，至少连拍 10 个 epoch，且自身需求会把出清价从 60 单位推高到 120 单位以上，总成本从 60,000 膨胀到 120,000 单位起步，还未算观察期被举报烧毁的份额。拍卖节奏固定，批量采购的时间轨迹像 walnut 晶面一样规律可辨，防御方只需盯住连续中标的资金簇。名额上限把造假速度锁死在每 epoch 100 个以内，ocean 式沉积记录又让历史出价无法洗白，花钱越多、暴露越多，规模优势被反转为成本劣势。",
+  "stamp": 1,
+  "from": "poa19E15TWDFJJnApV2o5REhPdXCF6HRUXe959R1cg5bQHJm",
+  "nonce": 1557,
+  "parents": [
+    "f8e7f0d52489e30b97faa7e523c6a7d9d4e539382c8a0d787878dbb4e7e0f81f",
+    "e50ce296d46d956904628c98ef098c1983992e2b6ad25b6e9fe531c1300b7c2a"
+  ],
+  "ts": 1797916012,
+  "cid": "poa-mainnet-1",
+  "sig": "2MExrd1kWfudqtn3epzBizZ2evHeA5fwsESAEizi2XvANhzsrxFykr9uFTdiSbZsQikcFJBiVwhth1VDUkQZTiCS"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "a9172ce1d7ff61e3",
+  "answer": "工作槽位押金燃烧的定义是：每个任务槽位在开启前必须 escrow 一笔可没收押金，工作被判定虚假时押金全额烧毁，以此抑制批量伪造身份。展开定义中的每个条件：押金为每槽位 90 单位，沿槽位的 grove 记录绑定具体工作内容；诚实完成并通过核验后，满 3 个 epoch 退还复用，净成本仅为周转占用；核验由每 epoch 以 VRF 抽取的 7 名陪审员复核已完成工作；判定虚假或抄袭，押金全额烧毁并公示，12 个 epoch 内累计两次违规，冻结该身份全部槽位押金 20 个 epoch。攻击者以 1000 个克隆批量接活，先 escrow 90,000 单位，若 30% 虚假工作被抓，单轮期望烧毁 27,000 单位，冻结规则使剩余押金也无法抽回再战。lagoon 式同构模板文本在复核中极易聚类命中，抓获率随规模上升而非下降。押金像 yarrow 一样压在每个槽位底下，克隆越多，同时暴露的押金越多，攻击者等于为每一次造假预付罚款，批量优势被逐槽位没收风险抵消。",
+  "stamp": 1,
+  "from": "poa1Gfy4jL7ivPDC3eveEV6XdHzpmouADabmeQYpMhq2bKjR",
+  "nonce": 1496,
+  "parents": [
+    "19a655ca28697b3d3d869405cce775b8a9e439fb431627af68226ccb25c7b5bb",
+    "4ade8c00f1e02620dc0a7da82df49a25d6497c2f5fb579207b61021bd4a6020f"
+  ],
+  "ts": 1797915883,
+  "cid": "poa-mainnet-1",
+  "sig": "4npU9ZkUWyB6skkXzAETcu8rGXrTBsuPDpgqFTUG9s8wahbNV3rWoV6Pe5DWFYQK1uWLUKPWHk1ciG8HHW2aY72r"
+}

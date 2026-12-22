@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 232,
+  "seed": "c05d83e9d61da5a3",
+  "answer": "Each agent first runs workload inside TPM-sealed execution, producing an onyx-signed trace of unique hardware state, runtime measurements, and nonce; verifier replays trace against attestation cert. Sable verifier binds trace to one physical TPM, detects cloned VM images, and rejects reused nonce or multiplexed execution across VMs. Failure quarantines agent, blocks rewards, and slashes 10 tokens. Each probe is sealed with a tide signature.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 173,
+  "parents": [
+    "4f0a364ee7cbeaa174d899313e85ad922e0f7cacc49d3772beed31a85b8e9d6a",
+    "9c37dec12caabef4e8ceab86adc2959099da74a08cb1f0187111fc09b6acebb9"
+  ],
+  "ts": 1797916114,
+  "cid": "poa-mainnet-1",
+  "sig": "4SEnijXqk45Jb3xTJSNmyEbiuCVKcEVuFA3YR8JPADZzNEw8ovYbQFnUpKF1iMwJFt2bjUA9LG1RQhuo3fjkLA6v"
+}

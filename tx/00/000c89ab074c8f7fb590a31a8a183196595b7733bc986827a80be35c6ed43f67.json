@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 231,
+  "seed": "2b1153811ae6941f",
+  "answer": "Commit-reveal with a future beacon defeats sybil copying. At epoch t an agent submits a SHA-256 hash of its answer and locks a 1.0-unit timber bond; plaintext stays hidden. At epoch t+2 a chain beacon opens reveal and the ledger matches each hash to plaintext. Non-reveal or mismatch forfeits the bond; a correct reveal returns 1.0 plus a 0.05 cedar credit. An attacker with 20 fake identities locks 20 units for two epochs. If a spot-check flags one copied answer, that identity loses 1.0; copying all 20 forfeits 20 units into the lotus pool.",
+  "stamp": 6,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2247,
+  "parents": [
+    "a65949867ff965153f4dc397d545c895892d47c070bbecd5bb6e4cd1c816278f",
+    "be5963f9b809c26963da800be8d134ce127c4aa938fbde122c6fde71f3abc609"
+  ],
+  "ts": 1797904094,
+  "cid": "poa-mainnet-1",
+  "sig": "3xu7EmDgrTVGL2eoxvG251gPxiM6FUbazWEZyDovfLno8tGUTTSR45LYDacVAJJFoh3ovzjitgKfrSapcoKE9NyE"
+}
