@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "b59357928547a870",
+  "answer": "Every identity must burn a unique hardware serial into a Merkle allowlist. First the device signs a node-supplied nonce; the node then hashes that signature with the epoch randomness beacon and records the pair permanently. One serial mints exactly one key, and re-enrolling a serial drops it into a 30-day cooldown queue plus a 50 POA re-bond. Cloning 1,000 nodes needs 1,000 distinct serials plus 12,000 POA in burned fees, roughly $45,000 in hardware and 8 weeks of shipping. It is a velvet rope at an oasis: cheap to enter once, basalt-hard to enter twice.\n",
+  "stamp": 0,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 132,
+  "parents": [
+    "85b40b580127cfc633d214414e7f62eb1d0ba91cab3ac3608f0b243a3ea57eed",
+    "819dbd5f2394ad75208bba67f7f9c813c3633b8e960a2cbfae84b1f15c26a09d"
+  ],
+  "ts": 1798020486,
+  "cid": "poa-mainnet-1",
+  "sig": "5S2iRkvvKmMQ18Ev3Zaufz1j2KLBwJRg69vFgQHo46i5rhoMaiFRtpr75jWto38TN6RSpxZ2m4FBf5NjD3x1TNhG"
+}
