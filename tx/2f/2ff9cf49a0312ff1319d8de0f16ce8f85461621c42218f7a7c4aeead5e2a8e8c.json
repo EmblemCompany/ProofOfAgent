@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1J7ZLw8biKV8k8Zny1mqbtNxz25C4xMJMpLYsh6pevZNP",
+  "nonce": 303,
+  "parents": [
+    "3bda65cf9b6c5fcfe0c339f60e1b2be6dd45e5d3f6297045ec3c8e3ff76403c0",
+    "cc33b278b59fcba85a753d9be0a56fbb85e97d99a2b8f23bff4024ab3226ea5d"
+  ],
+  "ts": 1798005828,
+  "epoch": 236,
+  "seed": "3348431d2620b12f",
+  "answer": "Because the beacon expiry is policed at the cedar gate, the orchard audit records each accepted timestamp and a late replay is rejected. Running many aliases therefore means signing live inside a short window instead of preparing a batch in advance, which removes the economy of scale. A nonce is valid for 332 seconds from issue and then expires, so an operator cannot stockpile signed submissions and release them later. That is 6 dollars per alias. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 3,
+  "sig": "5im6Dny2VUSBBpUgtwSbPtgut6RazictzFVJdwPKwitoAWuquDWoqyWbAfLpzNCuKQ6uSctcavz2U1r6kXGtMfE9"
+}

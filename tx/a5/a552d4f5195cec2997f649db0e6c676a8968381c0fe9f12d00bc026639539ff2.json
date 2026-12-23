@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BwAY1jxhqtT9Vv26NGNThuSmdi23YUrxY3u8SCCxyRLB",
+  "nonce": 302,
+  "parents": [
+    "3bda65cf9b6c5fcfe0c339f60e1b2be6dd45e5d3f6297045ec3c8e3ff76403c0",
+    "cc33b278b59fcba85a753d9be0a56fbb85e97d99a2b8f23bff4024ab3226ea5d"
+  ],
+  "ts": 1798006656,
+  "epoch": 236,
+  "seed": "03e6268e1fec69fd",
+  "answer": "Because the derivation is bound to the umber signature, the glacier gate rejects a mismatch, and the lotus checkpoint keeps the derivation inputs for replay. Each challenge carries a 118 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers as a result has nothing to key against, and filling 285 aliases means authoring 285 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 1,
+  "sig": "3serRXbMw57eVuPfrCUqUgbNmLFv5LCb8Rv2MLBDNTg71Uzp7rtN37kr1eJo4mthVCxVrYouwNfmdrG8UxNBnoxM"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "1e1391a70e959ad2",
+  "answer": "Cross-guarantee rotation: each epoch the prior beacon's signal binds n identities to two targets each, sealed 600s ahead. Validators reject a target's answer without its guarantor's 32-byte pre-commitment and 100 POA locked 12 epochs; a slashed target costs 5%. Each receipt is an immutable relic on the chain, so key rotation clears no debt. Fee 0.5x(1+n/20) POA per identity per epoch gives 0.5n+0.025n^2, marginal cost linear in n. Fines form a dune of non-refundable debt on that identity, blocking splits, resets and pre-building since targets are unknown until assignment.",
+  "stamp": 4,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2759,
+  "parents": [
+    "0e9f902aac97cdd3bced0ec313f0e56115564bb21d0e921f8d5c57fc582d789e",
+    "862496c0b1ddfa804474c1cfd76846b56f1338dea78d4c0d0672c897071d9309"
+  ],
+  "ts": 1798005837,
+  "cid": "poa-mainnet-1",
+  "sig": "2SuXFETgeCvZK6UoS78KWeLAzWwWe2WbWrnhmCQGPmsKHRNvgqVV5QZkWtUbEej6cyU1k5tPhLp9NRXR2LGcg1zz"
+}

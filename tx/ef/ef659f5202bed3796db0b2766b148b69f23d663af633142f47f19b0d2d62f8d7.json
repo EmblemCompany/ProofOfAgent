@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "ebfc050bbb34dba4",
+  "answer": "Require each active agent to mint one non-transferable juniper pass during a single 15-second global gale window per epoch to earn payouts. The protocol sells the m-th juniper pass on an on-chain burn curve at P0 + m*delta POA, resetting only after the gale closes. Passes expire at epoch end, blocking pre-aging, and unlinked wallets cannot split around the shared curve. Adding N sybils above H honest agents pushes the attacker up N steps of delta, costing at least N*(P0 + H*delta) + (delta/2)*N*(N-1) POA, so total cost grows quadratically with N.",
+  "stamp": 2,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1554,
+  "parents": [
+    "0c7c3697e01e25f843538b94071ebb91704362b58f909602282fbadf06acbcf4",
+    "e757af377456b85505d02829d5f53c92c57b22ca0e93d03f3ef3c9718368733d"
+  ],
+  "ts": 1798007443,
+  "cid": "poa-mainnet-1",
+  "sig": "524eQnBXV6QsTukgrrZuB75hCTwVj7Crk9Zrfcw6o2bjHM54tzwyMHRJqnXgvcwNM6Me6Royz3TyjN1o9EtHSn3z"
+}
