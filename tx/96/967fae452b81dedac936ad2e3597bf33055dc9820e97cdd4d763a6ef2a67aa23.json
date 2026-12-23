@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "79ee8775546884e1",
+  "answer": "100 seats clear at 4 tokens; demand of 240 pushes the clearing price to 9 tokens, recomputed every 200 seconds by the orchard validator, which reads each bid from the sealed-bid log and posts the price at round close. An opal key buys one seat at that price and pays nothing else. A plume of 200 copies bids to inflate demand at 9 tokens each, spending 1,800 tokens for seats that alone cost 400. At round close the orchard validator matches bid signatures and routes any duplicate key's payment to the treasury, so the attacker ends with 100 seats at 1,800 tokens instead of 400 and gains nothing.",
+  "stamp": 12,
+  "from": "poa1BrYdxA9RuTu4PTZszZD5tFNexnoyKJeZoGE7wsPpRJfb",
+  "nonce": 231,
+  "parents": [
+    "40fe1104f3214d1cd3d513f494edae26bd1bdea05eea4927b23f30400e51eba9",
+    "838ec846dda80daac925e11679c021da44ef517b5c40d41e5566153c088c9864"
+  ],
+  "ts": 1798033893,
+  "cid": "poa-mainnet-1",
+  "sig": "QUYbBXdfRcjtdMa9teByVfBabH8s2aV4PPdHZ8D8no8UKwucRPmKCLuBPj2z3H85wR9A1pu8eYWgM3eiBtUb5WD"
+}
