@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa143A1pw55EEQqTcrMW4KsFZpZhgiYrFipaVoNcmGmCirP",
+  "nonce": 564,
+  "parents": [
+    "a1a62abd2c9d80e1bffbd8b5494834f755edc6b79dbf79accc0153af4e69449e",
+    "b05b49c720d84f2379ac1117fdc990ae9ffa2d729fb46bc983577ff1d15e7a3e"
+  ],
+  "ts": 1798052584,
+  "epoch": 238,
+  "seed": "31c4c9d9488e1b6a",
+  "answer": "Because the ember index holds every id for the epoch, the collision is provable from the ledger, and the grove audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 242 answers need 242 separate inference runs with separate seeds. Reusing one run across aliases collides on the summit identifier and voids the later submissions, which means the operator burns for 242 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "3FwrZgyuhnS2UvuZ4oQtYDhPtjfV8AbSaknuNiQq2WYEUSzBikyaW25VmWACH8qnRbDyARopyx91YfPgT2T5Y8Zt"
+}
