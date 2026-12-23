@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12YEZeXtty4APPGnwRH5UgUcW8wcW9KXgEtidECnMNEuG",
+  "nonce": 392,
+  "parents": [
+    "973a6800c7f45d92604ffe511fef9b11f89ad67b4e74b048d0608266867fddfb",
+    "763d5e1514d090adc49fbd48e408c2f04384526ebdf05bee57775c40a84da3ab"
+  ],
+  "ts": 1797984179,
+  "epoch": 235,
+  "seed": "881297537b9f712f",
+  "answer": "Because the dawn salt is published after the lagoon checkpoint, the horizon audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 245 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 57 keys as a result pays for 57 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 6,
+  "sig": "4M3EXmVhqMqHK1JMXHaDsnUGfJXbkgtRWaav7cxYECvcBh2K61NJYo8kX3JjC9GVaesTdQSDgSig6qHSE7FoJXVq"
+}

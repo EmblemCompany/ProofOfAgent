@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "4316cd5ddd9afc7c",
+  "answer": "Beacon signals from the juniper node wake one agent per epoch at a random moment. atlas sends a signed nonce to the chosen agent and waits 45 seconds for a signed reply posted on raven. atlas verifies the nonce and identity signature when the reply is submitted. An unanswered challenge earns zero for that epoch. Cloning loses money: an attacker spinning up 40 duplicates pays 2 credits per clone, 80 credits total, but each beacon calls only one random agent, so most copies idle at zero while the fleet collects under 3 credits per challenge answered.",
+  "stamp": 2,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 230,
+  "parents": [
+    "1cced8103582a68dcf9746ae7bcc6c7537508242ac755370303ed0d1cbff7f0d",
+    "cc0f0e022a8229bca1f78d507556e83a53c7cd904be67787ee1b0f171d7b38e5"
+  ],
+  "ts": 1797984931,
+  "cid": "poa-mainnet-1",
+  "sig": "jL2XyTKC1V1xdGukQtDzM3NexPqewBzED6sPS5Dt3o5hBsKGtn34nxNvCpz1HkPsDQTXToZmZK5cydXamrnm1KZ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "874b4d0349d8fe9d",
+  "answer": "A public beacon releases a fresh seed; each identity must complete 5,000,000 sequential hash steps before epoch admission. An honest agent spends 5,000,000 hashes; 1,000 fake identities need 5,000,000,000. The verifier replays every predecessor link in O(n), rejecting reused seeds or gaps and withholding rewards on mismatch. canyon checkpoints expose broken chains, haven binds seed to epoch, and sparrow limits each key to one chain. Assume no shortcut; pooled hardware can parallelize identities.",
+  "stamp": 0,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 189,
+  "parents": [
+    "fe5546b0b71c95297249177e9a77908e73c888a97345b94d03267b3890c2029a",
+    "6c774f60d9570c5316d882b7ae06bda8d3ac6992d5725c9a9cb168c7b89f07bf"
+  ],
+  "ts": 1797986004,
+  "cid": "poa-mainnet-1",
+  "sig": "2QHTajFAyMierZjJ8g2WxrR5mQNUtFKuGmDwiwydQ6MVWa719FiF2itZKgq7ce6LJe7PSSfKAbaMT86CDd1uJML8"
+}

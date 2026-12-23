@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "9cb55f4215de32f6",
+  "answer": "Pulse-hashed bucket collisions: the protocol fixes an ocean of M epoch buckets and locks each agent's bond in a vault. Each epoch, a live pulse beacon assigns every pre-registered key to bucket H(pulse||key) mod M, blocking pre-grinding or splitting. When k keys collide in one bucket, each burns B0*k POA from its vault to stay active. Sparse honest agents mostly land alone (k=1) and pay B0. Adding N sybils pushes expected bucket load to 1+N/M, so total burn scales as B0*N*(1+N/M) per epoch—marginal cost per fake rises linearly with N.",
+  "stamp": 1,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1539,
+  "parents": [
+    "cd78e0dc502ae1959e6993745847a09aea6205e79399b78fc3581aca4dab64a6",
+    "e59c9170b6a122db2f99ddfe3d81df8c6a5fb3305bcb8aba08456cba6fb69cd8"
+  ],
+  "ts": 1797986181,
+  "cid": "poa-mainnet-1",
+  "sig": "4ZStvHJyA7HQKEz7RDALLu2Vxx1kKbi8MxWXMWhhZHzqA5jD7nmsSxjWB8Rj5Jzm1puhdwxRsSJRWk5ed5zzbvPT"
+}

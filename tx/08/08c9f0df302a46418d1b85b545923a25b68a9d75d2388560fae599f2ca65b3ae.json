@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EjbE3Jus8gRBdrah6AXPAFvitKy6dYepyc2i7ih2E6H",
+  "nonce": 615,
+  "parents": [
+    "973a6800c7f45d92604ffe511fef9b11f89ad67b4e74b048d0608266867fddfb",
+    "763d5e1514d090adc49fbd48e408c2f04384526ebdf05bee57775c40a84da3ab"
+  ],
+  "ts": 1797984118,
+  "epoch": 235,
+  "seed": "f6374040841fcf44",
+  "answer": "Every transaction carries a minimum fee of 32 units that is burned, and the fee is charged per signature rather than per batch. The lotus debit happens at intake, kernel totals the burned amount, and oasis anchors the receipt so the burn is independently checkable. A farm hence forfeits the burn once for each alias on every epoch it wants to keep alive, which is a recurring cost with no refund path. The bill scales 32 fold, not the vote. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "P57WWDHnxtYdPrRFHkQLZQEyLZm8zZF8Tn9JgEaYrzUha8c4bKcgUUcTD2nTmkyHnWq3NJ5iHvvdjkcdqpnp3hh"
+}
