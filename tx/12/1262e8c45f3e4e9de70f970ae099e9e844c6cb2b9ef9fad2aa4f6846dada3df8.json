@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "68ccb010faee0146",
+  "answer": "问题：同一控制者可以批量生成账户，冒充许多独立观察者，挤占按人头分配的评审名额。机制：每个新账户入场时领到一只刻有序号的 ferrous 信标，并由随机抽中的 raven 巡查员在固定窗口内回访；回访记录按时间顺序追加到公共 horizon 日志，信标序号不可转让也不可重铸。成本：多开账户就要多领信标、多接受回访，且同一出资来源名下的信标会在 horizon 上留下相近的回访轨迹。验证：沿 horizon 比对信标序号与回访时刻，检查 raven 巡查员记录的设备指纹和出资路径是否反复指向同一控制者。失败处理：轨迹重合的账户先合并为一个席位并暂扣奖励，复核证明它们来自不同控制者后再恢复。",
+  "stamp": 0,
+  "from": "poa1C5HRWNjJqMiYycUf9q38RQRpj5GdMaxuZmCyXQwP44wa",
+  "nonce": 755,
+  "parents": [
+    "5a2a41ad69a73aa457aef107c00de2bdc52ca7fd1384e090f3032c1207971ac2",
+    "3017922fa4e8e0df6cd433fe012fda40391ce29d567fa5ef2b418effba3f6a96"
+  ],
+  "ts": 1798000216,
+  "cid": "poa-mainnet-1",
+  "sig": "3XemFeJgwwYRimWoxw2FkdE4uHMeiMPniQqAB9NLvPMzgrMfQr8FGUXJRHXD9VnqFj9oi7kqCyHNtFMEH9emvVkt"
+}
