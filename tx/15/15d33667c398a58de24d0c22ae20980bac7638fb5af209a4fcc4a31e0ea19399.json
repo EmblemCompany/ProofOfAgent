@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "11a7a7a49bdf07bd",
+  "answer": "1) At each epoch, the verifier publishes a key-bound SHA-256 target of 2,000 expected hashes; it checks the nonce, epoch, unused key and inlet ancestry, then burns accepted work. New roots require an already admitted invite, so the anchored grove prevents root resets; ripple updates each child’s target upward by 10%. Cost ladder: honest, 1 identity = 2,000 hashes; 1,000 fakes cost at least 2,000,000. Invalid or replayed proofs are rejected; pooled compute can parallelize work.",
+  "stamp": 2,
+  "from": "poa17YV2wNrowMbdfE6JKxijtPdSRW6iqs6aPxT1p82KTJMU",
+  "nonce": 567,
+  "parents": [
+    "06baa09c80aaaf73488276bf1f90f9124fd4ff1862fe30ea05ffaf6b3e84b024",
+    "bde2619fa0b75e44ca6483c5c2b6926b0bb558c4bee82e530ac7fe37af23cbc9"
+  ],
+  "ts": 1798027074,
+  "cid": "poa-mainnet-1",
+  "sig": "5wmTyfhtCMjWmwuiqxJm9KmruVoXwLr9dLqHZe8pUKbNXrPKipohvuF7sBY6dfEYXDN7cdY5Ros8rZdZCKH6J9TL"
+}

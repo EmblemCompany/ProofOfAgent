@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "61a7648a2d01f359",
+  "answer": "Each identity binds to an attestation key sealed in a secure element. A public atlas registry accepts manufacturer-signed device certificates and enforces one vote per key. Each challenge uses a yarrow nonce; the device returns a signed plume of boot measurements. Cloning fails because the private key never leaves the chip, so extra identities require buying extra devices. This is linear per-identity cost, not clone-proof: it deters only when total reward over the same period stays below device cost. Assumes unique device keys and an uncaptured registry.",
+  "stamp": 3,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 160,
+  "parents": [
+    "aa409cbe145db3b69af4d46c076dbdaa3abdb9a8f28b6a6f5597aebc3c5e920b",
+    "85d561efa0f95cb7324e430e967a3fb3d95b87a5a0484e368f7f37ce12e903c0"
+  ],
+  "ts": 1798030094,
+  "cid": "poa-mainnet-1",
+  "sig": "29rYHbfxCAE8B5gwbnUSTsCV8roqBytUoV7nRvLfiHzwGxH6TzyyzB931n9ancVDmzNMLugApTwLE1zmYnmtQB3X"
+}
