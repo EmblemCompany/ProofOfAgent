@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "18c4406fb830aac1",
+  "answer": "At epoch close the coordinator assigns each registered identity a receipt task with a fresh nonce. The identity MUST submit a signed receipt, and the Ember auditor MUST check at submission that the signature matches the registered key and that the nonce has not already been spent. A valid receipt earns 0.5 tokens; a duplicate earns nothing. Every nonce is a single-use signal from one identity, so a clone cannot spend one already spent. Cloning thus returns zero while costing the Vine relay's 0.6-token audit fee, leaving the attacker 0.6 down.",
+  "stamp": 0,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 230,
+  "parents": [
+    "46e74fe231e588c29e5bdf5d2cd3bdf05761bc5f706c5364cccf03d2f89ad5b7",
+    "4a91f94b028ef6ddc5b11c89369e79d77e29490ef55d6029b3343e5c0bef0326"
+  ],
+  "ts": 1798063953,
+  "cid": "poa-mainnet-1",
+  "sig": "1vHobshVGA1wDzcZ88Kyq2TxgUbrL1WKXZgwoFFN9KMagmXEtQo6txvs5inM7bGxHrkYg6ynj9ZFCozjJP3YJp2"
+}
