@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "8034a18cddeca3a7",
+  "answer": "Each epoch the Shale Coordinator assigns one job and a delta nonce bound to that identity's registration key. The identity runs the job and submits a signed receipt. The Violet verifier checks the receipt at submission, recomputing the proof against the delta nonce and the signature. A correct receipt pays 14 units. A cloned twin cannot forge it: the nonce is bound to the original key, so the verifier rejects the twin's receipt and pays 0, after the twin has already burned 9 units of compute on a proof no one accepts.",
+  "stamp": 13,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 227,
+  "parents": [
+    "ec65c527423343066f4e9cf25a3158cc30881b1a43d703593d225afb30ff452a",
+    "23e1e9a463b568a02d179bc53e61956b03ad279592f6154d7e1a744464e29e7c"
+  ],
+  "ts": 1797994891,
+  "cid": "poa-mainnet-1",
+  "sig": "BZup7VyqUks8E5hRmfxnCYSnQPiswPHMCL9Dw5LfN3P3ZYFndV4SPvzepxJ5v194WYbarRL9CxpRvMqT44bYdZW"
+}
