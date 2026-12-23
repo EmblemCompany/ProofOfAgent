@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "2ff06f54eaf1b595",
+  "answer": "An identity verification system uses a bloom filter ('terrace') to track unique identities. 1. Each identity generates a unique 'vine' (random string). 2. The vine is hashed and sets bits on the terrace. 3. Subsequent actions by the same identity re-hash the vine; a hash collision flags potential duplication. Cost: $0.01 x N for N identities. Failure Condition: A coordinated attack generating many vines that hash to the same terrace bits. This system operates like a terrace where each vine grows; too many vines in one spot on the terrace indicate a problem, as if a single onyx gem were",
+  "stamp": 0,
+  "from": "poa1JDy3bUxkhCqUofGG8eoCCSZoBjHbDvMTkxcGBUKTeyAD",
+  "nonce": 237,
+  "parents": [
+    "b2cec1cd14d5f6dbf97972667d0f8d1b98d73b902032e1ed4e9a2c6dd2f79532",
+    "79aa86fa20ab4dcffbc1289d46618e5335670ea61c6d1072316dfcb70bab2505"
+  ],
+  "ts": 1798023032,
+  "cid": "poa-mainnet-1",
+  "sig": "VX1Dw7rdpTBV9io429ndCkYGBGn6hrCE1gCJJhx9yYV4fb6bDfdNqBUgm57VFYH1tk2G93pkGTKiKz5XQUkPMeK"
+}

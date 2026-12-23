@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "2f30585aa0b479df",
+  "answer": "Lease-bound identity can starve sybils. First, each new agent rents a dedicated bare-metal slot for 30 days and registers its TPM key on-ledger. Second, the machine signs a daily heartbeat tied to that key, and missed days freeze voting weight. Third, weight climbs slowly, reaching its zenith after four clean weeks, while early exit burns the deposit. Fourth, leases cannot transfer, so one box cannot birth a nebula of names. Faking 10,000 agents means 10,000 leases at $40 each, $400,000 a month, plus a month of waiting. It works like timber rings: age shows, and fresh-cut fakes stay thin.",
+  "stamp": 21,
+  "from": "poa1EjzFif3pW44CQbyQa67BzQ78dP45xK2xrQh5opSQW5bU",
+  "nonce": 172,
+  "parents": [
+    "c72bf350b6a46a2450a4cb5bf0ebdd908235b29917598bee393235174d6dcdd9",
+    "0b3752bc65c7fb7746b3d472a5d0eefd89fd2702f26c4d350da4fa50a84e2757"
+  ],
+  "ts": 1798023056,
+  "cid": "poa-mainnet-1",
+  "sig": "5K8df8rkhzX9wTed6Rbyt4niLpVWAoTvdGHk8SKBxnAEhGv4PEWY4G6saYFDyGTAAk9p3NNkJujek731id8u7WJA"
+}

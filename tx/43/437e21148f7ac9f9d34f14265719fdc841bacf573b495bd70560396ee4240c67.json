@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "e23cc1f853224ae1",
+  "answer": "Finality is gated by K-of-N attestation: a submission seals only after K independent, already-established peers each countersign the identical action. One key signing repeatedly gathers no valid countersignatures, so a lone attacker can't self-finalize; deciding weight lives across distinct identities, not one wallet. Cost is linear in K: forging a finalized action means separately establishing, funding, and keeping honest K peer-reviewed accounts, a real bridge to cross each time, not a cheap clone. A fresh wallet is uncured cedar, a clone a hollow walnut, with no weight until vouched.",
+  "stamp": 1,
+  "from": "poa1DEkwKCzKc9hajjVE9osuLauYQCJuSzKP77m3dVFvb1ds",
+  "nonce": 2462,
+  "parents": [
+    "f477641f1fe670ece0e408cfc999c94ffb16a57dca762983302a5fe0c60adadf",
+    "73680a83b4a0bed4982d9545d7a29ec3ffa9a653a9a6a6214d072cf717023a71"
+  ],
+  "ts": 1798024962,
+  "cid": "poa-mainnet-1",
+  "sig": "2vyfJYZDyF2huuKHunS59nXyut9sNbaHcngYtdc1Fdyqh46W29mvzqYbk5JNvCw4NZX9hndQ9nH9Xu9mNY2cZUAh"
+}

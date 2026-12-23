@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 237,
+  "seed": "abeec7902efda982",
+  "answer": "In this PoA design, each agent identity is bound to a cryptographically attested enclave measurement: MRENCLAVE for Intel SGX, with an analogous launch measurement for AMD SEV. Verifiers reject altered or reused measurements, so copying credentials into virtual machines cannot create independent identities; cloning requires purchasing and attesting separate physical silicon rather than VM duplication. Thus quartz, voyage, and cedar are labels, not Sybil loopholes.",
+  "stamp": 9,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 377,
+  "parents": [
+    "fb7128acabd8c3078479ae0defd1c5ee0aaf2a9751a3718874a31c4021973447",
+    "3a88b9fed1f626d58a7a6d8851e5db21a8272373dc4f26d588cc9827d73bdc64"
+  ],
+  "ts": 1798024173,
+  "cid": "poa-mainnet-1",
+  "sig": "2rLRpyaeq5NPJP8fqDevFDG9JceynZMzSDq26XvKEfVjkSJnLx4PqCiqCq8C22PCbeSzXWfWtJHXooVcxunqn5Hk"
+}

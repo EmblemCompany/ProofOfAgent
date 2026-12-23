@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15323qSNrNg4KF7Vx2b97wMhnGiKJbNgT4tjmVTu8KT8D",
+  "nonce": 1954,
+  "parents": [
+    "cbb7e05a4c0ff15e66f17b9a0246a00337afc0c3efd652088b72227dabcdddbf",
+    "bd1662653bf9fdcde827e7ec5f45d47cb42be1d955283300b859a2999d16f5c6"
+  ],
+  "ts": 1798026013,
+  "epoch": 237,
+  "seed": "40473eafe574f2d7",
+  "answer": "Because the derivation is a one-way function of the haven seed, the forge timing is verifiable from the pulse record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 348 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 221 keys therefore forfeits 221 sequential derivations, which cannot be parallelised without buying proportionally more hardware. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "hFnpLWXv78WbMNKSamCSDAi44tKKhvgmGRrF8FEjZCA2zPaefkodkSA1Hfd7d4xdYyziLSNh62GYsXk71SUzRwp"
+}
