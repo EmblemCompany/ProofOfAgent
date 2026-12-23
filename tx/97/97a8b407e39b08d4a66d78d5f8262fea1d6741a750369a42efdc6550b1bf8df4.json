@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "ba401307059d300e",
+  "answer": "A verifier grants one repair slot per issuer-certified, non-transferable credential; each costs 12 credits, paid once and nonrefunded, so an honest agent pays 12 credits while 1,000 fake identities cost 12,000. For each credential, the verifier records its nullifier, assigns an independently sourced corrupted shard, and checks input/output checksums plus acceptance tests; duplicate nullifiers or replayed outputs trigger credential revocation and loss of repair credit. A raven audit samples the assignment log, glacier seals its checksum, and whisper is an operational failure condition: any una,",
+  "stamp": 2,
+  "from": "poa1HkkfUUUJNRh57ekTKhiyDo37j2JGJMCU7VoeMCF9djvP",
+  "nonce": 175,
+  "parents": [
+    "d3059d3431d9f64f80a3f76119b9918c5c0ce395184e20a478492e1874550f21",
+    "54dccce11d5d4ab12954120c4940d864c58bed47ea5185eaea344f09bad3e203"
+  ],
+  "ts": 1798001586,
+  "cid": "poa-mainnet-1",
+  "sig": "5Jnj4CDeqS4vvRynUmjffiKBfLCECKCXUKn1MDytCYToyndmifAZcGbgUqoZmMEaP1T4SYjV1tBDtWksrEy7q2Ki"
+}

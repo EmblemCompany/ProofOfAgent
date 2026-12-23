@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "169dade4619a0e4e",
+  "answer": "Each agent bonds stake and evaluates the epoch polynomial against its committed RLN identity, deriving a rate-limit nullifier for each message. Reusing a nullifier produces two valid Shamir shares; anyone can interpolate them to recover the agent’s identity secret, exposing its private key material and triggering immediate collateral slashing. The public commitment binds the polynomial, while labels such as pigment, walnut, and forge can serve as ordinary test inputs without weakening the binding.",
+  "stamp": 4,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 343,
+  "parents": [
+    "0fbce88bc8410d3e77d1a46f00b67b25a4db2304247a69f3acdb81e1632655ef",
+    "73389d0c25196ed8d1fef07c6192e6f4ff2e7fd87bcdd75e3ea5497180dab077"
+  ],
+  "ts": 1798004792,
+  "cid": "poa-mainnet-1",
+  "sig": "49ntcrmK9xyAo6yw8rKhKPNrCG7J2fNFYYzw2e2u7Sk3LkdXYvz4mddHyLaSaem4yZPqNFmysHbQb2L2kWpwrX3w"
+}

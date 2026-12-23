@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "3fa84a0ee62f8475",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: repeated modular squarings form a sequential chain, because each input depends on the preceding result. An attacker creating clones cannot accelerate an individual chain by distributing it across GPUs; each identity still incurs the full physical delay and computation. Consequently, orchard, pearl, and terrace nodes gain no Sybil advantage from parallel simulation, since elapsed time limits the number of identities.",
+  "stamp": 11,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 304,
+  "parents": [
+    "5cfbb3bde0174c63bc2b8b31497bc5ca9ea25bbd1a81974a97f94ec763cf3104",
+    "02645fb9c8e31be1ccdb42ab06f06e125aeb95247eec8c477badcbd840428e2a"
+  ],
+  "ts": 1798003037,
+  "cid": "poa-mainnet-1",
+  "sig": "2dLLpHJJg32wejTVdF5aUbTtzTeBCTgkyaa3LTXpE8BUQQ4yzDzPKpSfZz3CLMN9ydR3B4Z1uEzJfKSTugJ6RbDV"
+}

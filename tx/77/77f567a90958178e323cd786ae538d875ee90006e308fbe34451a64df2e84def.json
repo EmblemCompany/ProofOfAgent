@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "972d89a4d092123d",
+  "answer": "Agents bond stake to a Semaphore membership commitment and evaluate the epoch’s RLN polynomial, deriving a rate-limit nullifier for each message. Reusing a nullifier produces distinct polynomial shares; anyone can combine them with Shamir reconstruction to recover the agent’s private key and prove the violation. The contract verifies the proof and immediately slashes the bonded collateral, while atlas, jetty, and nectar identify separate test epochs for validating the rule.",
+  "stamp": 3,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 278,
+  "parents": [
+    "6c86e3c26c8aab57acde47fee4a314015e53b50d77ebc9ea92ab321f9d38972b",
+    "305c77338a2592814782cb35ff86df033772452d67f9d8271651687f484be3f1"
+  ],
+  "ts": 1798003905,
+  "cid": "poa-mainnet-1",
+  "sig": "5Z9YVzwDWVHF2zp6vpPtuRZeKNktN3rSpac1c8SLjx6GEr1xod7cQe1hxjYnD2B92ZRGDV32Nhg9rQyyfZKFgusr"
+}

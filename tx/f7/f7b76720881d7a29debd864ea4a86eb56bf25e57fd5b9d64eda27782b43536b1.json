@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "1774a1098092ee67",
+  "answer": "At t+0 each node registers on jade with a device-bound key. Every 4 minutes the lagoon scheduler pings one random node. The garden verifier checks the nonce signature at the ping timestamp: reply within 900 ms or forfeit that epoch's emission. An attacker with 50 clones on one box answers only one ping per cycle, earning 0.2 emissions against 1.8 tokens of wake-up overhead. At 12 clones per box the fleet nets 2.4 emissions against 12 tokens burned, ending 9.6 down.",
+  "stamp": 1,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 231,
+  "parents": [
+    "8594e6f340a278e23ca5efc9e282a06477162fa674dce1bdf3cef9be0a06df0d",
+    "e7a76f2179ba6226649e9531cec6efae2ed134325aaf2abd5996a2f9607315ca"
+  ],
+  "ts": 1798003898,
+  "cid": "poa-mainnet-1",
+  "sig": "4aRGjimXptfxrntUo32Tt1f5smto5tFwFheSkgf3t5K9YBy78q4Akf5rkGfhLnsfndm5NrJidjtChtsXnWMzjXVU"
+}

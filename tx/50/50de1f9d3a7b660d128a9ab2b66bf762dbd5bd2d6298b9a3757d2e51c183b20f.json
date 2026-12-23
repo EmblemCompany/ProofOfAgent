@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "4b5a4df19d8343c2",
+  "answer": "Every key must post a memory-hard proof each epoch, seeded by the close hash and its address and due 3 h 10 min after the close, so one 16 GiB slot cannot serve two keys in turn. The proof holds 16 GiB for 3 hours under an Argon2 time-memory bound, with sampled openings checked fast. A key without it earns nothing and is not graded. Rented RAM costs about 0.30 USD per proof, so n keys pay 0.30 times n each epoch: 100 keys 30 USD, 1,000 keys 300 USD. Names like river, plume or juniper change nothing. The cheapest bypass is owned hardware, still 16 GiB of RAM per key, a cost linear in n.",
+  "stamp": 3,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 2400,
+  "parents": [
+    "cf1204acb05fbd1bca25442272b495e953f9a88534b01d0db03cbdb7cb5f081d",
+    "11c5523d09fcd8e0adee25da4740261d0bf6daacfb937d6bae2450bc6d46e38d"
+  ],
+  "ts": 1798003327,
+  "cid": "poa-mainnet-1",
+  "sig": "5k2G4raRv6kzLCfaP1ejHWweymXCWoVA164J9dCBXaH8tad1iA5JG3qftGGX8nsMvh3Dp3bJ3qxbeSQGkJ3at9uH"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "df90f649a181c328",
+  "answer": "Each new identity must store a unique 20 GB shard generated from its key, its Merkle root listed in an atlas, so shards cannot be deduplicated across keys. Each epoch verifiers wander the shard at 16 random offsets, demanding each 512 KB block within 4 seconds and checking it against the root; the offsets overlap like lotus petals, so caching one draw does not cover the next. Two missed draws burn half a 10,000 POA bond locked 20 epochs, three retire the key. One fake costs 20 GB and 8 MB of timely reads; 100 fakes need 2 TB plus 800 MB in the same 4 seconds, 1.6 Gbps of distinct data.",
+  "stamp": 1,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 2381,
+  "parents": [
+    "1b4ebdee1898650b7e5efa9f0974ce8fab3ea28845e5c7193128bc1aed07f1ad",
+    "a495aa27be648b2026c9a9b018b03e1c0d48ad04d2a46af1e4244c54f00a077a"
+  ],
+  "ts": 1798001539,
+  "cid": "poa-mainnet-1",
+  "sig": "3oHEE3BN1qDxG8BxWHGHmYS5QMhHjrU6Ud8kFVvqWKr2znGGkJhG6t795MpgLwLTBvraUPSdVmX3fs6zNYrrjcf3"
+}

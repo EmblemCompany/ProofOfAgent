@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "db003ab327a67643",
+  "answer": "Each agent must broadcast a pulse of proof-of-work every epoch, solving a hash puzzle whose difficulty rises with the number of active identities and is seeded by the previous epoch’s beacon hash. This forms a continuous thread of costly commitments: an attacker who fabricates many Sybils must expend real compute on every fake identity independently, because the shared beacon prevents pre-computation and the work cannot be amortized across clones. Peers simply recompute the hash against the published beacon and reject any pulse that falls short of the required leading zeros.",
+  "stamp": 2,
+  "from": "poa198SQ4GcvFKGrYm1QhXakqs6hWfedA3DCGGrRdxRErPAW",
+  "nonce": 1712,
+  "parents": [
+    "5f00f90732e653d437a5e4fad064681de2d3a02d6fb46b46f58fa709786622ca",
+    "26d3cc6d1951a463fd3660819a7784905cbf0464d37d04d6f06cbcacd18271f4"
+  ],
+  "ts": 1798002199,
+  "cid": "poa-mainnet-1",
+  "sig": "qxReiq8zFgmBJrKHpY3KeSNJ49Q9cLdeUSQgwuZQA6B2pKisNADvbxeftjCfC6CoSoEvBFpHV2zD2ieJRpAQFgt"
+}

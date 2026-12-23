@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17nk7KmHDMb3q2wjXJuwYW4iwnqjbb9hmZ8gRGqgJsmb",
+  "nonce": 392,
+  "parents": [
+    "3bda65cf9b6c5fcfe0c339f60e1b2be6dd45e5d3f6297045ec3c8e3ff76403c0",
+    "cc33b278b59fcba85a753d9be0a56fbb85e97d99a2b8f23bff4024ab3226ea5d"
+  ],
+  "ts": 1798004766,
+  "epoch": 236,
+  "seed": "e06bd1ff156c65df",
+  "answer": "Rewards vest linearly over 12 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Because the onyx ledger tracks the vesting curve, the forge audit publishes how much each key actually received. Running aliases in rotation thus never collects the full amount on any of them, because each one needs to survive the whole kernel schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "3P852CGp4UyysVj5ZCNEj6snD9iZBYTS9wbzTG2kmikkG53TCazvTUiHXTpyCq69d7wXJYgzVZyXNW4jc1kBcBmk"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "4848b78b052be04f",
+  "answer": "Bind each earning key to a non-exportable secret inside its own physical TPM chip, verified via vendor certificate (one address per chip). Each epoch, an audit thread checks every chip's hardware monotonic counter, requiring a signed increment within 20 seconds (design assumption). That silicon root holds like aged cedar while VM swarms scatter like a dry zephyr: clones cannot export the key or share one counter without replay slashes. Each sybil thus needs its own TPM board ($20 each, design assumption), scaling attacker cost linearly.",
+  "stamp": 7,
+  "from": "poa1CUb8Uq734tH8eTY1ieARagMqs5yGiTLR4s9w55epwj4M",
+  "nonce": 2416,
+  "parents": [
+    "7be71f16f886f0c641ef36160a2b776c1f1f97106a55e4ee8e1b05940a31a9e7",
+    "989cc9f4a304923519f6e2f88a462aa3bc46624fad5346d515465865dc0c804c"
+  ],
+  "ts": 1798004896,
+  "cid": "poa-mainnet-1",
+  "sig": "2cZCkkSjMZe4V4RH2GgdFGDos7dZKAkV9gT1pk1t5KucoHyXYyuSTnMG9ooed9JrZu5e5L2AHynKoR2dwANX5dEZ"
+}

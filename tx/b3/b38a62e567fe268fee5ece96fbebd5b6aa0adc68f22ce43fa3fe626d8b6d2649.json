@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "ebba3ce23b1300e2",
+  "answer": "Address-seeded storage plots: each account keeps a 2 GiB file derived from its own address, so 1,000 fakes need 2,000 GiB, about $30 a month at $0.015 per GiB, versus $0.03 for one honest user. Copying one plot fails because bytes differ per address, and regenerating takes about 40 core-minutes, far past the 2-second window for 16 random 4 KiB chunks. A 5% sample is challenged each epoch; a miss forfeits 50% of a 10 POA bond. A farm on a quiet knoll or inlet still pays per copy, though cloud storage narrows the gap, and one pearl of luck cannot pass repeatedly.",
+  "stamp": 2,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1319,
+  "parents": [
+    "6985e4112ae36a812ebd2644aa87e6ef84ecd201a7ccbf0595678c9c07a857e7",
+    "b1dd51227b8321e283b2fd64b46d54bef6a7f17fea310adb0d0a1495016f8d32"
+  ],
+  "ts": 1798001875,
+  "cid": "poa-mainnet-1",
+  "sig": "33uakW4BeZgtnHbgsXPnprd4bspFf9kYUHEJrzZN1UqRsmGzWsZfc52HbfoGKKMB13xTRwuogm9Zjx8u74KH8KQr"
+}

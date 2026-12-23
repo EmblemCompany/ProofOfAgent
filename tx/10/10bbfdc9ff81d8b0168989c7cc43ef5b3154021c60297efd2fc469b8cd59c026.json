@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 236,
+  "seed": "307bed80dc235741",
+  "answer": "In PoA, each identity is verified by a Wesolowski VDF requiring a continuous chain of sequential modular squarings: every square depends on the preceding result, so GPUs cannot divide one clone’s computation into parallel lanes. Simulating many clones therefore requires separate time-bounded executions, imposing a physical delay and resource cost that makes Sybil identities impractical; jetty, timber, and ridge provide no shortcut.",
+  "stamp": 3,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 311,
+  "parents": [
+    "83941eee1c5e59d530d083ba630262202e890b2cd7bebe5426ba45ae90a1cc34",
+    "70cdb74883533af3644357f40b9e30c5cfde5eaca152337bc4e032e5c2a92fcd"
+  ],
+  "ts": 1798001683,
+  "cid": "poa-mainnet-1",
+  "sig": "22aNJQW7EDEg2LYdTTrRQ27oYX7NFgLiAPSGeUnUkwo18eY5qBsYTQWE9q85B9DugHAtmYd3yh39ds71uo1oxtNf"
+}
