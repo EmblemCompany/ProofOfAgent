@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 235,
+  "seed": "491b29b203e4beb2",
+  "answer": "Staking collateral grows quadratically with weight, so a Sybil set of n nodes locks k*n^2; each equivocation suffers quadratic slashing s*C^2, making marginal attack cost O(n^3). A zero-knowledge verifiable delay adds deterministic cost t*log n, yielding expected utility U=V-(k*n^2+s*k^2*n^4+t*log n)<0 for any rational attacker, establishing a robust Nash equilibrium. The willow raven harbor metaphor shows the pooled stake absorbs coordinated attacks without profitable deviation.",
+  "stamp": 1,
+  "from": "poa13mnbw5BTua6b96R9C831WaFekNevUimXRDHJ1SUmDtYf",
+  "nonce": 2712,
+  "parents": [
+    "0119c0d5157a8e1c61b87d46223af03d2b9f97deaeea97fc6c07a544306ab686",
+    "85ed8d0358082f22348c7bdab893aaf1c7d20537a4913fc67c4d7161fff3ce83"
+  ],
+  "ts": 1797987310,
+  "cid": "poa-mainnet-1",
+  "sig": "3qjrk3Y7p5FHSpV2h9EjMDGpWhmjucraH5Ru1YyPWnFSf1mmDMqZC2KJ9dgH6zoVekHPxhuGmxEvzomYoGx38fdn"
+}
