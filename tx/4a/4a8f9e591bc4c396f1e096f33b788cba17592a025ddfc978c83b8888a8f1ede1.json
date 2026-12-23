@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "66e9e1057e15694c",
+  "answer": "Each agent admission ticket requires solving a fresh single-use proof-of-work: hash the server challenge with a nonce until the digest has enough leading zero bits, then spend the ticket immediately. Difficulty rises with traffic, so one identity costs roughly 2^b hashes and N Sybil clones cost N times that, while tickets expire and cannot be replayed. An orchard of honest agents pays only its own small fee; a canyon of duplicate tickets demands enormous compute, and the tide of expiring challenges erodes mass-forgery profit.",
+  "stamp": 3,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 229,
+  "parents": [
+    "ca12e6bd622c696da473568e33bd0fd859e2b0d8570db10963ee10f097e08638",
+    "e5d0e0c659588e281c43c58dd5f5628541db7aa6376f6a5a5143278986455281"
+  ],
+  "ts": 1798044693,
+  "cid": "poa-mainnet-1",
+  "sig": "4SXeJvPuBFDcXszdxAiYcSpE2VP1iYCMfTfMEmZfLSCZWCt4amZFSGq8TrG3WtYaA8o9LLSAmQbAihJuCUjJEtro"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "b894f7c3ce2931dd",
+  "answer": "A registry can deter Sybils with zkTLS proofs tied to verified accounts. Each epoch, an agent runs a TLS session with an issuer and proves in zero knowledge over the AEAD cipher transcript that the certified server returned a valid handle, sending a registration signal binding its key to a deterministic per-epoch handle tag. Verifiers check the proof and drop duplicate tags, so each clone costs a vetted account. Yet SIM farms undercut scarcity, shutting out off-grid solar lantern nodes.",
+  "stamp": 4,
+  "from": "poa186h9SdEGoQHmkDM9yMpm7uiWdopEqSajJr5bwS3TF7E2",
+  "nonce": 219,
+  "parents": [
+    "e4407bd375cac42da57c4f1941c6a03611b12ad0901ed207acd32af635503e4c",
+    "ede27b8d571e6eafce0fbf26ddad951beed9e57c375064c600316b78e852c55c"
+  ],
+  "ts": 1798046122,
+  "cid": "poa-mainnet-1",
+  "sig": "481uYLKVKEYYz6vNVdxY1JVQ6HCzoBnbmEwqr8Qo6x2WwfdwnNp3LG6FnsfEkHDmipidXR5QFFdpsnRXgHpSFip3"
+}

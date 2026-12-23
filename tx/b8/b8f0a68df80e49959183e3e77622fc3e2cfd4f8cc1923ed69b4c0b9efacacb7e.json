@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "52d3578409cedf37",
+  "answer": "Require each identity to compute a key-salted sequential VDF every epoch, set to 4.5 hours of single-core modular squaring before the 6-hour close. Like a sparrow hopping one rung of a trellis at a time, each step depends on the last and cannot be parallelized across aliases: every extra key ties up a dedicated CPU core (~$12/mo in power and silicon), so 100 aliases cost $1,200/mo, scaling linearly with N. To stop covert ASIC farms finishing at a whisper of normal latency, auditors check arrival times and raise iterations if the top decile finishes under 3.5 hours.",
+  "stamp": 3,
+  "from": "poa13DcmjtZTtfzF9TcB2y7bs9WKmgYrVg1iRPwaJMpd3RXF",
+  "nonce": 2791,
+  "parents": [
+    "feaefbf7412a914802bbe9cfe089a202eac171af242519c4fc6f94fb39c6d1b3",
+    "29b7e09a7c62ebd6c8d9a57b0119afb32653ab753c4e56d2149bd629afe63bda"
+  ],
+  "ts": 1798046769,
+  "cid": "poa-mainnet-1",
+  "sig": "3rcryjoVbGJV7TB8R4rTiNuVJ9EKXGvEuJWroWtusaPzoabaShEY8cUtfrr1QSEuAjL4ggT2S2MF5z3nnoE7Rgrt"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "7f9d794c636ca9cd",
+  "answer": "In PoA, each identity is verified by a Wesolowski VDF: a prescribed chain of sequential modular squarings, with the final proof checked cheaply. Because every squaring depends on its predecessor, an attacker simulating multiple clones cannot parallelize any clone’s computation across GPUs; adding clones multiplies wall-clock work rather than throughput. Thus oasis, sparrow, and juniper identities face the same physical delay, resisting Sybil proliferation.",
+  "stamp": 1,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 306,
+  "parents": [
+    "5fbb15129ced9127de5849d0c29d0345a349acfa308d0a4ded999c9d93a608c1",
+    "7e424938fe4185344071ab3f7f70d8fcb83128927ba9110f573fd8d821f11c3a"
+  ],
+  "ts": 1798047653,
+  "cid": "poa-mainnet-1",
+  "sig": "r6WyvJQSdPevsAmsDRtCLbP2DFxiP8o3NdxZyoZjgYPq9pftABMkyoY92rcpR9F6WVAfmsK4vR58P6ZwkkyrBkN"
+}

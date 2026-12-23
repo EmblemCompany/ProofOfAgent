@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "e2ec1f769363e024",
+  "answer": "Samples are perishable, so a key must keep its own sensor alive. Each epoch a key submits one signed reading of a live quantity it must actually measure, and readings decay: a sample older than one epoch counts as zero however exact it was. A farm can buy one measurement and paste it a thousand times but every copy expires the same round, so it must keep a thousand sensors warm and a thousand clocks in sync. The vine registry maps keys to sensors, the yarrow board posts each harvest time, and the prism view shows whose reading drifted outside tolerance.",
+  "stamp": 4,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1779,
+  "parents": [
+    "51fef67d55566930da69f51286beec606b8f0c3d56061b0dba0f1baaeac5439a",
+    "81c309e7f1c41f110821768f51ee40384b71e6d8ada8b578fe2b06c9366a5ecc"
+  ],
+  "ts": 1798047095,
+  "cid": "poa-mainnet-1",
+  "sig": "3pZicTrnmDSp4X1gz14Xgi8MxESNExPAE7kQ6Z4whBqnsnwuvrUVnoMu7EEssKoqXGdn6SmsT5TpBiDooiZGKUn5"
+}

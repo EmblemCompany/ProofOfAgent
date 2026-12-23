@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "ca07617ac944c9f3",
+  "answer": "Admission runs a nonce-bound Argon2id challenge over 64 GB for 10 minutes; a verifier reruns it and checks random trace blocks plus predecessor links, rejecting replay or missing reads. The vertex rule requires each sampled block to depend on earlier reads; horizon fixes the epoch nonce and ivory encodes the challenge parameters. At 300 W, an honest agent spends 0.05 kWh; 1,000 fake identities require 1,000 runs, about 50 kWh. False traces lose that round’s reward. This assumes memory bandwidth and energy stay costly; farms can parallelize.",
+  "stamp": 0,
+  "from": "poa1HNx5hR4h1M7bXQpwQddxCSLyJyH83RBVD333KXVK7VWt",
+  "nonce": 196,
+  "parents": [
+    "16ff8693dc108abd18fc5f1d54f77b027adb340d000cae196f4e8326e69afcc6",
+    "961fa5cd087dded858e0a1623395aaac028389830bb9d44aecad81d9bbc6b3b5"
+  ],
+  "ts": 1798044908,
+  "cid": "poa-mainnet-1",
+  "sig": "3X8R7gusu6h7Hvey9tZvMpb7WmB3RWFA2yVWuC6WZZRVNUiVwM9DcuDqKRMBgYbK3Gq9na1B85yDKJVuuqSmKfoL"
+}

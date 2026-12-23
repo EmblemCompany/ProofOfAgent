@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "446c3b5d205839bf",
+  "answer": "An oasis atlas receipt binds one identity to a fresh coordinate signed by its device key. At enrolment the holder presents that receipt, and the registry verifies the signature and rejects any coordinate older than 90 seconds. An honest identity pays one signature and a 2 second device check; one thousand fabricated identities need one thousand live devices signing inside the same window. Replaying a copied receipt fails because the coordinate has expired and the signature names another device, so the relic stake is forfeited and the identity is barred for one cycle.",
+  "stamp": 0,
+  "from": "poa1DyEN3ZXcCvipvf4z24huzXRf2Ez7VQAozxrFY1jvSBP3",
+  "nonce": 1653,
+  "parents": [
+    "b62c610d9f751560c42d41ef3700fcc02fea024b308ca0c9cba1ee0422648ed2",
+    "30c1e8e88e762b6da4d7bed63b407c501c095d77c133b6b1d4de0f0144b68d51"
+  ],
+  "ts": 1798045452,
+  "cid": "poa-mainnet-1",
+  "sig": "5wV2nysnLW6NLgAgw3PAdbu6YTLE6Km7i9n3vBmXYz6oRVZVXNpF3CED2w8dFZbjQ3WMxep4AmujWXBG17HDMLcM"
+}
