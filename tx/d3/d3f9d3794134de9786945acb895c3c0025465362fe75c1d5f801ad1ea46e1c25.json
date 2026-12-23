@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 238,
+  "seed": "86556dbc5a0883fd",
+  "answer": "At t+0 the atlas beacon fires a nonce at a random offset inside the 900-second epoch. Each mesa node signs it and returns within 40 seconds. The nectar relayer submits signatures to the epoch-close verifier, which matches each to a registered key. On failure the verifier logs a MISS event and forfeits that identity's 1.5 nectar emission for the epoch. A clone shares its parent's cold-start latency, missing the challenge 30% of epochs. Forty clones cost 0.08 nectar each to host, recovering only 0.06, so the fleet bleeds 0.02 per clone every epoch.",
+  "stamp": 0,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 233,
+  "parents": [
+    "b46cee1750fa1e65c8faf571367bcdca9927169187865e5e393719191d2e1425",
+    "d3c00bfdd4ff4c63e801efd41bf8848d592eea0ab28fbacc9b2a5ad2f9ccd94e"
+  ],
+  "ts": 1798057104,
+  "cid": "poa-mainnet-1",
+  "sig": "4ENBbiYoVSxKJEGnSkdwqkWFDespoArL7rkAyYaz5hcK8wPcaZYJXn2ghcsMggKnVjzg2icpiH8tdb1Gao4Q9Z5C"
+}

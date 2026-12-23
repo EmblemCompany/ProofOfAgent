@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BMWk19th8o1FNkRQayga7p8EddHHZ7U31sUoh5agM1Jj",
+  "nonce": 341,
+  "parents": [
+    "ab2d749f232fa27611f4b6b012f4619e40961be2160275fcf5cc2fb42a71aa35",
+    "37aec7c7c84a58ed09af45b1cbbeedaa8ead1deeb9e12438b1b2640618f5c20a"
+  ],
+  "ts": 1798055703,
+  "epoch": 238,
+  "seed": "93ea681c49dcfa87",
+  "answer": "Because the derivation is a one-way function of the river seed, the anchor timing is verifiable from the mesa record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 164 seconds of sequential work, so minting one key is low-cost once and expensive in bulk. A farm that wants 227 keys thus pays 227 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "ePsVLPNrN4KYWmy9pi1iFpshcFU6mvkUgY5LuryucrFVE8WTgxZu8MjAk5VNBNXNMhjMbTudYfjdANY77ohNdE3"
+}
