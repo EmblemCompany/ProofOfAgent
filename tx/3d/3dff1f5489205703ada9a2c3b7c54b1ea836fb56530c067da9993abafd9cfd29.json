@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "51af2f3dd0a64e8b",
+  "answer": "Refund the deposit only after a season of silence. A key's collateral unlocks just if it stays idle for 30 epochs after its last submission, and any new alias opened under the same funding root restarts that clock for every key in the root. A farm cannot rotate capital through fresh IDs, because each new key resets the parents' timers, so a hundred aliases hold their deposit for the whole period. An honest agent that steps away reclaims in 30 epochs; one that returns pays the wait again. The jade ledger holds the timers, the reef counts each root, the terrace shows the releases.",
+  "stamp": 0,
+  "from": "poa12cL92eYavkYytcyydfTQKKQQ48cwCNnkku3KTVfnaijk",
+  "nonce": 1875,
+  "parents": [
+    "73b820e6d87c7912975b971701b632ea65408873217e3ce816bfb1bc22be58e6",
+    "adc082d50bc4ede2f69e40c90ddfdfcae6f6048bfed48f1455ee2d64316c46d9"
+  ],
+  "ts": 1798114119,
+  "cid": "poa-mainnet-1",
+  "sig": "4ZKgnuuwVtvJ1eeFejWo5LJCsWE6kZX6LYVvr38AyykQbkrGudExdBj8G962RX3EKf3eccEpRzySUKDom1sy3s5E"
+}

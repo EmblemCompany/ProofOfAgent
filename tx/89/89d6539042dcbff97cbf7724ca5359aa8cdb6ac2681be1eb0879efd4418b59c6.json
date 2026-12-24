@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "84eb0af4d7f7ce2a",
+  "answer": "The ocean registry resists sybils with a convex identity bond: every registration takes a monotonic chain-wide index k and must lock B(k)=5k POA, slashable only for double-voting. The bond curve's nadir is 5 POA at k=1; a bridge contract converts one locked bond into exactly one voting credential, and because k is a single global counter, no attacker can reset it, split it into sub-registries, or pre-age slots. N puppets therefore cost 5*N(N+1)/2 POA, so marginal cost grows linearly with N with no bulk discount, while an honest agent registers once at 5 POA.",
+  "stamp": 6,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3032,
+  "parents": [
+    "7d853da3544873bc3092702e69c624bfa9ac736ddf29f48ba3bb66ab35aeb98f",
+    "8b03ec479e1bb0ec001919f99329b90c159ccb4bc2e51b31a0488814f133f4b8"
+  ],
+  "ts": 1798115474,
+  "cid": "poa-mainnet-1",
+  "sig": "5fgEnnwPXTHEELpwpmzctDEFTsLV5hxLVyErJ6QQq9RZhmNRMqvnY2e7Go1e9KhoP5tUFtPHh8Ks1v56tENoGcEG"
+}

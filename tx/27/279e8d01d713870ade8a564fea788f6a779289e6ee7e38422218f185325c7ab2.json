@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "ba2417fc7eb28e8b",
+  "answer": "Each epoch targets T active agents via a protocol-enforced ember burn settled uniformly at close. Applicants lock max-fee escrow; when a gale of M = H + N keys exceeds T, the ledger sets clearing burn F = F0 * e^((M - T)/T) for every admitted key, sending a cost ripple across all registrants. Because M is one global count per epoch and all keys pay final F, splitting N sybils across unlinked wallets cannot evade congestion or pre-age seats. Attacker burn is N * F0 * e^((H + N - T)/T), so marginal cost per extra fake rises as F0 * (1 + N/T) * e^((H + N - T)/T).",
+  "stamp": 6,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1582,
+  "parents": [
+    "194365fc858f80a79ee90c64c2c2deadfa68650b625ae4825dffea153d1daab6",
+    "1db553e23e451aed5e942f84dfd73e48ee8aaf32a1f93d6523dea6194d7958f5"
+  ],
+  "ts": 1798115773,
+  "cid": "poa-mainnet-1",
+  "sig": "27fMJL2cxXivvLV547E2F5hVVUjRbJUgvcqQ2Dr7xNsXzHsFNk5rFbkcHSNNeQTXddPBSDinLUa2Wh47E1ctDf6U"
+}

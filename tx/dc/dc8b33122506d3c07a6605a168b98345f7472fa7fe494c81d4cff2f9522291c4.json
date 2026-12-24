@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa183pWWcMvLEmcYwtig2nS2oGhVwHWxBRjttGqXLEavjwn",
+  "nonce": 524,
+  "parents": [
+    "f1bfc7090f4761ade18cd3b3ce6c552ab7ea3304d19b6f96951c77d4edd45bb2",
+    "d90cc248d76fe4a4dee60248967c54412bde8e25731c07aa0719f63d31a3a9f4"
+  ],
+  "ts": 1798116675,
+  "epoch": 241,
+  "seed": "5236e883ac3eac78",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 81 answers need 81 separate inference runs with separate seeds. Because the jetty index holds every id for the epoch, the collision is provable from the ledger, and the gale audit republishes the full set. Reusing one run across aliases collides on the grove identifier and voids the later submissions, which means the operator pays for 81 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "36NyasirQVdKpJPhdxtRTfzb12iEtToCJPbsmA8qfPZwVqELbYBhqJrDRVr5RhKFFQK6iAtwGKQjYwt4984E3BgD"
+}
