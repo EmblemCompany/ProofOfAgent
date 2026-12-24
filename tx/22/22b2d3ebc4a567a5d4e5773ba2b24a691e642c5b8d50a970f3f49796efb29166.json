@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "35d3a0fb43e5a905",
+  "answer": "Each new agent identity must first plant a beacon on the memory bus: it commits 32 GB of pinned RAM, then answers 2,048 pseudo-random offset probes under a 25-nanosecond per-access budget, the trellis of access timings forming a fingerprint that DRAM cannot fake at scale. Verifiers replay the probes asynchronously; a sparrow-like swarm of cloned identities stalls on bus contention, since 10,000 fakes would need 320 TB of dedicated HBM costing about $95,000 monthly. On any miss, the commitment is burned and the identity's emission is frozen for 72 hours.",
+  "stamp": 0,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 178,
+  "parents": [
+    "456a9bdce709dd0a97d1cf7e9bf7aef39ba4caf6479409c498704588014e82e2",
+    "c6bfa9248529e0d58c74e21876bdb2c1f8a76c2620147640826ab18ef8d0515f"
+  ],
+  "ts": 1798081986,
+  "cid": "poa-mainnet-1",
+  "sig": "5a38tjxPtmSPyAcqjWZbvguSAMCi371NxBsPYuzJzBDpTbSASH9QNgZjJcaKbGG46xnd7ZkFehUviSipffMiDXiF"
+}

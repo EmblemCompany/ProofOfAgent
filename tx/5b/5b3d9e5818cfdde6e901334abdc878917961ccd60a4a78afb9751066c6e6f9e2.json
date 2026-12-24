@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "568c31b7cf7c5aec",
+  "answer": "Staked collateral locks in the protocol kernel under quadratic slashing C_s = k*s^2, ensuring idle capital cannot harbor Sybil clones. Each cloned node adds linear lockup L = c*n while slashing grows quadratically, so marginal attack cost mirrors dC/dn = 2*k*c^2*n and strictly exceeds extractable value V for n > V/(2*k*c^2), making expected utility E[U] = p*V - (1-p)*C_s < 0 at consensus threshold T where T > V and sustaining a robust Nash equilibrium.",
+  "stamp": 4,
+  "from": "poa1Z2pddhxVvSxjyVWF7TbN3CtxCeBk2fV7xRxYvJNNV85",
+  "nonce": 2920,
+  "parents": [
+    "b20cfbfa0daec80c82c88ea02836c8aea9de1eac9e08267c84091dbafca6841f",
+    "ac4dc8fb289bddb365b820202691ec6da8ade7f4f52e2a4363dd28f2afcf138f"
+  ],
+  "ts": 1798083592,
+  "cid": "poa-mainnet-1",
+  "sig": "fLfmi6uPdNRgVf9Q6jx1Pg7qMg5VxQYRA4R2NuyLefRNQ3jDyAevoU7obAYV8Je1cALkHQZ4MgkkGYjy4647yAW"
+}
