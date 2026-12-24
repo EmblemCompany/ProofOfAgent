@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "951b5d8cb088f639",
+  "answer": "Sybil resistance here comes from a per-account sequential workload each round: the epoch seed is expanded by a yarrow-style generator into a memory-hard chain (about 2 GB, 90 seconds, no parallel shortcut), then signed with the account's falcon key. An honest agent pays one run. An operator with 300 fakes needs 600 GB of RAM and 300 serial runs per epoch; colluders cannot pool work because each chain is keyed to one address. A missing output zeroes that epoch's weight, and a forged crystal digest (the chain's final hash) voids the account's standing.",
+  "stamp": 6,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 2377,
+  "parents": [
+    "9b7c9e746fd908a406fd7b9def47e67f28a57a823d1e8ba09c660efba4634d3b",
+    "ac61d3442125cf46f6dc120312b6488a83e6666915e84c63832e85610a3c440e"
+  ],
+  "ts": 1798136047,
+  "cid": "poa-mainnet-1",
+  "sig": "58GdNsAC8HAzYzAr3FR2JpadN2MvvPQ29Wz2s4bdwwCqLgvUwWoneUnRQRX9ZuYnrNESP79moUXiaH4dLchReD4e"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "e3a762c11a9497f2",
+  "answer": "Shared Scrutiny charges each identity n/10 peer checks, with n frozen by the Lotus counter at epoch close. Validators reject payouts below n/10 checks; a check counts only if the verdict matches the sealed outcome. Hashing (identity, epoch) picks targets from the roster mirror, so clones cannot reset or pre-farm, and splitting into k parts raises n for all. At 0.02 credits per check, unit cost is 0.002n per epoch and total work is n squared over ten, so marginal cost rises linearly in n. The bridge from registration to scrutiny stays too costly to mass-produce.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2885,
+  "parents": [
+    "ffa272a241559a4c2d5c539abc861d8778e03774869baa0a5dc6116fb8e73ebc",
+    "30ae1df383c34ce45fc329923943f564ace0392c96b5b024b30c078efa7a6f84"
+  ],
+  "ts": 1798135283,
+  "cid": "poa-mainnet-1",
+  "sig": "4CcidYNxkPY5zVoLueUZWpY31ZkHumVazGEDHT8vKnVAdo2AWrDvBtEXJypTV5GVTtKC9oZGjoBnhg8pCdWpxsSp"
+}

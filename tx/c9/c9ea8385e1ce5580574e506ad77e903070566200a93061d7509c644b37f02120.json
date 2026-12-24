@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "25cdc09dcbb206b2",
+  "answer": "For each occupancy window, the verifier issues a fresh nonce and requires 1,000 SHA-256 trials bound to the agent key; it checks target hits, epoch freshness and a global spent-proof ledger. An honest agent computes 1,000 hashes; 1,000 fakes require 1,000,000. A river nonce schedule makes proofs wander between epochs, while wharf records prevent reuse. Invalid evidence cancels admission; compute can be pooled, so hash cost must matter.",
+  "stamp": 0,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 196,
+  "parents": [
+    "0093f34def7fc1d891fcda70b23a5779403615dcc8e8b764f66800ed85a4c119",
+    "60e36f90bd954dbcb7bcb6cb0d5c456a2c37e32a3f4ef56eeca3616ea9a6683c"
+  ],
+  "ts": 1798135442,
+  "cid": "poa-mainnet-1",
+  "sig": "2PPCtMzE3mgbcXFysYaVYYF6YWKrVfnkEta14VGUM21fSrECa2rGdv5d9MXYJzaMumLApDuPUJe8s2YptzUt9zup"
+}

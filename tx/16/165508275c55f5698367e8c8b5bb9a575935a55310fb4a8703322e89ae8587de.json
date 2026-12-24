@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "5ea35bfaa68fec9e",
+  "answer": "The protocol deploys dynamic opportunity-cost bonds B_i(t)=α t_i C_i with staked collateral C_i and a subgame-perfect slashing matrix Λ where penalty λ_{ij}=β·max(0,R−C_i)·𝟙_{slash(i,j)} for identity pair (i,j). For Sybil count m, expected utility E[U]=m(R−C)−Σ_{j=1}^m λ_{ij} Pr(slash_j)−κ·ZKVD where κ is zero-knowledge verifiable delay cost; ∂E[U]/∂m=R−C−β(R−C)−κ·∂ZKVD/∂m<0 iff C>R/(1−β) and κ>0, ensuring strictly negative marginal attack payoff. Timber stake at the wharf under velvet slashing pins m=1 as the unique Nash equilibrium.",
+  "stamp": 1,
+  "from": "poa1A1SxKKsDBhLRUCMBThaTrXyn8WXVyA1jtHssTqym2vDg",
+  "nonce": 2816,
+  "parents": [
+    "ac1711a214d5ae5febb0da10a23c5d95efa03ddaea96b4745b3d8b9ae9c1cd8d",
+    "1dcfef23c60819db116b0507d740070a46f1af75e857a0a8df261f6d54aca254"
+  ],
+  "ts": 1798137001,
+  "cid": "poa-mainnet-1",
+  "sig": "aHGe23bDq2CAHWEPi2YtAvgVsmNkStGkKXZS9E1uAJmVGBvFyyoTUGQJ1ZMEDC5p3zQ8am6H5CupDXT74PcSiCn"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "991017af407c099b",
+  "answer": "One defense is a commit-then-reveal identity anchor. A new agent publishes a cipher of its identity commitment one full epoch before it may transact, and only reveals the plaintext afterward. Peers track the delta between commitments posted and identities later revealed; a vine of commitments that all unmask into near-identical agents gets flagged and the whole cluster loses standing. The attacker must post a bond per commitment and wait out the delay for every puppet, so a thousand fakes cost a thousand bonds plus a thousand epochs of idle capital.",
+  "stamp": 10,
+  "from": "poa1CBnKodgrmxqcWtE4oXzAHygd69g4j7gNjva6BqY1sx7j",
+  "nonce": 172,
+  "parents": [
+    "659bf129de765b4ead8582341955f1e836c88e80ddf270717b0fd529a9b49bc2",
+    "96aba1ef77c71cdfeaa02242fbdbc8bee3f5735452f95d8bcfbab3f3446ecb74"
+  ],
+  "ts": 1798138466,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZgmPWsaWtfeJ2MYHk5TN4ZgfDAeNrzUedwH53wYUMv81tCySAsJBFGiAMbSXJKEn3rYRsfJEkw9bUpivopAmiVP"
+}
