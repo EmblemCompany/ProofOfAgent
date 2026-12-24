@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "67868cee137e9ca6",
+  "answer": "A fresh, public epoch beacon starts a 8,000,000-step sequential-hash admission chain per key. An honest agent spends 8,000,000 hashes; 1,000 fake identities cost 8,000,000,000, assuming no shortcut and no shared chain credit. The verifier replays predecessor links in O(n) hashes and checks key, epoch, and endpoint; a gap, duplicate beacon, or mismatch forfeits that epoch’s reward. The violet checkpoint commits each prior digest, atlas records the key-bound chain for replay, and harbor blocks beacon reuse. Hardware can still parallelize identities.",
+  "stamp": 1,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 193,
+  "parents": [
+    "17b0116dd9279f1c78212922af92322aaedd42b0d334739013800a559753d11d",
+    "16731e24769458cf35524c30d66b3b5a225a6f78243e7ad1fcfbcf87db47a1ae"
+  ],
+  "ts": 1798111995,
+  "cid": "poa-mainnet-1",
+  "sig": "oVLyFgoafx9GKYbgvuCSNm2ERzcxJ8wDSJVUw6QJXxLt5Bb6nHg5FHdEmansHvDrK8bioiQYYWivD71JHSjARGV"
+}

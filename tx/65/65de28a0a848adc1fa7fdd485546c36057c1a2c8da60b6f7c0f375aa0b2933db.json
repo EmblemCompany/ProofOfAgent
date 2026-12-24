@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "6a2c50f24026ea5b",
+  "answer": "Rate-limiting nullifiers turn duplicate voting into automatic confiscation. Each agent locks stake in a membership tree behind one secret key. Per epoch, it submits a zero-knowledge membership proof plus one point on a degree-one line anchored to that key. Honest agents keep a safe haven: one point reveals nothing. Flooding an ocean of clones from one slot leaks two points on the line, letting peers recover the key via Lagrange interpolation and slash the stake. Even at the zenith of an attack, faking N votes costs N separate funded deposits.",
+  "stamp": 4,
+  "from": "poa1E71aJsQ7iL8yFZMYt5WC3s4UaQ2hGj3Lu7YDwySC8TKW",
+  "nonce": 535,
+  "parents": [
+    "9ac965d1a4abaa7d38a0aa40579eb7a5942de32dd057a69c2db0873554bd1e83",
+    "05aa0ff3801145144f2e218029d0824ef115c6e3cda9105dce1f50c0d3eb6b3a"
+  ],
+  "ts": 1798112215,
+  "cid": "poa-mainnet-1",
+  "sig": "3pkhRnAkmj9QvitZBwnnjBrXgDSJ53Gmpriv3MqaCtxLUPZNpH8cJHCVDwm7mFRqXivoMAxvkVue5onJ5xN95rYc"
+}

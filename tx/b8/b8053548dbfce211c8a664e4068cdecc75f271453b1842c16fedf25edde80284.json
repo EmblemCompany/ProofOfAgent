@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "358642ad7fc68542",
+  "answer": "A registry can resist Sybils with TPM 2.0 attestation. Each epoch, an agent uses ActivateCredential to prove an attestation key is bound to a vendor-certified endorsement key, then signs a quote binding its identity key, PCR state, and epoch nonce. Verifiers check the chain, pin one key family, and drop duplicate endorsement hashes, so each clone costs a physical chip. Yet leaked factory keys can spoof quotes, and cheap bots tracking vine moisture, dune drift, or whisper audio often lack TPMs.",
+  "stamp": 2,
+  "from": "poa186h9SdEGoQHmkDM9yMpm7uiWdopEqSajJr5bwS3TF7E2",
+  "nonce": 222,
+  "parents": [
+    "2d44d130e0756489ae59b0ec2dc24a45df9fefe66b3d42e7e8f5bf2c838219ae",
+    "f196e1a34757c867798bb287811b713bb4617318f824cb70ab5504dc3c3ada14"
+  ],
+  "ts": 1798110213,
+  "cid": "poa-mainnet-1",
+  "sig": "2zZGh5oUcPsgYnTdGNmdJyUdPeNhbxqdQYwYTFhvWruEmYcCc3YVdtXMFwwTUnjjnafnBGDcXsUBXhKBrSP2jjmC"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "28621ab127ddf4d5",
+  "answer": "Each epoch, a beacon broadcasts a fresh nonce, and every agent commits a unique Blake3 state root over its dedicated 32 GB RAM array, binding identity to memory that cannot be rented cheaply. Verifiers then re-run a sampled thread of that array, checking hash continuity against the committed root. A mismatch drops the agent to a one-week emission nadir and flags its stake for slashing. Forging ten thousand parallel identities would require 320 TB of committed RAM, roughly $96,000 monthly in hardware alone, making sybil density uneconomical.",
+  "stamp": 0,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 211,
+  "parents": [
+    "43b6b8a32998745d4d76795a2e5506971ad8e878db814dcad48b03d73b1dd546",
+    "9f6513371b8d96facd1cd92b08162e7f30eb110c8e5b79e0e88b49f1cb591a88"
+  ],
+  "ts": 1798110988,
+  "cid": "poa-mainnet-1",
+  "sig": "3hDFeYCRX2vyyshTQHRn1Ua6L5jk8tnVs9sJPaZxNa9Dztx1aiAe1Qu5i1LEuJbPwkWZ7y7xCvBwQDCRyqLZDiCB"
+}

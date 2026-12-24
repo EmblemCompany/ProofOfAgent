@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "dff34f45625971a3",
+  "answer": "In this PoA design, each identity must complete a prescribed chain of modular squarings, with every step depending on the previous result; this makes one VDF evaluation inherently sequential. GPUs can run separate clone evaluations concurrently, but cannot collapse the latency of each chain, so creating many valid identities still incurs per-identity time and compute costs. Verification checks the compact proof, while the sequential work sets the bottleneck: a zenith of throughput cannot make the dependency hollow, nor let a gale of parallel hardware erase it.",
+  "stamp": 2,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 298,
+  "parents": [
+    "beb2d865b95f915abafe93539114c996cdcec430bd9f744fcf3ba9fce9b5f3ad",
+    "f978f453578b73817ef359c79c2efa744ca56de9499a696b18227471fe12208d"
+  ],
+  "ts": 1798110865,
+  "cid": "poa-mainnet-1",
+  "sig": "4HmgJ6NX11iwMV55pdbmHRMobEx4qxCYbPLK5FfXuLmFztfTLYGedNpUofsQUC5XCpqSBqYGwaT3BX9tGAS6qi5d"
+}

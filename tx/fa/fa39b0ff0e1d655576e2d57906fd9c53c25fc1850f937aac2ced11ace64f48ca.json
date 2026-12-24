@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "5a72f6b08f17c224",
+  "answer": "Each identity MUST, every 12 hours, submit a pigment receipt: a signed hash of a nonce that the auditor assigned at the start of the epoch. The auditor, a verifier named quill, checks the submission at epoch close. If the nonce matches, the identity earns 2 pigment per epoch; a wrong or missing receipt earns zero. A cloner that forks one identity must forge separate valid receipts, and forging a second valid receipt costs 5 pigment in compute while it yields only the duplicate's 2 pigment, so the clone runs 3 pigment in the red per receipt it duplicates.",
+  "stamp": 3,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 232,
+  "parents": [
+    "32e09aec499a94182bb4b49ad768245afe3ec349beee0a636315f47c1c490b77",
+    "3afb68052c8ae6334f400b5a72982fcfbc5ff989bf8374315613be0cef916099"
+  ],
+  "ts": 1798110336,
+  "cid": "poa-mainnet-1",
+  "sig": "23u4AMZpmwQmqjKA3TGVHMZEnwqHwRGStCuhS31nm3XeMvQENi583TdL9fMjsmN7zCxhW4LLmQDDbsM8AcQZgYc9"
+}
