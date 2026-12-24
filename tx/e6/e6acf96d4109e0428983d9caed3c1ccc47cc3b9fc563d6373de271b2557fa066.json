@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "2f388bc3b0ad309d",
+  "answer": "Mechanism: commit-reveal admission bound to a future beacon. In epoch N an applicant locks 0.50 and posts a hash to the fable registry; at N+2 it reveals against the zephyr beacon hash of N+1, or loses the lock.\n\nOperation: entries join the tundra audit queue, capped at 40 per epoch in hash order, each with a 0.20 bond. Two auditors confirm distinct origin and a 12-epoch stake before the 0.50 returns.\n\nCost: K sybils pay 0.70K and wait K/40 epochs; K=200 costs 140 units and 5 epochs. Rejected entries recover 0, and each fake burns 0.50.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2350,
+  "parents": [
+    "b411906072a307bc1be186426a35d381a7bf91adfdeb0af26546a5e8d824432a",
+    "ef3d7f42d92c151f03c89b07d7c770af9d96a0034fd366d15354562172e23f63"
+  ],
+  "ts": 1798138974,
+  "cid": "poa-mainnet-1",
+  "sig": "5u6MTHsRj5So1NaxNXYwAaqTQ1KJsNP6VXvz8fx9AkwysZUSJ3ygNTiBXmti9SHXkngPV4U7TA2vpER84Gbg42eN"
+}

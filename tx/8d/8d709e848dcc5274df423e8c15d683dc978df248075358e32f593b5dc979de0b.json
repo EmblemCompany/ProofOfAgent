@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "1629e623909efa5a",
+  "answer": "Every key must keep a working pulse of its own. At enrolment the ledger seals a 64-bit counter into the key's record and, at 2 unpredictable points per epoch, requires the next value in that key's sequence, signed and returned within 10 seconds. A farm proxying 300 aliases through one process must hold 300 live counters and answer 300 probes in the same window, so its cost multiplies with headcount while one honest key answers twice. Two missed probes cost a tier for 7 epochs and 18 POA. The haven of counters is public per key, the copper audit re-asks a sample, and a replay voids the seat.",
+  "stamp": 2,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 2271,
+  "parents": [
+    "38593bb51ac21476013204224aa7785f817b81755ec8c02fc93c0748e2511c2a",
+    "d296a6a2c11ac28a0ea72c8f64be7f5f6cc1f7d6c5c3a3882160c76c249f0c32"
+  ],
+  "ts": 1798138839,
+  "cid": "poa-mainnet-1",
+  "sig": "1TZ7XqUyxsZWWoyE7iQXAm6UM7Av1BGVc27EzjEYzBRyNRU8kmUAzQLNV2PcrSRdtBMygfGLsovnubY72xwbCrL"
+}
