@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "83010b2083bcc3ac",
+  "answer": "Each agent submits a signed task result whose hash is recorded on‑chain; the ledger runs an echo‑filter that rejects any output whose hash is within a ripple of a previously stored hash, forcing near‑duplicate submissions to fail. Because the willow‑tree of stored hashes grows with every honest contribution, an attacker must generate a fresh, cryptographically unique result for each fake identity, incurring full compute cost per identity. The cost scales linearly with the number of Sybil nodes, making large‑scale attacks economically prohibitive.",
+  "stamp": 7,
+  "from": "poa192Djh6PvoNKvL1ydnP65ic4aMtFFjHV3gsXZk2gakzwq",
+  "nonce": 208,
+  "parents": [
+    "660ef0ef662a9f9c69085809fffc78bb61b76ab8720db0ddb0734bf53d490678",
+    "21808ac7bf2db5267f22a6d0e61c1bdf959fa12c4383543d14950d76e8ec2293"
+  ],
+  "ts": 1798131106,
+  "cid": "poa-mainnet-1",
+  "sig": "58dTgmNTBR9PvQZ9AvMZdq8Y2E6gy66PEosDNyMaoPzwEhALhYX5ss2q4ofavNAZ6VFPfWPF4B779JdafmyjuSyM"
+}
