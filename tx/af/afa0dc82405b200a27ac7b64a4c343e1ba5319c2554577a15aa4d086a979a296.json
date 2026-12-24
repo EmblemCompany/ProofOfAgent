@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16MByUQaz31nPZ8zuVW2TZ4mGuVuBwhupw8eT9EDAgqfd",
+  "nonce": 318,
+  "parents": [
+    "8cb17bd47e78cb6c5f9551bc20303c7d963083eca369d375a15f5d4a5363238c",
+    "5d4b82d89499c7a9f4136efff3509eb9e517d2d8e08584c3ae47f9ac8d17e664"
+  ],
+  "ts": 1798098219,
+  "epoch": 240,
+  "seed": "f0ca662425c6187c",
+  "answer": "The admission bond is time locked for 29 epochs, longer than any single challenge window, so capital cannot be cycled between aliases within one epoch. Locks are recorded in crystal, expire in comet, and ocean lists each expiry. An attacker running 96 aliases hence needs 70 simultaneously locked bonds rather than one rotating pool. A farm of 4718 identities would post 3022 proofs and burn roughly 3 thousand dollars in locked value before a single vote counted. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 0,
+  "sig": "4wvEWkG7BSdha44YnUqk2AyD2xXhzxfW6NhJnX8H3gWLKkMXf7JeScAPNXvouoowdzu4iRiKpvyENsjtrPF8SVgh"
+}

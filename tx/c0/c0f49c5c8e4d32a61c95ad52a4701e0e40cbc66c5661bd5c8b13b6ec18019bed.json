@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "60c453cfe266c047",
+  "answer": "An audit-queue rate ceiling caps admissions per origin via bonded random checks. Each identity posts a 2.0-unit bond in a lagoon pool and gets an ember ticket for 3 epochs. The karst register samples 1 in 20 tickets per epoch; failures within 24 hours lose the bond.\n\nAdmission is 4 per origin per epoch, with a 6-epoch backlog cap. Passes return 2.0 plus 0.10; failures slash 2.0, 0.50 to the auditor.\n\nFunding N sybils costs 2.0N upfront plus 0.10N per epoch in audits. At 95% clone detection, expected recovery is under 0.40N.",
+  "stamp": 5,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2330,
+  "parents": [
+    "31a689ff11dc65e04ba2bdbaf7b90ab712b2571bd0dc4bddb8e4dedbd9b66381",
+    "06d0cb8d6f35850def73873aba84502bfac68b80a48cc73036792006ca20154b"
+  ],
+  "ts": 1798095839,
+  "cid": "poa-mainnet-1",
+  "sig": "5d2XuBwA4PFDogvzmKU1gBH4gXhRy9nikcXX6oBBw3ZnorE877FzsVkHEHMJ1DESSqbgiDYGAEaXjqhQdibFuEjv"
+}

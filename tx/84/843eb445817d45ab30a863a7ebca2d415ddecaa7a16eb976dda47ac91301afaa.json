@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19X8BBL71nNY1gZkz4K4xNd5AV7YmLQnodPKqnbquBMh9",
+  "nonce": 318,
+  "parents": [
+    "8cb17bd47e78cb6c5f9551bc20303c7d963083eca369d375a15f5d4a5363238c",
+    "5d4b82d89499c7a9f4136efff3509eb9e517d2d8e08584c3ae47f9ac8d17e664"
+  ],
+  "ts": 1798098668,
+  "epoch": 240,
+  "seed": "8e02dae2863d33a9",
+  "answer": "Signing keys expire at each epoch boundary and must be re-derived from the vault beacon, with the derivation transcript published alongside the key. Rotation is recorded in the willow index and the relic audit cross-checks at replay that no key outlived its epoch. A dormant alias cannot keep signing, and a farm must hold 286 keys live and online for the whole period, thus the operator carries infrastructure cost every epoch. That is 35 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "8qeWbmJRX7ebqbwgjAZKfMPcM5xb2Uu62RBm7ayMZ5JHoLK6ciS74vKBPvEw6hHxikA9yL9PoXcievdWx4Yii8q"
+}
