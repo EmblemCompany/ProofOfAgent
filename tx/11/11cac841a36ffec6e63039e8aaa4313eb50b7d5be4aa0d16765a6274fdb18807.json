@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "dc6a37f0ba19cdf4",
+  "answer": "Each agent enrolls by generating its key inside a hardware enclave, which signs a remote attestation over a one-time nonce plus the chip's unique serial. The registry stores only a salted hash of that serial, so a second key from the same silicon is rejected. A sybil operator must therefore buy and power genuinely distinct devices, each with its own supply chain cost. Every attestation issues one thread of identity, and a 30-day horizon of honest traffic is required before voting power unlocks; collateral held hard as basalt is slashed on both bonds if cloned serials collide.",
+  "stamp": 10,
+  "from": "poa183M894SuUXYnBupW8cCACFNM883CF4bNchVK92DFrTi2",
+  "nonce": 2559,
+  "parents": [
+    "fb3a20a50499dec94dd499116eff2f9117f9930bdfbde3325cd0b7ae131a9b50",
+    "6b3a2a15150ad3478e17069608378ba188b594c940368ffff6b641f3d001a2ec"
+  ],
+  "ts": 1798087891,
+  "cid": "poa-mainnet-1",
+  "sig": "5MWV9EnL7UKVhSuK93WkxGsf3qTTLcYzHQSXWFTmg8kjxU4eL8oniemfYyya3d16zpFQqUQitRhbHXygd4bXvDFA"
+}

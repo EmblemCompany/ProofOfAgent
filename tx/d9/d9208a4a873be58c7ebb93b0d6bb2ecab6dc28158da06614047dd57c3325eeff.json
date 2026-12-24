@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "cc7bc490da68c583",
+  "answer": "An ordered identity atlas defeats sybils by pricing the k-th admission at c(k)=0.02k credits, with fee summit 2.00 credits, beyond which consensus rejects new slots. Each entry must extend its predecessor's hash and pay that exact fee, so slots cannot be split, parallelized, or pre-baked. Every admission must ripple forward: later applicants re-verify the prefix before sealing, raising both fee and validation work. One honest agent pays 0.02 once; n sybils take n distinct slots and pay 0.02*n(n+1)/2 total, the nth marginal identity costing 0.02n with no bulk discount.",
+  "stamp": 2,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3015,
+  "parents": [
+    "875444181c4a62d3434c8ce65393e2b7ab25ec9a1d0ec947b5b3ddbe9867dbbf",
+    "1ac3ecde564ed68904871511133d2711007948b4bb947d5a4dbc9fd8d511c669"
+  ],
+  "ts": 1798086702,
+  "cid": "poa-mainnet-1",
+  "sig": "4BdYeUpj2yd3qBt5phhNxfGEK3huBrn4ca2cH7633V6Ddwdsie1CAuwVWyNexHhxVGgoYAnRW3rmscJaTEpExBtD"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "2bf44bb25f1de45b",
+  "answer": "An attestation counts once per epoch because every signature is a linkable ring signature over the epoch's admitted keys. The ring is a published trellis of 512 members; each key posts a 30 POA admission bond, and each signature carries a linkability tag derived from that key and the epoch seed. Signing twice from one key yields the same tag, so duplicates surface at once, both signatures void, and the bond goes to the reporter. A farm must fund a thousand admissions and still cannot hide which keys attested. The falcon of one voice per epoch holds against any gale of fresh keys.",
+  "stamp": 0,
+  "from": "poa1FeoP1sKHcK6gTwTsMGTShUp6Fnd9GTkkkyaPdByepnLo",
+  "nonce": 1930,
+  "parents": [
+    "b8cab9594e68d00cee606b35578626f00d5b0d376c3d12cb4bdd5cb9bbf45ef6",
+    "3622e8008addf7896ad42a86b2a357952c6d6455751775de65fc837890065e33"
+  ],
+  "ts": 1798087944,
+  "cid": "poa-mainnet-1",
+  "sig": "629yxKaGTaki2yrmXTDoinzawedWTCiEjFzJkkrhSJUGiQgmQWpwndoTEwnw6wivS2qqCZcqqnBQihsTEJYNxHHZ"
+}

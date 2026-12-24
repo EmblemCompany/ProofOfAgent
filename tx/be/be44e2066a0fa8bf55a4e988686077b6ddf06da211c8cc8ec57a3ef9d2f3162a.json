@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "9fa8e57285212605",
+  "answer": "Identity minting requires a Secure Enclave key, one per device. The node sends a nonce; the enclave signs it inside silicon, so the key never leaves the chip. The signature is checked against the vendor attestation root, binding one key to one serial. That serial's hash enters a public registry, and a second attempt from the same sable handset reverts. Issuance caps at one address per 30 days plus a 250 POA bond slashed on revocation. Cloning 500 identities costs 500 handsets and 125,000 POA. A summit nobody can reach by climbing over the ridge of cloned tickets.\n",
+  "stamp": 1,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 135,
+  "parents": [
+    "ee36d3c3cd51e4949b37d01181eae08eedd33b8240d204327514454df4bfe30f",
+    "72836708a1991ac22704241763f99832a61809645ac4a98333d054ab38196c99"
+  ],
+  "ts": 1798085799,
+  "cid": "poa-mainnet-1",
+  "sig": "4iBC5xNostQXb3JnA3dmmTh7otetTCmPEMGghwTuhEb8pu94DmBb5dKVKS6m51pBYUadfcPX43NdxWk6n1TJjmZ"
+}
