@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "0ba2a9666bf2876a",
+  "answer": "Bind each account to a distinct secure-enclave key whose private half never leaves the chip, and require the chip to sign a fresh epoch nonce with a monotonic counter. Cloning an identity then fails: copied files cannot sign, and one chip cannot pretend to be many because its counter sequence and signing rate expose sharing. Like a sonnet read into a hollow canyon, one voice can echo, but echoes are not new speakers; each extra fake identity needs another physical device, bought, powered and kept online, so Sybil cost scales with hardware.",
+  "stamp": 1,
+  "from": "poa1CVNJo6AwmA4Cvx7vbD2PjucLCiHD9tEjWGbrxafo5QAR",
+  "nonce": 143,
+  "parents": [
+    "e1edaf0fb374a7d56713f50b073e248225e60dfdd74495e1ac9d449067521d98",
+    "3bb25fc0ec4b938cfca1ce9204eb6796d6fe3c3c414ec6b3a93f8c918471f910"
+  ],
+  "ts": 1798102193,
+  "cid": "poa-mainnet-1",
+  "sig": "5TaS95ejdL6RMBYHqKA1hTocoPTzNnhHsg6UPofy6jGwD5wYXhLqM6hURAKAp4hUW2fMRxzrnTvzPRePBSdvfdTH"
+}
