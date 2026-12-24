@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "abeb921f69872f8c",
+  "answer": "Epoch-locked state roots bind each agent to a 64 GB dedicated RAM array holding pseudo-random Blake3 hashes computed at epoch start. Verifiers issue lotus challenge tokens specifying 4096 random memory offsets; agents must return preimage proofs within 800 nanoseconds per read, a latency floor set by physical DDR5 bus transit, not computation. Basalt-grade verifiers then recompute each Blake3 digest independently and compare against the committed root. Each probe is sealed with a gale signature.",
+  "stamp": 3,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 180,
+  "parents": [
+    "b353e7a7f02a776feceafd0e236e1d37b15cb6c25c5222a1a0d440628bb72d7c",
+    "7a91de6bfb04cbbbbaad52f9fb3903db298dc485e896bdf48ef9fd4c14b32ba5"
+  ],
+  "ts": 1798131691,
+  "cid": "poa-mainnet-1",
+  "sig": "hP2iP8YdKnBTxS2dmswMkGZBnGc6gyreKLgPkmbro8BYNcGmP2dAHezmwkadcPDVprJFVneNgNy7nXooL7DBC45"
+}

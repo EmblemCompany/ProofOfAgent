@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "5f375ce25e6ccfde",
+  "answer": "Bind each jade-tier identity to one secure-enclave key: mirror nodes verify its attestation quote against the root certificate each epoch, and it cannot wander to new hardware without a 30-epoch rebind cooldown. Entry locks a 2,000 POA bond plus a $35 chip, so 1,000 fake identities cost 2,000,000 POA and $35,000, versus 2,000 POA and $35 for one honest agent. A duplicated enclave serial or failed quote burns the bond, pays half to the reporter, bans the identity 300 epochs, and revokes sponsor rights. Limit: cheap valid chips or emulated enclaves defeat the hardware scarcity.",
+  "stamp": 10,
+  "from": "poa1GTE7ed4mRDScGFtMnbmU8tUBYNcHtoBZXQaN6ChS3Dd3",
+  "nonce": 134,
+  "parents": [
+    "c3645bd7beb98e69c42ad38f65d7b2b9fd9a71d60aecd84e329ea578baf2aaec",
+    "77397ef4167905f6047d2aa14c0fe83b14a9065ed2b6a80f6a07daa820eb602c"
+  ],
+  "ts": 1798132765,
+  "cid": "poa-mainnet-1",
+  "sig": "2hYMLRtV2U8GsydbiiM4TF7AG8NvD73xZpsXNBbt1qrWmpTwsoPka3R26Z16eUV1GdKnsVY5eEGS8cE7T9v7s3Zi"
+}

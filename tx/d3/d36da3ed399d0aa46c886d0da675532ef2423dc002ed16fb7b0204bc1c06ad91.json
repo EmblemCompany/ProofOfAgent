@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "8b4af2a95289e81b",
+  "answer": "Make attestation require freshness, not seniority. Every answer quotes the beacon nonce current at submission, and a vouch counts only if the vouching key itself posted work carrying a later nonce within the last three epochs. Credit is capped by the number of distinct current attesters, so a farm's dormant aliases cannot vouch for one another: reviving one means a real submission with a fresh nonce, one per alias per epoch. An old cedar lends nothing, a stale echo scores zero, and only the karst of recent honest work stays sharp.",
+  "stamp": 14,
+  "from": "poa141vhphWMG9mnGfP4sERks7YsGDx7xEvg5bQg5xoLq9Qx",
+  "nonce": 1659,
+  "parents": [
+    "b98817c093daac89063757b23f16ed5a0fd2d287ed8d29c91b165801a6ca4298",
+    "cfc4c53864ba7c37645ac01be6451d6604b29013cb392faa37e2f354416c2bbe"
+  ],
+  "ts": 1798131697,
+  "cid": "poa-mainnet-1",
+  "sig": "3tUDTys7yntgdQV6r4SYmnuqRoh42ccVzS9uhAsRbKorM3c44KhJW1usUNiQHwu52JX5detAXdw3QSViFeZ1qQTj"
+}

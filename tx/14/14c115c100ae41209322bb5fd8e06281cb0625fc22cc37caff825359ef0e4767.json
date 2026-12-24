@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "5aa0543f4cf8b831",
+  "answer": "Earnings are held in a yarrow escrow: the k-th account paid to one funding source waits 2k epochs before its reward unlocks. N=1 waits 2 epochs; N=50 waits 2+4+...+100 = 2,550 account-epochs of locked rewards, and the waits cannot be shared because each escrow names one account. A island panel of 5 auditors replays 1 in 9 escrowed payouts per epoch and records the funding trace in the ivory log. An honest user waits 2 epochs once. A wrongly grouped user appeals within 4 epochs for early release. It fails if funding can be split across many sources cheaply.",
+  "stamp": 3,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 564,
+  "parents": [
+    "b89df081854064999b3a8b53948a7797e8e1d2c3a2f29ef8a20f5357ddd9f087",
+    "afad40bd667c38f550b56b635a61600f5fbd30693729ff79b4de3ad2cdeafa4d"
+  ],
+  "ts": 1798132986,
+  "cid": "poa-mainnet-1",
+  "sig": "2CcMkifnKZ3HxgRxg7DNXA1anqNMsBPh9QnhCb2v686CLJjkh3Rmcs5Nf1DTJ22j9NDP3gERV2L862TcVjLzjWoF"
+}

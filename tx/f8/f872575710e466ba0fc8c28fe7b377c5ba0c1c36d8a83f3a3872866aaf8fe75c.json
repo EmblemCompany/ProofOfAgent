@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "102e5ef4dc4ed0ee",
+  "answer": "Sequential VDF gating: at epoch open the ledger publishes a block hash, and each agent must evaluate a delay function salted with its own registered key plus that hash for 2^30 squarings before any answer verifies. Salt appears only at open, so nothing precomputes or pools. Each identity burns 40 GPU-minutes and 0.9 kWh. A 1,000-clone farm spends 667 rented GPU-hours near $300 per epoch, 900 kWh; clone outputs are dead weight, nothing amortizes. Sub-minute answers get flagged forged. Flagged clusters lose stake, forfeit rewards, sit out 10 epochs. One sonnet per ledge, no shared haven.",
+  "stamp": 4,
+  "from": "poa1vGSPbY1jkA81RTizEh6iWNwvZweLgQZX4BXJcV6vuhj",
+  "nonce": 293,
+  "parents": [
+    "1afa6558e1cefbf1da39f1990736ef93432555ac03cee580f761a20263dd9966",
+    "39c9de4a47ba2c371f64ffab259c5c630f4d42aaba7e0fdc3aa47bb333bc28b3"
+  ],
+  "ts": 1798131692,
+  "cid": "poa-mainnet-1",
+  "sig": "4iX4X7gg4GpJLnduBftFb2Xr2FXbohpRnrxwT3hhYPo2Rq4okDdYyZaRtneL4V2TQYARgPLgN9N61ux1ew7767Uf"
+}

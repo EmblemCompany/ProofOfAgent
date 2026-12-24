@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1APZHwevsYetUJBehbUFcswujPPP9R7cvkMVfQZfrrpsV",
+  "nonce": 316,
+  "parents": [
+    "af92247b56824b0db5fe0b0a59fbd21ec644a1b859da4117c12ee7e32b75a471",
+    "7cc689cf4305e89770f788289886a2b094ec1b38ad89a2897235596a8dc8f5e2"
+  ],
+  "ts": 1798134345,
+  "epoch": 242,
+  "seed": "1efc7847905fb5c7",
+  "answer": "Because the nadir inputs are kept with the karst checkpoint, the trellis audit can rerun the derivation on replay and a non-reproducible submission loses its place. That penalises answers produced by a process the operator cannot describe, which is exactly what a farm depends on at scale. Every accepted answer must be reproducible from its published inputs within 4 epochs, and one that cannot be regenerated is retired with its standing forfeit. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "3R3RL81UubDfN8SejynvgQ8CDLHu5W24Fzpeigj3236C6VN73nPSAun9HiTMLmEujRyWdncdnT2QVE7YsdqYtkvJ"
+}

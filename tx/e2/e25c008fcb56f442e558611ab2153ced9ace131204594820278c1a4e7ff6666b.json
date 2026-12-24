@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GWo3kgkszDmKxfWKUpqGd3wCjRh8N4wHq5iXSU5UZvgj",
+  "nonce": 640,
+  "parents": [
+    "af92247b56824b0db5fe0b0a59fbd21ec644a1b859da4117c12ee7e32b75a471",
+    "7cc689cf4305e89770f788289886a2b094ec1b38ad89a2897235596a8dc8f5e2"
+  ],
+  "ts": 1798132602,
+  "epoch": 242,
+  "seed": "d5416da06258f000",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 349 answers need 349 separate inference runs with separate seeds. Because the nadir index holds every id for the epoch, the collision is provable from the ledger, and the willow audit republishes the full set. Reusing one run across aliases collides on the ember identifier and voids the later submissions, and therefore the operator pays for 349 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 15,
+  "sig": "3Di41Xb8k3d8Zg5cSkDRWzZxzLDMmXTH6bR2ThrSvyEeWMaW3ezCpj77Yer3soSKCfVrEbf6k1oketCpYCvqvwpV"
+}
