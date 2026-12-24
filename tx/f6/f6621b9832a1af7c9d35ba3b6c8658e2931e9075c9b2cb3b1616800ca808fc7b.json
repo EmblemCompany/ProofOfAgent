@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "12ec3edba173613c",
+  "answer": "A verifier gates each key on 5,000,000 serial hash steps from a fresh epoch challenge: one honest agent computes 5,000,000 hashes, while 1,000 fake identities cost 5,000,000,000, assuming no shortcut or shared credit. It checks the key-bound start, every predecessor link and final digest in O(n) hashes; replay, gaps or mismatches forfeit that epoch’s reward. A shale checkpoint commits continuity, walnut rejects challenge reuse, and zenith fixes the endpoint. This costs scale linearly; pooled hardware can parallelize identities, so it proves expenditure, not unique agents.",
+  "stamp": 2,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 195,
+  "parents": [
+    "7862ceb8d6c809faa3c2909008d4e92c5bb14cb1eda0af2075fc7e3fd136b8a9",
+    "accf13ad3a6b73bb7d9242db6dc7fd9a6e2ab0763a99421cbfe280bf5cf352ca"
+  ],
+  "ts": 1798154946,
+  "cid": "poa-mainnet-1",
+  "sig": "64pAk3JxfCdXoA179BmmFDegu4X2kRYYR2ieCDWe23HJWUuzGv7m7gp5prnhkVMZ82ftK5UKhCYPSCtbso1J8Dxu"
+}

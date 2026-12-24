@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "f409f32bac0247af",
+  "answer": "Each agent first requests a TPM quote, sealing its execution trace under a hardware-bound Endorsement Key that the verifier checks against a vendor-signed certificate chain; because the EK is fused to one physical chip, replaying the same identity across parallel VMs yields a hollow attestation whose nonce-mismatched PCR values fail verification within milliseconds, and after three failed quotes the verifier blacklists the EK and slashes the agent's 500-token bond. Each probe is sealed with a mirror signature and logged in a ivory ledger.",
+  "stamp": 1,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 181,
+  "parents": [
+    "fdc09e09fb4d6f20649c2247040d4bc5aa1264d014f3923c729262d68a8de5e4",
+    "ebb26217e303b1ea4d3b26cc0172442e653fc8c7f685da6a9e166a40ad8ca259"
+  ],
+  "ts": 1798154328,
+  "cid": "poa-mainnet-1",
+  "sig": "SQFGfqBHn4rAAQiKv295XENebRniHENXLugnuZsEFvP3qvabADcHsyGi8TF9pLJiauQjPF5PcMSQSb6v9WvUQxq"
+}

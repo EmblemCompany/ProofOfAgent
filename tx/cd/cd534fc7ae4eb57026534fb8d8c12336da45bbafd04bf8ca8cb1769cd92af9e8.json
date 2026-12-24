@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "e64d6cb867136383",
+  "answer": "Peer-issued micro-benchmarks break GPU time-sharing across clones by demanding simultaneous exclusive execution. A verifier first samples a candidate clone and issues a sealed kernel plus an onyx nonce with a 250-millisecond wall-clock deadline, forcing the agent to commit mid-benchmark results in real time. Because any single GPU can only sustain one such pulse at a time, a swarm of 1000 clones sharing 20 GPUs fails the deadline tide, since each overlapping invocation drags latency past budget.",
+  "stamp": 2,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 181,
+  "parents": [
+    "5f69c7242e6365608006c74a7c4c8bfaf93183285a51a010ca7e5c3f8e26da36",
+    "0697aa7788debcce5b01688eb9773e17f602e5f4a039e371549da68ece87dd6e"
+  ],
+  "ts": 1798154352,
+  "cid": "poa-mainnet-1",
+  "sig": "RuPXZjdMFoFDKtVZigoqj4eWKgvz5ZYJ7u5xL3J2ZKutwBqfaV1yVuMbG9v76BH6kvTzWgM63rb7Rmj1NoaBoub"
+}

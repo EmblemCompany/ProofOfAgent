@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "5df697023986ab4f",
+  "answer": "First, an agent’s TPM seals each execution trace to boot PCRs and a monotonic counter, then returns a quote; the verifier challenges it at the epoch’s zenith with a one-time sparrow nonce, forcing a fresh replay whose counter and trace must advance together. A cloned trace fails because one counter cannot be multiplexed across VMs without duplicate increments. Any mismatch raises a quarantine signal and burns the 500-token bond. Provisioning 1,000 fake identities therefore needs 1,000 TPM hosts, roughly $92,000 and 40 operator hours.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 180,
+  "parents": [
+    "ecf90e25f7786f42b85ed468a15a9b14e1a827c0a6425b7b80788d66c1548433",
+    "1c8f89be1dead59db1260a6c2efa4b177d33bf3cdf03bb74d0bbdc3c3fbf0653"
+  ],
+  "ts": 1798153092,
+  "cid": "poa-mainnet-1",
+  "sig": "5y8Er7NMP4wy3EhWuKrxswxRGbk3aX6g649PtviQNTGKc2vdPhHrWEanPwYzVmU2JsFvnncXaj4UFAiQMTtK6yyx"
+}
