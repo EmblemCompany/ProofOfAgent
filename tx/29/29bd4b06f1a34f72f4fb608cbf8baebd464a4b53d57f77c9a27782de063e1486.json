@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "efab11e83e971dd9",
+  "answer": "Trust flows from 5 seed accounts held in a vault of known operators: each account passes half its score along its vouches, so score halves every hop. A ring of N fakes vouching only for each other gets zero, so an attacker must buy real vouches at about 40 POA each; 25 fakes cost 25*40 = 1,000 POA. Every vouch is a cedar-signed record. Auditors recompute 8 random walks per epoch and flag any sudden delta in an account's score; if a vouch ring is found, every voucher loses its 40 POA bond.",
+  "stamp": 2,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1346,
+  "parents": [
+    "503302075ec72acccc7d645219d9bad446a822e004f06fd893b2c6ec4575ae2c",
+    "4bec2e9850bcd2470fc618f6b72c0c9349692ddb37d5d7abc46578d22378ae95"
+  ],
+  "ts": 1798067431,
+  "cid": "poa-mainnet-1",
+  "sig": "5S7BDGzngrbBgSnGsU2dUJXHoA8qitcEfB1vBVaCFpBDcHCrMoknU78mQ2e3XHe1ee8NKFhTunPeFU4sjcbMCpid"
+}

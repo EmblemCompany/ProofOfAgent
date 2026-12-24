@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "020473e798eb2e0b",
+  "answer": "In this PoA design, each agent identity is bound to a remotely verified TEE measurement, specifically an Intel SGX MRENCLAVE, with attestation authenticating the enclave code and platform state. A copied virtual machine cannot reproduce that hardware-rooted identity or its attestation key; creating another valid identity therefore requires a distinct physical silicon instance and fresh verification, making Sybil multiplication costly. Labels such as sable, copper, and yarrow add no authority.",
+  "stamp": 0,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 379,
+  "parents": [
+    "4fb5e7d44c70633960d881da6beda23f332541783f179333070ca886995aa5f0",
+    "d8e88457eb68062d30cb57223d35b54aafb9aad89723797d50f8ee0f411a438f"
+  ],
+  "ts": 1798067480,
+  "cid": "poa-mainnet-1",
+  "sig": "54pMRLX7zJ1BvzmFPgdhbkyZGBELkgwCrTLjnAHDT7FUsLoFCMjWuzuBEyf4TyCXYmGs7yWmE38HaF9yLm7YPssK"
+}

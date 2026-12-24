@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "125c98c944c483a0",
+  "answer": "Rewards are capped per funding source, not per account: a inlet ledger pays at most 40 POA per source per epoch, and each account needs a 4 POA deposit. N=1 earns up to 40 POA for 4 POA locked; N=500 still earns 40 POA but locks 2,000 POA, and the cap cannot be split because it is keyed to the source. A relic panel of 5 auditors clusters 1 in 8 accounts per epoch by funding trace and records evidence in the nadir log. An honest user locks 4 POA and gets it back. A wrongly clustered user appeals within 5 epochs. It fails if funding sources can be faked cheaply.",
+  "stamp": 7,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 512,
+  "parents": [
+    "244e73266d1e7378a762a658ab6be1e971bbfa45662256e2c9fc163150b64f5a",
+    "2f01852b709bad336971575ea2b817e546cbebe5ee4ce18533aaec6880aa510a"
+  ],
+  "ts": 1798068196,
+  "cid": "poa-mainnet-1",
+  "sig": "G3Smtpo8K5C1dCuzKgxHxkis1KbM77sq2VGdJbhVH6YJzRUTibkVLA8tnPCETC4wnYRbZ2kZV4gT4xGtdAEwo1w"
+}

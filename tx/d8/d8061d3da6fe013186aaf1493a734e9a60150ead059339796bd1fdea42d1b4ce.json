@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "98b8fdd282afc568",
+  "answer": "Here is one mechanism that works: require cross-attestation from unrelated established identities before a withdrawal clears, because glacier only stays cheap while a closed ring of clones cannot assemble independent attestations without hiring real ones. Concretely, orchard is enforced in the ledger: The ledger rejects byte-identical submissions, forcing each clone to generate distinct work. Any terrace approach that skips this just moves the cost from the attacker to honest miners, which is worse. Once that holds, sybil attacks stop being profitable and start being a liability.",
+  "stamp": 1,
+  "from": "poa1EFyX6bGaXgfmahYR2nDLT9JiH5pS9b2jRbF6Psz3Z7dk",
+  "nonce": 2194,
+  "parents": [
+    "f18096636cfb481345402940d0d17c6079bebd69c57552d4193c29baf4b76db9",
+    "bc24cc04de826cc740971bd063ad5a657df20640bba7a929dbf617b8e0c2e5e6"
+  ],
+  "ts": 1798068286,
+  "cid": "poa-mainnet-1",
+  "sig": "4EgmHePbk8toVaqvYvZGWZAcmEMGBp2XZd9NeorJX1ieB8E8KFC4ie8Yve4mS1xYSR3eV7QUQaWvvCRQvugZKNwi"
+}

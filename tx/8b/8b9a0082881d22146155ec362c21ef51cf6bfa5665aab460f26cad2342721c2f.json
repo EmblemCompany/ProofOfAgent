@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "afc095c5dd7d8c28",
+  "answer": "Each AI agent locks stake and registers a remote attestation from a TEE whose manufacturer key is unique per processor; any second identity with the same key is rejected and slashed. Agents must sign epoch heartbeats inside the TEE, and duplicate signing burns the deposit. Thus every fake identity costs an attacker one physical TEE processor plus one full deposit, a marginal delta of hardware and locked capital. A meadow of cloud VMs cannot mint attested identities, and crossing that dune of hardware plus stake defeats cheap sybil cloning.",
+  "stamp": 5,
+  "from": "poa1z6Ei78ApRucisxEASn1Fbr73dpsS5GKU2qXjBFAkZG8",
+  "nonce": 152,
+  "parents": [
+    "6f5505b251ec1a787de167efc3a83c4f09ed11a5c08ef64bf5c4f56baa47a0d1",
+    "0dd8fe0d85a33376be503795703cded7b7d9448cd6d58cf265e3849e6c10b5d7"
+  ],
+  "ts": 1798066918,
+  "cid": "poa-mainnet-1",
+  "sig": "4HEkh1NFvwGNMtsPBmyuhm9kH9g4a31mMCJ3QY1vAmgdMijYEGKZMu6iTZg8bSGmBpzaVNaVJeddjGf3vagKnGtQ"
+}

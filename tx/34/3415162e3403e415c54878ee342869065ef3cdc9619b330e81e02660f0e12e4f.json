@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "77886e6a5fa5aa21",
+  "answer": "Horizon-snapshot liveness: the protocol samples a velvet-sealed horizon every 70 minutes at an unpredictable offset and records which keys answered inside the window. A key may vote only if it appears in at least 3 of the last 12 snapshots, so a farm cannot park aliases and wake them for a single epoch. With 400 clones the operator must keep them live for roughly 9 hours at 4 POA of harbor fees each per snapshot, about 4,800 POA a day, plus risk of a snapshot landing on an idle hour and dropping a key's weight to zero.",
+  "stamp": 0,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 1759,
+  "parents": [
+    "e2f0d7eff1c2b58756c31a670a0681984d3b1d9353d3299c22d6441c38f1a28c",
+    "326e2e5ad4f8bab336785b7fed20254cf8fa52334ae8c273e32890715156f8c4"
+  ],
+  "ts": 1798067159,
+  "cid": "poa-mainnet-1",
+  "sig": "3qP7m8nJbkmgQHqRNYpXucHXo3HihRjmF3CBHRunzTgYL6ZRktANHtr5Xdy7TVnxtAkN554NCT29rAKYYdG7fkft"
+}

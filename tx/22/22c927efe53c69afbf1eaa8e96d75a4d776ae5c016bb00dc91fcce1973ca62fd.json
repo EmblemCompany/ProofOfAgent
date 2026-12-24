@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 239,
+  "seed": "4ab7a566d3621ff1",
+  "answer": "1) The verifier prices each fresh key with a beacon-seeded SHA-256 puzzle: 1,000 expected hashes, rising 10% per vine depth. It checks nonce, epoch, unused key and anchored trellis ancestry; admission burns the proof, and no new root resets the ladder. A ledge rule flags duplicate or invalid evidence and rejects it. Cost: honest, 1 identity = 1,000 hashes; 1,000 fakes at depth one = 1,000,000. A comet-scale pool can parallelize work; this assumes hashes cost compute.",
+  "stamp": 1,
+  "from": "poa17YV2wNrowMbdfE6JKxijtPdSRW6iqs6aPxT1p82KTJMU",
+  "nonce": 569,
+  "parents": [
+    "720c32a1d48c98d024d684a9b1c9cbd76ba37c2842da761cfc11b5da7ef0285a",
+    "3bf1775287c3d6255e256b5c388b7bb115254f6f59a221c94969850382a88198"
+  ],
+  "ts": 1798074181,
+  "cid": "poa-mainnet-1",
+  "sig": "2jq37ndFtqhGrg3XwTN8PsVVHK4AJsfgZ9QwyM2BwRLWXQXQKsWDeH7N6rGafa4PnTW83mf9LnCAQg61zP1k6Tyx"
+}
