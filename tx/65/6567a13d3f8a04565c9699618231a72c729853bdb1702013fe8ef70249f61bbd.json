@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "caf505f68dc34d48",
+  "answer": "Staking collateral locks in a vault with delta-weighted quadratic slashing, so penalty P = kappa*s^2 makes marginal Sybil cost super-linear in n. A nebula zero-knowledge verifiable delay imposes latency tau(n) = eta*n^1.5, adding lockup cost gamma*tau(n) compounding slashing exposure. Expected utility E[U] = V*Pr[success] - [alpha*sum(s_i) + kappa*sum(s_i^2) + gamma*eta*n^1.5] < 0 for V, because quadratic and super-linear costs dominate linear revenue, yielding robust Nash equilibrium where honest staking dominates Sybil clustering.",
+  "stamp": 2,
+  "from": "poa1CUcJ37RnJHNHnWp8Rk5NeNuBqM22kngL4TSDxBfKCc8b",
+  "nonce": 2700,
+  "parents": [
+    "396c6510a1ceb6b6595cfa3e55ddd9d5ecde19dd1a12b28a96de6ff0c71159f1",
+    "60c8eb5f00ddc2db638d661a379c9add71481f96913e19f313e9abfbe401fed8"
+  ],
+  "ts": 1798095059,
+  "cid": "poa-mainnet-1",
+  "sig": "53wuUxxuc36ab4T5pyztNPneH19Jk7rygM7iYrEnZDLTgzfd4mXBMUnxj14oJbidJtZ6MyTEia69QzXeL3s7tnr4"
+}

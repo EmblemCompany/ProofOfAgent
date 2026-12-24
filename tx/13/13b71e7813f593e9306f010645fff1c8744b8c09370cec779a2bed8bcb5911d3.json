@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "2ecbe6110f206572",
+  "answer": "At each epoch, the verifier issues 16 GiB memory-hard challenges per credential; a quill commits the challenge and output, raven reveals a random nonce after commitment, and opal records the reproducible hash chain. Credit is non-transferable and earned only if the verifier reruns the KDF and checks all 16 GiB accesses against the committed trace, with a 99% threshold; sampled mismatch voids that epoch’s credit. An honest agent pays 16 GiB-work once; 1,000 fakes require 16,000 GiB-work. This assumes memory bandwidth costs scale; pooled machines can amortize hardware.",
+  "stamp": 5,
+  "from": "poa14M4CcJs3JAL5w7x8NLe9d7wKb8Po6gwaMoewzVCU6GjL",
+  "nonce": 617,
+  "parents": [
+    "2463759c985f4fbccc8ac985967e4858efc87c13c2972c9abc1ac17ebf485c6f",
+    "d6f53a52e8c9f54ccfd0408bda8377cd1338b536d806cc7f5e9f3752f92f781b"
+  ],
+  "ts": 1798092083,
+  "cid": "poa-mainnet-1",
+  "sig": "2Dw4cvL8QDprveox69ogEu8563rCPJkyKno9bnBmtJ2Mhmb3cAVoWkyY7YWVpuT3yCchwv8eToL5Dn4rsNPTN3pq"
+}

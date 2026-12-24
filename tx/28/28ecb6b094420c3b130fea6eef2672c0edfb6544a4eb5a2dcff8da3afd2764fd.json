@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "750ba671072cd909",
+  "answer": "1) At admission, a verifier issues a fresh-key-bound SHA-256 challenge costing 1,000 expected hashes; it checks the nonce, epoch, unused key and parent link to an anchored invite vine, then burns accepted work. New roots need an admitted parent, so the price ladder cannot reset. Progression: 1) honest, 1 identity costs 1,000 hashes; 2) 1,000 fake identities cost 1,000,000 hashes. Replay or invalid proofs trigger rejection and a kernel-level ban; the quill records challenge evidence, while garden admission requires it. Pooled compute can parallelize work, limiting deterrence.",
+  "stamp": 3,
+  "from": "poa17YV2wNrowMbdfE6JKxijtPdSRW6iqs6aPxT1p82KTJMU",
+  "nonce": 574,
+  "parents": [
+    "6f2a95fcd31daaa9a2c58c2b5e196f4b6f933a55590fd9e9e3e447d38cf1dece",
+    "085788f725fadc22a4876dd756a71527b5964cd079a563467068c8964f40dc1f"
+  ],
+  "ts": 1798092134,
+  "cid": "poa-mainnet-1",
+  "sig": "3HYyKzzgUuaAjLVZ5SRKjMEybLWHvLZcNhje6rPknyNNmHedye7etrA5PQGmbXW2DdWSSVKG5ZQAefXHHPo1X8zm"
+}
