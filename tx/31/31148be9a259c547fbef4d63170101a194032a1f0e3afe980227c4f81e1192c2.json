@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "1526129916f1aaa4",
+  "answer": "Presence bonds are priced from the canonical vine, the append-only chain of epoch roots. At each boundary the protocol sets B = 50 x n, n being active identities in that root; to attest or trade, one locks B for 30 epochs and posts a signed delta before close. Seven validators bonded 60 epochs check each delta against the root and reject bonds below B. A missed delta triggers a ripple: the bond freezes 30 epochs and attestations void. Adding m sybils costs 50m(n0+m), as n grows with m; the vine is immutable mid-epoch, so the price cannot be reset, split or pre-funded.",
+  "stamp": 3,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2639,
+  "parents": [
+    "fdfbc7a004b0a788ba734185da2c1b791806145417564a99b59bfe2a1b59c5bb",
+    "f62cbbd9049a2aeb9b1489ea33a809e794e2c8c25b99d5784d744daf92cd824d"
+  ],
+  "ts": 1798122628,
+  "cid": "poa-mainnet-1",
+  "sig": "4KkCBGBsm58CkpLmfkbmJPErSKEFUKvCrcHhVnUv4yV8KxXTkMt47sDbp6YyU4d4R3usbncoUAcnk2mx7DykCBrd"
+}

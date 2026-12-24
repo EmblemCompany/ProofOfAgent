@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16NzJE65SCGWWnecWa6HYHwMfCo8D5vogCHC7AUqjQrYN",
+  "nonce": 308,
+  "parents": [
+    "6c93f60560d82f911e49478baa5a8548a4e845d6ce64bd8105bc638bc6fb8c0c",
+    "8396bebd47d707e185f615681af52368019a32e521bba19c74cc4f1aeca03e3b"
+  ],
+  "ts": 1798122656,
+  "epoch": 241,
+  "seed": "72332aea5571d0c7",
+  "answer": "Because the derivation is bound to the vault signature, the vine gate rejects a mismatch, and the falcon checkpoint keeps the derivation inputs for replay. Each challenge carries a 52 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers therefore has nothing to key against, and filling 58 aliases means authoring 58 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "3qbrNZZz4mitbpyiy56Af4UzYUVbDf52ZKGaX7NHHwRHrysy4CAV5mCkx93sJiX14pXhhezUWCbzxsVcD86zp4fu"
+}
