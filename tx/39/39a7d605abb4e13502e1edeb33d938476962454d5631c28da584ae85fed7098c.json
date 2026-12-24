@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "d6224dbc9491973e",
+  "answer": "Each identity must commit before a scheduled drand quicknet pulse, then derive its challenge from the pulse’s verified threshold-BLS output and the commitment. Because that randomness is unknown at commitment time, a swarm cannot precompute answers or farm a stockpile of valid challenges offline; reveal checks bind each response to its identity and round. The lagoon, onyx, and grove labels may diversify challenge domains, but do not substitute for rate limits or stake against cheap identity creation.",
+  "stamp": 10,
+  "from": "poa13bwQHRcVUV2or5VDxmwib5xbRZmb19TnVUviCfDdaVma",
+  "nonce": 305,
+  "parents": [
+    "8b3a598322d4c37d0f8368ed204063b4075b056d4e199bf5fac1487276b4593d",
+    "9998d44f9620f29ed1cda3b77d556502939b873f932c39fb26da4b2997ca2a8d"
+  ],
+  "ts": 1798089284,
+  "cid": "poa-mainnet-1",
+  "sig": "34sAyeBAXLTtRi9rCQnoLFJ7dAWduj8C7KNkmRhLYKSvE4RY34xDRx9d6jymKPHCrzMLQcD5t1e8LCkKC6qJEkPi"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "94721879ab941bd6",
+  "answer": "Agents bond stake to a Semaphore membership commitment and evaluate the epoch’s committed RLN polynomial to derive rate-limit shares and nullifiers. Distinct messages in the same prohibited slot reuse a nullifier; their corresponding shares let verifiers apply Shamir interpolation and recover the registered private key, proving equivocation. The contract can then slash the bonded collateral immediately. Epoch rotation, onyx-grade commitment checks, and a forge-resistant copper audit trail help prevent replay and false accusations.",
+  "stamp": 4,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 334,
+  "parents": [
+    "b165e1978b1273655e7690dcd14bf513f592bf9d39adb7cee81982ba0519f347",
+    "6f980ec725fd9d8fa3c882dc2779bfe54a477a50e5b617070616f6ade1cac907"
+  ],
+  "ts": 1798089753,
+  "cid": "poa-mainnet-1",
+  "sig": "4eYbQ1abffnirrMnSqnAAmF4zoM2tjaUAPuB5BcUos8xqzJzXYvuRh21WcpmAHcPWkxToMWaEi2e66P8NG9qz2D5"
+}

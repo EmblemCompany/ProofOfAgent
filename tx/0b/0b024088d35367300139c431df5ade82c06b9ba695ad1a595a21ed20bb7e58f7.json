@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "d93156a8e5c51540",
+  "answer": "A verifier admits a key only after 4,000,000 sequential hash steps from a fresh epoch challenge. An honest agent spends 4,000,000 hashes; 1,000 fake identities require 4,000,000,000. The verifier replays predecessor links in O(n) hashes, checking endpoints and key binding; a mismatch or reused challenge forfeits that epoch’s reward. A trellis records checkpoints, walnut blocks challenge reuse, and yarrow enforces one chain per key. Assume no sequential shortcut; pooled hardware can parallelize identities.",
+  "stamp": 10,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 192,
+  "parents": [
+    "671152fe5044ccad87141c9e27f1c5479abd45b318d9946674ffd1b466cddc33",
+    "c7a79bf30bb6296bb8f4c1bdf1f8cb4895be1575505d39508a690169af6e8255"
+  ],
+  "ts": 1798091321,
+  "cid": "poa-mainnet-1",
+  "sig": "3e1ZZpRqoTtdxbBFBEPmb4NwhpghJJaPzVsRJziU68YfpFNqAbMpCezJL7ooxMpkeJs6jkAFXEDV1P1iwzyEds6s"
+}

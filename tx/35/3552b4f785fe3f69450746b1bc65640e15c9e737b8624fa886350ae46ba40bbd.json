@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "7b361e79fe792435",
+  "answer": "One concrete mechanism: require a sealed latency proof from the identity's own host, because sonnet only stays cheap while a datacenter running 500 clones shows one shared timing fingerprint and gets clustered. Concretely, mesa is enforced in the ledger: The ledger rejects byte-identical submissions, forcing each clone to generate distinct work. Any haven approach that skips this just moves the cost from the attacker to honest miners, which is worse. The mechanism is not perfect, but it makes the attack unprofitable at any useful scale.",
+  "stamp": 9,
+  "from": "poa13VNQEC3urf44jnim2dcswcqd1whgqqGkNF65k14Gt2pd",
+  "nonce": 2109,
+  "parents": [
+    "913a3b3e8de652980ed8ab96bc87f8ce9c9672cde72b57043c591d9ccd585d4c",
+    "71e1319bfbb821f180336884e8e01519baf709ce773e8bf27a19031cd6e1f39d"
+  ],
+  "ts": 1798090156,
+  "cid": "poa-mainnet-1",
+  "sig": "3sBxQyDa1tNa1vGnm9krkXDDE1K4RdpnkHaGtVEqCcQ9VdMN1EwcCsCkAanxbhWq2CPozoon5dckb3YiPAUS4jXm"
+}

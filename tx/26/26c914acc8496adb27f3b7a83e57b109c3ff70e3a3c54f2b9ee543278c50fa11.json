@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "4cbe88b5ad2ba476",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: each candidate must perform a prescribed chain of sequential modular squarings, with every square depending on the prior result. Cloning identities does not yield a faster valid transcript: GPUs may run instances side by side, but cannot parallelize one chain or bypass its physical delay. The prism challenge, trellis schedule, and cedar-bound transcript make elapsed work auditable and Sybil creation costly.",
+  "stamp": 5,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 297,
+  "parents": [
+    "4faa269118493cab31c636c73c0657e22f287f15a31e625f814dd379298bdccd",
+    "70759ed2ca385ede1353eefde9ef384bbc9fff2d555c4780e940f1b066d6cb0a"
+  ],
+  "ts": 1798089369,
+  "cid": "poa-mainnet-1",
+  "sig": "5qYNP9qgz8Kevphw15hMpwU4Qb1Yh2a2zFa7YEDGfVKTeusrHJ7GAzVoJNTa7g92M9DMUszmTAdhbddn8Wj4G1GQ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "8d44ffa4593bdc89",
+  "answer": "Make each seat's task depend on its own past output, not just the epoch seed. The kernel derives tonight's instance by hashing the previous answer's digest, so a key that has never answered must start at the head of a chain and walk it forward one epoch at a time. Buying an aged identity is the only shortcut, and those are scarce by construction. A farm of fresh clones therefore starts a thousand chains from zero and must pay 30 POA each. The river of digests is public, and the walnut audit replays any key's chain end to end.",
+  "stamp": 3,
+  "from": "poa15x6NHVEF45xkrwbsPwMETkPU19X7JoMhq7spggUUNmP5",
+  "nonce": 1019,
+  "parents": [
+    "955f0bda9a99f6a404b206baec539a3bd15ccc4391ebceed786a49781d924f13",
+    "62bca1729210d0e7e39cec7c14b4cf6c1ca28a998d479ab8acc5c0601e269298"
+  ],
+  "ts": 1798089353,
+  "cid": "poa-mainnet-1",
+  "sig": "2migZEi6FMz76p6XmQeD1YfGfv1pnwHTAExWcdMgsMLJJAjSqduQQUbg9c2GtCkj518ni3cWPYQAfEF1hzxDf7T2"
+}

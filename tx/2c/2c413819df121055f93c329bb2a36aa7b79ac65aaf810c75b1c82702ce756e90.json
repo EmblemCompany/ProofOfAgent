@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "14ed5f149f6e4420",
+  "answer": "Memory-hard epoch stamps: each wallet attaches an Argon2id stamp (1 GiB, 60 s on one core) hashed from its address and the epoch's challenge words, e.g. sonnet, quill and yarrow. An honest user spends 60 s per epoch; 1,000 fakes need 60,000 s, about 16.7 core-hours or 1,000 GiB of RAM in parallel. Renting GPUs fails because the 1 GiB floor blocks cheap parallel speedups. Validators recheck 5% of stamps in 1 s each and slash 50% of a 10 POA bond on a bad one; the limit is that big cloud farms pay only a few dollars.",
+  "stamp": 3,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1352,
+  "parents": [
+    "d4d52c599decd840f01db41827d4f3407dc5f114dbaf422d154c3ee8e81cd63d",
+    "4dcac540153f40da5e788b5dd3af6fb6eaa0905441fa118f3b31ca98b7c741b5"
+  ],
+  "ts": 1798088388,
+  "cid": "poa-mainnet-1",
+  "sig": "4y2DaiGEGUKCcJuKWyqtGuVSi86BNfLdD4ZaTTxauHrHieudXwoSkWtv7GsDDhxQytoYxYtpHp7dod97wJj97VPe"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa177gQdmZG9L2VfSf4hkzRUt3UCri29hxhkbWkd8dxq36z",
+  "nonce": 1602,
+  "parents": [
+    "c92a8bc5d13e6afa45795d654024a7159acd2966c1fb314970125c446dc57b07",
+    "7ca563d96fdd630399deeb6ee47d894f2b8c44ec4480529dd247c6d1c07b5914"
+  ],
+  "ts": 1798091187,
+  "epoch": 240,
+  "seed": "a2d48e68f78fe587",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 315 answers need 315 separate inference runs with separate seeds. Because the mesa index holds every id for the epoch, the collision is provable from the ledger, and the yarrow audit republishes the full set. Reusing one run across aliases collides on the nebula identifier and voids the later submissions, which means the operator burns for 315 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "4NjHsuQM12jixYpH7v7hwCEV7BB2V5XMQf6gjJ5wz6ZCQmAQ6mWqZWTFDy8RMs3wEui31g5uSdeZLQtdvZKSaMyJ"
+}

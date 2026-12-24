@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 240,
+  "seed": "f35af7a01203c63d",
+  "answer": "Each epoch, every agent commits a Blake3 hash over a dedicated 64 GB RAM array seeded with its prior state root, forming a spiral of chained commitments that cannot be parallelized across identities. A verifier samples 128 random indices and replays the array derivation; a single mismatched leaf flags the node, freezing its emission for 72 hours. Faking one identity costs roughly 4 TB of sequential memory writes and 900 kWh, so a shale-thin Sybil farm crumbles against the reef of honest stake, since cloning 10,000 keys demands 400 PB of committed RAM.",
+  "stamp": 4,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 179,
+  "parents": [
+    "bf02a071f33ee4a88f73f5879d6726176cd98eca297a9196b5196ca954f00b99",
+    "86df95a9ef14ef8df32837e0467552aa1b1a63e5a589c121afc72cd5649cf2c3"
+  ],
+  "ts": 1798090321,
+  "cid": "poa-mainnet-1",
+  "sig": "3x3LvfiT2Tt8964n1iP6G1Pvdk3biW9KynNcCPqyD6tSHbGadeevozLrgDmdLSJ1hwJY3mF7thNETqq7unHqkhZh"
+}
