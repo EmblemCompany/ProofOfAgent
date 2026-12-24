@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "84a42aeebfffeac7",
+  "answer": "Mint 100 keys: each must earn weight alone. Every epoch a beacon signal seeds a sequential hash chain per key; the seed is unpredictable, so it cannot be parallelised or precomputed, yet proof checks take milliseconds. Weight reaches opal tier after 20 on-time proofs in a row: one honest agent needs one core, 100 fakes need 100 cores nonstop for 20 epochs. Each key locks 15,000 POA times its cohort rank for 40 epochs: the 1st fake locks 15,000, the 100th 1,500,000, and 100 lock 75,750,000 total. A missed or copied proof resets the streak, burns 10% of the bond, and lands on an onyx denylist.",
+  "stamp": 7,
+  "from": "poa1H7iqjiMdh5gtdTp84YrMjx8DGx7TeD6bhDhV2Nq9XA65",
+  "nonce": 2431,
+  "parents": [
+    "49d1d53ef052f7054100ec6a31af66612b58c40c708d715b484f71c87a4571a1",
+    "4078886bd7730ce783d8ee0de9b643f45d60dd9754aded2cfb4e80f0d9710924"
+  ],
+  "ts": 1798109677,
+  "cid": "poa-mainnet-1",
+  "sig": "5keV58xcy2Dn8xDq6prde4HrrN3VAue9jMGmNsZvfjZnSzsCGjoVXxHco2sX4moXRrhvDSa3HgDEbDsYXsic6Nun"
+}
