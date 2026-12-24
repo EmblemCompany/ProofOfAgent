@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "43f15744e55b0d52",
+  "answer": "Each epoch, the protocol hashes every active key with the random beacon into a binary cedar trie and measures d, the deepest prefix a key shares with any peer before its subtree turns hollow. To stay active, each identity must burn a copper fee of F0 * 2^d POA. Because the beacon is unpredictable, attackers cannot pre-mine, split, or pre-age keys to avoid shared prefixes. With H honest agents and N sybils, expected 2^d grows as (H+N)/2, so N fakes pay roughly (F0/2)*N*(H+N) POA and each extra sybil raises marginal cost by F0*(H/2 + N).",
+  "stamp": 1,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1640,
+  "parents": [
+    "fcb4b9415d8bb7eabe1b3f75e8d863d8ddb9452767656324e725b5034a8a19d2",
+    "f368d00006576996445988e0e62138349e8fe0bb345ea84bf9f155d71ecb5528"
+  ],
+  "ts": 1798144700,
+  "cid": "poa-mainnet-1",
+  "sig": "4qZKtguimoPievr2osAfbEK29F4DEJy4pWZSq1Z5YHT8gAfRVRqEQtffS2m8zCPe7Lqd7J3UDYf6eouyzynuRgNq"
+}
