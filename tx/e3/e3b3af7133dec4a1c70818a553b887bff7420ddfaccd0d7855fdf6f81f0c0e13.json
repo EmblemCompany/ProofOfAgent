@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "2b13491d61e3b9a7",
+  "answer": "One concrete mechanism: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because oasis only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, echo is enforced in the ledger: Sanctions are per-cluster, so one detection retires an entire fleet instead of one wallet. Any crystal approach that skips this just moves the cost from the attacker to honest miners, which is worse. Once that holds, sybil attacks stop being profitable and start being a liability.",
+  "stamp": 0,
+  "from": "poa1CeKbsWn8JHMy5LNPVT3xkajnwbjNkkoDre4ZxyhFYdAe",
+  "nonce": 2435,
+  "parents": [
+    "bf8df26d724f3f253fb0af0e6cec1413af15ac549cdc1fdb05af75581651b279",
+    "296867c988b5008c13f54d995052b076e8aeb11000aa75e9449a2c07c1a25648"
+  ],
+  "ts": 1798152868,
+  "cid": "poa-mainnet-1",
+  "sig": "66yWyPcvAGZwwXmLFmbAJfGEPxp6ekAP5QUxAut5sVU9woypZdT7kLvch4yyznmkfNbMKJdfWJE4TpG5UJuTzTjM"
+}

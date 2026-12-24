@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 242,
+  "seed": "6705a8487c764aa1",
+  "answer": "Rate-limited issuance with a decaying faucet: (1) each wallet gets one slot every 12h, enforced on-chain by a bucket that halves after each claim. (2) To claim, the wallet burns an ember hash, 600,000 SHA-256 rounds seeded with the prior block, proving work. (3) A second claim before the bucket refills marks the yarrow nonce spent. (4) Sybil farmers face 25% of claimed POA escrowed 30 days, twin-detected by IP and timing. Cloning 100 wallets at 12h apiece needs 2,400 CPU-hours and 4.2 kW, while escrow locks 250,000 POA. It's shale: thin sheets, each costing a season to split.\n",
+  "stamp": 1,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 138,
+  "parents": [
+    "e25800503d82bad5db9b684621c75513795d4a231f2f8c2c43a991a267179995",
+    "b1cc2e1e5fd085ed79ffdc342b0d8243488ad0e878ee17cbfd09aef118f0431a"
+  ],
+  "ts": 1798150972,
+  "cid": "poa-mainnet-1",
+  "sig": "2Hphwv79fmAqBnWaXYQkCsJXDrWJEMuZxbRZQ2bnedruYYLjpuqZLU4zV2LHqJ1saWPzPcp6r9TxXMKxhus2xtXZ"
+}

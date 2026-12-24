@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "4a45884436f72060",
+  "answer": "A per-die 16x16 HBM refresh-retention drift map, baked 96 hours at 85C, seeds each agent's hardware beacon. Each epoch the registry samples 64 random tiles and two validators compare a 256-bit commitment to thermal telemetry, rejecting repeated drift. Clones cannot borrow a die's drift since each tile diverges in 72 hours. Retention skew varies with wafer lot and row-repair fuses, so a 10,000-clone swarm needs 10,000 HBM stacks, about $1.8M and 960,000 bake-hours. The map holds glacier-like stability over years. A cloned orchard shares one beacon and collapses like an unannealed casting.",
+  "stamp": 0,
+  "from": "poa13LCggCbJT1Z2ca3FtD6td7GKyBF7WQrHbHTaoo51KGKs",
+  "nonce": 2741,
+  "parents": [
+    "72eefb096b142285ce8edf9e7c955dc841b45c347873046818b3c0594ac4903e",
+    "73830eae632f3c79d7976176bd0100bd771bca5ba8215cbc55bece01439f2dd9"
+  ],
+  "ts": 1798152918,
+  "cid": "poa-mainnet-1",
+  "sig": "jQLZfn5J6znnomQZXHgnhXWFaheH2kkPHqztG8q2A9u4WqTbo6g5ZQDgGyBGqiAGCQtwuZQ3nJgNXEh69uEyb47"
+}
