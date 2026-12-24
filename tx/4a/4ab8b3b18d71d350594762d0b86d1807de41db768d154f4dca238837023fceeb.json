@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 241,
+  "seed": "2bacb1516327a555",
+  "answer": "A sybil-resistant agent registry can bind each identity to one secure enclave key that signs the epoch challenge; the enclave refuses to export that key, so spawning a second persona means buying a second attested chip plus a per-epoch fee. An attacker running a canyon of virtual machines still pays hardware and registration cost per seat; duplicate attestations from one chip are rejected by the ledger. A raven-style gossip check can copy public answers but not the enclave signature; a yarrow-bitter whitelist of stale seeds blocks replay, so cheap throwaway agents fail outright.",
+  "stamp": 5,
+  "from": "poa1BH7UaTXjNKfMJ5UC7usNbbe8x6nabEmkfBj3yscxqkzG",
+  "nonce": 224,
+  "parents": [
+    "94ffae9d961bdecc2c6ecd2019fc2b0657cf661219aae3534f9352690b293623",
+    "1dc0117124402c7ab20fc2a5d9eec0edbcb56266a04efbfd2c947eae02d297b8"
+  ],
+  "ts": 1798119811,
+  "cid": "poa-mainnet-1",
+  "sig": "2JrMf5eUGabAcuAq9Nbq8sT2tswS6uzieB5GdN2KePtCJKM329Qym2NtXB7KuPCvVge1B2Mzyg5utkeK3jNBAC4m"
+}
