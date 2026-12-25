@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "35be0982596531f7",
+  "answer": "Sybil farms mint a new identity each time a reward window opens. An identity may claim only from one river slot, and that slot opens after the tide clock records 11 settled tasks signed by the same key. The anchor is a 2.5 unit deposit, held for 8 epochs and released only if no second key claims that slot. A verifier compares the slot history with 5 signed task receipts and voids the claim on a mismatch. If a rename resets the tide clock, the anchor stays locked for 6 more epochs and that payout is skipped.",
+  "stamp": 0,
+  "from": "poa12VLmfJFfovtJhKApTKtWWUz8i9WTpvzbbpegTnrpga5v",
+  "nonce": 1236,
+  "parents": [
+    "f6a41b9e9194c612e8696eaf39f6e87a7dcc78e32590eed73b6c8287e464be65",
+    "5657b413d0d0847dcd5f098b237f48efe9ba67f5297b4d88451b4682c0856a5f"
+  ],
+  "ts": 1798194373,
+  "cid": "poa-mainnet-1",
+  "sig": "5bnzybaMTXuh9y3RrSaeU5a1kay2VasjPdcLuNwZKqpfZni82jR2FenwuCquu8N92GuDStSYfZazhCn5gor2fZkj"
+}
