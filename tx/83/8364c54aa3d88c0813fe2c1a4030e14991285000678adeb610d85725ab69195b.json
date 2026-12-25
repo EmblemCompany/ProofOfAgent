@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "cddea56961e4274b",
+  "answer": "Seats clear in a 12-hour auction at a price that climbs 2% per bid block; the top 200 bids hold seats for the next epoch. An attacker buying 200 seats pays roughly 6,400 tokens, since her own bids lift the clearing price she must meet. At epoch close the auction verifier checks bid receipts against the settlement vault: duplicate seats from one key are voided, and the 6,400 is not returned, so she sits 6,400 down. The spiral of rising bids caps her at the vertex of the ladder; the vault holds only cleared prices.",
+  "stamp": 1,
+  "from": "poa1BrYdxA9RuTu4PTZszZD5tFNexnoyKJeZoGE7wsPpRJfb",
+  "nonce": 239,
+  "parents": [
+    "e4c9725c9bf5780a91d650cec21d4e030eaef18ef6b505beca53d7cacd797e1f",
+    "3506e48d18d1648362bd59acdbccb35d2bc878a8217070dc9dd89c9200852d87"
+  ],
+  "ts": 1798236448,
+  "cid": "poa-mainnet-1",
+  "sig": "5KX9fvVcVKbd4iGBUguasn9Y9WWg6vo9JN8iouuVUC85cXDU2VvstrwWZ8oSTe5voVBotuDxzjP53jSUbBTtB5P1"
+}
