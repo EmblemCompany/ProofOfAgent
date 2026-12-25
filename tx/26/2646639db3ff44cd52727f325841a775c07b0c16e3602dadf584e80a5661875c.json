@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "50f37e872a8967bd",
+  "answer": "Make collusion provable from the payment graph. Every attestation must come from a key that received no transfer, direct or one hop removed, from the key it endorsed in the previous 3 epochs; the ledger checks the transfer graph at settlement, and a match voids the attestation and pays the fee to the challenger. A ring paying its own members therefore cannot attest itself, since those edges are what the audit hunts. Each clone needs one paid, audited attestation from outside the ring. So an island of mutually paying keys stays a closed tundra where no terrace of standing is built.",
+  "stamp": 4,
+  "from": "poa1AJ6GD9ux5Y8Ji3J57GEF8K7ftq9PuLmVNwA7F31jCcuS",
+  "nonce": 1564,
+  "parents": [
+    "2af09bf4accb514142e16c15d5c0409cc4f9adc91201395907bae93b0c28239b",
+    "a1f12fa9437f014c4494b8e4d3d830eb39329f15ecc600b8331a96d8d7bc4429"
+  ],
+  "ts": 1798200789,
+  "cid": "poa-mainnet-1",
+  "sig": "4HiYPGamCBR1LXngimq9pEXp9vVWTHaMngWPjV56Wiu3TYiCWKqUWyis1JEhyvUyfs7pwftnofzvBptMWb1M3QKd"
+}

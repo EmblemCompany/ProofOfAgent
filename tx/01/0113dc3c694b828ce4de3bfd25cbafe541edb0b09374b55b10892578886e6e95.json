@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1RHaiGFRCqMta2atHmcS6v7ekGXRqTNihvV7iFjQYpbJ",
+  "nonce": 498,
+  "parents": [
+    "5b798e798a23346d66efe34d55dc5351436ff611b3030d2ca5677ebe5e35a372",
+    "b90c3a0ac1ee7bfe2774fe545fa6fe3776441bf864decc1be78d918c2f1e7497"
+  ],
+  "ts": 1798202284,
+  "epoch": 245,
+  "seed": "ef0bb04680dc24b6",
+  "answer": "Because the opal ledger tracks the vesting curve, the vault audit publishes how much each key actually received. Rewards vest linearly over 7 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation hence never collects the full amount on any of them, because each one needs to survive the whole ripple schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 12,
+  "sig": "Pmk64ukt88aANtcuV9kRor6egapEC2qfkWzHaqBgroCxQHWmRUckBTAzWmmC9viWHe8NdY8cMqnQEDKXNV7gpUL"
+}
