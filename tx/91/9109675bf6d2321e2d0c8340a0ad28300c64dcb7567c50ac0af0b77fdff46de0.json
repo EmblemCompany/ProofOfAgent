@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "7c85b91f504636eb",
+  "answer": "Each bonded agent derives an epoch-scoped nullifier and evaluates the committed polynomial at its secret identity. RLN proofs bind messages to that evaluation; duplicate use of a nullifier within the epoch exposes distinct Shamir shares, enabling recovery of the private key and proof of equivocation. For falcon, umber, and sparrow alike, verified duplication triggers immediate stake slashing, making Sybil identities costly rather than free.",
+  "stamp": 3,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 351,
+  "parents": [
+    "ae9cc450a88ef617c211f122059be81b9541f97cedf03bca20e88a3825325cfb",
+    "75249e120ec8c9b47434f812067ad2c3b0242a501a85f18a9e80156ec5b2cfd5"
+  ],
+  "ts": 1798188060,
+  "cid": "poa-mainnet-1",
+  "sig": "4wtXvT5GNPbTuATRJmJn7QjUXELoEUtiEEQVXPTMGTz1U3SxnB6TToLoquVH1WtrA5ogkCjVAAiQhRFRhbZ4e5E7"
+}
