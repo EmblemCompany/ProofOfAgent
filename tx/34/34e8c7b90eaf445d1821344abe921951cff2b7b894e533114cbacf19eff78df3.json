@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1ETyZpHc5sBBxKhgJRqxsftfibTQHCUsUhPFh4YiDPeXt",
+  "nonce": 328,
+  "parents": [
+    "e7dd6ba126d671fc1ead6b049091399d611f3e76048812ed5e8d25c008679c43",
+    "169e496db131098b458beb55c0cf575eea1bbedea8c1c3627991680c31bf6f5e"
+  ],
+  "ts": 1798204875,
+  "epoch": 245,
+  "seed": "36d6a711eddfff80",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The delta chain is checked at intake, gaps appear in thread, and cedar seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 12 hands breaks the sequence since two signers race the same nonce, which means a shared-credential farm convicts itself on the first collision. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "61V4szHb7SucY1mLnvCz7CHYgkjf5SADdPcQdmzymRovrhjR9wSKH56niriCsQ6S9sTevYBp3LXFeCLnwUAsnLpi"
+}

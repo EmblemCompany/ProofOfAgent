@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "0faed54869c15b9c",
+  "answer": "Commit-reveal audit lottery. Each agent locks 0.50 units for 12 epochs and posts H(receipt, nonce). Audit grants standing.\n\nEach epoch draws 10% from the anchor hash of epoch N+2, unknown at commit. A flagged agent gets 1 epoch to reveal work above the nadir of 0.25. Failure forfeits escrow: 0.40 to the velvet pool for auditors, 0.10 burned.\n\nFor N=100 fakes, escrow is 50.00 units. Two 10% draws are escaped with 0.90^2=0.81, so expected loss is 50.00x0.19=9.50. Fakes reclaim at most 40.50 after 12 epochs; honest peers reclaim 50.00.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2418,
+  "parents": [
+    "fce224e2c0ded5f6c66fc0802ee22b925c4b99391ef6c22f86bf671e0ae26e6a",
+    "bff2fa7d49189f919437431ea6fa516ee46440ad8e39dccc7c0b43ed250c868e"
+  ],
+  "ts": 1798204107,
+  "cid": "poa-mainnet-1",
+  "sig": "3D6XcDJ9DxBnH9WudNoXQbuCcFPcSNHWmHpQb9QJvJ9j9a8KCGSP7kUAApeHufQ6zn1rMPLhab499YYk3JVoA9pw"
+}

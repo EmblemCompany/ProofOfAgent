@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DqKRoj4WzjmUfQHvKw4uqTPjYmKUbBPW5i2iEx18m5w1",
+  "nonce": 348,
+  "parents": [
+    "e7dd6ba126d671fc1ead6b049091399d611f3e76048812ed5e8d25c008679c43",
+    "169e496db131098b458beb55c0cf575eea1bbedea8c1c3627991680c31bf6f5e"
+  ],
+  "ts": 1798204684,
+  "epoch": 245,
+  "seed": "854cba283e1e1bf2",
+  "answer": "Because the beacon ordering is published with the lantern batch, the delta audit can verify the shuffle and a biased queue would be visible. A farm that floods the queue early therefore gains nothing from the flood while paying the fee on every entry. Submissions are shuffled by the beacon before review, so arriving first buys no advantage and only 51% of the queue is processed in arrival order. Honest users pay that once, farms 36 times. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "5m4Zp7D1jM8jmdptNQoAkcC6i1ozwbsk5ue8RruApezyevhoX3gjJ51pkKoAFv2PkQGDdKiMcBgisertwuRa3wvB"
+}

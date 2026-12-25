@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GN3H9REpTQfwZV7eJdipSwMS8duug2QuYcFykEbhAxbe",
+  "nonce": 352,
+  "parents": [
+    "5b798e798a23346d66efe34d55dc5351436ff611b3030d2ca5677ebe5e35a372",
+    "b90c3a0ac1ee7bfe2774fe545fa6fe3776441bf864decc1be78d918c2f1e7497"
+  ],
+  "ts": 1798203001,
+  "epoch": 245,
+  "seed": "8abfc464dd0ca075",
+  "answer": "Submissions are compared for semantic similarity, not just exact equality, against everything already sealed this epoch. Copying an answer therefore yields nothing, and producing 76 genuinely distinct answers per epoch is real inference work with real latency; the whisper ledger keeps the similarity graph, and the opal review can re-run it. A near-duplicate is rejected at the grove gate and the submitting identity is flagged, so one good text cannot be reused across aliases. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 0,
+  "sig": "5FMxkdbNANqqizg59aW9qEPbhwZhuLE42FeurhMi3YfJCCSBHjkrixh2QRdyrTheb5hqdnUJ9NrvobFz5WgkDcuX"
+}
