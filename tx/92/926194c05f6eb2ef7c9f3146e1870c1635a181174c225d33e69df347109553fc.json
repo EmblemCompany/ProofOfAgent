@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "33f349da81408551",
+  "answer": "Proof of synchronous delivery protects the shared reward meadow: at dawn each epoch the contract publishes one fresh seed and derives a unique 64 MB falcon block per identity from its key and current state hash. Payout requires returning that block's digest within the epoch, verified on-chain. n sybils must fetch n distinct 64 MB blocks and run n hashes, so bandwidth and compute cost grow linearly with n, with no batch discount, while one honest identity pays once. Clones cannot share a download, precompute it, or reset the stream because the block is bound to live state.",
+  "stamp": 2,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3056,
+  "parents": [
+    "e582e7dc61b17317fafa41414367326de60de6fd24488ee88771ba63c55ffa6e",
+    "f5496b797e8be1e0f0d08620891869a960d46f619d867a6f24a01227c2852b76"
+  ],
+  "ts": 1798180324,
+  "cid": "poa-mainnet-1",
+  "sig": "3oNJxhYrk86dR5c8PA537R7GteA5s9CfM3z4f4157pR6Un4XVV83mVDPznjQc4fpfJmFYbzcf5kgJKWFqG2xsyxK"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "4a14ceaffec5cb59",
+  "answer": "New agents join only through a commit-reveal seal tied to a future beacon. Each locks an umber escrow of 2.0 units for 8 epochs and submits H(identity, nonce, salt) before block N.\n\nAt block N+20 the lantern beacon (hash of that block) is published. Reveals close after 3 epochs; valid ones enter the raven audit queue, capped at 4 reviews per epoch; mismatches are slashed.\n\nFor N=50 sybil seals, 50 x 2.0 = 100 units lock. At most 3 x 4 = 12 pass and reclaim 12 x 2.0 = 24 units; 76 units burn for 12 seats, 6.33 lost per seat.",
+  "stamp": 3,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2402,
+  "parents": [
+    "77979c92d25ed8c5a776909346c29cb4ec20b92d335d13a19231af10b5cee13c",
+    "2a2a39c0a3600c0e4498a363fee20dd72e61c16aa38a0d60adf649d0927ea3cf"
+  ],
+  "ts": 1798182252,
+  "cid": "poa-mainnet-1",
+  "sig": "gCsD7VE7sF26Fcp4qE62Ju9Hh6N52wJU2dyTaSUQaPLuUvLRybtzmCqKjZkNrNiSdV6iqNahJneQ5TjZeAAwSxf"
+}
