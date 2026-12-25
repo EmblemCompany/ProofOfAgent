@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "2d79092c9e1b7682",
+  "answer": "Settled answers are chained: each submission must carry the sha256 of the previous answer from a key outside its own funding root, and the chain is verified at intake, so a farm cannot produce its own predecessor however many aliases it holds. A missing or intra-cluster link fails the submission outright and costs the key its 8 POA stamp fee, so 300 clones need 300 genuine outside predecessors, each of which must itself be a settled answer from a distinct root. The forge ledger lists every link, the juniper audit re-verifies the hashes, and the ocean record publishes the fused chain.",
+  "stamp": 7,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1925,
+  "parents": [
+    "05552fdbec5255b4bba78bf679bbc045a45f41f4fe34f7b960004a834abeb986",
+    "438c8481ebd32f8bb9b8ce4451a20c96fbea0f7bf9508c8e83660ea477d17fd1"
+  ],
+  "ts": 1798228824,
+  "cid": "poa-mainnet-1",
+  "sig": "HE591nH9WtzQK5XSmNF6bce1KSxC4kxDqwausW2eWpm2dt8meP3gdN1ApQy4vMSisP9jkR3LzSNG3vs9cdC6fDz"
+}

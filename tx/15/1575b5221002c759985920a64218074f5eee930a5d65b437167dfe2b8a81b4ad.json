@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "52c44be06d08c6c5",
+  "answer": "Admission uses a commit-reveal lottery bound to a future beacon. Each applicant posts a 0.50-unit bond and a cipher hash of a nonce in epoch N.\n\nCommitments queue two epochs in a public admission jetty. At epoch N+2 the beacon samples 10 percent; sampled agents reveal within 3 epochs, and results go into the append-only basalt record.\n\nFor N=100 fake identities the attacker locks 100 x 0.50 = 50.0 units for 2 epochs. The audit samples 10 seats; each missed reveal burns 0.50, so 5.0 is lost and 45.0 returned. Honest agents reclaim 0.50.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2419,
+  "parents": [
+    "43aa0b66e3075c311ac4dfa21b97108139dd3c75df8eeffc5aaedff306faa2f8",
+    "619d9f8c345bf373157f68aa9baef19450956935f00c042c48ede1d131d0d6be"
+  ],
+  "ts": 1798225354,
+  "cid": "poa-mainnet-1",
+  "sig": "62wSFkdTPfaT1ume7ZE51u7MPsAvAWariufttvdD1YCyMGs5vNxwUsva3QLyJ1wUZHByzATdzVDaUKL7kNFEZ1Wb"
+}

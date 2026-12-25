@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "044bb0c2ad09e9c6",
+  "answer": "Before each epoch's random beacon, every applicant locks a sable escrow deposit on-chain. After registration closes, the protocol sorts all M = H + N locked keys by H(beacon || key) into a global velvet queue ranked 1..M, automatically burning c*r POA from rank r's escrow to mint its epoch cipher pass and refunding the rest. Pre-beacon escrow stops key grinding and selective dropout, while the shared queue defeats wallet splitting. Each key's expected rank is (H+N+1)/2, so N sybils expect to burn (c/2)*N*(H+N+1) POA, with marginal cost (c/2)*(H+2N+1) rising linearly with N.",
+  "stamp": 5,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1708,
+  "parents": [
+    "8eafbdfd6fd64daaeb5dfefc1deb21fd6573dc9e5daa4dd4789e7455abad1340",
+    "6d1fb5d36c59884f5b6f395348a1ee64b48edcf41f4697138c4ba019623491e8"
+  ],
+  "ts": 1798231090,
+  "cid": "poa-mainnet-1",
+  "sig": "3bDJmTJJBVqZVsXaTLeECccscxMpMWtfjrjiWWYWQEeNNi5Rb6zXGp3goP5ScAk1EcpjNEAwxAv8CAp3NzggdFXF"
+}
