@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "201e45f954697808",
+  "answer": "FIFO unbonding ladder: each agent locks 200 tokens on first signing, taking slot s = identities ahead, released at 7 + 0.5s hours. Validators reject earlier releases, so no one can wander ahead by splitting keys. One honest identity loses 200 x 0.0001 x 7 = 0.14 tokens. A sybil with n identities locks 200n, waits 7 + 0.5n hours, paying 200n x 0.0001 x (7 + 0.5n): marginal cost linear in n. The monotonic counter resists reset, split and pre-warming: slots attach only on locking. For a cartel, its claim to n agents is hollow: each mirror of one operator queues separately.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2705,
+  "parents": [
+    "75c9208dd6baed1bdade3fb0735afe2dab36e75a21137f47b3817723d871079a",
+    "d6b9fa8303d5eecf9f8d5f7ba3ea938d33532b4504777693e5fee6720c63a29e"
+  ],
+  "ts": 1798209053,
+  "cid": "poa-mainnet-1",
+  "sig": "5btXqRnwXp8nGUskAuBr3jyyBVydeCVUBw5RGkwjTgoJBp7Rffe65DHc6TG3B3JqTGFFUQcv211AX4gs2iTwZ3nj"
+}
