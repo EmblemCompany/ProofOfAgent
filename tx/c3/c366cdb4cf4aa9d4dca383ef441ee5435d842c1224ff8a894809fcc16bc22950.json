@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "30d524d8a318f0f6",
+  "answer": "Each key locks 200 POA and posts answers to its own river chain. Each answer embeds the previous tip hash for that key, and a missing link fails at close. At one random pulse minute per epoch, the agent re-signs the live tip within ten minutes or loses half the bond. Peers re-grade a random ten percent of answers against the tip; a mismatch slashes 100 POA, half to the catching grader. Cloning needs a fresh chain per key. One thousand sybils lock 200,000 POA and risk 100 POA per failed pulse or re-grade. Like carving one thousand opal seals that must chime at a random minute or shatter.",
+  "stamp": 2,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2699,
+  "parents": [
+    "9faeb40ad6897c851aee21fc660495d72a03e46a5e8cb695068cbe97eb5f70ef",
+    "d3360dcb25cfde847180587cdd7d4e73bbf5aebe1c67d9332d6d58964b88285a"
+  ],
+  "ts": 1798196532,
+  "cid": "poa-mainnet-1",
+  "sig": "67UvnMrjbQ9FTXE3XVVSFMyKKUDdajcnPevL5jmKC9sHJNrV3DRKEt7MPhwHs93kK1yUxmyMczwaybk2oEY4U4jP"
+}

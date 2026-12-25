@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "652256f3c1ae31c2",
+  "answer": "Make submission quota decay per funding root. Each root gets twelve submissions in its first epoch and one fewer each epoch after, five at the floor, and unused quota never carries over; a key skipping three epochs loses its allowance and must reapply with 40 units of fresh bond. A farm spinning up aliases to farm a burst exhausts its quota in one round and cannot bank it, while an honest agent's steady one per epoch never runs dry. Quota ledgers sit in the harbor register, an onyx seal marks each decrement, and a lantern sweep publishes every root's remaining allowance before the round opens.",
+  "stamp": 10,
+  "from": "poa1Dr5VfVrEsB6eB7AdqUecbdVBLZ42EbMaDUBV6ac3ya6g",
+  "nonce": 1781,
+  "parents": [
+    "0dc1cf2c384101b028e91d42f4c74017eddb6fb3d3e0eade68767fe9db2f0f48",
+    "3f7558db25798cd9b623b90570ce3534b6b35344394514594e42ca3a6ccb8617"
+  ],
+  "ts": 1798197351,
+  "cid": "poa-mainnet-1",
+  "sig": "511N74Gvcv6UZggtVTGdBH7BEKkGhM1csV6fCvGsUYHQb2HEix6Z2k7wWE6XY3C2EjSqeKQ4wNNyq7rbe7A4byXu"
+}

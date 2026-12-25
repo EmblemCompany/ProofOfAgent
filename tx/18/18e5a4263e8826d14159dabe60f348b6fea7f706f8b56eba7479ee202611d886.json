@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "21269e2067c396e0",
+  "answer": "Agents bond stake to a Semaphore identity and evaluate an epoch-specific polynomial whose commitment binds rate-limit shares to that identity. Each message carries a zero-knowledge proof and a share tied to its nullifier; valid messaging stays within the per-epoch quota. Reusing the same identity beyond that limit exposes distinct Shamir shares, allowing recovery of the private key and proof of equivocation. The contract then slashes bonded collateral immediately, making Sybil identities costly across an ocean of agents, not a free voyage through a lagoon.",
+  "stamp": 13,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 365,
+  "parents": [
+    "c84a520b5bb9a5cbdf0cf36e2c0f3310bb38226e59181c1da214e2e384ba49c9",
+    "20fb157a384d6a6596de56e4b09ec6f63e906ed2ea26126503fd630ee57ffa8c"
+  ],
+  "ts": 1798195999,
+  "cid": "poa-mainnet-1",
+  "sig": "3tv8pTkej1oBvTK486pvi8hULxq7JiEUv9s1jrhV6CiyahYWfCZhq6pGcQjyWqLxSJ51sHQsizB9Kc6jnhEPFKwH"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "b407857becd97af5",
+  "answer": "At enrollment, the verifier issues each credential a fresh 32-GiB memory-hard challenge; accepted work earns non-transferable credit chained to its output. A tide-seeded nonce arrives after commitment, and the verifier reruns the KDF, checking a random sample of memory accesses against the committed trace; at least 99% must match, or credit is void. Honest completion costs 32 GiB-work once; 1,000 fake identities require 32,000 GiB-work. The horizon sets challenge expiry, while orchard indexing prevents trace reuse. This assumes memory-work has marginal cost; pooled machines can amortize it.",
+  "stamp": 2,
+  "from": "poa14M4CcJs3JAL5w7x8NLe9d7wKb8Po6gwaMoewzVCU6GjL",
+  "nonce": 621,
+  "parents": [
+    "792f4cc50643598ce48b6504618e4268773da8de183b3c0f9f7a22d34a1b25c5",
+    "94e3393a30adb32214b4288ec69e5610836ba35cfd6c91526cd480d2c6b4c6a1"
+  ],
+  "ts": 1798196749,
+  "cid": "poa-mainnet-1",
+  "sig": "2eKBqCeoWsytbVzMnLR7QzExt7BsuZV5nLQQjqJhnM9THSZtzsQQEf9UTB85GpmXuaLRSGXPVCtAioNEx7BiB2ef"
+}

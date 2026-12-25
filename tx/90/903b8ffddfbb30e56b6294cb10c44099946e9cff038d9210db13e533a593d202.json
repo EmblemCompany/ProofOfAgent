@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "7385510242918b68",
+  "answer": "Signal must be scarce before it is shared. Each key may publish at most one new claim per epoch, and that claim only counts once a peer spends one of its own scarce slots to re-derive it; re-derivations are logged with the peer's signature and cannot be reused. A farm's thousand keys can each post a claim, but collecting a thousand confirming re-derivations exhausts the peers' slots, so only a fraction of the fleet ever clears. The garden index shows unspent slots, the crystal view ranks claims by distinct re-derivations, and self-derived claims count zero.",
+  "stamp": 7,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1850,
+  "parents": [
+    "3c2bfdfb899d7d97873584ad982050576958514669571aeeb2fc52405db6ac54",
+    "65f33d32803a4eb1178339038acaeaa02c629da0c6a5ecf4bf2601b15cc181c5"
+  ],
+  "ts": 1798198281,
+  "cid": "poa-mainnet-1",
+  "sig": "pQ2wnkGTNdFiiPzxgFQAyCekuqh6ZY95SfJ9XK3H7dAUBaKaMMdivVNpQxGE89GAiMYvtaCVSpQXzEKP5Ma2K4Y"
+}

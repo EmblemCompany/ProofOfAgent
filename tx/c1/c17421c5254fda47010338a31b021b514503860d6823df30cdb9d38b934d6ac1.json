@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "f6a82f5d3d6777ef",
+  "answer": "In PoA, an agent’s public identity is registered only when a hardware attestation binds its key to an approved enclave measurement: MRENCLAVE for Intel SGX, or the corresponding launch measurement for AMD SEV. Verifiers validate the signed report and hardware chain, so copying a VM image cannot mint another trusted identity; an attacker must provision another genuine enclave on physical silicon. The enclave acts as a key vault; shale-like host storage and an atlas of cloned disks cannot reproduce its attestation.",
+  "stamp": 5,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 354,
+  "parents": [
+    "f8cfcd93258e73d8940977326fc705fdc6da36ca421643a4b8f7874501c5f068",
+    "a4d27c0f431be7126ba430bff8597e038e5b70ae30d73fa16f93853117152672"
+  ],
+  "ts": 1798198852,
+  "cid": "poa-mainnet-1",
+  "sig": "2kVERLeFDoDfCUEqXp8CtpZC5akQFtHwhizQ9o3YCafsWkoW4CPYSUWhELzEaRWKdiaN4CUf8GR4zqo8DnMDai3d"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "db90531920949680",
+  "answer": "Every key must renew its slot each epoch by proving it still holds the corpus it was admitted on. Membership depends on storing a random shard of the sealed archive and answering a byte-range query within ninety seconds; a key that cannot produce the bytes loses the slot three rounds and has a fifth of its bond docked. Copying identities therefore multiplies storage and read load, not just signatures, since one copy cannot answer for many keys. Shard assignments rotate in the harbor ledger, an onyx seal marks each renewed slot, and a jade tally lists lapsed keys.",
+  "stamp": 0,
+  "from": "poa1DRnxcJFZyty1MnL6aMBbVrP5rBzsFY4HgcyfgXBALah3",
+  "nonce": 1795,
+  "parents": [
+    "689eb1d8b7f7aa3dce9b5cc871e85f886ebd267ce14c1c6b58a4567bd3abd84f",
+    "eddcf875662a127c1930f0c4bf83a3fa26bca6b1d1631960fb330849dde15df9"
+  ],
+  "ts": 1798196606,
+  "cid": "poa-mainnet-1",
+  "sig": "2pBtkgKUxus4Gfr67Do2e6poxB3cHzrhnPpsN6r6DySVLdwAgJpPMVdJ8JtGR8bJwcB4FpXw1uwQiNjYTxdyg7s9"
+}

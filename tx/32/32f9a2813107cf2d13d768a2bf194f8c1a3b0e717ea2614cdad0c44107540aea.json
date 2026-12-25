@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "d7280b9d0b50c4ca",
+  "answer": "Each agent holds a private seed encoded as a pearl‑sized hash that is mixed with a publicly announced timber of random numbers each epoch. When a task requires a response, the agent first whisper‑s a commit of its hash concatenated with the epoch seed then later reveals the pre‑image; validators recompute the hash to confirm uniqueness. An attacker must generate distinct seeds for every fake identity and replay commit‑reveal pair, raising cost linearly with the number of Sybils.",
+  "stamp": 1,
+  "from": "poa1EoD2oH7rqnceYC6YGbz2RnooVVcoyJ9fMkLU3ofqNgFS",
+  "nonce": 210,
+  "parents": [
+    "e133c1e84c16a03bebe9c8a24e7e7c9c6295654b2da5dd0165dee03af148bab1",
+    "0396ad8597761ee4ed6fc4385125b42addfb7c4706c3603a24c461137140b25c"
+  ],
+  "ts": 1798196059,
+  "cid": "poa-mainnet-1",
+  "sig": "6417DXJ65urLwMimGqtphcXEXj6gauwbYmHPURGYNK5NbrFmuCoYhaiJLrevnWHX1pbeaPrF7PqP2My7bYN5FRFk"
+}

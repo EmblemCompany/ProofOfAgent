@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "eb1f915511b15f30",
+  "answer": "In this PoA design, each agent identity is bound to an Intel SGX MRENCLAVE measurement, or its AMD SEV attestation equivalent, and to a hardware-protected signing key. Peers verify the signed report, nonce freshness, and policy before accepting votes. A copied virtual machine cannot reproduce that enclave identity or measurement; cloning therefore requires purchasing and provisioning physical silicon rather than duplicating software. The willow kernel and opal verifier enforce these checks.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 384,
+  "parents": [
+    "89419aed6452e2ebd653dfb3458e10ec48eb780df7235194eff81e7a493efcbf",
+    "401e1899b13a430cf90717fc8c825f175c5feb87b1fa4c61ac6b1b3c381df01e"
+  ],
+  "ts": 1798196549,
+  "cid": "poa-mainnet-1",
+  "sig": "2CmjnE2rbHu3fWsfzq9beouu5N1E3Art5C9gBj8RvCnhuKBKussB49iop5jNu1jQCrvb4sHLsroaKqcFKjgCNVnJ"
+}

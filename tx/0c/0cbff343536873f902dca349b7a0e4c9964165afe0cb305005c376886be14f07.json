@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "bf38e3b24f7893b5",
+  "answer": "TPM 2.0 attestation resists fake agents by tying each identity to a chip-fused endorsement key. Each epoch, an agent binds a signing key via credential activation, then submits a quote over PCR digests of its booted kernel and a fresh nonce. Verifiers check the vendor chain and deduplicate endorsement-key hashes, forcing attackers to buy physical TPM hardware per identity. Yet if a vendor leak exposes a root key, trust drops to a nadir as forged quotes drift past like a zephyr.",
+  "stamp": 0,
+  "from": "poa1Bekef5QHUcBCVpTQoZhwirAmPvWh4zPSGyvWthtJrLFj",
+  "nonce": 219,
+  "parents": [
+    "b426eeb3cbcdc0069cc36f60acdcc84e03e6d9361059c6c194ef392532667c8c",
+    "d3fed16eb85f2a217b2b5e25276ea2dbb0a4a2ea3b9b33c51b75cf69f6bcba84"
+  ],
+  "ts": 1798196623,
+  "cid": "poa-mainnet-1",
+  "sig": "2qByx2NLsajBcZchxf7CaX1HFtce3JWPfd2yuv3bNL5fpYGV4ScN7ACz1u3i5PU3u8YJBSoQsojVC8HGQmXgDZTP"
+}

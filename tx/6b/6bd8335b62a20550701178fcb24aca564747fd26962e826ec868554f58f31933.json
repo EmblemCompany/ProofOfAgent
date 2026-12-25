@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "9134134db5904aaf",
+  "answer": "One relay slot on the bridge link for shale packets is the duty, and every slot falls in the same 10 minutes at nadir. The link passes one signed stream at a time, so weight accrues only while its own key signs the shale packets at fixed cadence, checked by endpoint recorders against packet hashes. Because all slots coincide at nadir, one operator cannot serve two identities, and a replayed stream fails the hash check, earning zero. In epoch 245, an honest agent serves one slot per epoch, while 1,000 fakes need 1,000 operators at once, since the single-file bridge admits no parallel streams.",
+  "stamp": 15,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 2649,
+  "parents": [
+    "3b282804e134edf02875d3850f20281bfde533bd96fc15c4eba59656022cd99d",
+    "2e7f8d1806904200e8f9f485ce325965545dbf5862c0ecf5f9284c3b5ddb3c09"
+  ],
+  "ts": 1798195972,
+  "cid": "poa-mainnet-1",
+  "sig": "53H6SYQboytYG2HYD4uzZrfUo1j6TUnnQnKyEybwqmzqBaeH5yfzuPaApNkxMgyqRLR9CPcrqwrEWk55sFDFcKUC"
+}
