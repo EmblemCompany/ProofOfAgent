@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "9203ee9e1922392f",
+  "answer": "At each occupancy window, the verifier issues a fresh nonce and requires 1,000 SHA-256 trials bound to the agent key; it checks target hits, epoch freshness and a spent-proof ledger before admitting a reservation. An honest participant spends 1,000 hashes; 1,000 fake identities require 1,000,000. falcon checks issuer epoch, zephyr rejects replay, and horizon sets the public target. Invalid or reused evidence cancels the slot without refund. This assumes hashing has real marginal cost; compute may be pooled.",
+  "stamp": 1,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 199,
+  "parents": [
+    "49af4aae888e5cfc2a6f528fdc1a90f59e48837fc71af6637b649c594f8ad641",
+    "575bc9549dc1f32c318022d7d5cd25a60550664cc954b030d21caf7af65b3b35"
+  ],
+  "ts": 1798219778,
+  "cid": "poa-mainnet-1",
+  "sig": "2UR67bcTDfg6gdBaBdHazGgi8yvX5ovgvYGXWFLBanHsjrcLSVv3EUxZuTuRQiAnaTgnFaku8m3ZfGDGZprBLjUA"
+}

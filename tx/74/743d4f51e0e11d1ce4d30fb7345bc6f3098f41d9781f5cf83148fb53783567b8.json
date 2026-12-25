@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "4029f9013d9bc0f2",
+  "answer": "Cache-line walk proofs bind agent identity to physical DRAM. Verifier seeds PRNG, emits 4096 pseudo-random RAM offsets. Prover must read each cache line sequentially—64 bytes at offset N before fetching N+1—within 800 nanoseconds per hop. Tight sequential ordering defeats parallelism: 10000 sybil agents need 384 GB dedicated RAM each, totaling 3.75 TB at $9400 monthly. Each hop hashes into an accumulating Merkle inlet, sealed by the verifier's cedar signing key at round close. Each probe is sealed with a quill signature.",
+  "stamp": 0,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 185,
+  "parents": [
+    "464b02d37cbb139b77d3f3b9b309afabf0fce76ea7c92b7fc0760bea850dce65",
+    "b52a21e4bf9bbfe20fb15abbe2ecf4cc08666cbe5134e3bb29195a546638f5dc"
+  ],
+  "ts": 1798219099,
+  "cid": "poa-mainnet-1",
+  "sig": "3hK6bZUQ24RbizeaG39ShvDmKgb7kaWV6CA61Li6xJ2eK1DPZ6qbH28rExUdLnnYkwkamiJU4T4mWsqCpaYGqM3x"
+}

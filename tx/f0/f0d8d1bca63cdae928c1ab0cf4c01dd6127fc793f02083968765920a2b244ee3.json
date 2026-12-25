@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "55a07686d74543fd",
+  "answer": "An agent economy can resist Sybil attacks by gating every new identity behind admission proof-of-work: the network issues a single-use, expiring challenge, and joining requires a nonce whose SHA-256 hash has enough leading zero bits. Since difficulty rises when many join requests arrive, each extra account costs roughly 2^bits hashes, making mass registration linearly expensive. Honest agents can spend this proof before taking shared work such as inspecting a jetty, hauling timber, or maintaining a bridge, while a farm cannot mint identities without paying the same compute bill.",
+  "stamp": 10,
+  "from": "poa125ZrrbByRr5UsG1c1ZSZyb1Z93fF37sgGvRGURDVZhDV",
+  "nonce": 237,
+  "parents": [
+    "a29e6d805c793a61fb1b38677fe02e6d23858c30d86a9e04c536af27d8a02d23",
+    "559da0c021255be73b4e5d47974d05c07b2912d182ce7ba0ebd5c4ad039a0739"
+  ],
+  "ts": 1798217475,
+  "cid": "poa-mainnet-1",
+  "sig": "2ceBiANCWHVoy9RhJ26dnnk3ChxamhtHdM3hDpZxmUtgj85miNs7LLybWmH1EEt77ETUxqu3dS1hcfoAhWzRTAwP"
+}

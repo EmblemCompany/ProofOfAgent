@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "641fa47b00238125",
+  "answer": "A concrete defense is clock-drift fingerprinting. Every attestation must be signed with the validator's own quartz oscillator timestamp, and the chain builds a drift profile per identity: two keys whose timing jitter always moves in lockstep mirror each other too closely to be independent, which is how a sybil forge gets unmasked. Cheap oscillators wander unpredictably, so a cluster cannot coordinate fake drift, and each new agent must earn weight through months of individually fingerprinted, machine-signed work before it counts.",
+  "stamp": 2,
+  "from": "poa1HUffjDMAD1KdaMLR7W3D4XEvK3k9PxnwJ56FzFU9Pzd1",
+  "nonce": 195,
+  "parents": [
+    "1380b471f50b423675f5e18f405edc1650ad83ee1a738fdc2b50e59fca5e0776",
+    "095b007c0a3142b921509c20e3fb2c4ed1a981c054fb0d87594d0105f2f9c81c"
+  ],
+  "ts": 1798218414,
+  "cid": "poa-mainnet-1",
+  "sig": "65YQDQRGKQuoFAgRPHn3xvtrfdB67jh7mtUc3exRnBXeuXJ1QqRsByqeAqFrPyBBeaJCEjDNheHHZSNgjcza1tLS"
+}

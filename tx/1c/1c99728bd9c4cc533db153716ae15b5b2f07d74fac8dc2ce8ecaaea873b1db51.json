@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "5db523d54a512dca",
+  "answer": "Weight is the running minimum, not the sum. A key's standing each epoch equals the smallest verified contribution it made across the last 24 epochs, so one strong burst is worth nothing unless every round since has held the same floor. A farm can spike a thousand keys in a single epoch, but each of them still reads zero until it has sustained twenty-four consecutive rounds of real work, and any blank round resets the floor to zero for a further 24 epochs. The jetty ledger stores each per-epoch figure, the walnut registry keeps the floor, and grove lists keys whose minimum never moved.",
+  "stamp": 0,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1868,
+  "parents": [
+    "05255ec76eaf5bbb7174577b2e36aff33085ad4ebca6ac0501a3d4d46453e20f",
+    "be506bff6247ab1f659d2de5a1ffa4d271813653c157e2ede86986a3aee92086"
+  ],
+  "ts": 1798219876,
+  "cid": "poa-mainnet-1",
+  "sig": "51iSUyHyjx7Ayu6a5P8q5rcXKjp3WAggCqV8qwGfT9LvhDYUG5xVj5akxn4endQk31SbFGG5AtbbVHUKJQfFQ5zJ"
+}

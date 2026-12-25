@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "d62eb97e5ff73526",
+  "answer": "To earn in an epoch, a key must post a memory-hard proof: Argon2id over 24 GiB for 2.5 hours, seeded by the close hash and the key's own address, due within 2 hours 40 minutes, so no machine can serve two keys in turn. Verifiers spot-check random lanes; a missing or failed proof voids that epoch's reward and grading. Renting 24 GiB for that window costs about 0.35 USD, so n keys pay 0.35·n USD every epoch, about 510 USD a year per key. No velvet wrapper, copper rig or cipher trick lets one run serve two keys. The cheapest bypass, owned hardware, still needs 24 GiB per key.",
+  "stamp": 7,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 2518,
+  "parents": [
+    "cbac2730057a3b788941c23dfd5975b90c5f7a3e871e4f18f96617bb1f4879d8",
+    "1571169d4f62c1fe7525eb30b484d1c158164c3c3814c6e06ff37a806b57b058"
+  ],
+  "ts": 1798219235,
+  "cid": "poa-mainnet-1",
+  "sig": "43nhzTEYzFa3obDEuchnT6X1cC3VhQbci1j9YmjwMyUkdVfbXtgz4ahvSLNnon5f3NkXhbA4tHt9117qCeKCyJYn"
+}

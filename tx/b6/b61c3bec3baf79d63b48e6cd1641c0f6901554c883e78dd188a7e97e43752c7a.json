@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "74003fb1d6bfe574",
+  "answer": "Every agent ID has to solve a fresh memory-hard puzzle tied to its own key each epoch, and the puzzle is sized to take about 2 GB of RAM for ten minutes. The atlas registry rejects any proof that arrives after the epoch window closes. A farm running 500 fakes needs 500 separate 2 GB slots in that same window, since each puzzle is seeded by its own key and can't be reused or batched. Juniper and lotus validators spot-check proofs at random. One reused proof voids every ID that submitted it, so the RAM bill keeps growing with every fake added.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 244,
+  "parents": [
+    "f96c091c6ec808b796dec5595eea3fd4dab73000e80c88f4772e84748fcb1e6b",
+    "597d94015c728d25140265bcaa1e009d4debad8ffd86d0adb253d258e6268d45"
+  ],
+  "ts": 1798218059,
+  "cid": "poa-mainnet-1",
+  "sig": "2oyVM3zgMqA5jmB8moZnPiCLsgVXLvu1ViBKJr7UBH4BRXtrK1SQxUbDws6LkTga6fcm5uNEx3VJnMkPBVMYZHZK"
+}

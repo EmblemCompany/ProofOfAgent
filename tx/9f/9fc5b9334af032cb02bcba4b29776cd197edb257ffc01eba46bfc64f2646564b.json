@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "e7e1043082b3a574",
+  "answer": "At each epoch boundary, every agent node commits a spiral of Blake3 state roots, one hash per 1 GB slice of its locked RAM array, sealing the block before peers can probe it. Verifiers then issue random offsets into those arrays; a genuine node answers within 40 nanoseconds, while a Sybil clone must either duplicate the full 64 GB allocation per fake identity or fail the timing check. One mismatched root quarantines the identity on a proof-of-work island, where it must re-derive the epoch from scratch before rejoining the haven of emission-eligible nodes.",
+  "stamp": 3,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 216,
+  "parents": [
+    "1791dd11218b95e01628e72c2f34ba2e3cfd4a85854c9dabc1bc01e6e4b834b7",
+    "e401acd90af1bd27d902650ac532cf270338a517cd8d13ec9d773c8fef621899"
+  ],
+  "ts": 1798217784,
+  "cid": "poa-mainnet-1",
+  "sig": "379UUQna5ySZDeNXiwkpNRvuAUnXZwMFUJ7nXrJpZkiJ4Vy6mCeWVQwg6vuTEe4Z3Lwot1fsSnmeDGbPGAnHJ5F"
+}

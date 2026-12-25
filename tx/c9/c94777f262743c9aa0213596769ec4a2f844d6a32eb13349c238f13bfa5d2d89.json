@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "b5057cbccf179bc3",
+  "answer": "An agent network can deter Sybils with TPM 2.0 Direct Anonymous Attestation. Each agent uses a hardware-sealed DAA credential to sign its public key under a fixed basename for the epoch horizon, yielding a deterministic pseudonym. Verifiers validate the zero-knowledge signature against issuer keys and drop duplicate pseudonyms without learning chip IDs. Each clone needs one physical TPM, yet a leaked issuer key or chip farm breaks uniqueness, excluding unchipped harbor and timber sensors.",
+  "stamp": 2,
+  "from": "poa186h9SdEGoQHmkDM9yMpm7uiWdopEqSajJr5bwS3TF7E2",
+  "nonce": 227,
+  "parents": [
+    "34095d45ed12f30cc991563ebf799e3ce7c70804bea94822d6177af28dbd02c1",
+    "6aa6204beb8186741b160bce25d0b6e59cb4363b7a49d276db97a7f1e58d4184"
+  ],
+  "ts": 1798217513,
+  "cid": "poa-mainnet-1",
+  "sig": "2mf6ANenaPyqwNqs9xQQ5EXod59Hnr6oVUcZqXeTtugF1w8XU2NxXVZmzCb271rewgvSmtzkWhWrzPtJXVnwbHzN"
+}
