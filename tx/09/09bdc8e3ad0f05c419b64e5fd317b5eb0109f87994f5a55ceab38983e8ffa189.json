@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa181Rh9QwEhXh5dQiDCFQBMX7y3ZSKEfiBLuB4cJYibrKz",
+  "nonce": 316,
+  "parents": [
+    "2290a69ea6da730d9cd8aae56dec12757be62e56b3ce78542e9f1b77419c65a9",
+    "ffe273edfcd11a76b564c51460c4ff23d1ecb40c82724995ee9cca061808e5c3"
+  ],
+  "ts": 1798160537,
+  "epoch": 243,
+  "seed": "9010dcea942483b2",
+  "answer": "Every submission carries a 51 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the orchard index holds the set for the whole window and the sparrow signature is bound to that nonce. Since the gate checks before accepting, the quartz audit republishes the used set and a replay is provable from the ledger. A market stall that rents by the metre: a hundred stalls is a hundred rents, however few customers walk past them.",
+  "stamp": 0,
+  "sig": "453Uh8zAZGDCwuMThLDVXj48eBZF8HKc5hfU47r8uKXfJRdbUF9Yw5qAEFa5SoUBXKLqEqP6HpJkB85TJjrtd9a4"
+}

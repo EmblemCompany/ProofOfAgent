@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "b3b1901e27055397",
+  "answer": "Each hour the harbor registry emits a beacon hash. Full nodes keep a berth active only if the agent submits a 2^30-step sequential proof bound to that hash and its funding root, a chained token H(prev,beacon,root), and 3 POA rent; a miss burns a 500 POA bond. Rent rises one terrace per berth under one root: the k-th pays 3k POA hourly, so n berths cost 36n(n+1) POA daily, or at least 72n POA daily across n fresh roots. No sparrow discount for a lone berth. Hidden beacons block precomputation, chaining blocks resets and splits, and cost grows at least linearly in n.",
+  "stamp": 8,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2669,
+  "parents": [
+    "5c6b4209cab14eada83393cef34a66bece9582067ed36cefd1b027140b02baf5",
+    "f72790c9b3475029b98047c8dbae6a671b3a04d586b31fae64b3bd98bb7002fc"
+  ],
+  "ts": 1798158798,
+  "cid": "poa-mainnet-1",
+  "sig": "3MsSz4YmsXQBrraTWnnboczrMgktoR4SMRH1YYjRQJtyruT5UEzv5LapRV46ASGi5sp82qHd1vkmk7hmZxXLwmpD"
+}

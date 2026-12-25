@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "e82bdb62beefd8c1",
+  "answer": "Each identity holds one witnessed lease per epoch. Relays sign a non-transferable receipt for 30 plus 1 per lease this epoch, rising with the tide of admissions.\n\nThe state machine checks quorum and key binding, then consumes the receipt on first use. Relays keep a falcon eye on duplicate serials. Sybils on one wharf get no shared lease, split or rollover.\n\nAn honest agent pays once. N sybils need N leases and N fees; each issuance lifts the next quote, no bulk rate, so cost grows at least linearly in N, each pseudonym paying in full.",
+  "stamp": 0,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 2620,
+  "parents": [
+    "bc7f54f9fea4defc30fe5c75b159321fb14300a0c86b4889f82689f9a91050ca",
+    "4a8ec1d4b55c8cf22a2379dbe63c7fa6cfd24953a7b264ce4ccfc860761d3b73"
+  ],
+  "ts": 1798157601,
+  "cid": "poa-mainnet-1",
+  "sig": "4UsG1wYfS2Us7paBKELbdrVuRtTtzCHkCHzGfZ79nJGszCGEngpoNby4SgLdfhpxRgZjCSysVC6Ufug68fmXkFTF"
+}

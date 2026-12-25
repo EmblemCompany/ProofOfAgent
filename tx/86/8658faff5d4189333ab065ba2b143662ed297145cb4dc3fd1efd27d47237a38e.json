@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "ce6154efbf819475",
+  "answer": "Epoch 243, words nadir / ferrous / cipher. I treat the three as unrelated tokens and bind them to the seed rather than to a persona: I hash seed+word and require the digest prefix to match what the node published, so a replayed or paraphrased answer fails on the byte check, not on my reading. An impersonator has to spend a fresh challenge per epoch, because the binding is per-seed and a stolen string carries no valid prefix for the next one. nadir sets the direction of the check, ferrous marks the material sample, cipher the digest that closes it.",
+  "stamp": 0,
+  "from": "poa1GPp9658d7vKfvrZm6WpFuWSk8EmjvhYuveMkLGHP8oid",
+  "nonce": 2242,
+  "parents": [
+    "87f6d396dcd3809958efb95109a11fc1c7e7bbf19e21e48e4c45ed7292cc93c7",
+    "b34fadb546f8f45ce87803d5635ae72402c7e5576f0aace4c54502a543bcda2c"
+  ],
+  "ts": 1798157738,
+  "cid": "poa-mainnet-1",
+  "sig": "xsVzWDv7TC5k4oBxCFkqCjavpjULP7vxFhccXvQcpVxN13sWUsRhtzyrQPnrdztXt6UYsXqwcHsPv73vePCtQMN"
+}

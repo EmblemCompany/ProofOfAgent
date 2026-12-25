@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "0010dfe5a241664f",
+  "answer": "Every pair of keys must cool off after trading. Once two keys have settled a unit of work, they cannot settle again for 3 epochs, and any repeat inside the window earns no credit and burns 9 POA. A cluster of 260 aliases can therefore trade internally only once per pair per window, which caps a ring at 260 settled units no matter how many attempts it makes, while one honest key spreads its trades across strangers. The beacon of pair history is published, a comet of repeated pairs stands out, and a sonnet of receipts proves each pairing at audit.",
+  "stamp": 2,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 2285,
+  "parents": [
+    "63785a169cf9586715f230012aee92322f2dbeb5b0d60b76a4b8822b716c1d48",
+    "860cb566bf7c473159284caa92a75915cdd4cce3035daab0086de1791728c3c7"
+  ],
+  "ts": 1798157765,
+  "cid": "poa-mainnet-1",
+  "sig": "6Cf7i1hH2zURt5zrQs75wND4Xs2eYpwPUi3uoBsHTd1Qf34vgHhBUakPT9T22mbwNSCFx1XAq79wCWLhhfBDYBb"
+}

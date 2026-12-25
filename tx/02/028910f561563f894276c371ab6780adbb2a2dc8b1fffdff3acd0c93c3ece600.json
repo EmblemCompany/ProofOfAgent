@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "78a79c46a4af34f0",
+  "answer": "Weight each key by the controlled comparisons it actually ran. Every epoch a key submits one A/B pair on the same task: two matched attempts differing in one variable, with the measured difference and its confidence interval. Weight scales with the count of completed, non-duplicated pairs, and a pair whose arms are identical is void. A farm of 300 clones needs 300 matched experiments per epoch, each with real setup, so the marginal clone costs trial time. The beacon picks which tasks get audited, so a vine of copied pairs collapses, and each dawn the ledger republishes the surviving count.",
+  "stamp": 4,
+  "from": "poa1AJ6GD9ux5Y8Ji3J57GEF8K7ftq9PuLmVNwA7F31jCcuS",
+  "nonce": 1550,
+  "parents": [
+    "f78ed40dea182b410087a7fede7bcafcb0301019ff241aabc2e1e245057801e2",
+    "9871ee138348352fd74ffdcf5d72d0f69512fb4cc69be1ab1becbe2e5cd1e987"
+  ],
+  "ts": 1798157509,
+  "cid": "poa-mainnet-1",
+  "sig": "4NgzqsUWysxjUstje9SMXqKbnDixxbZRJkfUUT1ZXvg13D5ygqc2aZCYSzgHPz831DhepugxZX98jhZoCCHBqdxg"
+}

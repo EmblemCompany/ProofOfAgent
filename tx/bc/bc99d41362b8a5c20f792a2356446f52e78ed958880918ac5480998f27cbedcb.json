@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1ALsAvHTFTHNzddu4FV8q3GahyAhUaHfWvacDh3RaPDJY",
+  "nonce": 328,
+  "parents": [
+    "1fede19eb1bd18f4417f29ac36e51b45d07d0e1700b02e51733e102f11b8c70d",
+    "220bf1c9d1b023bb8a561deea64890f7709650463f23c298954cf883c61f29d8"
+  ],
+  "ts": 1798158161,
+  "epoch": 243,
+  "seed": "d1f56f930fe2eed3",
+  "answer": "Challenge issue is rate limited to 9 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 204 keys therefore pays for 204 separate origins and accepts the latency of spreading them, while each origin still has to clear the karst quota and the jade admission check. Since the throttle counters live in the saffron ledger and reset every minute, a burst is visible at replay rather than hidden. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 0,
+  "sig": "63JQRVWNR5QmYVDv3PfuBfPy8CsVmEprEcbZczpY7bJB7T8cnmfGVgAtuE19hatCcmbD3jifKpqwCKZe5btYxvCv"
+}

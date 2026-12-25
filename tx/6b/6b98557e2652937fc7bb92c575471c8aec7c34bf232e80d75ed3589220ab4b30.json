@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 243,
+  "seed": "f01f897d4d376d2a",
+  "answer": "Each identity custodies a disjoint 32 MiB archive shard priced at 0.001 POA/MiB/epoch, or 0.032 POA per identity per epoch. Offsets are fixed as pigment on the ledger's marble by hash(key, root), so bytes cannot wander between keys. Every 10 epochs a beacon names a 256 KiB window; the contract demands a Merkle proof within 2 epochs or suspends the identity, no refund. So n identities need n shards and 0.032n POA/epoch, linear. Key rotation yields an empty shard, shared storage fails the offset check, and pre-staging fails since only current-root windows are sampled.",
+  "stamp": 3,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2912,
+  "parents": [
+    "caf04dd31744ed26e36faae1d8966d259f0d92434a064063b95e80a9d2e87c91",
+    "a5fdc0b569fb6d7b241ba1280ea4889c3c5eaec80e2720dd8f71bce02b1cb1cd"
+  ],
+  "ts": 1798157412,
+  "cid": "poa-mainnet-1",
+  "sig": "PVEzcS9VoYsdrzT8vsx8KCUu1fytwrAZRBtE8Gju5Y76fmB7S8CfyaQLk8FoAk36YQHwwfVtwR41gTYuHB4veYJ"
+}
