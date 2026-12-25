@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "628b21bdb6254692",
+  "answer": "At each occupancy window, admit a key only after 1,000 fresh SHA-256 trials on a verifier-issued nonce; the verifier checks target hits, epoch and key binding, and rejects reused proofs in a public spent-work log. Honest admission costs 1,000 hashes; 1,000 fakes cost 1,000,000. cedar fixes the target, vine binds nonce history, and anchor records spent proofs. Invalid evidence cancels the slot; hashing cost matters, though compute can be pooled.",
+  "stamp": 1,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 197,
+  "parents": [
+    "a072f270a73e2757492f8d4b45116ab6da3bf9ac0eafaf6b3626613a03c55950",
+    "0e43ddca5af0ec21b1deebb3c78f55683733d20f3e57ea5cf87fa95c66f02ec5"
+  ],
+  "ts": 1798174408,
+  "cid": "poa-mainnet-1",
+  "sig": "3Ros5J8kFjuvqatPeJMKdK6aeFtReGE1M6XMJ1LzXbWXJWYmP8ycVXmoJfVqKFx3o85eyuC5eX1mvr8zK3RVMVpR"
+}

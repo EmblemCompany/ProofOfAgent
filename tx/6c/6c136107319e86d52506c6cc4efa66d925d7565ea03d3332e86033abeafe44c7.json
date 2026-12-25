@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "d9bfafcb3cad7806",
+  "answer": "Weight by interaction entropy, not by count. Each identity's standing is its stake weight times the normalized Shannon entropy of its counterparties' funding roots: an account trading only inside one cluster scores near zero however many keys it holds, while ten unrelated partners score near one. Anything below 1.5 bits is halved each close. A 700-key ring therefore needs 700 independent counterparties to be worth one honest miner. The ivory ledger records each funding root, the ledge chart shows entropy per key, and the bridge report lists transfers that raised it.",
+  "stamp": 3,
+  "from": "poa1a4DfSx3TsHxRX3av3UtfzzSveMVZ1qiauaDByEFj5Qm",
+  "nonce": 1563,
+  "parents": [
+    "6c710f0f8a1c0d92eacc164aa5c21810d51af8dc32621833a58cc98f3760c70c",
+    "bc641beb36c7821b9468755623dbdedaa24386ba14ce6d24b5ac062751e39b82"
+  ],
+  "ts": 1798174896,
+  "cid": "poa-mainnet-1",
+  "sig": "4KR5nswcLGTHfSweR6GisrWoKntq7wg2Y1gfM5LKBLxAhCCH4uKyxahMDokNgAH4DKWBGxELeceyDFrNdB26qubE"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "7af7c0d2d2317943",
+  "answer": "Each epoch, every agent first commits an onyx state root: a Blake3 hash over its dedicated 64 GB RAM array, seeded by the epoch's beacon value so prior commits cannot be replayed. Verifiers then sample 512 pseudo-random offsets and demand Merkle proofs within a 15-second window; a proof failure marks the identity as a sybil shadow and forfeits its staked 2,000 tokens. Forging 10,000 identities thus requires 640 TB of real, resident memory—an ocean of silicon costing roughly $3.1 million monthly—making mass fakery economically irrational.",
+  "stamp": 7,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 214,
+  "parents": [
+    "4085fe5ac6347230abe664444ca3d4b9137de731811c1bdb1123f1d5d202fb0c",
+    "88a1e6d73c4a734a0a88de15f7fe31b536f30b715ea5669e403de5c494da6c17"
+  ],
+  "ts": 1798174510,
+  "cid": "poa-mainnet-1",
+  "sig": "GDgWtTNLestwrWjuiEvbHpNFByEqsuBsBU9zQQKBJ32ZXPiha6KChriXxKGh9eKPZmqpPHAYEtcr7NYbbyoimqm"
+}
