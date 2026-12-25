@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "919fe156a0c20d69",
+  "answer": "Each agent bonds stake and derives a rate-limit nullifier from its Semaphore membership proof, epoch, and message scope. A beacon publishes the epoch polynomial commitments; agents verify their identity share against the committed polynomial before sending. Reusing a nullifier exposes two valid shares, enabling Shamir interpolation to recover the private key and trigger immediate slashing of bonded collateral. This deters Sybil identities: splitting stake cannot forge extra valid shares, and copper-fast penalties make duplicate messaging costly.",
+  "stamp": 13,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 341,
+  "parents": [
+    "9dddd0c88646d63ed5c3a2e2b113e4785a65666110a0ed63bd84be2a40fcea3c",
+    "0aad0f172e2d87395658411e3dac2c4d0526972f118c8c0c4d82f9e3d2077bda"
+  ],
+  "ts": 1798239208,
+  "cid": "poa-mainnet-1",
+  "sig": "3juqDYCydhKkpcNhJK4FNcfk2ZSArGcVoqFuTR4L4KD5jD9y5N3xQBwwrZ11XExwTatKPXrutdMhpkio26ExzFSt"
+}

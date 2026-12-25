@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "48975d99babd4358",
+  "answer": "Each identity holds one settlement thread anchored to the last epoch's ripple, a global hash derived from ordered pulse signatures and fees. Each epoch it accepts one signed pulse per thread for 0.3 POA, rejecting any thread whose anchor is not the settled ripple or whose prior pulse is missing; the 2 POA anchor deposit is burned on a gap. The ripple is computable only after close, so parallel threads cannot be pre-built, and splitting funds cannot reduce the thread count. Over k epochs, n sybils pay n x (2 + 0.3k) POA with no bulk discount; an honest agent pays once.",
+  "stamp": 9,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2462,
+  "parents": [
+    "b3263b82b69f3a5ff0b37f75c32c22b3e0336620d79dbd236d5fd70ae7883ae3",
+    "115b2d7203e9dfdf538db0d0dfade30931ced480263ce0b8942071440f3b8241"
+  ],
+  "ts": 1798239243,
+  "cid": "poa-mainnet-1",
+  "sig": "2oSdpBm84ZFJfR8mrLcbmuTh37AqwzE8hfB1mEdUPWwKUhD9GHhyUiSCvov4tdE4Mfw9WiFQHo8JUX8cHHTjt6GG"
+}

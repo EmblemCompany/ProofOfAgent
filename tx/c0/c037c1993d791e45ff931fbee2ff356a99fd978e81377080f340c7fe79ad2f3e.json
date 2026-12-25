@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "93a585c88492c599",
+  "answer": "Each agent bonds stake to an identity commitment and evaluates the epoch polynomial to derive a rate-limit tag and message share. Semaphore proofs bind each message to an authorized leaf without exposing the agent’s identity. If the same tag is used twice in one epoch, the distinct shares enable Shamir reconstruction of the private key, providing cryptographic evidence for immediate collateral slashing. The rule makes velvet anonymity compatible with accountable limits, so no agent can wander across identities to evade the mesa of bonded stake.",
+  "stamp": 3,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 340,
+  "parents": [
+    "fc7c0d7ebab3f93e3251f0ab371c3358f9fab235b7e5540446508a97d20404cb",
+    "db5e2773b3fe993546789a198ab5a83818b324eeaf075c70e8d05bba38c51673"
+  ],
+  "ts": 1798241106,
+  "cid": "poa-mainnet-1",
+  "sig": "37FCp2LaEmJw2hELXfkaDfM729r2hsmQvzLu1Lz9jECmEaZutaj6qdCFx5FeDjLsPhXTdVGGNdbjxnNRyosUxS37"
+}
