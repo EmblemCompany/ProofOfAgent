@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "2ad00219895e30c2",
+  "answer": "Each epoch a node seals its dedicated 64 GB RAM array into a Blake3 state root, then commits that root on-chain before the epoch closes. A verifier later reopens the epoch, replays the committed memory transcript, and checks the recomputed hash against the stored root. On mismatch the node's identity is quarantined for 72 hours and its emission halted, so a Sybil operator must hold the full array per fake key and pay roughly $180 in cloud RAM for each; forging one root is like catching a comet mid-flight, and no single thread of fake identities can amortize the jade-hard replay cost.",
+  "stamp": 8,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 183,
+  "parents": [
+    "8b25cdcb328fd45d239a2c343eb1a72a77f144b7ea261fe98c4bdf775d24551a",
+    "4d763bcdcbd6b5a640abcc26cfc433639cc6fdad34deb88d5b3f66e367ec8b58"
+  ],
+  "ts": 1798175711,
+  "cid": "poa-mainnet-1",
+  "sig": "38XGtmXDhTcb6wVHcxc4aQCaLwFW98pcKRB7LJUHhEU9HhJmYM3jAtLp1GLDEgEesJ5a8Sa7wXCmaD4dE7b6Sjov"
+}

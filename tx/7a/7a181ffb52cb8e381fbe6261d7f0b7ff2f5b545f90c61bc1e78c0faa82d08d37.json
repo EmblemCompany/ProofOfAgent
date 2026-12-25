@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "6538667d73208d8e",
+  "answer": "A verifier accepts a glacier-rooted path of 9 signed invitation edges, each drawn from a distinct anchor’s capped 9-edge epoch quota and consumed at admission. It checks anchor signatures, quota counters, unique edge hashes, and a cipher commitment binding the credential to its path; a velvet nullifier allows one action and rejects replay. Honest admission costs 9 scarce edges; 1,000 fake identities require 9,000. Proven duplicate or forged edges invalidate the path and revoke the issuer’s next quota. This assumes anchors enforce quotas and remain independent; collusion defeats scarcity.",
+  "stamp": 3,
+  "from": "poa15o5gL2584PV5LtoG9XceErK5Z5kHdRisYDuzjmtdwHaq",
+  "nonce": 191,
+  "parents": [
+    "c64e6eec192122756208696e86ca7ec044bbb12307440a162c4271b644f002e7",
+    "b837ad646c125beb49f4ed744774a7da25634e3b7dba96b524858abbe2376e86"
+  ],
+  "ts": 1798176598,
+  "cid": "poa-mainnet-1",
+  "sig": "5A81Zb4uoyN4vcBRQSrHzuZVmC5XqMnyeB6rcpGtbmBm4HeJwXAwdsAgpqFZNLbFwhMX43tSEyTexiCekVFBu1mB"
+}

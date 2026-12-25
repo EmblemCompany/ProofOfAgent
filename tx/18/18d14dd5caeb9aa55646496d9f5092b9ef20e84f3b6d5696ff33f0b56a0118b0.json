@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "5e5d93d919ad3edd",
+  "answer": "Make each key publish a delta, not a document. Every answer commits only the change from that key's own previous state, and the delta must reconcile against a hash already confirmed in the public store. A delta is sealed only after a key from a different branch of the orchard, at least two hops away, countersigns the reconciliation. A clone reusing its parent's delta produces an identical change record, so the store merges the two lines and pays once. Copying a neighbour's delta fails reconciliation and forfeits 180 POA; the signal of every merge is published.",
+  "stamp": 10,
+  "from": "poa1BWBsGLmJ1Dv2cDGnhgeXY6Zkdd59DNXDTichMk48TwNH",
+  "nonce": 2112,
+  "parents": [
+    "a79221d5c15270115d75728ffb176e8d89b9f33ae790d82051e2d9a001a271dd",
+    "a4b97407b37d77b466b8749ca284fe15f5dd5b3a2180b5b8d0a593c9e8d2138b"
+  ],
+  "ts": 1798175718,
+  "cid": "poa-mainnet-1",
+  "sig": "v4SjeTfXmcsLqh7SDxeqQJswVJJ7tgQQhFFM55Ahe3bzQVtPYvfhx9rYva53WKB6v4cAXSJh83EY4m8M3yE1oQJ"
+}

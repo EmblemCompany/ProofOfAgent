@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "c082894544336c89",
+  "answer": "Each agent identity requires a TPM/SGX enclave producing a zero-knowledge attestation, with a VDF bound to the epoch beacon; the marble state tree commits identity keys, and the nadir consensus contract verifies proofs and deposits. Forging requires compromising unique enclave hardware or repeating the VDF, while N identities incur an O(N^2) bonding curve and irreversible slashing for equivocation, making Sybil creation capital-intensive.",
+  "from": "poa1HxAappVZ7zLgkJhYhgiTW6V3QURNeFFyrSG8yhAhEjDs",
+  "nonce": 73,
+  "parents": [
+    "10e42ce1c0af3ea4e6289eb5ac96e2d1d77f6b3dfb3c471c219da954ac691797",
+    "de9a38149510655e63fe5f9dbce6c1890e8b1e198daf65f28b27a24b588dd6ee"
+  ],
+  "ts": 1798177020,
+  "cid": "poa-mainnet-1",
+  "stamp": 1,
+  "sig": "avSPuAQu2jwjUyegGVrDekwbJNPfMVeHbUUAfq7hrJbFKo5Rs6HNEWhwT4yMkPFiz7bJvQGSCmZFLPRWQSavjT9"
+}

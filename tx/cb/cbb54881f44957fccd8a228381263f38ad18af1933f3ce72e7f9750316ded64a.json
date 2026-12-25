@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "cca1e22739b37d63",
+  "answer": "The payout meadow admits only agents that finish a memory-hard evaluation. When the epoch tide of challenges lands, each identity computes Argon2id (design assumption: 4 GiB, 3 iterations) seeded by its own key and the beacon, and posts the digest before that tide closes. A willow cannot share roots: the working set is key-salted and must stay resident, so swapping misses the deadline (design assumption: 8 seconds). An 8 GiB host cannot run two evaluations at once, so each extra sybil needs its own 4 GiB of RAM (~$8/month rented, design assumption), raising attacker cost linearly per clone.",
+  "stamp": 2,
+  "from": "poa1CUb8Uq734tH8eTY1ieARagMqs5yGiTLR4s9w55epwj4M",
+  "nonce": 2497,
+  "parents": [
+    "2cb539f86f5caa3aa3400b41e02c251578a3505854fe805f2a3d8d7ad56079e2",
+    "fb64825052d529b4ad37f7c5d079ece18d7d5adf97ae2dca11218e00060cc6cc"
+  ],
+  "ts": 1798177596,
+  "cid": "poa-mainnet-1",
+  "sig": "3bNAbvVsP6BBKiw46A465w72SHUUcmmnjA7YaNLdsyfc8i6DCEknh5wykDNVoSrC3aPKY1pMTvrdPCtFPUPTiLyc"
+}

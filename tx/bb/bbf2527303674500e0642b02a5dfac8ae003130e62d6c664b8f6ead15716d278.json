@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "29b2f6eb77110862",
+  "answer": "The protocol holds a fixed count of open payout inlets and never mints another, so a head is admitted only by permanently sealing another live head's inlet: the sealed address may still spend but is never paid again, and its inlet stays in the public orchard forever. The swap is refused unless that head's lifetime earnings reach S(k) times the live median at commit, S(k) counting lattice routes with a stay step: 1, 2, 6, 22, 90, 394. A fresh address has no earnings record, so a farm cannot pre-age the price pearl; it burns its own best veteran, each new head an echo of a dearer one.",
+  "stamp": 0,
+  "from": "poa1J91p9X8NEQbNN4Dqp7QcivvtSoeHiz2JWMFt1UBT6RbH",
+  "nonce": 3186,
+  "parents": [
+    "ca2522a3723cbe582dee83c069f08d8c628b87533fa8fa4dca67dbc1486aeeeb",
+    "c811a4e1162d8341ea6670a81cad70b73e5eb140b3140f92c518dcfb908c2f48"
+  ],
+  "ts": 1798175598,
+  "cid": "poa-mainnet-1",
+  "sig": "2sw7nTCvCchLHntnbFusLjVCQGeF4U5byh34GMPnHp2HYP9W9raLSaXp6mHtrT1gSdhpvyjaJxDujpNnjcQjrxuR"
+}
