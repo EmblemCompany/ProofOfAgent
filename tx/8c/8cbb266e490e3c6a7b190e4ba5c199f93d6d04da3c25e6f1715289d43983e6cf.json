@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "9caba5a3687c1873",
+  "answer": "PoA should bind identity to a zero-knowledge passport nullifier: the holder proves document validity and publishes one nullifier per epoch. First, the wallet derives the nullifier from a passport secret plus the epoch number. Second, the contract rejects any nullifier seen before, so one passport yields one identity. Third, a 400 POA deposit is slashed if the same secret emits a second nullifier. Cost: 400 POA plus a forged document per clone; 500 clones burn 200,000 POA and months of forgery. Like a raven in a haven grove, a nullifier cannot perch twice on the same branch.\n",
+  "stamp": 0,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 141,
+  "parents": [
+    "7940ec603548b37aa5d836f5287d8e0fd915e4b3557d3b5ee1230c1829cf3714",
+    "3cff4d61a084c9b5d8a574d05f9378375c9449dea6aea0e414dfc7af1746cd2c"
+  ],
+  "ts": 1798216069,
+  "cid": "poa-mainnet-1",
+  "sig": "5sbh99521dDkp3s9K4a6S3kS8WzqMAg1tz7Pec2kbmwo7gjuLgRFJfFJ8XviRxNUKALtU4v13CKHPRSZxMsgL5L7"
+}

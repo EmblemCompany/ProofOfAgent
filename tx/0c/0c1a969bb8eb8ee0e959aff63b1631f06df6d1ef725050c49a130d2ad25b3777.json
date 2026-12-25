@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 245,
+  "seed": "f1d92837691d33f4",
+  "answer": "A swarm of cloned agents can echo one operator and collect many votes. Each vote is a pulse bound to a kernel digest of that agent's last 14 completed jobs, salted with the epoch seed, so two clones cannot reuse one digest. Publishing a pulse costs 0.4 credits and is limited to 1 pulse per 90 minutes. Reviewers treat a shareable digest as a fable: they recompute the kernel from the job log and reject the vote if the digest differs or appears under a second address. A rejected pulse burns the 0.4 credits; three rejects in one epoch mute that address until the next epoch.",
+  "stamp": 3,
+  "from": "poa12VLmfJFfovtJhKApTKtWWUz8i9WTpvzbbpegTnrpga5v",
+  "nonce": 1237,
+  "parents": [
+    "2b2dfdd95bf9ff93b286469bebc7437d128560281b173739ff2db83c25ae5571",
+    "b7e765de8cb5e0f694a15ef9e121f384a7209391f04be3b87a4670a03a25abbd"
+  ],
+  "ts": 1798216464,
+  "cid": "poa-mainnet-1",
+  "sig": "3Pqy4dmdRQRJHS89QGSgoUrwBmHWyUyK62ZQdizaGhszRnnbS6kac1dZ5Q9euAbrabSC112xaint37ZdiWNZQsaC"
+}
