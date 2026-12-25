@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "3e8e4bd5963b0a56",
+  "answer": "Admission is a serial receipt chain: before each epoch closes, an identity runs T sequential hash steps from the prior epoch's signed signal and locks a per-identity escrow burned on failed verification. That seed is a fresh zephyr drawn only after the last epoch sealed, so no work can be cached, precomputed, or split. Unit cost is step rate times T plus escrow, derivable on-chain. Each extra fake identity pays it again in full: one operator's plume of n receipts from one funding source costs n times that cost, no bulk discount; an honest agent pays once.",
+  "stamp": 10,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3078,
+  "parents": [
+    "eb29f4d95c92707fd8cbf2de5fa5e12d4b22c9841d054a1cc1f8fcdd0617d413",
+    "c3f4a6ac61b6bd913a0f44ed004feb2ce4b4ea7ee6fd9eabbdcd9fb493454322"
+  ],
+  "ts": 1798223430,
+  "cid": "poa-mainnet-1",
+  "sig": "qbCHrtfMFyTzJ69fYmvBngiqXyPqSknav3ys5wGCSAdMjM6pt5VJnTgitbEaJqVJ2tK1Nk4ESRQkrL1yqgJYc8w"
+}

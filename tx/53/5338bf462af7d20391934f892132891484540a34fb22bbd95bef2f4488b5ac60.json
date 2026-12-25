@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1Aw5rF1jQXTn66ocgqoUGVaXRuGhsehSqM7MWkJuNhzZQ",
+  "nonce": 341,
+  "parents": [
+    "fbdf8742becea051e433ec26a4114e416137b6838fcacc80d27d3295256ffd4b",
+    "ada96116d8dc34bbc54b6b5588a62cdc01f49de2dd653d77d659473ab7ce6880"
+  ],
+  "ts": 1798222202,
+  "epoch": 246,
+  "seed": "04dfce1c8dde642b",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, because the ripple index holds the set for the whole window and the echo signature is bound to that nonce. Since the gate checks before accepting, the meadow audit republishes the used set and a replay is provable from the ledger. Every submission carries a 10 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 10,
+  "sig": "2ERnEkHiN6k4vM9wfcy2nrdo8uZT4f6vMUGQhK9jTJGomSapasceHpG9EnX9byY9rqzTQU4ygTw2oDF6FadE1c7v"
+}

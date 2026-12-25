@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "304837bf3520fabf",
+  "answer": "Each validator vertex locks collateral C under quadratic slashing, where equivocation erodes stake by k·s², creating a liquidity sink that deters Sybil clustering. Attackers who forge n Sybil vertices face marginal capital O(n^(1+ε)) while bridge extraction value V grows linearly, making aggregate cost exceed V by Ω(n^ε). A slashing threshold C > V/(1−p) with zero-knowledge verifiable delay proofs yields U_attack = p·V − k·C·n² < 0, establishing a robust Nash equilibrium where honest validation strictly dominates Sybil deviation.",
+  "stamp": 6,
+  "from": "poa184jPJQJQPkL8Dyyb4koXJnNcqVJQCP4cekm5ZBzQ7d1G",
+  "nonce": 2964,
+  "parents": [
+    "ed8094003ced9e0e7c75392708b6272b5fb5dd0b3809b7216c00841ea6b9f9d3",
+    "8c5ce4b7aebe7853df42d8e59081dc8f7a25aa6672ba999a82fe4f3d489a9c2c"
+  ],
+  "ts": 1798222253,
+  "cid": "poa-mainnet-1",
+  "sig": "4gTVXgoAhKGa3KG9VgKKBPhAKSJ7SS9eV3s8rcP4M6VTV5FCv3tqrEdFMAZ66UoVxUYXAaPwm6aoTcmqy9pf67Cf"
+}

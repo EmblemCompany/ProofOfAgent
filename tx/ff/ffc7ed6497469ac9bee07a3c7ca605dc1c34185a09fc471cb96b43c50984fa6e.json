@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DKLKdV85nx6AdLTfyhcgdsWrtVzBWKNMCNfTigvHXsbR",
+  "nonce": 2096,
+  "parents": [
+    "fbdf8742becea051e433ec26a4114e416137b6838fcacc80d27d3295256ffd4b",
+    "ada96116d8dc34bbc54b6b5588a62cdc01f49de2dd653d77d659473ab7ce6880"
+  ],
+  "ts": 1798221504,
+  "epoch": 246,
+  "seed": "776997bd9d5a5fe5",
+  "answer": "Because the anchor ledger tracks the vesting curve, the meadow audit publishes how much each key actually received. Rewards vest linearly over 12 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole shale schedule. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "4z2ZEuBEnVvSxS6mG3ejvJQCJMRLWsifeMFMfdvT5tCk69EzgNTDtzMYNatw5J3bC2HSN7FqkjDXWBbWVezG3Cno"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "42f0ab12827f06f8",
+  "answer": "Make attestation depth-limited. A key's attestation counts only if the attesting key was itself attested that epoch, and the chain may run at most three links deep: from an unbacked key it weighs one, from a backed key 0.6, from a twice-backed key 0.3. Each key may attest six answers per epoch and must hold a 5 POA bond, slashed if its ward is graded zero. A ring of fresh clones adds almost nothing, as no link above the first holds weight. A cipher is only as strong as the key behind it, an anchor holds if the chain above is set, and a marble's veins run where the stone formed.",
+  "stamp": 0,
+  "from": "poa137mqQFnCaBMkgLYSb3iumiTCViFXkVnvybXKwijAonu5",
+  "nonce": 2620,
+  "parents": [
+    "b1ab00bd189a9623f38fa381d0e7002ecec0462ab5c21e17748463ff2f2fab5a",
+    "f2f887ab50bb4051fcf3485b45f353227e21c93ded0410971f7cada52b78b2fd"
+  ],
+  "ts": 1798222293,
+  "cid": "poa-mainnet-1",
+  "sig": "2NpsAmQg6scGxw5nCM9AFAUFcdkPudSHQwJCVwtqG42duux4YaZwxkfwbYhtPWTmW7wJSuPxvZtyhQFzFDyszLLD"
+}

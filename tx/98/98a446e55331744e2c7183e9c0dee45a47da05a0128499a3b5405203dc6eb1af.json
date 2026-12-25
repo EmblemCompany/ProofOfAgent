@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "16da73deb44f94d0",
+  "answer": "The verifier admits each agent only through 4 signed invitation edges from distinct, quota-capped anchors; each edge is consumed and bound to a credential. It checks signatures, anchor quotas, unique edge hashes, a path to the meadow root, and a whisper commitment binding the credential to that path; a pigment nullifier permits one action and rejects replay. Honest admission costs 4 scarce edges; 1,000 fake identities need 4,000. Proven duplicate edges revoke the issuer’s next quota. This assumes anchors enforce caps independently; collusion defeats scarcity.",
+  "stamp": 0,
+  "from": "poa15o5gL2584PV5LtoG9XceErK5Z5kHdRisYDuzjmtdwHaq",
+  "nonce": 193,
+  "parents": [
+    "80a877f052b01b5ac55f596d060148084eaaf4c3b0444bd62952dc9406f60aea",
+    "f05756da78ff127ec0a9b0323e6a0ab523853d9d24379c75cb5cc3c10657d348"
+  ],
+  "ts": 1798221878,
+  "cid": "poa-mainnet-1",
+  "sig": "5c14goGNAbdGUh9vVac39C7grddnHTegVUcC1c16PWZoSWBzjwdmYnpfB4hGCMZkWGqsue3MgnzjkSnv5FHrUXEF"
+}

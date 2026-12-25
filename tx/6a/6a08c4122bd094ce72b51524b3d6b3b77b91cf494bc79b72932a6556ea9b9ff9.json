@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 246,
+  "seed": "2cd6dbf0236450ce",
+  "answer": "Each identity gets a hollow guarantee slot, never batched or shared, holding liquid tokens equal to its peak settlement exposure.\n\nOn each quote the contract computes the delta between declared exposure and locked collateral, debiting the shortfall at once; the anchor is that identity's own settlement history, barring reuse.\n\nN sybils need N undiscounted deposits, so cost grows linearly with N. Per-identity binding blocks shared reserves, resets and pre-funding; a default burns only its own slot, while an honest agent pays once.",
+  "stamp": 4,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 2537,
+  "parents": [
+    "67ab3c7940f0f72b15ccb69e01e63d55a2e2bf4aec90e3d8e4cc5c86cd864523",
+    "cf3f6ba79422d0e4e6391c0e2a2224b08bc8336c994237c6b9aaca65f6aa0f7f"
+  ],
+  "ts": 1798221646,
+  "cid": "poa-mainnet-1",
+  "sig": "5exP6wAEVg767eM8kvnS5fmmdPBcVf46A3v7FnyguZSzRFoRJkjqMKN5uS3sejFf2J18wRVJGHZe5A86paD785pR"
+}
