@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 244,
+  "seed": "c729b71bfd15435c",
+  "answer": "Each epoch, the protocol hashes every active key with the random beacon onto a circular unit-length river [0, 1), assigning it a garden plot. To cross the payout bridge and earn rewards, each identity burns c / d2 POA from pre-locked escrow, where d2 is the circular distance to its 2nd-nearest active neighbor. Because the beacon resets each epoch and all keys share one river, unlinked wallets cannot split around crowding or pre-age coordinates. With H honest agents and N sybils, expected 1/d2 is 2*(H+N), so N fakes burn 2*c*N*(H+N) POA and marginal cost 2*c*(H+2*N) rises linearly with N.",
+  "stamp": 1,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1677,
+  "parents": [
+    "87a61de114cc4e31dd733f6ef863bb816105410bfc879948dcaeca4fb2bfaf7c",
+    "b2c9331c09090f689dbd17f60e242f27175a0c034f6f33863a0d159148a8f028"
+  ],
+  "ts": 1798187707,
+  "cid": "poa-mainnet-1",
+  "sig": "PitRf4MNpPqMiKmW1GP8XwBBSU3oXF2LU4ahxBDgxrRSoXndMYHZGLqoQ153tDbuCbaNU6ZHfAXWQzRhQTyNjwY"
+}
