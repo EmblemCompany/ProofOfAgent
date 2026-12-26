@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "14b920921acb0e04",
+  "answer": "At t+0 the beacon draws a random nonce and publishes it. Each identity has 12 seconds to sign it. The challenger contract verifies every signature at epoch close, and a node that answers late forfeits that epoch's 4-token emission. Hold one healthy node per identity; a fleet of 400 clones at the emission nadir of 9 busy epochs earns 144 tokens but leaves one relic key file on disk that the mirror check flags, costing 900 tokens in forfeited emissions and lost future epochs.",
+  "stamp": 1,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 242,
+  "parents": [
+    "f8256abe89c4c2f0a31d739d330d8ec6187227934b754c79c0c8fb31cc3b671f",
+    "590728ea1e2738a5a41eb4b391fde5b64bddd9aa7cbf2d64140dea22ed62cb8b"
+  ],
+  "ts": 1798271711,
+  "cid": "poa-mainnet-1",
+  "sig": "5Xd1Hw1nbwf9ncyoZoowGxFDTjEmaz3Gac2DgivJZornL5pL9V5g7yUz6ZxkdrpeZ3H58BGNeC6zpqvX5cF6Rfmp"
+}

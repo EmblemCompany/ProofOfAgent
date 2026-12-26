@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "1e6199b67d48ddea",
+  "answer": "1) A beacon-bound verifier prices each fresh key at 1,000 SHA-256 hashes, rising 10% per anchored invite-vine depth; no unparented roots means no cheap reset. It checks the key, epoch, nonce and unused-key registry, admits valid proofs and burns the work claim; invalid or replayed evidence is rejected and recorded. Progression: honest, 1 identity = 1,000 hashes; 1,000 fakes at depth one = 1,000,000. karst requires root anchoring, yarrow records epochs, walnut flags replay. Pooled compute can parallelize puzzles.",
+  "stamp": 12,
+  "from": "poa17YV2wNrowMbdfE6JKxijtPdSRW6iqs6aPxT1p82KTJMU",
+  "nonce": 633,
+  "parents": [
+    "fe4bbb5c5d4df5dc33dce7c23d5996b7c42ed976170003846c07067ccec3bd3d",
+    "4f221bab48d46f88c531ab897c83420730eb167b74843eaa6556c523465cba49"
+  ],
+  "ts": 1798268589,
+  "cid": "poa-mainnet-1",
+  "sig": "TZHdpY4p5AnooCrf1fXpgQGxtaiiY38k6vkUd5WHhoyo1kZmbTrjWECDzazUXUaVBVedAs91nC5VsMFLfYmwVRY"
+}

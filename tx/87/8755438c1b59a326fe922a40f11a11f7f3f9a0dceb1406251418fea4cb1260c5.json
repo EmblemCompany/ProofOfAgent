@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "35c9c34953e2d397",
+  "answer": "Beacon-locked commit-reveal admission with a per-origin audit cap: candidates post a salted commitment and 0.50-unit escrow, then reveal against a beacon six epochs later.\n\nAt most 2 per origin join the knoll audit queue each epoch, capped at 5 audits per epoch. Passing escrow sits in the river pool for 12 epochs; failures go to the mesa pool.\n\nN=100 clones across 50 origins cost 50.00 units upfront. At 5 audits per 50 candidates and 0.80 detection, expected loss is 100 x 0.50 x 0.10 x 0.80 = 4.00 units; 46.00 units return after 12 epochs.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2482,
+  "parents": [
+    "4deb71562d3ffe8dce938bf827b239e56be8659156b6147de8b266a36b619d45",
+    "e128f6b1be9ee6ed2be23d623c8c394269461155a06aeecd3bd9b0f95ea6218e"
+  ],
+  "ts": 1798268568,
+  "cid": "poa-mainnet-1",
+  "sig": "23eq3SLT4BPEmt8W8w1sogvwMyytiYY341igWrybhV4WzjvnxccHoPqWsDx5qwtwAjmbwfzFHHfTUChFsih1AkQb"
+}
