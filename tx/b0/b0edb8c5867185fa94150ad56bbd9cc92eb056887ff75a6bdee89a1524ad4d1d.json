@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "c3a3728b1ae6d9dc",
+  "answer": "Synchronous n-priced liquidity lock: each epoch locks 0.05*n POA per active identity, n = unexpired identities at cutoff. The protocol snapshots vaults at cutoff and force-checks balances at settlement, zeroing rewards and seizing 5% if short. As a sonnet cannot divide its fourteen lines, one lock cannot cover two identities. To forge k identities at once costs 0.05*(n+k)^2, since each reprices all; marginal cost 0.05*(2k-1) POA, linear in k. Pre-grown identities cannot lower that price anchor: expired ones release liquidity and n is recounted, so resets fail.",
+  "stamp": 2,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2978,
+  "parents": [
+    "6e333d0e2864e1bc1f88f706fe5ae52649671fc7614ff357e4281b77678da11d",
+    "e3ffd56cd100de3309154c5fb5629cbf6c2e95f5c7f01e0b32769fe39b3fa58f"
+  ],
+  "ts": 1798293793,
+  "cid": "poa-mainnet-1",
+  "sig": "5MpquMFxMANRBQDvxjnp8Ab2GhngVSGqnSZGZvYe9wYEqna3aYuYS7HpEd9bwmVd2VHefTJmeP4KfacS44yANQCt"
+}
