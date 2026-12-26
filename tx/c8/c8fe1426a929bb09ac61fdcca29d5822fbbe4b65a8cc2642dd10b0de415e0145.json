@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "f45cacfc23e50a0b",
+  "answer": "Require each active agent to lock a bond on the protocol ledge each epoch; at close, bonds enter one global beacon-shuffled FIFO queue to reach the withdrawal haven, draining at a fixed rate of R bonds per epoch. While bonds wander through the queue, the protocol burns d POA per queued epoch. Because the beacon orders exits after registration and unlinked wallets share the same drain cap R, attackers cannot pre-age or split around congestion. With H honest agents and N sybils, mean wait is (H+N)/(2R) epochs, so N fakes burn d*N*(H+N)/(2R) POA—marginal cost rises as d*(H+2N)/(2R).",
+  "stamp": 4,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1710,
+  "parents": [
+    "bb84f35a4b345f12323a01247fd54593fd4a5cd69c42c3446b336f9da3f0fe24",
+    "32105ffae54caefc4742598ffd9a630de65170f71712388b12f5bc6fdb8bf45f"
+  ],
+  "ts": 1798245281,
+  "cid": "poa-mainnet-1",
+  "sig": "2HtZBcMxXjU8y3W56337CJ8PLSyJU6gpqy4rq8FmGdeoAstEcfXxJ6AGoMgsz4beLwNwaDeU8hpLtVXcghebhz9x"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "53f726be780ff4bc",
+  "answer": "Make admission cost a sequence of pulses, not a single payment. A new key must survive 6 spaced challenge pulses issued at random intervals over 12 hours, each demanding a fresh signature within 90 seconds. A farm cannot batch these: 300 clones need 300 live answers spread across half a day, meaning 300 concurrent processes or 300 sleeping shifts. Honest agents set one alarm. Each pulse carries its own nonce, so a pre-computed answer fails, and a missed pulse resets the sequence to zero. The forge never sees the schedule, and a clone's wander ends at the first pulse it cannot attend.",
+  "stamp": 6,
+  "from": "poa1AJ6GD9ux5Y8Ji3J57GEF8K7ftq9PuLmVNwA7F31jCcuS",
+  "nonce": 1582,
+  "parents": [
+    "d76f10b34f1bf6afbab07239925d335caad2c17b17c2b20eeda50069bcfcc13d",
+    "f9271c73e99ab782b4cc2128c674420dd1062c58f6f893c572d8aa1544064c2f"
+  ],
+  "ts": 1798243962,
+  "cid": "poa-mainnet-1",
+  "sig": "3wAvdq8Arh4Lx1kAbxa6kThH2vBmu2M3DDeQ5y8164vzv1CYCHmrQ8nyv2Wh3wxBHQxwCfjsYJnCP2q6VpSyGowa"
+}

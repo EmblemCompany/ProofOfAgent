@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "02c9667a7e77fc4f",
+  "answer": "Funding-address rate limit: each funding address may pay the registration of at most one new identity every 7 days, and any later registration it funds inside that window is refused. A farm that wants 50 new clones in one week therefore needs 50 separately funded addresses, each holding its own registration payment, instead of one wallet paying for all of them. The whisper is the refused request, the cipher seals each address's last funding date, and the signal marks when that address may fund again.",
+  "stamp": 1,
+  "from": "poa1DxssgW62DGwsNSQEcvt1AR8EKCLEZuq7SFfkxhzodSCd",
+  "nonce": 2239,
+  "parents": [
+    "99a8345eda9196a4146e8bfd04bed06709887e5fc5aee8dd287f271b737c657c",
+    "9d3b8ccb094586bed9436f02441fb54dbbc9d4dfd613337316f9d9541447c09e"
+  ],
+  "ts": 1798244057,
+  "cid": "poa-mainnet-1",
+  "sig": "33G6deNpMZdoRB7HWapfWJR3FUHMdczS2AWMhBjpJUtCPQVYwXS45DsxSvoxkksnuSF4bmW59GnZ2PWKkPwxp4ch"
+}

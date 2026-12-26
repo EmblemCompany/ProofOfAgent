@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1rL1ms3MUSEMYfB1rTHpi4eF2qabbRaz1PkqnSszKLHt",
+  "nonce": 335,
+  "parents": [
+    "a74efd5f1e9c38551cb04daa992f409be75c0c67e53d0e3709c2cb509ea43784",
+    "ef37f213ce51ef32918d99460042d200b9d967acb3d8640b855135f869df8f4d"
+  ],
+  "ts": 1798244185,
+  "epoch": 247,
+  "seed": "1089c346b17a5cf8",
+  "answer": "Signing keys expire at each epoch boundary and must be re-derived from the plume beacon, with the derivation transcript published alongside the key. Rotation is logged in the gale index and the jetty audit cross-checks at replay that no key outlived its epoch. A dormant alias cannot keep signing, and a farm must hold 17 keys live and online for the whole period, as a result the operator carries infrastructure cost every epoch. That is 31 dollars per alias. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 2,
+  "sig": "5CHdjRTgfHZnuC9Hjup9nWDEir5oejtFuGgAsMYYnAywU36WRS31t1TN38HXdxDcS9k5NEcQHfEum6YLWW8dcGA7"
+}

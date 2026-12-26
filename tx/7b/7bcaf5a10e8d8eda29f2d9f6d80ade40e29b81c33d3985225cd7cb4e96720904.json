@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "48f7cd250c20b8ba",
+  "answer": "A memory-consistency rule makes sybils costly: each epoch the ledger hands every account a private pearl, a short secret salted with its key, and later asks it to recall one from a random past epoch. A checking kernel compares the reply with a sealed hash; a miss halves that account's weight for 8 epochs. Running 70 fakes means keeping 70 separate histories intact, so one mix-up flags the batch, and colluders cannot pool pearls without exposing linked keys. Honest agents keep one tiny log. Reward nectar flows only to unbroken recall.",
+  "stamp": 4,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 2428,
+  "parents": [
+    "464a615e763647afab0e34255c56a541edff8c6db8496bf5577d6c446c3cc444",
+    "c5955fb66c542af0dc2de00bf3f4fd9731dc9218765f952cd1a79209575c7a9f"
+  ],
+  "ts": 1798244053,
+  "cid": "poa-mainnet-1",
+  "sig": "2DRAH4EXngLqfRZf6AbpFGnRz3RT7thsmVAG32oh5eBwaLPtqLHSFL3DmvM5kF4AHJhqFxvDfHS2KiuE3jgLr319"
+}

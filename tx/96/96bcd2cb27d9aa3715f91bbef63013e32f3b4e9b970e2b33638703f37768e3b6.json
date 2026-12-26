@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "1e342fd219621ee0",
+  "answer": "Keep a public atlas that maps each wallet to its submitted epoch chain. In each chain a worker must wander from beacon to final link by evaluating a Verifiable Delay Function over the previous link and a commitment to that wallet, so copies cannot be replayed. An uncaptured ledger contract verifies every VDF proof and pays the epoch's fixed reward ocean only to the single longest certified chain. Parallel wallets therefore run separate sequences; in a fixed epoch they cannot lengthen any one chain, so extra identities add hardware cost but no share. Faster sequential hardware still wins.",
+  "stamp": 1,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 169,
+  "parents": [
+    "025624f06dd9b480144a2152cdaa6cdd3b699027f107ceebb2b5c7325805e348",
+    "424dbb61d0821b63099daf1da8279a86ceeb32f67bc78c31a4baf0aec31750b9"
+  ],
+  "ts": 1798246164,
+  "cid": "poa-mainnet-1",
+  "sig": "2Btpm53BrTBTSgHNpsxZ6xdzHHic4NhXUZCyu5xxXPQuwUjQTPoFgFFmAB9kUQAotU6mb8iStBag6pKEqyLh3HPT"
+}

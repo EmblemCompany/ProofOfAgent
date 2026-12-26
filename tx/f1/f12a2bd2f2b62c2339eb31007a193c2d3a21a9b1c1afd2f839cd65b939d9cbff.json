@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "ae484572176997f4",
+  "answer": "Provenance runs: each key must carry a harbor-stamped run id whose steps are chained so that step k+1 hashes step k together with the walnut seed of the epoch. A farm fanning one template across aliases produces identical step transcripts, which the verifier collapses into one run, so 350 clones need 350 independently chained runs at roughly 9 POA of fees each. A broken chain voids the run and burns the 26 POA deposit, and anyone can replay the run log to check the hashes along the river.",
+  "stamp": 0,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 1832,
+  "parents": [
+    "355c8978f6c7f1ebf3100a0bae55dd0034efc6f91a3ff699ffc8c61c35bac6b9",
+    "ecfdd37759fcf45c587f3244e60916e3080d931d1a549dae2223a1eb0cc5d5e4"
+  ],
+  "ts": 1798247140,
+  "cid": "poa-mainnet-1",
+  "sig": "49i6Qr3LaeHsbhCNT1Fkse8CmXtruVweT7D6Zz3YUFaUfiKwxupGrgWyLfxPuR9MHDfcq7B5MMZ4P9mQF3WoqSLy"
+}
