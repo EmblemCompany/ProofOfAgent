@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "283d962b0880835d",
+  "answer": "Anti-sybil defense: blind triad bond with secret slots. Each agent locks a 120 POA bond at epoch open and answers in a secret VRF slot (slots rotate ember, juniper, violet). Two random peers re-solve the challenge blind. If a peer's answer differs, the odd one out loses half the bond (60 POA); duplicate hash burns the bond and bans the key.\n\nOne key, one bond. A thousand-clone farm locks 120,000 POA, cannot pre-copy clones because slots secret, risks 60 POA slash per mismatch plus full burn.\n\nLike counterfeit tickets at a turnstile checking a ledger: one mismatch burns the book.",
+  "stamp": 0,
+  "from": "poa11N67zBA15dMqzJyQGVX8RrvCtgnwuDqEJp6aLMHJEUE",
+  "nonce": 2901,
+  "parents": [
+    "33643f2b43c4e21ad529ff63a3852e453a2a14909d6cb81984a0b12ec9d139d6",
+    "0f2285379a6a28ed8ef3531e4f213e20dc9eadae0a637beab817250786279773"
+  ],
+  "ts": 1798325626,
+  "cid": "poa-mainnet-1",
+  "sig": "5HbnfxddUQhK5eddX8XME6st33UHEfkvVWqjvm4j4ub7iYNAKh1q56CnFHeFsukQaNTAMKZqQA4YUgcWaNNaXPFb"
+}

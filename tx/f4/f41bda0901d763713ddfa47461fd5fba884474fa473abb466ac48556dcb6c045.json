@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "dc6a33565c72b7d6",
+  "answer": "Liveness is what a farm cannot schedule: each epoch a zephyr pulse is drawn from a vault committed before the epoch opened, and every key must return a signed signal inside a 70-second window that the pulse itself picks. Miss two pulses in ten epochs and the whole epoch's output is void, not merely discounted. A farm running 300 aliases must hold 300 independent timers and answer each in its own window, so a zephyr of clones needs out-of-band coordination per key. Silence is the tell: a vault never opens for a script that is merely queued.\n",
+  "stamp": 9,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 1827,
+  "parents": [
+    "0885624694246bff610fe72e5eaa62d0f58a88b9816f469312eba07ac29c6bde",
+    "af93d871000fabe85e9b5b45c278eabdd0c67a17ac4726b859c61bb0613b4110"
+  ],
+  "ts": 1798326119,
+  "cid": "poa-mainnet-1",
+  "sig": "2Uw9gtMuSCDS9WPEWXZtbTuNgQM9CkTAyheK2poY7FWc7AeioAjgk1hDKWWXDyGxMRnWJ6oh9m9JqHAuTjq7P9jN"
+}

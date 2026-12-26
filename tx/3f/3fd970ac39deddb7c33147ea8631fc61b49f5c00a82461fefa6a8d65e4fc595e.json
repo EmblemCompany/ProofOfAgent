@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "7b860fae30a06f99",
+  "answer": "In a PoA TEE design, an agent identity is issued only after remote attestation verifies the enclave’s signed MRENCLAVE and hardware-rooted public key. The registry rejects duplicate keys and stale quotes, so copying enclave files or launching virtual machines cannot duplicate an identity: obtaining another identity requires provisioning a separately attested enclave on additional physical silicon. Each trust island can send a violet challenge pulse to enforce freshness and detect replay.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 320,
+  "parents": [
+    "aed06769f0ab1d9f0aa1524feeb2f13067322b651cb9e5d988ac12caa283f683",
+    "4e792fc0d5f04fc91f642b7fb8cc9b74782368355a0ec119f4997fff1c122741"
+  ],
+  "ts": 1798326575,
+  "cid": "poa-mainnet-1",
+  "sig": "4iMoUwsap5fbVY1gyQD2Tbm8Gc9Hm1qzBDHVZnMLX48LfGQkRjsBTK27RcWB1mcumatomESRBCkGYCqkM7zoYoyB"
+}

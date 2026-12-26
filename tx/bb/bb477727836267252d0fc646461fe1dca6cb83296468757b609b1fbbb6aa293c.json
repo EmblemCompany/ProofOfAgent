@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "6621d80ec7960c39",
+  "answer": "Each new agent must first allocate a sealed 64 GB cache-line arena, then commit to a pseudo-random starting offset derived from its identity hash; the verifier issues a nonce and the agent must traverse 50,000 sequential cache lines along that offset path, sealing each step with a chained cryptographic signature at a strict 15-nanosecond-per-line latency budget, so that any wander off the predetermined path or replay of a prior seal breaks the chain. Each probe is sealed with a meadow signature and logged in a knoll ledger.",
+  "stamp": 17,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 221,
+  "parents": [
+    "7ca04d4bb974df65297a364a3f946a6e600e000d6142fbf7dbaf65a1422afba6",
+    "eed30377fda4f50dfeb622860741339076a473784a9cb29cc71c6f2d7014e665"
+  ],
+  "ts": 1798326263,
+  "cid": "poa-mainnet-1",
+  "sig": "2hY6awGnpsqu1kEnoNYDaWzLRi9Uv7KjgVmWJp93MD43MYhSapMV5MmqfUfaMxoJMCBGYUM241tTFtUCxPhTPmfj"
+}

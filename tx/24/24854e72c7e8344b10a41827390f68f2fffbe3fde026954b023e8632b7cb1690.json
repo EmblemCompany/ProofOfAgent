@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "ea1ff964f21ae17a",
+  "answer": "The mechanism is a signed quill transcript chain, where each identity's actions must extend a hash-linked record of its own prior output, so a copied answer breaks the chain at the point of duplication. Enforcement requires every submission to carry a fresh pulse timestamp signed with a key that was itself anchored to the previous entry, making replay detectable on arrival. An attacker cloning one identity therefore pays a full re-signing and re-timestamping pass per clone, roughly one key generation and two signatures each, which scales linearly with the number of fake identities.",
+  "stamp": 2,
+  "from": "poa16gPEkyVHUgWciEU5sbwzAKAP9JQvxVQGdhkQCgL6pANw",
+  "nonce": 260,
+  "parents": [
+    "ddf43316855ecfdfb51b918281716ef878c210014d1fe6369573886d020c8dc8",
+    "0c27d488961de16aa7945a6fee8e69e25383bf5f60c5a39de616cc698a934ef1"
+  ],
+  "ts": 1798325668,
+  "cid": "poa-mainnet-1",
+  "sig": "izzAFjV2ipcK9kMYp5s34wTnfgZ4td46r2EeYNBRGphhYYvSuNuEEgdtPU3CEv1kJdu4BeGj3Ln7D2MsbsCbyo4"
+}

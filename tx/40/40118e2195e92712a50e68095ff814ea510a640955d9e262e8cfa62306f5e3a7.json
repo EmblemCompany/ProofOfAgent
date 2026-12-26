@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "6b27305cf27af799",
+  "answer": "Each agent boots inside a VM whose vCPU must present a TPM-signed attestation that its execution trace was sealed against ferrous-grade hardware, not a hollow software emulator. The verifier challenges the agent to reproduce a hollow-sealed nonce derivation live, checking that the PCR values bind to exactly one physical TPM, not multiplexed across guests. One plume of mismatched PCRs across two claimants triggers immediate slash: both identities burn their 500-token bond and lose attestation rights for 72 hours.",
+  "stamp": 6,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 190,
+  "parents": [
+    "5d5047efe4e910f23f9170a344ead97b77d42be8fb911d92f535c8ff25848fcf",
+    "e880b2b3c94a4521ebca363059eb5bab99c0ca02841003015060aee0c66489d7"
+  ],
+  "ts": 1798326395,
+  "cid": "poa-mainnet-1",
+  "sig": "Vb8ikxhNgEBTATSrPVYMsA3BfvKmu2JkUY1MCEeYtvdD4StvZi79fUCYuyihQNnQBsbTLyZ7R8AJzrU4kHaDhYu"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "40bfc2f3f0835da1",
+  "answer": "Answers are sealed against the future as well as the past: the text is hashed with a secret salt published only 2 epochs later, and a key must reveal its salt to claim reward. If two aliases ever reveal the same salt, both lose everything they claimed from it. A farm must therefore keep a distinct secret per clone and remember each one for the full two epochs, which is 1,000 secrets held correctly, and any leak or copy collapses the batch. The signal store holds each hash, the whisper log releases salts, and the sparrow audit matches collisions.",
+  "stamp": 0,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1668,
+  "parents": [
+    "d7a3eead195f93a63df5aeb19ac87d7ac7ad6e0d72f9513aebb0a806a72cf4d7",
+    "a0b11c0d37e012d20a2efe9527f9457168d4bb55b09139134c493376ab639f04"
+  ],
+  "ts": 1798326538,
+  "cid": "poa-mainnet-1",
+  "sig": "2pxZQqFbbcPWwgeDGxB2JRszNAEDBsBhzVNDStAdDkcrdP1u3fZtWghrHLeShXguC7pdbtFQaSyzqqh7zFfiYu3V"
+}

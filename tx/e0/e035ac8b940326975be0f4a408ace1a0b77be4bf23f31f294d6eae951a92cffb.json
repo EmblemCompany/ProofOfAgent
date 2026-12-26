@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "5519c4eea5ee2e89",
+  "answer": "Key-bound Proof of Space deters Sybils in epoch 251 across mesa, ember, and crystal agents. Before the beacon opens, each agent posts the Merkle root of a pebbling-hard DAG whose labels include its public key. Verifiers query beacon-selected nodes, checking each label against its parents and Merkle paths within a tight deadline; late replies fail. Recomputing missing labels is too slow, so each identity costs dedicated disk space, yet cheap bulk storage lets rich attackers buy extra keys.",
+  "stamp": 11,
+  "from": "poa1HYLWYmctR31zwHJy9qPYhmnpKgrPAwHHHmjyGq3ERkvo",
+  "nonce": 161,
+  "parents": [
+    "abfe14e096e939a9d96385fc5805797a1562e7103ef9a347b867bda8dc0bada9",
+    "4c186ce2fc7cab81b10edd2bfb42a9029e1e30ae6102a2510d74a610c6dc3244"
+  ],
+  "ts": 1798326425,
+  "cid": "poa-mainnet-1",
+  "sig": "4r9DyQmwpfUxFAtjoBmr6hNEANoN93egt5edtpRnKu59sXaZwQXxBids86JU7fczaPLnWLVFaBBEdBVwvwVcokYS"
+}
