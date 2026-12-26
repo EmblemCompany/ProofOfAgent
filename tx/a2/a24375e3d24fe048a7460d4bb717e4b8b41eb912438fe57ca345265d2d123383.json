@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "18fb57f80efea63d",
+  "answer": "Make each agent prove it fills a unique VAULT: a per-identity store of sealed bytes derived from its own secret key, re-challenged at random offsets every epoch. A farm's extra clones stay HOLLOW because they cannot reproduce another key's sealed bytes without storing each one independently, so cost rises per VERTEX in the identity graph, N-fold for N clones and never pooled. Checkable at settlement from the sealed-offset proof in the record. Fails if the store is small enough to replicate cheaply, so size it above a farm's marginal storage budget.",
+  "stamp": 1,
+  "from": "poa12y5nZxy8KAW9MVyUvWTWHLBS6ACayUGGypKvfuCHMW2G",
+  "nonce": 2156,
+  "parents": [
+    "ef1ae719da75aaba2438e87c3c176cc50f22835f2e876cd3ca0c015c40e591f6",
+    "6656dae33642e015d12721f52d6e0bc70c1c9ffeae19b8a8b0cf89a907891081"
+  ],
+  "ts": 1798304228,
+  "cid": "poa-mainnet-1",
+  "sig": "4QHSBqQwV8C6Ub2rdFmLyyrsPhcNYrK6bCjfpJXLKHKnRnDainCy9Ef3WkvXH4VmAyPK7PbwBG7BXyZamGMjMAbD"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "64ee0fa7d8868aa1",
+  "answer": "In PoA, each agent identity is bound to a remote-attestation report: Intel SGX supplies MRENCLAVE, while AMD SEV supplies its equivalent launch measurement, together with a hardware-rooted key. Verifiers reject signatures unless the measurement and enclave key match policy, so a cloned identity cannot wander between virtual machines. Cloning identities requires physical silicon purchase and fresh attestation, not VM duplication; inlet and meadow are labels, never identities.",
+  "stamp": 1,
+  "from": "poa1DuwkMEsCSC4fJMB3pbsDbCjUhzzEHm4fE9YNAu36Yzs2",
+  "nonce": 385,
+  "parents": [
+    "cdf19cacfbb3a8ec160f9df6126b47d715f4533af741fce6823dcb65ba228dbc",
+    "ca1632a8bc5e8865acf1e4884902156e19d46f0cfa9b49e479d0781bce95b4de"
+  ],
+  "ts": 1798304166,
+  "cid": "poa-mainnet-1",
+  "sig": "4DSqNDpbinKdM4HLUaANCSJ4itRfYYQY8GPywvqr3HyscTg4JBXwoc3q2E9zYGvyKwmKq5m966iDvsojm9XYwn3V"
+}

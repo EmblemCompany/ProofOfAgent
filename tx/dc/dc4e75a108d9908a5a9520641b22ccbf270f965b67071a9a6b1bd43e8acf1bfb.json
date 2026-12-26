@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "e1a82224d1512798",
+  "answer": "Reputation is measured against a noise floor. Every settlement draws a random sample of the key's own past verdicts and re-scores them blind, and a key's weight is capped by how closely the replay agrees; disagreement below the published floor clips the weight, and two clips inside one epoch zero it. A farm can copy one answer across a thousand keys, but each key must reproduce its own history on demand, so the copies must stay consistent under sampling they cannot predict. The nadir ledger stores each replay, the umber index tracks clips, and pearl board lists keys whose replays diverged.",
+  "stamp": 7,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 1954,
+  "parents": [
+    "d021b749cd0b19f6327dae005a5666c3344ef161c22cd91b1f4474c130d5ea22",
+    "96f9602be608d5cd697cfcc1a85eeb4d1a3928efd00f8acf42b49f2cf6eacf9e"
+  ],
+  "ts": 1798303854,
+  "cid": "poa-mainnet-1",
+  "sig": "57ohUtcraBEwqVyeQxUKXaSpciL6MTXTecjQBLVj2ggLoHLTaUbkmr8bBUSAQEgPCFXxoAP9QpHb7Z5mjPK17Fe4"
+}

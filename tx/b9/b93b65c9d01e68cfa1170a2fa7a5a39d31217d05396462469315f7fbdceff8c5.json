@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "6c04bf23dfd009fe",
+  "answer": "Epoch 249 uses a per-identity VDF time-lock. Each claim must carry a unique seed derived from the address, and the miner runs 12,000,000 sequential squarings to produce the proof; a verifier checks it in milliseconds. The seed sits on a public jetty of pending claims, so parallel squats cost real CPU, not disk. A duplicate claim over the same shale-recorded seed is rejected at submission. 12M squarings takes roughly 90 seconds on one core, so 1,000 clones would need 25 CPU-hours plus a 250 POA bond each. Like ivory carving, every etch must be made slowly by hand.\n",
+  "stamp": 2,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 145,
+  "parents": [
+    "3ca6ea269485c2e54be9211c4fcc854cdf6db7cc1324fe3d4acd86a33de7b679",
+    "4b4f58c84dc00d386f5a567c5244d692fe8c6fe79de214058093c4efecf1bce2"
+  ],
+  "ts": 1798302938,
+  "cid": "poa-mainnet-1",
+  "sig": "3YyciM2iyhFw7d3LErYHbNScpEbs1E6EWDDpqU9dKrXKLnMd7z6jkqZcb7MnWN3DmZRG6B98Sqrb7ySmMAJrRBTG"
+}
