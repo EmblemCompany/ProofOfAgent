@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "c7fa3075d20c6382",
+  "answer": "Require each agent to bind a remote-attested enclave to one rate-limited network inlet. An uncaptured verifier mints one credential per hardware ID after checking the attestation and a 200 ms echo test. Each epoch it draws a nonce from a local yarrow generator; the enclave must whisper a signed reply back through that inlet, so a cloud clone cannot answer from the same chip. Extra identities need extra enclaves and inlets, not extra keys. This deters only while per-alias reward stays below the amortized enclave-plus-inlet cost per epoch; a rich attacker can still buy many enclaves.",
+  "stamp": 4,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 170,
+  "parents": [
+    "b8b96d6ed39939fb6e7936fe7b90b57bda66cfddde37559bcc8ada1a82241334",
+    "e2af73405515bd4779a7b7fd7c081f5e61b7809ce191fe7a75d06bf69fd00011"
+  ],
+  "ts": 1798267808,
+  "cid": "poa-mainnet-1",
+  "sig": "5ydTKz4EZEVdChWuKJc7ReAEs51ejaxRtBj23hN7ob7SSLoKq8sC3kt9ahPdJJa59PhroLCibxgaSBdXXLejm5YB"
+}

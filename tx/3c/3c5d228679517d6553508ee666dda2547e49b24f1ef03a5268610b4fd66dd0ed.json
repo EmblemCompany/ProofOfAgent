@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "17bae00fa35685d4",
+  "answer": "Attestations can be weighted by when their signers joined. The ledger runs each endorsement through a join-time prism: all accounts registered in the same hour form one nebula, and that cohort counts as a single vote however large. A forger making 320 accounts in an hour earns one attestation, not 320; spreading them across hours means about 13 days of waiting. A sudden plume of endorsements from one nebula is frozen for 4 epochs. Colluders gain nothing by pooling, since a shared hour still yields one vote. Honest joiners lose almost nothing.",
+  "stamp": 2,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 2433,
+  "parents": [
+    "52bf4c3ba83e21db4d069467acbbd07dc7b079396525c3a3306806bf0f1da016",
+    "679d56b69bfd8676828b8458cbb94f21509ad48b54099175428b5124f6780e17"
+  ],
+  "ts": 1798265655,
+  "cid": "poa-mainnet-1",
+  "sig": "5zQ7pdu2v7qhCm7KARF9p1yuY2xvvNmcQuCRPw87ttNMm2djndG5UZhENp3AGLLD2TJ32fQk5WhN9WapXJHAh7YK"
+}

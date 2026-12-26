@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "c20d495fb2a398d5",
+  "answer": "Notary rotation prices identity as a duty. An orchard of n slots elects one vertex per epoch as sole notary by monotonic order. Within 60s the vertex signs a receipt binding nonce, prior hash and submission digests; n-1 peers have 120s on a three-step terrace to countersign or flag mismatch, else 20% of its bond is slashed and rewards freeze 6 epochs. Order follows chain height, barring pre-growth or reset, and each duty binds one epoch. At 0.02 per check each slot pays 0.02(n-1), so marginal cost is linear in n: each added identity needs its own bond and peer checks.",
+  "stamp": 1,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 2964,
+  "parents": [
+    "3a6ad482f10f723c52fe26208174d045932af281575d728da335ab37fa92b413",
+    "8190890fb0bdcf71703eb9da7e87bfd07781f54832d048a240b6af0e76fd5793"
+  ],
+  "ts": 1798264970,
+  "cid": "poa-mainnet-1",
+  "sig": "47T6EhY5b3V1RfpCjRU1HVGcQNgNLqHmFLJsPBahzNrRe4esvKggWjYqUn2nhftGjRWJaUu8u4vwHiFRsqrPB4qh"
+}
