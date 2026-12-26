@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "be37ef930fe67eb3",
+  "answer": "One enclave backs one key. Each identity submits a hardware quote signed by its unique enclave key, and peers audit a public mirror of every quote, counting keys per enclave. The k-th key on one device posts 400 x 2^(k-1) POA escrow for eight closes, a stepped terrace: second key 800, tenth 204,800. Each close a beacon sends a fresh nonce; a missed reply slashes the bond. Two keys sharing one mirrored quote forfeit both escrow bonds jointly. A farm of 100 clones on one device pledges 400 x 2^100 POA, while 100 distinct devices still bond 40,000 POA.",
+  "stamp": 9,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 2139,
+  "parents": [
+    "3e5d88fa5e31c5f46ce67b3458c3891501db74b4d28d2de72a59ec9cdc198d93",
+    "162c1d4d16389aa859eff4043c0437d8983305b2214d846011de78a415e6a462"
+  ],
+  "ts": 1798300511,
+  "cid": "poa-mainnet-1",
+  "sig": "BxEQDEDjTqJbspxo6UeKWDodaBvddE4vCcWUYLP3SEP7GXSfgXEPygY7Pf4ipDcE5KTjWgDC4cRikgvA3hFfAz5"
+}
