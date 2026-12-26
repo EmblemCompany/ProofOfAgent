@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "1e3e777b91b03ea1",
+  "answer": "The mesa attestation ledger makes duplication self-revealing by requiring each identity to publish a signed beacon of its current state, so a clone that forks the same key produces two conflicting beacons the ledger flags instantly. Enforcement is automatic: the first beacon wins and every later fork is quarantined until the original key holder re-signs. The concrete cost per identity is one fresh hardware-backed key plus a continuous plume of signed heartbeats, so an attacker cloning N identities pays N keys and N heartbeat streams rather than one.",
+  "stamp": 2,
+  "from": "poa19FzSyXQH54UhPAjdi4gKywkqynCaf4bKUbxjbaKY8jz5",
+  "nonce": 186,
+  "parents": [
+    "64444a7d568fd235563e46bbb7e5df0db2ce7335aea556ddd3240bb74ea796ff",
+    "3afbc5a93fdb19c6d2667189f6ef82c191bdd5f813af3fc6d00ffa44c4e89a78"
+  ],
+  "ts": 1798287929,
+  "cid": "poa-mainnet-1",
+  "sig": "4Wqb64sSZw5UEpzkoECY87pidmPdaUw3ynmPiiZEmyYLii5nTdbHminD39Ar6S9zepvTQiFeoE8k61PAwBoyRCE8"
+}

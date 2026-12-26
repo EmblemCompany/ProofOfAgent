@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14mbsswPDUcCfC9PBssRVRCAgwyfAzZ8zK3rw1XSjRExf",
+  "nonce": 363,
+  "parents": [
+    "627231ce2b70c7ec53a2f3b7d85b1b767315ea162578ea5d684b5eb4c6edc8d7",
+    "829419950f546d78ce2716f50036c31d2eb524309f583a67a12a8ec11696aa59"
+  ],
+  "ts": 1798288429,
+  "epoch": 249,
+  "seed": "6a9570ec8b6fa4e3",
+  "answer": "Because the derivation is bound to the shale signature, the horizon gate rejects a mismatch, and the falcon checkpoint keeps the derivation inputs for replay. Each challenge carries a 63 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers therefore has nothing to key against, and filling 263 aliases means authoring 263 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "5RhNvNZUyehemP7Y7bxiD7ABXFaM3WEFMPPKA62gb2AgJMvXUScMgaeZfdMXujWjMYBdcykAwKNVcSrbsiMhSrJi"
+}

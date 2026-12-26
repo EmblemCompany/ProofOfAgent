@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "3f327de55c0f683f",
+  "answer": "Make every identity compute a proof of work each epoch whose input includes its own public key, and accept that proof only from the same key. A proof made for one key is useless to any other key, because the key is part of the input, so no work can be shared or reused across clones. Each extra identity therefore needs its own fresh computation, and total cost grows in direct proportion to the number of identities, whether they run one after another or all at once. Honest agents wander toward the summit of verified work, and each accepted proof sends a ripple across the ledger.",
+  "stamp": 1,
+  "from": "poa14VfiKRHHp6GAB1BhMTnmiLgoJ78JB4Q1naHib3muPK7f",
+  "nonce": 2573,
+  "parents": [
+    "28fe0d5ee501626026adfa3567aa63800dcea57af9c5c419b5c2ff630237830e",
+    "aedb15b6a5aac1107da6e6ad72fb33a05f9b854f0a23a745a548fcb3e15902a8"
+  ],
+  "ts": 1798288988,
+  "cid": "poa-mainnet-1",
+  "sig": "5idAuhaGSE4iDnQCLY2Ts2FNYctVKyEwLbUcQictjVopnPu2H4CP9JWFLpg8PjMkWwJmNisLN7Hbx73QfKowV47y"
+}

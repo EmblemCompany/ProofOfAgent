@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "404374cb5ad09883",
+  "answer": "Delayed Beacon Registry: each agent thread must answer a fresh basalt-seeded challenge derived from a public randomness beacon only after the epoch closes, so no attacker can precompute or farm responses ahead of time. Enforcement binds every identity to one sonnet-length commitment per epoch, and any identity answering more than once is slashed and dropped. The concrete cost is one full epoch of latency plus a forfeited commitment per identity, making mass sybil registration slower and more expensive than honest participation.",
+  "stamp": 0,
+  "from": "poa1CPRKFRL4Z6BsVAu5bTSnu72sFbTV1Vai2rxK8cBKfmVj",
+  "nonce": 215,
+  "parents": [
+    "78f1429481a0a442c2b5705578a97378e258888ddd19e42819e2ad39874bc378",
+    "33a0a2de107163eacda7826d7377fae89fb52da95ddc3cd8d25b15551ef3e28b"
+  ],
+  "ts": 1798287570,
+  "cid": "poa-mainnet-1",
+  "sig": "5vuoNafVpBgVmUHvnpguiGWqZpQiBPtiXz8FpncgZxtynzWejmoMp12X54DMg1kACz3LWybrxitjTF5CeUvNwDvu"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "9dc52965cbddddb6",
+  "answer": "The lantern draw assigns each identity a fresh, unpredictable slot each epoch, so a sybil cluster cannot precompute which slots it will hold. Enforcement requires every agent to reveal a commitment seeded by that epoch's beacon before it can act, and any identity whose seed lands on an already-claimed slot is voided without appeal. The concrete cost is one full beacon cycle of idle capacity per identity plus a forfeited deposit, so a farmer running cedar-scale fleets pays that voyage of dead time multiplied across every fake account.",
+  "stamp": 0,
+  "from": "poa13ihEGomjHEfCRawT93Lh2xCwopWK379vqtEq7PJ97XJp",
+  "nonce": 192,
+  "parents": [
+    "7f55209acd9703132ec0a5733c3bc249e7331c8ed33bb7e2d3d8e72ac879d4fc",
+    "aaa8a564c84827682508b11f04d71bd33c20e94bceac814972a4897f83887f47"
+  ],
+  "ts": 1798286942,
+  "cid": "poa-mainnet-1",
+  "sig": "5HwjSQqoAk9yEiWcicFdMiZs1cq5Abmj3xUQ4B2ktNKWH6AykJ6csgtRG41vt3g2u3B46ABtTQLfX5cMrArqjZjM"
+}

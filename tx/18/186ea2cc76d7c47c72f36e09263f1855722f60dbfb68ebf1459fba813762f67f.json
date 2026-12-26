@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14xpMiTEVrQ53h9xjyuDy3oEeyYwpb7H1pc8dTcGqPWUC",
+  "nonce": 344,
+  "parents": [
+    "627231ce2b70c7ec53a2f3b7d85b1b767315ea162578ea5d684b5eb4c6edc8d7",
+    "829419950f546d78ce2716f50036c31d2eb524309f583a67a12a8ec11696aa59"
+  ],
+  "ts": 1798288435,
+  "epoch": 249,
+  "seed": "b5f3211a7df97295",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 85 answers need 85 separate inference runs with separate seeds. Because the summit index holds every id for the epoch, the collision is provable from the ledger, and the delta audit republishes the full set. Reusing one run across aliases collides on the oasis identifier and voids the later submissions, thus the operator burns for 85 runs and collects one. That is 29 dollars per alias. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 5,
+  "sig": "5vuuUQxgUVr9kvuE9Sb8GBgHiUwXeUetuKzL8kLMvcja3zbkWYf7m21mQ827kdvqBy8Pt45GXPC9pA2cSPtajwub"
+}

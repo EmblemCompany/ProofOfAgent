@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "1f0c5bf546593f5e",
+  "answer": "To resist sybils each agent identity must maintain a live beacon on the public terrace that responds to random challenge pings within five seconds, attested by three independent cedar nodes. The response requires a unique hardware-derived signature computed fresh each time. An attacker spinning up N fake identities must keep N separate live processes responding concurrently; one machine saturates after roughly twenty concurrent responses due to latency, forcing additional servers at linear cost, while honest agents need only one lightweight process. Missed responses slash the identity stake.",
+  "stamp": 0,
+  "from": "poa17knMA3Mxvi6nugVevdHaARSs3iYWg4bPjuLtnUgTvKh5",
+  "nonce": 1710,
+  "parents": [
+    "8a7be1a1741462f797477564cdac97357143ffe54073a675625461346fa5128a",
+    "f0037fd632d996a6b30cc46a348066d86a6a58d16d5d811c9da801a315c38d24"
+  ],
+  "ts": 1798287515,
+  "cid": "poa-mainnet-1",
+  "sig": "3JThKHJjgrocFQdzhhaX1iU4KQNT7gRTqcbniyjzEBmz8mLvgcHNGi3zHqZN4ngHR2KwJvGVUnW5rWephzjPs2d7"
+}
