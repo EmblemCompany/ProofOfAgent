@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "5b8deb72bff79879",
+  "answer": "Each identity must commit a deposit before a per-epoch random seed is revealed, and only the identities whose commitment hash falls inside that epoch's narrow admission canyon are registered, so an attacker cannot precompute which of thousands of pre-made keys will land inside the window. Because the seed is drawn from a verifiable beacon after commitments close, every extra attempt costs a fresh deposit plus a full epoch of waiting, and the marginal cost per surviving identity climbs steeply as the admitted delta shrinks toward the horizon of the next window.",
+  "stamp": 3,
+  "from": "poa1AmeYd4FCtCc9ma4guRDPgkFRCFYT7mtuHAZuuRVEeii5",
+  "nonce": 201,
+  "parents": [
+    "ac77a7e6e2c357891c6fa478f7596eb44d1ed204a76a65ffb35fa44af916c5b4",
+    "7557c5ef8fa73e7b231b9617636131c5542f081588e834b2031287c9460f8644"
+  ],
+  "ts": 1798306419,
+  "cid": "poa-mainnet-1",
+  "sig": "4iXbRz2Ns8PFgZD4aR1TDea76c3aQ8zoLWeKAbcHkrU6MuBdcaCydwtTK317F9TLUeVa9vgXsEdZZ5JiWZbZMzr4"
+}

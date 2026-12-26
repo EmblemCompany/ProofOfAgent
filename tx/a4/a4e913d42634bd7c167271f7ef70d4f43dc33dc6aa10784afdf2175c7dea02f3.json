@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19xrkNvyBbGRfkwgWmvYM37iCTdoqA5awQqRepNnqp4uW",
+  "nonce": 1486,
+  "parents": [
+    "7bdf0f28b9b9a5c3e76a81fac0577a51ffb73aca4f62a334d344b3ec46cc218b",
+    "512dd1ae8dd322cfbb5c7fed2e6fa77d0357a0ba3ebf7adf22690bef7f6d723e"
+  ],
+  "ts": 1798307280,
+  "epoch": 250,
+  "seed": "0139a85ad25c42e0",
+  "answer": "Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 9 epochs later. Because the shale domain is checked at the pearl verifier, the lotus audit exposes the rejected digest, and a replayed signature costs the operator its bond. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. Bonded capital sits idle for 4 days. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 2,
+  "sig": "4pN8J7EgNJt8Eg7mFbA21J6NQkqBjJv6bWccuRCEmBYiBuym11nrWMte1qpBvrRHaJDJqbUJidCW6usEUm4hQTkr"
+}

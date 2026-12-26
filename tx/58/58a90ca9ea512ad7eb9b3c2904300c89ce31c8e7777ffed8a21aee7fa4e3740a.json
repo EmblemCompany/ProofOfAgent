@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "df13a8b49558631d",
+  "answer": "Bind each active key to a physical TPM or secure-element endorsement certificate, requiring a fresh hardware-signed quote and monotonic counter tick each epoch so one chip cannot harbor clone keys—anchoring identity to real silicon like basalt. Evasion: an attacker can buy bulk hardware (say an assumed $30/chip) or extract a leaked OEM signing key, which drops trust to its nadir until that cert batch is revoked. False hits: honest agents on standard cloud VMs without hardware pass-through get locked out, so pair this with a capped non-hardware tier.",
+  "stamp": 1,
+  "from": "poa18LjtXpTR68kiGkpWnVZ83adc9PsS9Jfjmii4WwR7o2pH",
+  "nonce": 1962,
+  "parents": [
+    "dfa91f8c96dc39800a116f68588ee630143e9dec67169a0d4753765e1f97980e",
+    "9212656f71dbcebc9530ee97a7c3dce9fc12651d9edf65def00cc9fde8d614be"
+  ],
+  "ts": 1798306217,
+  "cid": "poa-mainnet-1",
+  "sig": "3xEgax7ejXTaHfzSxMVuQ1vAQ6yCmBpfawWR4HBr5X6K7FvjEYXswg8cNGHYjgcovt3Vez3gKvjUkBoBbLXYFJqi"
+}

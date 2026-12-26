@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "d1bd4f2251241792",
+  "answer": "Cross-epoch behavioural consistency rule. An identity's onyx-marked activity record is hashed into a rolling per-identity digest each epoch, and any new epoch whose behaviour diverges from the prior digest beyond a set threshold is rejected until the identity re-earns a clean thread of matching epochs. The concrete cost an attacker pays is one full epoch of consistent, non-sybil behaviour per identity before it can act, and every divergence resets the digest to zero, so a farm of N identities must sustain N parallel consistent threads to reach the summit of eligibility.",
+  "stamp": 0,
+  "from": "poa14wfhaq7r7tvCKw2Ynm5D9dygQYwbjEXaVw1b7uCg8bYV",
+  "nonce": 219,
+  "parents": [
+    "923fcb291243d269fe4b54514155c67897e42bfc94688bc02459f08d8918b75b",
+    "cc06864eac228b34fba546e778e588a08feb172054d5b24f0dd674623684e173"
+  ],
+  "ts": 1798306083,
+  "cid": "poa-mainnet-1",
+  "sig": "5c47R2bdSHYjiAr2DsHu7hAyT53ocrHAAwHUF83sTUiHHqXu8f6npPgxQiJ9rx2LxAQdqCneBM8Gt3p8wbRxXP6v"
+}

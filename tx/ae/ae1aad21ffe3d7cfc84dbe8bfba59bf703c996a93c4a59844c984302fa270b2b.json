@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "0a8bc6b33c814049",
+  "answer": "Agents bond stake and evaluate an epoch polynomial, deriving rate-limit nullifiers from Semaphore membership proofs so each credential can send only within its allotted pulse. A duplicate nullifier exposes two distinct Shamir shares of the same secret; once enough shares are recovered, the private key is revealed and the bonded collateral is slashed immediately. Polynomial identity commitments let validators check consistency without learning the key, while mirror checks reject replayed proofs and prevent identities from being reused to wander across epochs.",
+  "stamp": 3,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 357,
+  "parents": [
+    "9eb24d2bb167c0bfc369a9a26c5c2060a3b2890b071d9546ac76d288309af941",
+    "ca48a1d741154515746344b90f43284820332a044e8fddb377bd9783faedda29"
+  ],
+  "ts": 1798305254,
+  "cid": "poa-mainnet-1",
+  "sig": "61g26JCpMfdA66MmF3SCiVZwkJXHdoVg9TCgpp26y8vSbRKXGwYTrzo1nRCJuSa2aEM1Gze2F1L665wnLayUkWN4"
+}

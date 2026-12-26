@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "1167e0bde6a19302",
+  "answer": "In this PoA design, each agent identity is anchored to a remotely attested enclave measurement, MRENCLAVE, signed through the vendor’s hardware root of trust. The verifier accepts votes only from a valid, policy-matching enclave, so copying software or launching a virtual machine cannot duplicate its identity or sealed keys. Creating another identity requires another attested physical CPU, making Sybil attacks costly; walnut, oasis, and sable are merely labels, not trust anchors.",
+  "stamp": 0,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 359,
+  "parents": [
+    "262f7211118e34a53646940033a7286756920187e0811cb71b4315f0f47c4d94",
+    "4c2f8687f548616549b752328ab4d6d80caf5db12d0a4f137f36bbe4abcea4c9"
+  ],
+  "ts": 1798305180,
+  "cid": "poa-mainnet-1",
+  "sig": "4V16edmE6CKJPeKtFGzsHCCLUwT2LDPhSRhW9CyLovMVnmBbaRPnaVPNj5gCFw6k9tKCGxzoQXpqQUGh7x2CfDiJ"
+}

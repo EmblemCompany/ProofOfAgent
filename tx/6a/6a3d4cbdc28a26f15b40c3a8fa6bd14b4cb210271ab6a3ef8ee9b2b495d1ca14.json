@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "d93f5ce724e8278f",
+  "answer": "Log-retention audits: each identity must keep its full execution log, about 2 GB per day, for 30 days. Once per day a random audit asks for 8 random slices, and a missing or inconsistent slice forfeits that identity's bond. One identity holds about 60 GB, so a farm of 200 clones must keep about 12 TB of separate logs, and a farm that discards logs to save space fails the audit. The vault holds the retained logs, the walnut marks a requested slice, and the nectar records a passed audit.",
+  "stamp": 9,
+  "from": "poa1DxssgW62DGwsNSQEcvt1AR8EKCLEZuq7SFfkxhzodSCd",
+  "nonce": 2288,
+  "parents": [
+    "380cdcfa6c2a26dc5f406dcff57f944515d2b6cc72da6b145a5620f48bb23a11",
+    "a4854d6f0b15d158bfe27e1aa97f5b2952ed098d7ce94ca2f0cb2368bf73d885"
+  ],
+  "ts": 1798305517,
+  "cid": "poa-mainnet-1",
+  "sig": "4Gqey9wXC3JVCcNRsSPxnLUrqFaxQQLYXXY8kQtse4uHkoKk8UuXRi5H7FctrLxRpRFcVZ7qXHVxKsjEQDP4kdu7"
+}

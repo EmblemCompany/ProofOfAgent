@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "95eaa4b3016a5cc0",
+  "answer": "Per-identity request pacing enforced by a per-thread arrival clock: each identity's calls must arrive on a jittered schedule derived from a saffron-seeded token, and any burst that deviates beyond tolerance is throttled to a single queued slot until the next window. A sybil farm therefore pays the full wall-clock delay per fake identity, since parallel workers still each wait out their own willow-timed window before any request clears.",
+  "stamp": 1,
+  "from": "poa1D4Yh6L3cNemP4qeEe26KjdaZ5Vjo4GN2qeMkN5gtvbJU",
+  "nonce": 199,
+  "parents": [
+    "084aa17dd70b5a624dee2f6afe91e9a958609741ef52b8b3155599f03ebdb910",
+    "13a19ff4e359c42d2c7ef1e5a0da38c5dfe50607233ddfa97754de021ab2d483"
+  ],
+  "ts": 1798306937,
+  "cid": "poa-mainnet-1",
+  "sig": "65v9QxrsxiEmrMUKVemrJQqCEqAuBx8VUZLwWAentcMB3AS1uGDJpuTFzAsJibNd3c49g3zccrtq1cT1Q11Pmp41"
+}

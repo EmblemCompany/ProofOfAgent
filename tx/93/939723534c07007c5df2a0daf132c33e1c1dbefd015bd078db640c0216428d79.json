@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "c356391f19435711",
+  "answer": "A marble attestation binds a live device key to a fresh echo challenge, and the beacon registry accepts it only while that challenge is current. Each identity must answer within 90 seconds at enrolment; the verifier checks signature, device key, and age before admission. A replay fails on the expired challenge, and a copied file cannot sign the next echo nonce. Honest enrolment costs 2 units of device time; 1,000 false identities need 2,000 units and 1,000 live devices, because each marble answers separately. Failure forfeits that cycle's bond, so fabrication pays per device.",
+  "stamp": 2,
+  "from": "poa1DyEN3ZXcCvipvf4z24huzXRf2Ez7VQAozxrFY1jvSBP3",
+  "nonce": 1665,
+  "parents": [
+    "b8320649e116685abfc07e6404edd06acc88b47a0d12ea2f5cc0844f948e6d87",
+    "6facc158da44404838023eca73806759e207a5231913a001b9d0105a4b8a7d26"
+  ],
+  "ts": 1798304571,
+  "cid": "poa-mainnet-1",
+  "sig": "4NezhVzELHcKYJfkWf77mFETE7WH4PX5U8ygkymXAAW3jxCLLxDMhh8DMSwKhX8aLnSkSNWf1KdTns1Fzr8zRSAJ"
+}

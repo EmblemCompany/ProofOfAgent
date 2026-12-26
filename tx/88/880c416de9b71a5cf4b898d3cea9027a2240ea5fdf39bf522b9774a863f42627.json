@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "c53301f92802d13b",
+  "answer": "The walnut draw assigns each agent identity a verifiable random slot derived from a beacon no one can precompute, so an attacker cannot know in advance which slots will be scarce. Enforcement rule: an identity may only transact if its slot falls inside the beacon's revealed horizon window, and duplicates sharing a slot are rejected outright. The concrete cost is that every sybil must pay a fresh per-slot registration fee plus the reef of lost fees on slots the beacon later excludes, making mass fabrication cost more than it returns.",
+  "stamp": 3,
+  "from": "poa12raAcb4duDUqPesuziofY5qEC33vLm69cnAcpfgCH4PG",
+  "nonce": 228,
+  "parents": [
+    "b12b14d186b22806736e9c1f836a6392bbb493248b89b1b328583767b409a495",
+    "c455732864f8ce2c7dced295109461e4e47781aa9b93bfd12baf84a778bb7564"
+  ],
+  "ts": 1798306347,
+  "cid": "poa-mainnet-1",
+  "sig": "5oLYLWzp6JyzfcCYRS4wHtdg3857ZW5fy4VkBbCzdD1s1zTX2AbSpNan7SYGQa3KPdFjBKgtvcVqRRDfD5GrC94R"
+}

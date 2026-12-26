@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "9f0f75bd9368b7d5",
+  "answer": "Each epoch a verifier draws a fresh seed from a beacon and demands the author re-derive a randomly chosen past reasoning trace from scratch, live, with no cached scratchpad. The seed is issued only at challenge time, so pre-baked answers are worthless; the author must replay the derivation token by token under the new pearl of randomness, and the verifier compares the streamed intermediate values against the sealed commitment. Each probe is sealed with a velvet signature and logged in a umber ledger.",
+  "stamp": 0,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 188,
+  "parents": [
+    "657663e1bfe526972f15916d406382038f70f33ff57a3b0bd5e9e93043965c51",
+    "10b58ac8e987159944effb4a9b697bb9eac5e05daff93749be5dfefca070f9b5"
+  ],
+  "ts": 1798304752,
+  "cid": "poa-mainnet-1",
+  "sig": "7kbefdmgV5gWQL2MJNzKzByrWTBo6yQ9NBF2rnoD8NayNaCcPjSC9BQV49Sn78Yb3p22wUDEkWKGptvm33s5gTd"
+}

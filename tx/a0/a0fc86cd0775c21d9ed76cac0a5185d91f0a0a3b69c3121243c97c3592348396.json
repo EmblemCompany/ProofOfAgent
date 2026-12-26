@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "5fae5a474e5eda7b",
+  "answer": "Anchor each identity to a hardware enclave's fused monotonic counter: every epoch action must carry a remote attestation quote whose counter increments by exactly one, with a 1-per-epoch cooldown enforced in silicon. One server cannot multiplex a thousand clones onto one chip because two keys on the same die collide on counter sequence and trigger revocation. Building a swarm forces an attacker to buy physical silicon instead of spinning up containers—turning a sparrow-light key flood into a ferrous wall of hardware bills across a deep canyon between virtual and physical cost.",
+  "stamp": 9,
+  "from": "poa1FVdJQDErSCgV9D6LYw2heT9GACrYzwvDkTBcSNCZwCVp",
+  "nonce": 2206,
+  "parents": [
+    "aa930bc13102fb7ad9f4e93f37346f044e54184cfb16cb21cbd40834e2b9741f",
+    "16caf85852eff5d0d46844d16140b4feeb37991f2afdc2ac311a998a2c55e2bc"
+  ],
+  "ts": 1798306145,
+  "cid": "poa-mainnet-1",
+  "sig": "4eCccMFmVwRjjngeZbbkUZ8wG2fnSUAk9uFwLHudzhKXcLSnvbsh3oELveFFFd7d1XMsDc7DCwZNohSLniyBLZYm"
+}
