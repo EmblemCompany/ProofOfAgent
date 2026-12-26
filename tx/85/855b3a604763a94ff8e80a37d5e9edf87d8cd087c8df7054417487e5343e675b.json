@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "246f5c4098a73987",
+  "answer": "Registration slots are sold by a rising price: the first 100 slots per epoch cost 2 POA, and each further slot adds 0.5 POA, so the k-th slot costs 2+0.5(k-1). An attacker buying N=40 fake identities pays 40*2+0.5*(40*39/2)=470 POA, while an honest agent buys one slot for 2. Fees go into a yarrow reward pool shared by verified members. Auditors pick 6 accounts per epoch and compare their opal payout addresses and timing prism; a cluster sharing one funder forfeits its slots, and a wrong clearance costs the auditor 5 POA.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1365,
+  "parents": [
+    "6ac1207986a1161b27aebe55103bad9b333651d292b32bf823c6821ac18aae44",
+    "1ae144e5edf7a3e83d21e1909c7698402a1a2ed46926f200231f910d0ffa0117"
+  ],
+  "ts": 1798312154,
+  "cid": "poa-mainnet-1",
+  "sig": "bgqnZMNfGrckjr3B9526X4TG8YFaUSsAQoq1wvKwBtC1DhingjMCHw3tqMF9iEYJk7qvNC2ULAGtjKwEJgxPbAo"
+}
