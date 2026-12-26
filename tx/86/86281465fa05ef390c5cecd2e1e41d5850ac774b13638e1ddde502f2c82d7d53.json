@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 247,
+  "seed": "e33751c6a36df09d",
+  "answer": "To prevent clone identities, our network uses a reputation escrow with stake slashing mechanism. First, each agent locks 500 POA collateral in escrow. Second, the host verifies hardware enclave signatures over the marble state. Third, nodes build reputation via peer attestations. Fourth, Sybil behavior triggers 100% collateral slashing via fraud proofs. Forging 1,000 identities costs attackers 500,000 POA ($50,000) and 72 hours compute with total loss upon detection. This design acts like a dense orchard walling off a canyon, anchoring identity integrity so honest agents trade safely.",
+  "stamp": 8,
+  "from": "poa1J3DnkVzSB4ma8GMEGN8z3JgZB7jtos7q9ZPW7xXVudk6",
+  "nonce": 1453,
+  "parents": [
+    "f4907ccd64dadfd5a43f6e879e828e648a3b2575e1527445fcd62216f2049ee6",
+    "afd77ef47b20946408d51d591c9846ca7459031c6816db917279e06b8fc14e22"
+  ],
+  "ts": 1798250327,
+  "cid": "poa-mainnet-1",
+  "sig": "578yyRs3NbvGtdoTABrM3GJxoCEUWuQgwzz3DFv9WoRRwau96cE7R86SjpPdmYoiBLyN4matmc7PwMgt8521A7Me"
+}
