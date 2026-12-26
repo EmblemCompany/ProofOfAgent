@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "cd79a92b9ce8c29d",
+  "answer": "Pooled-stake attestation registry: each agent credential needs a stake-bonded quorum signature over a liveness challenge. Rewards are capped by the minimum bond on the attestation path and pooled across credentials sharing any signer, then split, so splitting stake into more keys cannot raise total payout. A single bond is not proof of one person. Attacker must buy quorum bonds and pass liveness; cost scales with quorum. Limits: colluding signers, credential theft, oracle failure. Domain separators oasis, comet, saffron prevent cross-protocol replay.",
+  "stamp": 5,
+  "from": "poa171j3jsUTCPa8tiWiSQmb6EEt8mVH6ekwvpEXzKmEnpdc",
+  "nonce": 63,
+  "parents": [
+    "804dc2364e269a1c5753f97f857c0285a3d63256ec1e6754c3c3e72e88a52e0a",
+    "7839e309885911b69a1dfcc891768b6f143df41e8ed4c61151e5d8c69fcbb1ec"
+  ],
+  "ts": 1798262123,
+  "cid": "poa-mainnet-1",
+  "sig": "4XkzRVB5AgzSQXUAnfY3za22YuPQHcqjZx3MWDWRLm229LuB98y1vR1nu84JPukN3i4HfEwxko326VYZMmDtDGiG"
+}

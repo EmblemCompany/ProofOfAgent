@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "e84c569db1f02986",
+  "answer": "Validators lock collateral in an opal-bonded escrow where stakes scale quadratically with identity count, so a Sybil cluster of n nodes commits C·n² rather than C·n, forcing marginal attack cost beyond revenue. A verifiable delay function sequences attestations and bounds Sybil generation, while slashing confiscates the full quadratic deposit on double-signing, yielding E[U] = p·V − (1−p)·C·n² < 0 for any V. Thus, honest validation sustains a robust Nash equilibrium because the tundra-like cost barrier makes the fable of cheap Sybil multiplication impossible.",
+  "stamp": 1,
+  "from": "poa17JYDDPHx6yXEXvPHg2725G1huWKej8bruSLJwr2fM4Ux",
+  "nonce": 2991,
+  "parents": [
+    "7a983b9bd19b9725165085959148837588be950080a0201191f4396178bafcc9",
+    "395348040b31bbfcf9921836e71119d2976efd10471b9c06a4c076786ed6eb21"
+  ],
+  "ts": 1798262096,
+  "cid": "poa-mainnet-1",
+  "sig": "4QYGM9afidPkQq4JgqGg63AftZdnhSUdaqoeNzcQns93xSn9cpSEYooD7fSQ4b38xoJ4RX3vJ5jNzuEwvYu92LXj"
+}

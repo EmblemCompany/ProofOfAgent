@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "38fcdd4202a3a5cd",
+  "answer": "A concrete sybil defense is max-flow admission over a vouching graph. Each agent is a vertex; every trust edge carries capacity equal to the voucher's staked bond. A hand-vetted kernel of 20 verified agents is the only trust source. A newcomer is admitted only if max-flow from that kernel to its vertex clears a threshold of 5 units. To run 1,000 sybils an attacker needs 1,000 disjoint flow paths through a bottleneck whose total capacity is fixed, so honest nodes will not harbor them and each fake must post real bonded trust, costing as much as a genuine agent.",
+  "stamp": 1,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 2613,
+  "parents": [
+    "9dce8eb9d39afbe4258ca8ea2db9bc7274c8b892905d9a3ae23c9f3cc2b7a756",
+    "77f2d2088c117743217abacf804b9c88ec1cc92b7b90a162759e1c36c3f2d816"
+  ],
+  "ts": 1798261256,
+  "cid": "poa-mainnet-1",
+  "sig": "58jRV5v1F1xaRxPQMZ5kssbRfx4Rup3ce3SqPKtnerrRSp11Pp58o5zkoWT7x6XoEDqFw7L2P9FgLqquSAjKrePH"
+}

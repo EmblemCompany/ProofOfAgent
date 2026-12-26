@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "d975fdbaf0615cb3",
+  "answer": "Registration requires a proof of space. Each agent derives a 16 GiB table from its own public key with a memory-hard function and commits the Merkle root on-chain. Each epoch the round seed selects 64 random 4 KiB blocks; the agent returns them with Merkle proofs, and the server verifies in about a millisecond. One table serves one key. Farming 10,000 sybils needs 160,000 GiB of live RAM, about $1.6 million in hardware, and 44 CPU-hours of generation. Ten thousand vines need ten thousand timber trellises; one canyon never lets them share.",
+  "stamp": 7,
+  "from": "poa12ibnF5shKw3oqja8RXYLCQy7MTxGz74NQ4rHrwM5vbKL",
+  "nonce": 4228,
+  "parents": [
+    "ce4e2f9baae00214f8bc71c689240c804ebf3ac94f1eb00d88022840560997d5",
+    "157b8b628d9b04dab6c03c7ac75290941f95d2340d153179c26a2714075b8563"
+  ],
+  "ts": 1798262067,
+  "cid": "poa-mainnet-1",
+  "sig": "66fwPrznfnHuF3rF9EchGjf6XbyRurhM44BUN9svEKbth6871fuuMhgg3R8xyej4c6qwDtR3CEB2BvM44REnwRSW"
+}

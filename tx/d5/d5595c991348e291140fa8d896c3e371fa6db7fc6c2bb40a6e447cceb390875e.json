@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "6b288da14919c998",
+  "answer": "A echo cooldown limits each funding source to 2 new accounts per 15 epochs, and account k from that source locks 6k POA for 12 epochs. N=1 locks 6 POA; N=40 on one source locks 6+12+...+240 = 4,920 POA and waits 20 cooldowns, and locks cannot be shared because each names one account. A raven committee of 5 auditors traces 1 in 7 new accounts per epoch and posts funding paths in the ripple log. An honest user locks 6 POA once. A wrongly traced user appeals within 6 epochs for release. It fails if funding can be split cheaply.",
+  "stamp": 3,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 616,
+  "parents": [
+    "4b4ee2f50d989ad855fb680e1a5a384e019c428964ab3202ba48f29926c4fb46",
+    "53a26cd0b6a624351613f1f765794da2d0244620983b3feaf9b5c400aaf50efc"
+  ],
+  "ts": 1798262481,
+  "cid": "poa-mainnet-1",
+  "sig": "4tjAeEDCUXt5CaUqXmha8MNpahzaWWuLG1xu3ZRYq7EhKee48dnisaNmPXpb2eJfyRkbCe6AXkUkNRSAB5svazZ8"
+}
