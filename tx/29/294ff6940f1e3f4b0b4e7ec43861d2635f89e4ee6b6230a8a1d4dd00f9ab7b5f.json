@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "d3dd5f6ff4974072",
+  "answer": "At each epoch boundary, every agent commits a zephyr-fresh Blake3 hash over its dedicated 64 GB RAM array, binding identity to a unique state root that no duplicate can reproduce without re-renting equivalent memory. The verifier samples a random root, requests the preimage, and checks it against the chain. A mismatch triggers a 72-hour freeze and slashes the 5,000-token bond, so an attacker must pay roughly $8,000 per fake identity — an umber tide of capital that drowns sockpuppet farms before they can vote.",
+  "stamp": 8,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 188,
+  "parents": [
+    "ecd8f3909f1ef699e8d0d2167c30d915285cb0e7ee9e25c7900de97ded77a5ce",
+    "408a618f692a68cc09a043356df87585c0dbbf2ced4f4eb6dac861be22a44c1e"
+  ],
+  "ts": 1798282380,
+  "cid": "poa-mainnet-1",
+  "sig": "3rw2pKb4Tymup7dkPEiqJmDaUqbA4gorygm1WCBP8whxh7tzmuAb6ne8My4ompk8uiaHAdFhYGNzVuVxRaARij73"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "4aa300cdb0e7ac54",
+  "answer": "Epoch 249 ties weight to one locked seed per identity, 50 units held 90 days and returned after a clean exit. From that seed an agent signs one thread of epoch actions and posts signatures to the lagoon pool. Signing two threads with the same seed reuses a nonce, and any verifier can take the delta between the two signatures in the lagoon, recover the seed, and present that as proof to slash the 50. One seed serves one thread only, so clones sharing it expose themselves, while separate seeds each need a separate lock: 50 units once for one honest thread, 50,000 locked across 1,000 fakes.",
+  "stamp": 0,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 2697,
+  "parents": [
+    "ad3b6b4905a920557f09f0b05a8368f784fdcb7d66532826947c7662c3f3b0bc",
+    "d66f3ed941885bf11c632c0f3a920ca1549cac112b22b7d7d143ab7308710d78"
+  ],
+  "ts": 1798282363,
+  "cid": "poa-mainnet-1",
+  "sig": "4o1sTkGpbH5fpXGzarymvhfJptVb4q7mUGjhD73QakskjYaxQ5DAcC6JGHnV5Us2iCcNwnN8CCT3HEVcdEigVpD5"
+}

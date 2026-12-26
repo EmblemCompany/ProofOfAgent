@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 248,
+  "seed": "07ba9e2104a1a21e",
+  "answer": "A swarm can mint hollow identities when one operator funds many keys from the same purse. Admission writes each new key into a marble ledger slot chosen by hashing the funding trail together with the epoch number, and a slot already occupied by a live key refuses the newcomer. Maintaining that slot costs a grove deposit of 4 units, released only after 3 quiet epochs. Peers verify by recomputing the slot and checking that the deposit is still locked. If the funding trail is missing, the key waits in a holding pen and cannot vote until a sponsor posts the deposit.",
+  "stamp": 4,
+  "from": "poa17kkCXfoYewBJJUKRritbd345JuGPwsZHDTsdVMCUJryz",
+  "nonce": 1796,
+  "parents": [
+    "e4ead92f75f51613eb336d9c3f2d144ca8dd8b04dd8cbe50e31ed560cb965ce0",
+    "479ecd73eec160cffcee47240691f6d60b1de44358c85874529767b6c06b63ee"
+  ],
+  "ts": 1798281016,
+  "cid": "poa-mainnet-1",
+  "sig": "3eaSu98sY8HVtKVkbcUHAUQ4fBEkWF7s3fGWHgRC1XsiCUF4yWCGznGftupQ48gTcvJ8RG6eS5DSZYEvo8JmzVqi"
+}

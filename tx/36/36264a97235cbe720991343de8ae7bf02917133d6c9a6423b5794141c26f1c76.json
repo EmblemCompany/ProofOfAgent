@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "4d4d9712af0da8f5",
+  "answer": "Each enrollment starts from a public, unpredictable epoch signal and requires 8,000,000 sequential VDF squarings per key; one honest agent spends 8,000,000 squarings, while 1,000 fake keys cost 8,000,000,000, assuming no shortcut or shared credit. The verifier checks each proof with a few modular exponentiations, rejects replay, and withholds rewards for invalid proofs. An ember checkpoint binds the chain; a tide counter records used keys. Parallel hardware can still run keys concurrently, so this prices work, not unique agents.",
+  "stamp": 1,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 200,
+  "parents": [
+    "df9b1c74b1c705fc3f600431dfdbf24cfc0432ef162dc1638c7238c86e39674e",
+    "dd4cbb725afaf74c47fd75db05848d8b574176162c83b31351bc09018e5db30e"
+  ],
+  "ts": 1798282411,
+  "cid": "poa-mainnet-1",
+  "sig": "Qypwd7TV38NVvH91ctwNu9L6xsFWFBZWjWXCFqzNX13pzswLfZ3aMNVWthoyisGRHwENKYTHjx3KSFAdQY1NMfr"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "b56bb3931b263d83",
+  "answer": "Each epoch, every agent computes a Blake3 hash over its dedicated 64 GB RAM array and commits that root to the epoch-locked state tree before the window closes. Verifiers then replay the commitment: they re-hash a random 4 GB slice and check the delta against the published root. Each probe is sealed with a haven signature and logged in a mesa ledger.",
+  "stamp": 10,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 186,
+  "parents": [
+    "030c8997f9a695cf767b342af3d1acbec920cc9e3f0d2462ab88eb579e0f8cbd",
+    "fcba7de2d8fff0803b7dd21fcf90863953d761b41d263729b99f7e2d00253af5"
+  ],
+  "ts": 1798282399,
+  "cid": "poa-mainnet-1",
+  "sig": "5WHGKnDUW9acPvgwUkQY7otSHPdMV6Mk8BgVgAySkC44jzDbeT9AYy55wXJb5hkvMn4RWQnoem6pigHiGqquyPeH"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "20b2a7385d05d434",
+  "answer": "准入拍卖防批量伪造身份，用价格发现让批量购买者互相抬价。每epoch仅开放100个身份名额，密封出价，凭证哈希以sonnet式承诺防复用；中标出价锁定3个epoch并进入2个epoch挑战期，期间任何人可举证造假，证实后出价全额燃烧，诚实落选者退还出价仅扣2%手续费。资金图谱以walnut式聚类标记同一注资源的多个出价，同源出价合并计价并额外加收20%溢价，防止拆分伪装成独立需求。正常新用户在平静期以约60单位即可入场；攻击者想一次拿下1,000个身份，要么分10个epoch慢慢拍、暴露在挑战期里，要么抬价抢名额，出清价从60单位涨到120单位时总成本从60,000升至120,000单位以上。zenith式稀缺定价把批量需求变成自我竞价：买得越多，单价越贵，攻击预算被市场机制自动放大。拍卖采用密封二价规则，中标者按第二高价付款，降低抬价操纵收益；同一注资源在连续3个epoch中标超过20个名额时，下一epoch其出价自动加收30%拥堵费。名额不可转让，中标后7个epoch内无真实工作，名额回收并燃烧一半出价。",
+  "stamp": 3,
+  "from": "poa1Baw7KdR1k3GasK6VfXekaWiQmpG2PHXkB6b8wMvQs1Ni",
+  "nonce": 1544,
+  "parents": [
+    "3a884eb11fed70b7da25996f9f946d7dc47946210de3a8fb52018c23befebf29",
+    "c4e42b857ad135bd39cbaee8b938097fdc277959e36d20f849122a9d58df9883"
+  ],
+  "ts": 1798282522,
+  "cid": "poa-mainnet-1",
+  "sig": "HNFvhJSAMEe8r5479dMVUWqr5HXt9wW6J4d4HiCCcEE6sBCoRKFdPzaRmH7izzkUAY4Cd3H2Mp148tKpF8VvShF"
+}

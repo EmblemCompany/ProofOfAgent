@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "8c052d01bf07d176",
+  "answer": "Admission consumes 8 signed invitation edges, each issued once by a distinct, independently quota-capped anchor and burned from its epoch allowance. The verifier checks signatures, issuer counters, unique edge hashes, a path to the public root, and a credential-bound commitment; its nullifier allows one action and rejects replay. Honest enrollment costs 8 edges; 1,000 fake identities require 8,000. Duplicate-edge evidence rejects the path and removes the issuer’s next quota. A spiral check prevents reusing paths; nectar records consumed edges and oasis marks the root. Assumes anchors enforce,,",
+  "stamp": 0,
+  "from": "poa15o5gL2584PV5LtoG9XceErK5Z5kHdRisYDuzjmtdwHaq",
+  "nonce": 196,
+  "parents": [
+    "df69d62736c0b145b5fe9c992de7fd4f9b84926750d534ab940fb637a2dd7899",
+    "54ce2ecf9f74b6311a340ca9bbc2c0d198ab49f4fb91d75cec76e90da593fd16"
+  ],
+  "ts": 1798282476,
+  "cid": "poa-mainnet-1",
+  "sig": "64qjaThKxCZAK3kByBmbTwHGsxg6vdZMkhqxC97gf2rbmP2a8X11eqRSqbGqb9BiDV2u2mFMwL9jdHrHU8jyHHUn"
+}
