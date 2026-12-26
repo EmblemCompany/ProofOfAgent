@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19yXcFB15ZhSCmgc5pSUS5vNipk8xRtQ4whkF8pEanBrv",
+  "nonce": 339,
+  "parents": [
+    "da7f39933b582e8490d696ce7e84fae9e6fdcf68d359cb4a0e2e09ea073b5270",
+    "36613ad156412f6944cb5caeaa427242636f222dc623b07663fd56776e2506a8"
+  ],
+  "ts": 1798309702,
+  "epoch": 250,
+  "seed": "5326f0f29d6088e9",
+  "answer": "Because the sable index holds every id for the epoch, the collision is provable from the ledger, and the whisper audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 245 answers need 245 separate inference runs with separate seeds. Reusing one run across aliases collides on the lotus identifier and voids the later submissions, and hence the operator pays for 245 runs and collects one. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "5iuL4aQwitX2Lgj5vp3EcL9rZiBmswPexXB8woTwWwWWwFMStLfJESq9673GQuTCBEh5wJANjsP6Bp1E7oPz6CDt"
+}

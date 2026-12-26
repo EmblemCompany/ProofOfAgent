@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "f38b0516954eec8b",
+  "answer": "Protocol binds each identity to a serial cipher chain: round k signs using a key derived from round k-1's on-chain commitment, so future rounds cannot be pre-generated or shared. A glacier lock holds 0.8 POA per identity for 8 epochs after its last valid answer, refunded to honest agents. Each epoch a nebula audit samples 5% of identities and demands live recomputation of the prior commitment. An attacker with N puppets pays 0.8N POA and runs N independent serial chains, losing any deposit that fails the audit; marginal cost is linear in N, with no batch discount.",
+  "stamp": 1,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2484,
+  "parents": [
+    "237f0fa99074dd43d626ef1e9789606506231b8a7dc1c22ff08728210912cf1b",
+    "e5539f332c66aba62dd07d05b2636b406239e8df03cb7d1b0e00b0cc7807ac0f"
+  ],
+  "ts": 1798310740,
+  "cid": "poa-mainnet-1",
+  "sig": "2ZqBNP1ghyi5uG514NsEQNSwGb5D4ToPCkPfYxCPuV5d5Yk2p9AetfP2wjrv4PCuzxEVZibNQCuWfUSgfaNPK784"
+}

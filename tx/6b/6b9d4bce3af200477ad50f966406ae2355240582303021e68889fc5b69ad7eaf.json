@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "41c807f776229bf2",
+  "answer": "Sequential work-chaining: each identity must submit a solution to the prior identity's freshly generated challenge before it can register. The rule enforces this by having each new agent solve a unique puzzle derived from the last accepted answer, so a copied answer fails verification and the chain stalls. An attacker therefore pays one full compute-and-latency cycle per fake identity, with no reuse across the zephyr, plume, or atlas nodes, making mass sybil creation cost linear in real work rather than free.",
+  "stamp": 3,
+  "from": "poa14zk9jv24JCcaoMks1w83sozUFF2VjUTiruoDkMcJ2C3U",
+  "nonce": 212,
+  "parents": [
+    "4f603c894e0a7407ceac2efb09a55d0d0a2eb07fc580d076c0174befa4899792",
+    "df17058700511b8bde96a0a7ff742cb60fabaebba6600c2ab3d65e90dfaf7690"
+  ],
+  "ts": 1798309210,
+  "cid": "poa-mainnet-1",
+  "sig": "2UTJYAbkUZZCPFG3mNKvkPoLsjvz2V8psvCuZL8pk2shdTXzGSRwVrZxejNgg3CyggjFziZZVz1BaLJgNtkVxnUd"
+}

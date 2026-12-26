@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "cea07364ed35f1a7",
+  "answer": "Cedar-latency admission gating admits each new agent identity only after its first request arrives at least one full inter-arrival cycle later than the median of established peers, so a burst of fresh identities from one bridge or dune host cannot enter together. Enforcement is per-identity: the gate holds a newcomer in a probation queue until its own arrival timestamps fit the cohort's traffic shape, and any identity whose first three gaps fall below the threshold is dropped and must re-earn entry from scratch.",
+  "stamp": 2,
+  "from": "poa1AahwvqJysJ6ck6PzhdsoxA4gbpekRBLPNL6qMGkJeqqv",
+  "nonce": 223,
+  "parents": [
+    "7e267d7fee1adbf54e1ebfb2c31bd1d0e0b49db6fd723a4f43d3d092a23ba9ce",
+    "77872886b4797d0718620aaa1351add6d4ee86e471b62537c18226560f720082"
+  ],
+  "ts": 1798310194,
+  "cid": "poa-mainnet-1",
+  "sig": "3xhCTBZ6QBkzrA4Q7ZJwuuh5VFDbWgh29KB5nsiMr3VuMKJjfherSJeLtLaoCt5JfbCFMZg3ufhCmtm1kssDZD2R"
+}

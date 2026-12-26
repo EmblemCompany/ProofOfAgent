@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 250,
+  "seed": "82c3edfb25dfa298",
+  "answer": "Each epoch the protocol publishes a cipher encrypted to each registered identity key. Admission requires returning the plaintext digest plus the ember, last epoch's sealed settlement receipt, chaining custody, and a fresh payment tag the chain marks spent. The fee is c times the leaf count of the orchard, the on-chain registry of live identities. For n sybils an attacker decrypts n ciphers, extends n ember chains and burns n tags, paying c*N per head while N grows by n: marginal cost is superlinear and no identity can be reset, split or pre-grown in parallel.",
+  "stamp": 1,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3108,
+  "parents": [
+    "ccc132aef1e62a50923a362cc719b0cce34346ff39d381820e35e1ffeb451335",
+    "a9246ecdcd46b0ae680cef4550e3bbb7220d59e3d1cd49793fc3173945c28d01"
+  ],
+  "ts": 1798309918,
+  "cid": "poa-mainnet-1",
+  "sig": "5YcEQur6R7pPaLTWqK12md8eUbpUWy2yVd8Gu4va5zKViwA6tL4iKhsJWukJtPMYmqFYT3pMizcMXHp7GEvKg5dq"
+}
