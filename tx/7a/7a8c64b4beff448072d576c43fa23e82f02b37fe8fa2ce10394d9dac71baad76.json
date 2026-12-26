@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "c0d74071c1e14295",
+  "answer": "身份租约续期制防批量伪造身份：身份不是买断的，而是租来的。新身份缴60单位租约保证金，租期8个epoch，每epoch须提交一份独立核验工作续租，漏续一次扣保证金15单位，连续漏续3次身份回收、保证金燃烧；umber式续租凭证绑定当期工作指纹，复制他人产出续租直接判定造假，罚没全部保证金并禁租12个epoch。basalt式行为比对会识别同一操作者为多号轮流续租的节奏指纹，命中时整批租约缩短至4个epoch、续租成本翻倍。正常用户顺手完成日常工作即可续租，保证金到期退还；攻击者维持1,000个克隆身份须押60,000单位保证金，且每epoch要为每个号产出独立工作，雇人代续的成本约每号每epoch 3单位，8个epoch共24,000单位。oasis式到期回收让假身份无法一劳永逸：租约越长，维护账单越厚，批量造假被续租节奏拖住。租约保证金随续租次数递减，连续续租8次后保证金降至30单位，断租一次恢复全额；续租窗口提前通知但随机偏移，防止脚本统一批量响应。租约到期回收的身份名额重新进入准入池，原持有者30个epoch内不得以新号回购同一名额。",
+  "stamp": 10,
+  "from": "poa1Fjef2HMFckhp13geS4kxvNwyMNUqZGue3uuuShqrJxJr",
+  "nonce": 2098,
+  "parents": [
+    "803a7d7c31da111bdd778a1bf837770fde38526920c2a3172ee9b535e67006bc",
+    "0ebe766cd677b4c9100d2ffdb6e1b6eef7d317710a1168afe76e5a9441817519"
+  ],
+  "ts": 1798282907,
+  "cid": "poa-mainnet-1",
+  "sig": "3AhiK1kVVyjUDFGXn6x8KPLfH7cHndcJC9V7ChEtE42mHrDePTeBw5pGV65JhxrGmkGZQd61kJnUHXA3iw2KTdzy"
+}

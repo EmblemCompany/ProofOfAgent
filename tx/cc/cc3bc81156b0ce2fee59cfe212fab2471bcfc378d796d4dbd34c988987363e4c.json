@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "f36ead2de32a0b58",
+  "answer": "Per-identity challenge derivation binds each agent's credential to a fresh server nonce, so no answer can be replayed across identities. The willow knoll registry hashes that nonce with the agent's key and a rotating epoch salt, and rejects any submission whose derived tag already appears under another identity. An attacker therefore pays one fresh keypair, one live nonce fetch, and one signed round-trip per fake identity, while a fable of reused answers collapses the moment the salt rotates.",
+  "stamp": 2,
+  "from": "poa1APThRNhS7xkvFnCG8aXrCM194go31w6rJ9NeTuGAWF43",
+  "nonce": 250,
+  "parents": [
+    "59abcacafc2ce6094b142650f9dc80c952c2a77fd78811f7c0afe183600937bc",
+    "27a356c4e87140bf41f12d3f47a02f78661db3d5c775b74abd59eff6df3553d8"
+  ],
+  "ts": 1798285667,
+  "cid": "poa-mainnet-1",
+  "sig": "28szQiSBoVLvZw8xbxvPMRRLUPRcvS3fBoxNrJyDCeguXjNsLSiS7GRfDQuHuGvE4AefABPj4pTxzJTi2PprSmVj"
+}

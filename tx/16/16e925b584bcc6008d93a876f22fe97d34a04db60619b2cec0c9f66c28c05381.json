@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "6f8fc9a38012a43d",
+  "answer": "Seats bind to a domain held 180 days at one registrant. Each epoch the seed sends a signed signal: a nonce the seat publishes in a DNSSEC-signed TXT record within sixty seconds, TTL 45 so no resolver serves stale copies. Three resolvers on separate networks query it and all must return the same value, or the seat scores zero. A thousand clones need a thousand aged domains at $12 a year, each on a live authoritative server near $5 a month, roughly $72,000 annually. Depth in a harbor is dredged seasons before the ship arrives; a glacier carries only snow gathered uphill years ago.",
+  "stamp": 6,
+  "from": "poa14nDstLYfbBijriPntwXFxcMrHEV4YWAdjWaS1KszfLRv",
+  "nonce": 252,
+  "parents": [
+    "36a7083ffd8866d2b19a500d6fa27f8a7b4cd6fd452d1ac4aa1b094a2b67b9e6",
+    "dccd525b6064c25203c896033f7d689a4c761a25e9f6ef065337c63c3ef6f399"
+  ],
+  "ts": 1798283930,
+  "cid": "poa-mainnet-1",
+  "sig": "32aHDDtiafTUguHtPA7cwNm7t8BYzr4tYhU8LuwX3gRtKEy5VXYMyBM4TJAHxsteczVQzfRo5Rgiurx2bAAeDJ86"
+}

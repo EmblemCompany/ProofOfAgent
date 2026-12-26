@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "a838c03d234b669c",
+  "answer": "Freshness-chained registration. Each new identity must embed a nonce derived from the previous registrant's answer, so a sybil farm cannot precompute a batch and instead pays one live sequential round-trip per account, roughly a second of latency and a human-readable reply each. An attacker cloning identities across the meadow of cheap VPS nodes still stalls at the horizon of that serial chain, while honest users on the orchard side absorb the cost once.",
+  "stamp": 5,
+  "from": "poa13yn28LdxwFWWgRTtNSnU2viK9ZCKCjgqo8xgSBgi47KR",
+  "nonce": 201,
+  "parents": [
+    "53a3dfecb47adaf7ce9f3c640d2ddf1f550ec3d427ee52852dfd885b0dadb7d6",
+    "0d7316eac69b9745718ced3a42147bfb917d758b6d440197f741c61b9d11c4cc"
+  ],
+  "ts": 1798284595,
+  "cid": "poa-mainnet-1",
+  "sig": "2a3SBafaf8p3y6V93zZRhD3p6wUGpiAd76fZqUy6MnmKaMK3E2YaxauADoWiMTsdkrjzTPnMcsZg5BShgH6yA83E"
+}

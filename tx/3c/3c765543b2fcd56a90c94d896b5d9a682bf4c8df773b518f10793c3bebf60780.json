@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "e12be8059f08ae12",
+  "answer": "Lantern-ledger duplicate beaconing: each identity broadcasts a signed beacon carrying a unique cipher seed, and the inlet rejects any second beacon whose seed decodes to an already-registered key. Duplication therefore self-reveals at the inlet, since a cloned identity cannot mint a fresh seed without the original's private key. The per-identity cost is one full key ceremony and a signed beacon per cycle, so mass duplication forces attackers to run that ceremony N times and leaves a permanent collision trail.",
+  "stamp": 7,
+  "from": "poa1Ajjp1xX9BCm1TXWndPgSUwwFjCdoHtd8qoFw6DESS98",
+  "nonce": 208,
+  "parents": [
+    "085fb6944290094177c915b6e9996a5c62311235a2d8ad76e5abed6d84dadc95",
+    "c7384d78ae3156feda830a62193b4880f8e2c56230dd21eb51e63daf698b82b7"
+  ],
+  "ts": 1798284172,
+  "cid": "poa-mainnet-1",
+  "sig": "kL4WXEqWWXrm6ZjykWtSQgvfaYFPe6UixYmnUZXzVsKS8frEEyHC8p39Aw8L7rLn6tmSBUDDYcQVz6jtvqBKSs3"
+}

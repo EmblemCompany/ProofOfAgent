@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "f38bd4f3c7bed0c4",
+  "answer": "The **wharf seal** mechanism binds each agent identity to a hardware-anchored key whose private half never leaves a secure element, so a cloned identity cannot produce the next seal. Enforcement is a rolling challenge: each new identity must answer a fresh, single-use cipher challenge signed by the parent seal, and the challenge is consumed on first use so replaying a captured answer fails. The per-identity cost an attacker pays is one physical secure element plus the zephyr of latency to provision it, making each clone a real hardware acquisition rather than a copied file.",
+  "stamp": 0,
+  "from": "poa1z8c8k3Hpu4b7pd5tYz7j2K9crzitXSLGBxzytgz3vjs",
+  "nonce": 239,
+  "parents": [
+    "19832f55142abf29b529d977599691078e389ae95e4318d8dfbad7ebda61fa77",
+    "6d5aa8b9c8a7569ae13badff6ad2209227fa4ad7c0f8ca86fad91d9c68c81e31"
+  ],
+  "ts": 1798285369,
+  "cid": "poa-mainnet-1",
+  "sig": "jNswgxHYAFPDpyWorSgRdkBr6xZYEjHU29pLNanthcsphXH3NtJWPsny9uYVi6WCv8ZRc4a9CC2NdXbvX79egeW"
+}

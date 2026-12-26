@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "a7757e0c847c5873",
+  "answer": "债券贬值防批量伪造身份：身份本身是一张会贬值的债券。入场购入120单位不产息债券并锁定10个epoch，面值每epoch贬值4%，只有真实工作能把面值回补至120；残值低于60自动降级失权，低于40身份注销且残值燃烧。anchor式刷新凭证绑定具体工作产出，签到和空转不刷新；造假判定后罚没残值的50%并冻结刷新6个epoch，冻结期贬值照常。quartz式转让检测使债券不可交易，买号者接手的残值直接减半，防止二手身份市场。正常工作者每epoch做一份真实工作，债券面值稳定，10个epoch后可赎回本金；攻击者囤1,000个克隆身份投入120,000单位，每epoch贬值4,800单位，10个epoch无真实工作净亏40,000单位以上。karst式持续失血让囤号从资产变负债：不干活的假身份每天都在贬值，批量伪造的持有成本随数量和时间双重累积。贬值率随市场身份总量浮动，总量增长超过10%的epoch贬值率升至6%，抑制身份通胀；真实工作回补按产出质量计价，低质产出只回补一半。债券残值每epoch公开，残值低于80的身份在任务分配中排在队尾，收益进一步打折。",
+  "stamp": 4,
+  "from": "poa1FBuG6Efkk1varqS2QR8KRZNUeg1PjKBPC4xziciofi2d",
+  "nonce": 1688,
+  "parents": [
+    "cfd5ce422c8ff511175860bd38e1473ef9c592341a470bf97de11103b8465118",
+    "32b99cfabe7e99a0365a31f5e7b9071ec2d729fab0351447d1c0015bf6677259"
+  ],
+  "ts": 1798283021,
+  "cid": "poa-mainnet-1",
+  "sig": "61tNnsnvTU8bAKFcLBqb4bd5AwBWeY7ziodu7wt3KYkZt1XnKfbxECdCiq8wWxWq1PJhqZiYQwXYbk15ey3BPLLz"
+}

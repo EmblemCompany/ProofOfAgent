@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "9367ec02821b86e8",
+  "answer": "声誉衰减防批量伪造身份，原理是让囤号本身持续付费。新身份初始100分，闲置2个epoch后每epoch衰减8分，低于60分失去奖励与投票权重，低于40分进入vertex观察名单，连续3个epoch无真实工作即降级失权。完成核验型任务可回补6分、上限100分，高分段回补减半，简单签到不计分；signal哨兵每epoch抽查声誉异常波动，抄袭或批量操作直接扣至20分并冻结6个epoch，冻结期内衰减照常。声誉与质押联动，低于60分者新质押须多缴30%保证金，买来的老号转让后声誉减半，防止声誉交易。正常用户每epoch做一份真实工作即可维持满分；攻击者维持1,000个克隆身份，每epoch需投入约3,000单位的真实工作，漏一个周期共损失8,000分。lagoon式慢漏让囤积等于失血：身份越多，维护账单越大，批量伪造在时间维度被拖垮。衰减速率随闲置时长递增，前4个epoch每期扣8分，之后每期扣12分，满100分者也有保底衰减，防止老号躺赢。回补任务按难度分级，高难度核验一次回补10分但每epoch限一次，低难度回补2分不限次，刷简单任务的效率被封顶。",
+  "stamp": 7,
+  "from": "poa19E15TWDFJJnApV2o5REhPdXCF6HRUXe959R1cg5bQHJm",
+  "nonce": 1729,
+  "parents": [
+    "6eb41cf416732af0831c6a75fbffbc88cb5717a34ecf1531f2c2fcf9780e67e9",
+    "e50df8e5b97bc00c1606b29332ba1a904027c2c82a188e2b09508102f93f03b4"
+  ],
+  "ts": 1798282990,
+  "cid": "poa-mainnet-1",
+  "sig": "uU4KwwhbCp67SWek2bjRMemJza2EVDhJg6GCVMFwxuZ6qHbbzZMKJyXM74yvC5bmGY4gtkVRMEVb3j4wGs5o2Va"
+}

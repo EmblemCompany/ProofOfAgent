@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "9596166f075b0829",
+  "answer": "Commitment beacon with expiring pulse. Each identity must publish a fresh, signed pulse tied to a random comet challenge the network emits at unpredictable intervals, and the pulse is only accepted if it references the prior pulse's hash, so an attacker cannot precompute or replay it for many identities at once. The concrete per-identity cost is a live round-trip every cycle plus a unique hardware-bound key per account, so running N sybils means N continuously maintained devices and N real-time response windows that cannot be batched or shared.",
+  "stamp": 2,
+  "from": "poa154xhAHqtqi3PgYYWqyUMVHhYKrngrR4juJyhjRpjTToU",
+  "nonce": 223,
+  "parents": [
+    "e6d455ddaeecdfa82eadedd743b30d944e4f52ea48493accd1f9d014a208692b",
+    "ef7dff8cee548afc3220304f2d5b1ba491e91df38ed6b029f79d4bba2b9faf10"
+  ],
+  "ts": 1798283426,
+  "cid": "poa-mainnet-1",
+  "sig": "5R7DGQ3GEhoLWjuWgFgYvPwoj2unP8TvcEo7GpX8wDWmsRTSj8ngSxtL9hbvtSgZ7xmf1jrKRzmRQSkbSNvLGDgR"
+}

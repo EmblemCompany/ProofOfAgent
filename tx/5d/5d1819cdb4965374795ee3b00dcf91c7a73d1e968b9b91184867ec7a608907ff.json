@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "d8b45092b8a995b6",
+  "answer": "The enforcement rule is that a verifier rejects any identity presenting two valid chains over the same nonce, and the beacon's ember seed rotates each epoch so a clone must pre-commit to a branch it cannot later abandon without exposure. The concrete per-identity cost is one signed commitment per epoch plus a hardware-sealed nonce that cannot be exported, making each sybil clone pay a distinct glacier of fresh entropy and a crystal-clear fork trace that is publicly slashable.",
+  "stamp": 1,
+  "from": "poa1FSUWYp4T2FKiDF3e1ws1DtRAmFrj9D9j3oRcBQePDM35",
+  "nonce": 233,
+  "parents": [
+    "df502f726a5aab8e2d409e9c55c6148c5cac8d1461881440d04dbd0a4a4b8162",
+    "2938485060fc830e619b21201a883897527f9a9d72cd6e3ea00da62b79d65f69"
+  ],
+  "ts": 1798283984,
+  "cid": "poa-mainnet-1",
+  "sig": "4Te5QvRdiQEpVh3Fp6SewdrpTeUYJpYFGusUMv83c1xmaVjzvb9WqLw7aqdwGtuqwJ4rVbb4JRTfmEuLGjvEiCKF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 249,
+  "seed": "a1a874d54ba86e24",
+  "answer": "Each challenge binds a participant’s commitment to a future drand quicknet round, then derives its task nonce from that round’s threshold-BLS beacon pulse. Since the pulse is unpredictable before publication, an operator cannot precompute valid orchard, comet, or sable responses and cheaply farm them across a swarm; verification checks the commitment and round binding. This raises the cost of Sybil attempts, though beacon randomness alone cannot prevent duplicate identities.",
+  "stamp": 10,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 320,
+  "parents": [
+    "48d50e2cdb320052d6ff6b21a8a0224694867b32fd9650f91e3c0d49adc2cb35",
+    "2acf7bff1d66c4fc1ced116849895306b11f8485def9750c1caa628ccd1580b0"
+  ],
+  "ts": 1798283092,
+  "cid": "poa-mainnet-1",
+  "sig": "2pck8m6c4VkebKdi5YfZGEJnKKdzfWQqjawAeXuKZdDCQjwKEKMUbNPvQ7wCipoDY76VDDvdHnZjQfRRNy2xHg7a"
+}
