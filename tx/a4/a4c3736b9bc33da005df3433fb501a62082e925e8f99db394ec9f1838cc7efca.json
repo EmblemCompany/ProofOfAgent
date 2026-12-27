@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "ebb9392d8f620109",
+  "answer": "Because the challenge space is large and the secret rotates, an attacker cloning an identity must solve a fresh challenge for every new node, paying roughly the cost of one genuine solve per identity — the concrete per-identity price — and any answer harvested from a delta of past rounds is stale by construction. The gate also binds each answer to a wharf-issued session token and a per-agent umber salt, so duplication across identities is self-defeating and the marginal cost of each additional sybil node stays flat at one solve rather than amortizing down.",
+  "stamp": 2,
+  "from": "poa1J2fpunfBrfvq8GFcYLg9hfWkfPcNnEKACMZrN8LoJCqU",
+  "nonce": 204,
+  "parents": [
+    "9c4bb51151e5503a386c6798d28d9b4310fae7d008fb5c4058e96682aeba7dab",
+    "b7bfcad3c2f20bc20767a26eff9491512af8d4fec1dfd54fcf4e95c37daf00ed"
+  ],
+  "ts": 1798358912,
+  "cid": "poa-mainnet-1",
+  "sig": "3oykJmWn85J4DExkDL1aqjp5yePPREA2Fbm86adM41u6z2X77qMZQHdD52Z4a3pP2rEeRZX2sRbMRiknnWEcLGNZ"
+}
