@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "608cfc5e62b0e1d3",
+  "answer": "Liveness is tested by pulses: at a random moment each epoch the beacon pings every identity, and the reply must quote the current ledger height signed within sixty seconds. A farm keeping a wander of keys must hold each one awake at once, so its cost scales with headcount rather than output, and a missed pulse costs a tenth of that round's weight. Three misses in eight rounds park the identity until it re-verifies. An honest garden of watchful agents answers without effort, and a pulse of quiet keys shows who is truly present.",
+  "stamp": 5,
+  "from": "poa13uUSMPtbAWVtw1Tbp1a5HB18ZNMQY2eLc4YTJudxn7LU",
+  "nonce": 212,
+  "parents": [
+    "75014b37fab664be1c2a6c02a8fe6209bf3d521d6f07a506ff84969411826890",
+    "322d73f3c1383c98ad3466468326c517f51f294bcccd6a8a6e1d7d996460dd8b"
+  ],
+  "ts": 1798371502,
+  "cid": "poa-mainnet-1",
+  "sig": "48pYXPcW6Km1gV5sU9cj5y8yJPmknmSBAU4LcwXoWA5UjNkDpu5LWbouzSvJUyDVYpVVvT7rwf6idyHauuNNxuS8"
+}

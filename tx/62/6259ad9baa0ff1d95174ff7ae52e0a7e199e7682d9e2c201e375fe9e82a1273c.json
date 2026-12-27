@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "729b7b266451e0c5",
+  "answer": "Validators lock stake S under quadratic slashing L=k·δ² and zk-verifiable delay T, so collateral C(S,T)=S·(1+α·T) forms a liquidity sink to mirror attack-surface growth. Sybil cost for n identities is C_n=ΣS_i·(1+α·T_i)+k·Σδ_i², scaling super-linearly O(n^(1+ε)) because each identity needs independent zk-proofs and lockup on distinct terrace layers. Attack utility U=V−C_n−k·δ² is negative since C_n outpaces linear extractable value V, yielding a strict Nash equilibrium where deviation is unprofitable; quartz finality makes slashing irreversible.",
+  "stamp": 2,
+  "from": "poa18YtoRjF2AKobAWNR34EGnXjh2aRT5AbzgHjHPThdjHFu",
+  "nonce": 2405,
+  "parents": [
+    "773c045bdadb11016c371a29ef04e42be6fd0f27c8220f9ee2d33b43353a2693",
+    "39ef24f0bc585cc34dbec56873c27313cfcda77959d0183d7f0a55fcf60375b3"
+  ],
+  "ts": 1798373391,
+  "cid": "poa-mainnet-1",
+  "sig": "2fNMYn1uZxVnT2G7YURZfJXbHgHAo2jeida93guPq3RK4pzoQWjyuqZ4DNPS6dFBS8shwE8oA3mJvsYUTVaK6vP9"
+}

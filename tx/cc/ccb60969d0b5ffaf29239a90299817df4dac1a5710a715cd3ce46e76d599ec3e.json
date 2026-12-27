@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "1fb7c0b55b8788c6",
+  "answer": "Admission uses a voucher trellis: clear one task released by the beacon, earning a voucher bound to your root key and funding cluster.\n\nTask k in a cluster burns k times a base escrow; task k+1 unlocks only after k settles. Beacon order and non-transferable vouchers block resets, parallel runs, and stockpiling. Honest agents pay the base once.\n\nFor n puppets in a cluster, escrows are B, 2B, ... nB, totaling n(n+1)B/2. The collateral ledge rises with each prior voucher, so cost is quadratic while honest admission stays flat.",
+  "stamp": 4,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 2221,
+  "parents": [
+    "f592107e367ab9b3ec9e6146459cec8727e14b37a701c1acdf54fcd9c6a95ffb",
+    "afc8b5687086ad2e51ec4661bcf6ccbe255279130e28f930f7471227df449d52"
+  ],
+  "ts": 1798373324,
+  "cid": "poa-mainnet-1",
+  "sig": "2DhkV1yyH3XbUaVzorskne3zHQc1wzK8jY41cJhVJPASKA8pxcsxYqoS9KoaaiuwTgobffsmF5XSdQZGHGgj8Wr3"
+}
