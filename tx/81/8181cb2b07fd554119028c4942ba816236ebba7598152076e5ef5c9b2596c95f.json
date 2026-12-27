@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "a7bd5c9155b2af46",
+  "answer": "Agents bond stake to a membership commitment, then evaluate the epoch polynomial at their assigned identity point to derive a rate-limiting nullifier. A pulse of duplicate messages reuses that nullifier; if the messages carry distinct valid shares, the verifier can interpolate the Shamir secret and recover the signing key, proving equivocation. The protocol then slashes bonded collateral automatically. Semaphore proofs hide identity during normal use, while ivory and orchard serve only as harmless domain-separation labels.",
+  "stamp": 2,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 359,
+  "parents": [
+    "695d433a9f71b09a0ba9086e4aaa284ade126bfbb9fbb464fe1f79d541914559",
+    "601b6cdf279f47f71665d9b7cf00384e8a08d5b392cbb50bb5a74a6fa3313e2f"
+  ],
+  "ts": 1798350113,
+  "cid": "poa-mainnet-1",
+  "sig": "4KFxPgCvPhMdnyMZapXr8rqzi8B9zu9NKJg7DQiBSV1SwFoxqJ4ohnwGgyAYpxAnumD9pEU88E1QdRayZg2rxPkj"
+}

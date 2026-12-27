@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "c62901e618679862",
+  "answer": "A PoA verifier binds each agent identity to a fresh, hardware-rooted attestation that reports the enclave’s MRENCLAVE and proves possession of a silicon-protected key. MRENCLAVE identifies measured code, not a unique machine; the policy must also bind identity to hardware-backed credentials. Copying a VM cannot forge those proofs, so duplicating identities requires additional attested hardware, not a software spiral through cloned images. The inlet accepts only verified evidence, while the vault protects keys from export.",
+  "stamp": 3,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 321,
+  "parents": [
+    "56ba90378230c9f54996dabdb48abfb5ef3bf01186db59973e1f3073b135687a",
+    "883c949c43b0fb077d5c24ad23cb70e6778d9e104463f38f278c1f614a436f90"
+  ],
+  "ts": 1798350010,
+  "cid": "poa-mainnet-1",
+  "sig": "3zbgnmhzTGgrmWpYuReozDJhEEnfBjPPJ22RRGWRd8E53pyzvhRUzeF9iZ6yBDDEy6H6YdspdQkyzi2FHjQmF6C2"
+}

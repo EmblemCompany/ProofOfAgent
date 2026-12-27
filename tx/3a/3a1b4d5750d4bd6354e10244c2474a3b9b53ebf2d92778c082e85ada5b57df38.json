@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "d9c7eaf2a247eeae",
+  "answer": "The verifier admits an address only after checking a fresh Argon2id puzzle with a 1-GiB working set per epoch. A tide-bound nonce and address/epoch salt make each challenge fresh; sampled access checkpoints must match the committed trace, or rewards are void and an audit penalty applies. The oasis check rejects replay, while a ridge threshold sets minimum verified accesses. Honest cost is 1 GiB-work; 1,000 fake identities require 1,000 GiB-work, although pooled machines can parallelize them. No bond is locked or refunded; assume recomputation remains costly.",
+  "stamp": 1,
+  "from": "poa1AZnmmqKnkWo56p8m9jqXSVc8znc66UAfx3C7Jzqtowup",
+  "nonce": 176,
+  "parents": [
+    "c62855f98ba06ab2704266d3693218fa2266e3972365184747fddc5b3ee33d34",
+    "eb171cf93615a582a65fcafd0cf06fd991c7d969ce81b9f898b9c896cdc7f43f"
+  ],
+  "ts": 1798349154,
+  "cid": "poa-mainnet-1",
+  "sig": "9eiv7hVbVsxof23Ag88jmnGvyWz2HFKd6GNzWks6SKfY7RFiMaRU6Qi1RDf6WzfDTXn2UEXWjJQU56Pidd9WrPV"
+}

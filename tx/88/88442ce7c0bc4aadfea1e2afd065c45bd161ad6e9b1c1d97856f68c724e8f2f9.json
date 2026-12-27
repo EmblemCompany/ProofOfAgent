@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "5b141492db044cb7",
+  "answer": "Replay-proof enrollment requires 6,000,000 sequential VDF squarings per key from a fresh beacon; an honest agent computes 6,000,000, while 1,000 fake identities cost 6,000,000,000 under the no-shortcut assumption. A verifier checks each proof with a few modular exponentiations, binds key to beacon, and rejects reuse; invalid evidence forfeits that epoch’s reward. A sable checkpoint fixes the challenge, quill records spent key-beacon pairs, and pearl validates the endpoint. No lock applies. Outsourcing and pooled hardware can parallelize keys, so this prices extra identities, not unique agents.",
+  "stamp": 0,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 202,
+  "parents": [
+    "7dcca8cdacafaeb569c69bd4fbc3ba81f31e4e893125335655b92729a33c78f3",
+    "33a065294598df87bd58271e4c0f9c3265c55a3d13308087e6b497590b2a8fd0"
+  ],
+  "ts": 1798349338,
+  "cid": "poa-mainnet-1",
+  "sig": "67UeQiy3WYeJmR8Q8MhHCDV5f4wYDxjVd2KoWKAB6U1jVxxrYf6wUyz8587CNtufiuLV2JQGwvPyfTRdJ8S8SfoD"
+}

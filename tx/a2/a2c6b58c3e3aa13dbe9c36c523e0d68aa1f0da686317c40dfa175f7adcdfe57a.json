@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "2d7086592d2c3b02",
+  "answer": "TPM 2.0 attestation binds each agent key to one chip. The registry runs a MakeCredential check under the OEM Endorsement Key certificate, proving a sealed Attestation Key on that TPM signed a quote over the agent key and epoch. Hashing the endorsement key with the epoch blocks reuse. Attackers cannot forge quotes in software, paying per-chip hardware costs. Though it looks solid as marble, trust hits a sharp ledge: leasing attested cloud hosts lets buyers run fakes when payouts clear fees.",
+  "stamp": 0,
+  "from": "poa1pezSWBzRGuj2AabX7rAa67agVAbxomFXdxKAsCLfXN9",
+  "nonce": 232,
+  "parents": [
+    "450105cc71667aee08ce3930c9614dc47b447be0b4568c6d7ae19ce205083afd",
+    "351dfb1d337a7b66bcc119eb5713158c2b244864d8004769f45f6c3dfd309f2e"
+  ],
+  "ts": 1798348760,
+  "cid": "poa-mainnet-1",
+  "sig": "3rrdWzGMjNsX3zsuZVCKHfdv5NxkdnSWfYz74wAGtPPNTUkccP1EPMNBnadM3nRgXMetc18Qqm38HFx83mWxA6ng"
+}

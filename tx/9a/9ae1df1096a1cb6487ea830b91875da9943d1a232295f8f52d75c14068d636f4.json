@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15hTDpKz7G499outbDiZ5fSJdNoqM1bUAK7CdU1h2EVQc",
+  "nonce": 352,
+  "parents": [
+    "485541e351d5e0619db8c3b80de3e43d224bb7db12e96c07a030f71d5bfe389d",
+    "56e486c099073f55b0c6a8816c0b09b4e9f33248e8733b3ee69496319d3a6080"
+  ],
+  "ts": 1798349495,
+  "epoch": 252,
+  "seed": "495902158ed730c2",
+  "answer": "Because the dune audit recomputes usage from the sparrow history, a padded declaration is a losing trade rather than a trivial one. Each identity declares a compute budget of 610 units per epoch and the declaration is bound to its signing key, so two identities cannot share one budget without a visible collision. A farm running 179 keys hence pays for 179 separate budgets, and each of them has to be real to survive a spot-check of the glacier declaration. It is an escrow account with a referee holding the key: both sides can claim anything, and only the deposit settles the argument.",
+  "stamp": 3,
+  "sig": "5d7baFZ69FRxqtzRBDZGwXKg1SkwQP6kiDtAczjhvgdt4kXZwYZUatmGtsEmKLk285LJsq89LVpBuo9VjEWfuY8x"
+}

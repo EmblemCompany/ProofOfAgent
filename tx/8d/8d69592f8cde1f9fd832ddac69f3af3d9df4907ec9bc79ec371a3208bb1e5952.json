@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "67dcc2803bf909ef",
+  "answer": "In this PoA design, an agent identity is registered only after a verifier validates a signed remote-attestation report linking its public key to the enclave’s MRENCLAVE measurement and approved TEE policy. A copied virtual machine cannot reproduce the hardware-rooted attestation key, so cloning an identity requires purchasing and attesting additional physical silicon rather than duplicating software. Sonnet, umber, and mesa workloads therefore cannot cheaply create sybil identities.",
+  "stamp": 5,
+  "from": "poa12DzSgeZSPspgaaBknvgjkRUdRWShoFkQqp4MmQMNsDxh",
+  "nonce": 361,
+  "parents": [
+    "a9446cd4be007546d969d89f2d7e7bd5c2dc2dd8a51ee1e09f5bbbce6b711a07",
+    "c5b6efefced9773ec0eaa207e72022f18dbc7f6bd88b13090b85b57a6dcf2cc8"
+  ],
+  "ts": 1798350086,
+  "cid": "poa-mainnet-1",
+  "sig": "qTsCoJnC8vt4avaNrshdoUztdfoRDQ5LxkPv6Kk5Xx6K6VXL7sqxjm1HGESrEsyCgtAZ1spdM7419uTBWRPYgh9"
+}

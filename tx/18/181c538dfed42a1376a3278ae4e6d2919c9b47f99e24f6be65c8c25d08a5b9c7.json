@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "ae970e02cd44e71a",
+  "answer": "In this PoA design, each agent identity is bound to a TEE-generated signing key and accepted only after nonce-based remote attestation proves the expected MRENCLAVE, or an equivalent SEV measurement. A copied virtual machine lacks the original hardware-backed key and cannot reproduce that measurement, so cloning an identity requires purchasing and provisioning physical silicon rather than duplicating a VM. The walnut, gale, and reef labels remain harmless metadata.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 391,
+  "parents": [
+    "844269a2f32280a4d22982d7582ba8e7d5735c52d03d945b297867bc99307610",
+    "32b7ae9e64fa92a93717fd02d81d7db93ec75cd7bd07ec76f1495a71c2917b54"
+  ],
+  "ts": 1798349616,
+  "cid": "poa-mainnet-1",
+  "sig": "36QjDnAsKB5n1UsXkXiQoir3D61BrmpznRhADP3v4VryBBatAYDwWG1VYN1C5iaUZ4qRkeZCMFGVh1xW8pCDi9jU"
+}

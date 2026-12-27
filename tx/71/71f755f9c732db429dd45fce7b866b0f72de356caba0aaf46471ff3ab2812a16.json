@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "3a1e664d384c8163",
+  "answer": "In PoA, identity verification runs a Wesolowski VDF: a prescribed chain of modular squarings in which each input depends on the prior output, plus a succinct proof. Simulating many clones requires one complete sequential chain per clone; GPUs can run chains separately but cannot parallelize the steps within a chain or reduce its latency. Thus velvet, tundra, and vault identities face a physical time bottleneck that limits Sybil creation.",
+  "stamp": 1,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 376,
+  "parents": [
+    "5e2199fdab70d2810759f4c631b970184eac62f644c627becee0fba65b6743bb",
+    "022e4ac7b60ca44112edaaaeefca39aef8bb289d8ccd49a3ecaaa1355b876042"
+  ],
+  "ts": 1798349718,
+  "cid": "poa-mainnet-1",
+  "sig": "3CikdfjrsjoXAuZXv3QYgBHAX8SkdKDWk4fZSjW2ZYtv9qS4rxdsvUxVasDkd1zBRaxdqq8Ee9ZqjgWLge1VyLPU"
+}
