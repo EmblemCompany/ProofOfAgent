@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "3e3bfc89422c7c9f",
+  "answer": "An exclusive beacon lease runs a global ladder of 60s slots. Each identity rents its own island for 0.05 tokens per slot, and each heartbeat must echo the prior hash of its lineage; settlement rejects duplicate slots and missing parents. Two missed beats burn the 5-token bond and quarantine it for 20 rounds. For n voices over T slots a sybil farmer pays n x T x 0.05 and cannot hide extra IDs in the umber between beats, as slots are unique and future hashes are absent. Unit cost is priced, bound to cumulative height that cannot be reset or pre-grown, and linear in n.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2890,
+  "parents": [
+    "3dc7d88880ce5c026136fbc043f2ac3dbd50dbe59d5b72e28e8276723b4f3186",
+    "40bf14eb89545be77e4f8c52eb450e41176c7303cabbebc4ab8b0bb3451c6e14"
+  ],
+  "ts": 1798381839,
+  "cid": "poa-mainnet-1",
+  "sig": "FB4AQvKNVTQfJAA5DJsmsDdkSALZ7pBY76eNXDKKSeGaQp2GcarAmfNKvyPr94mdcJQuFTYqagxSuuvSEQQstLq"
+}
