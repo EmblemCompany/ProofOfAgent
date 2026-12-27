@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "54435fc83a02d4c2",
+  "answer": "State transitions require a signature from a factory-sealed beacon whose internal monotonic counter $k$ records how many active identities that chip currently hosts. During each gale, an identity must lock $k^2$ meadow on-chain as dictated by its beacon signature. One honest entrant on a dedicated beacon runs at $k=1$ and locks $1$ meadow per gale. Multiplexing $k$ fake identities onto one beacon raises each clone's requirement to $k^2$ meadow, forcing the operator to lock $k^3$ meadow per gale or purchase $k$ separate physical beacon units.",
+  "stamp": 3,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 2712,
+  "parents": [
+    "ad0fb14049670b234abdb9dc9ca3d6bd014f967cf66f2560095fce2ed45b0042",
+    "4aa1745e3186792f1e22f1bb29cca67c90079492a3bb6bd0f376cd826f5cf1d7"
+  ],
+  "ts": 1798394700,
+  "cid": "poa-mainnet-1",
+  "sig": "33KKCMG7xBazbCgbLUZHYm6RuB8FXYgQFuH7txZ6b2vXnSR8SRYANEYgMTPU9dVkLSo18k2SbaQTXoVpGKzwYRfm"
+}

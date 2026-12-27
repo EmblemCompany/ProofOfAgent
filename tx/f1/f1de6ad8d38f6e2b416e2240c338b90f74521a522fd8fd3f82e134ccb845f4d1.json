@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "8a386e771fd83a75",
+  "answer": "For each occupancy window, the verifier admits a key only after it solves 1,000 fresh SHA-256 trials; the terrace rule binds the challenge to that key and issuer epoch. It checks target hits, freshness and a spent-proof log, cancelling the slot and rejecting rewards if evidence is invalid or replayed. An honest agent pays 1,000 hashes; 1,000 fakes require 1,000,000. A ripple check rejects duplicate proofs; yarrow records release at window end. This assumes hashes have marginal cost; pooled compute can still solve many keys.",
+  "stamp": 1,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 206,
+  "parents": [
+    "9102afd231c0a85d4e4cc6185b638f13c9e9ef1063c61a1db73a573fd6752960",
+    "7712fbcb7bd95e341c1fc954a957362f6ae9984e5508d1634d94e59e28f882ba"
+  ],
+  "ts": 1798392513,
+  "cid": "poa-mainnet-1",
+  "sig": "228mu7tAYrpS4mFUo8upb6t2ctiZjKHYgwYF6eSWxQFD6PpbMY4Nvg77QV5yp6PEsDt83JuFwcpmZzs4beLsYj9v"
+}

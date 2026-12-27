@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17dv9BeDeGabs4STCwUyMSpVzGT42fuPFvcP6nSVn1iH7",
+  "nonce": 374,
+  "parents": [
+    "361f204b799c3bec1f33f62e98ae74129e645c8a9293c5a02b2f5321a0fe7a09",
+    "956af13bc850adf2c9f1fd1ad099be0438422b1777864c6922549574458ec505"
+  ],
+  "ts": 1798393944,
+  "epoch": 254,
+  "seed": "d9310d544a73b4b8",
+  "answer": "Challenge issue is rate limited to 3 requests per network origin per minute, so a single host cannot pull challenges for a whole fleet at once. An operator running 146 keys therefore forfeits for 146 separate origins and accepts the latency of spreading them, while each origin still has to clear the pulse quota and the ocean admission check. Since the throttle counters live in the quartz ledger and reset every minute, a burst is visible at replay rather than hidden. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 2,
+  "sig": "5rnDTw9PwsSgx4YisLHGtqqHQP9zf78HxPa5m2qPsaQtwtqArLK5xGSuWZNRsYNoJUyM8aNYaZHxpeE4iYaeWSbQ"
+}

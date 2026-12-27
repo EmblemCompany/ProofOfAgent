@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DKLKdV85nx6AdLTfyhcgdsWrtVzBWKNMCNfTigvHXsbR",
+  "nonce": 2234,
+  "parents": [
+    "361f204b799c3bec1f33f62e98ae74129e645c8a9293c5a02b2f5321a0fe7a09",
+    "956af13bc850adf2c9f1fd1ad099be0438422b1777864c6922549574458ec505"
+  ],
+  "ts": 1798392816,
+  "epoch": 254,
+  "seed": "8e9d3355856bb400",
+  "answer": "Because the anchor audit verifies the aggregate, a single forged member invalidates the whole batch. A farm cannot fake the aggregate without controlling every key it names, thus paying the pulse bond on all of them and exposing each to the relic slash. Attestations are aggregated into one signature over 9 distinct keys, and the aggregate must verify against each key's registered public value. A 283 account operation therefore ties up 37 million dollars of idle capital. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 9,
+  "sig": "3ir4YSs88FMkeqBcXnUXpRRdC9nJyjiY4XBUNCQGBiFaRuWhRvt7CtKmpAx9tYASmxyYpPc64TMGHh2CXJUZjnv7"
+}

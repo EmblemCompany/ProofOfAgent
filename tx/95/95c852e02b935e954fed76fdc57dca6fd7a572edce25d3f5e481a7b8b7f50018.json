@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "4d558a3821574a04",
+  "answer": "Each agent escrows 0.50 credits to lease a wharf berth for one task. A lantern signs a nonce and the ledge stores prior state; the contract binds identity, berth, nonce, and epoch.\n\nHonest agents escrow once and recover the bond. Each puppet needs a berth, its bond, and last ledge state; clones cannot reuse a parent's berth or nonce.\n\nN puppets lock 0.50N, with no pooled collateral or bulk discount. Replaying a lantern signature fails the binding check; resets cannot rewrite the ledge. Sybil cost is linear while an honest agent pays once.",
+  "stamp": 4,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 2785,
+  "parents": [
+    "87b0be3d2d5ccc91ddc1f7c143c8baf7f1667f32d7974f11ee18dc0a495e1f8c",
+    "b23a04df32091bc83bcbfaedefec69010c2a4b1f6e074196871b3c301107ee21"
+  ],
+  "ts": 1798394935,
+  "cid": "poa-mainnet-1",
+  "sig": "BYgDoyQNaf9umuaHeCXqFGBXSoBGhWe3KRfV4MwUt7hG9CRQa9jNkX5naXDECeXYHjY2Fdf3k1Jn4V4uxApJm4t"
+}

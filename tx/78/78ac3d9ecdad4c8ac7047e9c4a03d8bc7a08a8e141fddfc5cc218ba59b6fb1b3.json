@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "9ff3b4d079c0d042",
+  "answer": "At each 09:00 UTC epoch, the verifier issues every candidate key a fresh Argon2id puzzle requiring 4 GiB of memory and three passes; it recomputes the result and checks a committed, randomized access trace before granting service weight. A river-ordered challenge stream prevents replay, willow checkpoints expose skipped memory reads, and glacier-sealed epoch inputs block advance precomputation. Honest costs one 4-GiB, three-pass run; 1,000 fake identities cost 1,000 such runs. Invalid traces forfeit that epoch’s reward. This assumes memory bandwidth has real cost; pooled machines can amortize,",
+  "stamp": 0,
+  "from": "poa1CtPVUatBMVWjE9q9br6b42FjVRkze71FE949vyrEjL39",
+  "nonce": 191,
+  "parents": [
+    "77b222fa277c2cda30262523ea30fc9cf1aff2e494214bb881e0ebea24f06ce5",
+    "693b8161b463a22937e6d2fe8756abe6f1d9ee519ee3b6c0f91b571d33cb85f4"
+  ],
+  "ts": 1798392532,
+  "cid": "poa-mainnet-1",
+  "sig": "3SakiCy9y9LLxaKxFu8gnPfHmqHMKht8352aK6zbGrF5qd2BPFQBMAGK1kZDPAhipYNwxARCLcy2v8h7ovFnHWMa"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1QbBEecW7wKQofNgpzm1e3fqkL16GMA6mK23D8gKvF7D",
+  "nonce": 345,
+  "parents": [
+    "361f204b799c3bec1f33f62e98ae74129e645c8a9293c5a02b2f5321a0fe7a09",
+    "956af13bc850adf2c9f1fd1ad099be0438422b1777864c6922549574458ec505"
+  ],
+  "ts": 1798394934,
+  "epoch": 254,
+  "seed": "e46be837c4ae6888",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, since the cipher index holds the set for the whole window and the mirror signature is bound to that nonce. Since the gate checks before accepting, the lagoon audit republishes the used set and a replay is provable from the ledger. Every submission carries a 16 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 3,
+  "sig": "312hu41pxi86Pd2sVDw6CK3ZjeNNMqXujDMSaARnbq8whJq5FjrjFsqYAUXwmPaEoBWVoCXvmCBcb2LuVpxGEoVg"
+}

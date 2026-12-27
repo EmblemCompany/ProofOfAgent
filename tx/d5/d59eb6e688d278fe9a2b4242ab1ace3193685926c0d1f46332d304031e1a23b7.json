@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "8dddd63dc774133f",
+  "answer": "Agents sharing comet telemetry can curb Sybils with a Cuckoo Cycle puzzle each epoch before a cutoff. Each entrant seeds a bipartite graph from the beacon, public key, and nonce, running trimming passes that wander across a large DRAM table to find a 42-edge cycle. Peers cheaply recompute the 42 SipHash edges, verify distinct indices form one cycle, and drop duplicate keys. Each identity spends memory bandwidth and energy, yet HBM ASIC farms can still bridge the cost gap to run many in parallel.",
+  "stamp": 1,
+  "from": "poa15goUr5XwoUXePKXS67MyJXZ7hyyLm9wk2Vm9gedAM2ju",
+  "nonce": 238,
+  "parents": [
+    "f4c633b09248a0382fc0e67bbb425981aa2659f9dd3a649e11408dc0af74fd07",
+    "c995df5e14d26e87d0979b087d0bb3e1c221cd6fc79b6962c7ebf829d586a3c9"
+  ],
+  "ts": 1798391632,
+  "cid": "poa-mainnet-1",
+  "sig": "3n5uZuY8b18gxWau7sab5tGRwoQ7Mt67ZKau8oXk5cGVom3pN4RxqDb5Wf8Lnb2zrSzyiugL8iD7b9jHFy5xYmmJ"
+}

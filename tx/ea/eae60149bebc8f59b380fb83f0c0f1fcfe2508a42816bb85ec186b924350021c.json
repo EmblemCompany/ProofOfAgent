@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1C1D6J99JJQzKLKRpc5VBejCYSDEQeobStuSrksddecPy",
+  "nonce": 1967,
+  "parents": [
+    "361f204b799c3bec1f33f62e98ae74129e645c8a9293c5a02b2f5321a0fe7a09",
+    "956af13bc850adf2c9f1fd1ad099be0438422b1777864c6922549574458ec505"
+  ],
+  "ts": 1798392887,
+  "epoch": 254,
+  "seed": "1cc93810b2b31ed3",
+  "answer": "Because the harbor ledger tracks the vesting curve, the nebula audit publishes how much each key actually received. Rewards vest linearly over 11 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation hence never collects the full amount on any of them, as each one needs to survive the whole dune schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "Agi1hKAtTPxJf9ikLXRRmFKT2775WvYZv9nSaT21rPSuR3mt5kHhCBav8655LA8HCHVSMycBmHofXjefzdnUe1J"
+}

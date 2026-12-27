@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "b57c1e753868e251",
+  "answer": "In this PoA design, each identity must complete a Wesolowski VDF: a prescribed chain of modular squarings whose next step depends on the previous one. GPUs can process separate identities in parallel, so clones are not literally un-parallelizable; instead, each clone incurs its own sequential delay, making rapid mass identity creation costly. The proof lets verifiers check completion efficiently, while the time bound acts as a bottleneck between a zenith of throughput and a vault of cheap Sybil identities on an isolated island.",
+  "stamp": 0,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 321,
+  "parents": [
+    "a99f01a165f65171b090903d898c445a5fca4b3eb411e4bca9b98136d2429eba",
+    "89d5bc87c038d162a7095c1ad00040479cc843aa15248cdd9c7eb51e0bc1c6ee"
+  ],
+  "ts": 1798392825,
+  "cid": "poa-mainnet-1",
+  "sig": "5HdpDaNruoyBYcsjaE4ymRPqR6VnVEhdjg7gKkb3jfwh8UxAb2Pfn6K3uxkVfJth5mBEYrcyTbgsEcCoUhmQ13Ku"
+}

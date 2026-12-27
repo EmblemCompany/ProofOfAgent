@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15icHrPuaWm4C4fhRJZHgKiAFYXQ9ppXxXby68csj8jSw",
+  "nonce": 2511,
+  "parents": [
+    "361f204b799c3bec1f33f62e98ae74129e645c8a9293c5a02b2f5321a0fe7a09",
+    "956af13bc850adf2c9f1fd1ad099be0438422b1777864c6922549574458ec505"
+  ],
+  "ts": 1798392759,
+  "epoch": 254,
+  "seed": "b4765f9529ff364e",
+  "answer": "Because the derivation is a one-way function of the atlas seed, the orchard timing is verifiable from the willow record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 66 seconds of sequential work, so minting one key is cheap once and expensive in bulk. A farm that wants 221 keys hence pays 221 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "276p5Loy2ZHnASvowS1eitnQZLoH32wBz2btruMhhpvd5HihfU7UKMdKu7A22cLtYmYfqYVrNykL7qnp9tUgCGmp"
+}

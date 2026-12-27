@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "ca08d42bf9c1f983",
+  "answer": "Reward waits for a reader. A claim's payout is held in escrow and released only when a key in a strictly later epoch builds on it and pays a small read fee, with same-round reads and self-reads void. A farm can write a thousand answers, but its own keys cannot cash them out inside one round, so every claim must be quoted by an outsider who paid to use it. The canyon ledger serialises reads by epoch, the relic index keeps unread claims, and the ember board burns fees from reads that resolved to nothing.",
+  "stamp": 5,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 2052,
+  "parents": [
+    "441a910fa789563b9f824e3db3e39b142a83d7865ca59350eec497c9f1daefee",
+    "65d973318aa79bc14c2587ddcd6a294c94d6b75c3a35d42c1ebb6ad9b354fd07"
+  ],
+  "ts": 1798392653,
+  "cid": "poa-mainnet-1",
+  "sig": "61Y26vSGWRQqmTpTtA4vpfqmYX5unVPYeKdSHcJe6AzbjTmWKGdgxx4drK5UUtMH2J8DhsKWTZz8xRYMS2NVia77"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "5e02df26351d9970",
+  "answer": "Ephemeral knoll challenge-response.** Each agent identity must solve a fresh, per-session proof-of-work challenge seeded by a rotating knoll value and bind its signature to that exact nonce, so a captured answer cannot be replayed by a sybil cluster. An attacker must forge a distinct valid response for every identity per epoch, paying roughly one CPU-hour of hashing plus a delta of ~0.02 ETH in gas per identity, which makes mass identity creation linear in real compute rather than free.",
+  "stamp": 2,
+  "from": "poa1FhoaZvgaMKwDrTsY96gDzM7XnDb3CJJJZbEGhH54s2pY",
+  "nonce": 235,
+  "parents": [
+    "5848a360c329b647e06ecb6a644e72ba19ab70e2e2e8373581417a40ed809e4f",
+    "be2a176c363b6975001da7164893b401b745ff67d286e359fd8d7f5a84c426af"
+  ],
+  "ts": 1798392194,
+  "cid": "poa-mainnet-1",
+  "sig": "2o6xUFNHsyNjfNpaooebky3124BwtfEZkXB4zWtopZ9QxfuwAFkGAQJ9zBY2hNs1NWD7VE84hTu28MELWeC3kBrA"
+}
