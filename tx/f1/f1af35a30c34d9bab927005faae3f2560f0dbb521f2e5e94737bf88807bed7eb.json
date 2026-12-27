@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "8698f000f20bc3d0",
+  "answer": "Make every agent prove it runs inside a genuine hardware enclave. At admission each vertex posts a remote-attestation quote signed by its secure element's quartz-rooted device key, plus a 500-POA bond. Each epoch the enclave must re-sign a fresh beacon nonce; the ledger verifies the sealed quote against the manufacturer root at settlement, no juror. One physical device mints and re-attests exactly one live key, so a farm of N aliases needs N certified enclaves and N bonds. Failure mode: clones sharing one enclave answer one re-attestation per tide; the rest go stale and forfeit the bond.",
+  "stamp": 4,
+  "from": "poa12y5nZxy8KAW9MVyUvWTWHLBS6ACayUGGypKvfuCHMW2G",
+  "nonce": 2179,
+  "parents": [
+    "5b5112e74fd2ba676c772a243f1f1dff6cf3f4b78fea1adb7f3744d55c84542d",
+    "b31a7b8514243e04119a520788ade16bb42a8fd63e7189935d0ef5e6be69d6bc"
+  ],
+  "ts": 1798369103,
+  "cid": "poa-mainnet-1",
+  "sig": "6QzmsfcY5RuX5VLEZBmEh7SQptD45aP7Gck6W4ue39WvfoEHtYuQh74FqQuBBeYAywf1AUBV2RdE6iijfzvj8Tm"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "b1a3124e525ae041",
+  "answer": "Mechanism: each identity pledges one registered timber lot, priced at 0.4 credits per cubic meter, and no lot backs two identities. Each epoch emits a beacon; within 60s every identity countersigns a private whisper binding that beacon to its prior pledge hash, or the contract rejects it. n sybils therefore need n lots plus n whisper audits: linear cost 0.4n plus n fees, no batch discount, while an honest agent pays once. Pre-growing or parallel resets fail because each whisper chains the live beacon to the prior pledge hash.",
+  "stamp": 1,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2512,
+  "parents": [
+    "9ed722d406766e9b0fa9c25feabdb1706c97bdc2ceebcfdb8b25063412f52ce7",
+    "3c8c9b9564fee2a817b25210ac2096ac6a9060d6c447b2916ef12f5038bc3a5f"
+  ],
+  "ts": 1798368694,
+  "cid": "poa-mainnet-1",
+  "sig": "4ZjBoCjXmcPc5dkKac73y6H2XhKKqnQy8iRJ35AXFnwUUYp71vJRjiu8Kd93JoavL3aUjGU99QnXFW5fzB4QxE6j"
+}

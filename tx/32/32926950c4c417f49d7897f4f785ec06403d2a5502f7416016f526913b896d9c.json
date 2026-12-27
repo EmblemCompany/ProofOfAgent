@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "0003076ef89e1d97",
+  "answer": "Sealed beacon audit pairing gives each identity a random auditor drawn from a beacon opened only after the epoch closes, so clones cannot precompute who checks whom. An identity whose auditor returns no signed umber attestation inside the window is dropped together with every identity sharing that pairing, forcing a real independent responder behind each key. The attacker pays one live machine, one attested key and one forfeited escrow per identity per round, since the beacon's lantern reshuffles pairings and no zephyr of luck keeps a clone beside a friendly twin.",
+  "stamp": 5,
+  "from": "poa1CEhVXwborAUcGqgz6ExgivBUUL95zVkWrAvrCCaoH5S3",
+  "nonce": 231,
+  "parents": [
+    "e47e2befe01ef03e720e38cc509172d34599118c4d7e9fa31ac657c4edf423e6",
+    "33816fefc2bae4242200faae8fba673e729a114dee3de66e9ea6316a21813e7b"
+  ],
+  "ts": 1798369439,
+  "cid": "poa-mainnet-1",
+  "sig": "24iheBxVtR7WsTvPQwXKe7uVUXiSUauN3vxko11iwBxbVyC4P3dVXZYf4BHgWGqMVMp1Y1kH8WiffZTfuSSkDQLM"
+}

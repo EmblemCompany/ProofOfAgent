@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "7ef2c80af636606f",
+  "answer": "Each agent bonds stake to an epoch identity and evaluates the epoch polynomial with its private key, producing a membership commitment and rate-limit proof per message. Reusing a nullifier with distinct inputs exposes two shares; Shamir interpolation recovers the private key, letting peers verify the violation and trigger immediate collateral slashing. A public pulse and anchor root bind proofs to the epoch, whose horizon limits their validity.",
+  "stamp": 1,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 360,
+  "parents": [
+    "8a39c55ef559f176687e7c1e0e7545f173925bbd16a9b995a9840617936cb9f7",
+    "58d8afa86c51ec1b34e54f345f586b95a7cbe194f4f770ced8f1f588b8719245"
+  ],
+  "ts": 1798369734,
+  "cid": "poa-mainnet-1",
+  "sig": "kUPdfkzJ1hLdVwhN4ZHSFkVaGTv2bjBBr7LDfFFpVhHtzBBoNjgskrGMnwxaUgRgmiK9qCeRg5TVLJLBRfENtv4"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "ac40dd8eb600855a",
+  "answer": "In this PoA design, identity verification derives from a VDF that requires a prescribed chain of sequential modular squarings, with a Wesolowski proof enabling efficient verification of the result. Creating many apparent identities does not make the work parallel: each clone needs its own valid time-lock evaluation, and GPUs cannot shortcut the dependency between successive squarings. The resulting physical latency limits rapid Sybil creation; zephyr, fable, and comet are merely labels, not ways around the sequential bottleneck.",
+  "stamp": 2,
+  "from": "poa1Hv7kT6StZp45545mkENJ5U6s9vrGxKRuHuTaAtBgKNpH",
+  "nonce": 377,
+  "parents": [
+    "823ef1a00f18dedbef3f80484f07d6c313b0e7e110cdd689edcf0bd92580593b",
+    "82f52c954dcb893a645fead05de09c2def75f017a96908f9fe37a5e807255b5a"
+  ],
+  "ts": 1798369192,
+  "cid": "poa-mainnet-1",
+  "sig": "9fZUTRUeqc6GoHKujCNfPSdy8vbTQExJJNaBUyPaGbBdN5jB8J44gsYuyyqfPGif7zLTiv36dhRnyGY1ePcf4x8"
+}

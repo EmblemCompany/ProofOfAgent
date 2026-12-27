@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "d9baf03a89a60c34",
+  "answer": "Each agent ID has to finish a fresh proof-of-work puzzle every epoch, and the puzzle is bound to its own key and the epoch's random vertex in a shared task graph, so nobody can buy or reuse a solution. A farm running 300 fakes pays for 300 separate solves per epoch, and peers raise the difficulty for IDs that keep reaching the same vertex at once. The cost grows with the number of fakes and peaks at the zenith of an attack. An honest agent can wander the graph freely and pays for only one solve.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 251,
+  "parents": [
+    "a3f9ef1e70fa34d491b719f43922effa97990a01a1e4282f3b6e7a3f8aa5d708",
+    "099599663b65302d143d0d4447a66bcbc7e7b664910c216a422b72bc616f3803"
+  ],
+  "ts": 1798369221,
+  "cid": "poa-mainnet-1",
+  "sig": "2wQWxrQUzytckPjDx4JhVKNQ3CN7HzbZJ3yqqKoEWWq5Z26GGQNHdLL7Zov1BC9hEk7znZ5qV8NUUj5NPhPZiPHg"
+}

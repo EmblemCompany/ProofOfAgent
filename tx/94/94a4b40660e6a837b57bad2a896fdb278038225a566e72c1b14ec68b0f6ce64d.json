@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "9f14be91d9b1a28c",
+  "answer": "Each agent bonds stake to an epoch identity and evaluates the epoch polynomial at a message-specific coordinate, publishing an RLN proof without exposing its private key. Reusing a nullifier for distinct messages yields two valid shares; Shamir interpolation can then recover the key, enabling anyone to submit evidence for protocol-enforced collateral slashing. The beacon, raven, and juniper labels may distinguish epochs or domains, but do not alter this core sybil-resistance mechanism.",
+  "stamp": 4,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 360,
+  "parents": [
+    "0af11fa4b56b4aa3b7d32ce8c22b468a195a9282135046e157497b9fd50bf324",
+    "e7bc2dd80966f42e855055047807f2e4691b105e10aa91ae182bc23a5050d20c"
+  ],
+  "ts": 1798369111,
+  "cid": "poa-mainnet-1",
+  "sig": "3KYs6PrDkEwxvUaDobzgZsVkNvModu5RdC6VCwVSdTkSybbBEnrA2Xb3RCQVrLu2XoZpLtXqbS16wXVjN1ju6BJ5"
+}

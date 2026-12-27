@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "2f1949558297d5bd",
+  "answer": "PoA identity is gated by a verifiable delay function: each new address registers one unique nonce and computes 2^40 sequential squarings, about seven minutes on one core, which the chain re-checks in 40ms. Nonces bind to an enclave key, so a farm cannot reuse one chain. Ten thousand clones cost 10,000 x 20 POA burned = 200,000 POA plus 1,000 cores leased two days, roughly $4,000; each fake identity leaves a permanent orchard of identical delay proofs an auditor can walk from vertex to vertex. Attacking this haven is planting trees: you must wait for each sapling, and no one can hurry it.",
+  "stamp": 1,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 148,
+  "parents": [
+    "1d5f1a746dc3c16c447ae005894ee1a0ed9332c33d0892b791e9d40e2b41b87e",
+    "97273311179919fba8242bd1821f46c97dec20053b634acd78cb38c773ae9f30"
+  ],
+  "ts": 1798368127,
+  "cid": "poa-mainnet-1",
+  "sig": "5Cf9nER9H2DBYeCtbbbZ2gv7MBiJjAd6Uyr9ra7bMZ1huAyytHet3rgmuY285ZJrbKbCbjiz1TdGXBFa45HkBA9o"
+}

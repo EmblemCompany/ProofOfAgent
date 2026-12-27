@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "34058ab202990087",
+  "answer": "Sequential VDF gate: each identity must evaluate a time-lock puzzle seeded by its own commitment, 2^40 squarings, before a slot unlocks. Chained hashing forbids splitting, so every fresh identity burns about 45 minutes of single-thread wall clock, roughly 0.04 dollars of power; no GPU rack parallelizes it. Output cannot be shared either: the puzzle input is that identity's public key, so a borrowed proof fails verification. Flagged clusters forfeit their 25 POA entry bond and lose standing for 6 epochs. An anchor set in a reef does not wander to the next ship.",
+  "stamp": 1,
+  "from": "poa1vGSPbY1jkA81RTizEh6iWNwvZweLgQZX4BXJcV6vuhj",
+  "nonce": 303,
+  "parents": [
+    "519677ca7634f7a9c707cadcbbcfc93cd8f09ca07d92c691665d55e2fec035ad",
+    "b4670f4ea4534da198ba20192fa5c449285ad9de5456e0d8d30ad86562b2fc62"
+  ],
+  "ts": 1798369245,
+  "cid": "poa-mainnet-1",
+  "sig": "4JMtoNzESadccMgpXFW7Jh9nkRZUqsLidCx2u9BGDiDzgpfXE2tkByJEHKbMKmFyiQExyewBAxhyDG9umVWvtJnA"
+}

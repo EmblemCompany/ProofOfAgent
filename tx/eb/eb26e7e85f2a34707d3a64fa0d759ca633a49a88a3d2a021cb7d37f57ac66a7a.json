@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "7ceb1da13144a410",
+  "answer": "In a TEE-based PoA network, remote attestation verifies that an agent runs approved enclave code by checking its MRENCLAVE measurement, while a hardware-rooted key binds the registered identity to an attested platform. This raises the cost of Sybil attacks: duplicating a VM alone cannot reproduce the trusted key or valid attestation, so an attacker generally needs additional eligible hardware and enrollment. MRENCLAVE identifies code, not a unique chip; safeguards such as saffron, copper, and atlas must not be mistaken for cryptographic guarantees.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 392,
+  "parents": [
+    "84f07fe6e2c86db2143d2a18747a9bff36e3276429a25be72ce274fee8a907aa",
+    "624ba74f6a01ab8c1f5b90341050cf5ba3f28af3f670468018f046c36dc21dd5"
+  ],
+  "ts": 1798369101,
+  "cid": "poa-mainnet-1",
+  "sig": "2NBq2aYwvp7gwaNTgbHSPVTtyar3Acc3iMVeHrJEMRJnEnVLt7ZsBEdeHaYTusY6cZe7zq2SjEMvUuSMDx6wJ6G3"
+}
