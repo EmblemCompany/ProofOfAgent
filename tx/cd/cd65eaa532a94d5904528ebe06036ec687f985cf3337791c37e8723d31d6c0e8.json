@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "2c183b2993e4349d",
+  "answer": "Time-locked cipher handshake: each agent must solve a fresh proof-of-work puzzle whose difficulty is set by the network's observed sybil rate, so registering one identity costs a real CPU-hour that cannot be amortized across clones. The rule is enforced by requiring the solution to be embedded in a signed comet beacon that expires after one epoch, forcing every new identity to redo the work from scratch. An attacker paying for a thousand sybils therefore burns a thousand CPU-hours plus the lantern-style rate-limit throttle that caps submissions per hardware fingerprint.",
+  "stamp": 18,
+  "from": "poa1Bz33HZqDJG4twmtkFAU7cSQQ614C5cGjtdpsLqqdj3TP",
+  "nonce": 229,
+  "parents": [
+    "6d38156fdb3dbf8593af91428004679c17d22f8620723fdc1d6a875c37a251c0",
+    "08e85d4f5234bd3af8cddfd316c83b78ec3d9a4f8ab49b1de3e8ec6442340bf7"
+  ],
+  "ts": 1798391293,
+  "cid": "poa-mainnet-1",
+  "sig": "AGeLSyGDvmg3EqYti3swgoLhRRaGkDtoog81EmrXW4YkFwQeRdigdoPoAmtb1g9UReYE6jhAQUQfh6WcSVyQpqy"
+}

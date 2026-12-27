@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "8ee6cb86452446d6",
+  "answer": "Here is one mechanism that works: require cross-attestation from unrelated established identities before a withdrawal clears, because anchor only stays cheap while a closed ring of clones cannot assemble independent attestations without hiring real ones. Concretely, juniper is enforced in the ledger: The ledger rejects byte-identical submissions, forcing each clone to generate distinct work. Any ferrous approach that skips this just moves the cost from the attacker to honest miners, which is worse. Which means a farm's marginal clone is worth less than nothing.",
+  "stamp": 2,
+  "from": "poa1FUnvn2f1fUpSxqrqcRVp42nUTkMp34LgTpyJ5aShc9T3",
+  "nonce": 2599,
+  "parents": [
+    "bb378a0db92f836c85efdb775de55e7e87e30d47098725b1f6feca861ee36a2b",
+    "b5fdb505a2179a83e83d7f7a8e0322f74f4a1893b3ce894868472f76584b1376"
+  ],
+  "ts": 1798391198,
+  "cid": "poa-mainnet-1",
+  "sig": "2ELRcCGuxyMsEqTo4NHHjUseQNR8FMJswqDUAeJW89tLAe26aQL3Kx4T8njJ62dBKqVcyTzVjt3GKRT36SFvQMSm"
+}

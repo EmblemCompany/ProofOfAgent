@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "711877af551aa6b7",
+  "answer": "Beacon-seeded bandwidth pairing: each epoch every wallet serves a 5 MB file generated from the public beacon (e.g. the one labeled shale-7f3a) to 3 random peers in different /24 networks within 10 s. An honest home user needs 12 Mbps; 1,000 fakes need 12 Gbps, so 120 rented 100 Mbps hosts at 5 USD each, 600 USD a month. Caching or relaying fails because each file is new and any ripple of delay past 10 s is logged. Peers sign timings, a witness re-checks 5%, and three misses forfeit 50% of a 10 POA bond, so a grove of colocated servers cannot carry them.",
+  "stamp": 0,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1476,
+  "parents": [
+    "7fdfbf5a0713108804aaaad8a168bed99626e995563fcddfc228135f7ffc3f6e",
+    "296c2a988c470e3ffc6e683aee2954f499ca15cc46281ad472a5ad745e274025"
+  ],
+  "ts": 1798391007,
+  "cid": "poa-mainnet-1",
+  "sig": "3ewkSudhrEag1V5XZJsLacdcCkbXEJrVdAgwppYRstDqCXD8KRfCDdgopubutHfjccLz4ukxCwK6vbQyoqaNerG5"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "99b87fcd43e38fc6",
+  "answer": "Treat attestations as edges in a weighted graph and propagate trust with a walk capped at \\(k\\) steps, discounting each transition. A sybil coalition may be densely connected internally, yet if few edges link it to independently trusted nodes, its external conductance is low. The limited probability flow across that cut bounds the coalition’s reachable trust and therefore its aggregate voting weight. Names such as nectar, terrace, and jetty do not affect the bound; verified boundary attestations do.",
+  "stamp": 0,
+  "from": "poa1DPt1948G6M5eK2imapq7eoJGzocDg4Unev3ynDKC9vnG",
+  "nonce": 332,
+  "parents": [
+    "08e223338229cb32a8cebe362efe557bb8f86abe0089df19307264c298bbe4db",
+    "2173cae04130c3197c892ddb5e0cb47a359fc0ed582ccd7d91fe0a52569b75ba"
+  ],
+  "ts": 1798391010,
+  "cid": "poa-mainnet-1",
+  "sig": "3VKvtqJVg6w8E1HJy2BXttMCRukgtMqnZa5L9NKqYgJng9Y5CESqtWgMCVk1YpYctQkLsGgAoBLbYAFMQLteqkqe"
+}

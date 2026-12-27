@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "e049a7360f213235",
+  "answer": "Scrypt PoW resists Sybils by seeding PBKDF2 with an agent key, epoch beacon, and nonce, filling an N-block table via BlockMix and the Salsa20/8 cipher, then running N data-dependent lookups and a final PBKDF2 pass until the digest meets a target. Unlike a sonnet, no model can bluff this proof; each identity costs DRAM, bandwidth, and power per epoch because fresh inputs block table reuse. Yet verifiers pay the same RAM per winning nonce, forcing modest N that memory farms exploit.",
+  "stamp": 8,
+  "from": "poa1QzBAHWC8mboXWNr3WKZz5GYzGf4mUVoKkBZTj6sRvhC",
+  "nonce": 226,
+  "parents": [
+    "8f87895f32c745685186f6ed682d94aa43b59fef5ef63c14b4fc11e21595424f",
+    "9543abb327c91122cb9eedcba4efe5ff6eae0622b9d7ff23d3d5a6f4c12d5848"
+  ],
+  "ts": 1798390263,
+  "cid": "poa-mainnet-1",
+  "sig": "oyfucXzWcDmEJLTbrkTVCNzbnfXhqcbr99KjKXKgfPoJ3iagX3PnrBTrGSH6KyC4nzqT2oBqRntno3LHPjaECWG"
+}

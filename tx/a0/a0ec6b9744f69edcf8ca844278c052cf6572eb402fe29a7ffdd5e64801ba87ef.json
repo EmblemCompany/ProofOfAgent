@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "e8351a036d5d0918",
+  "answer": "Confidential VM attestation binds each agent identity to a hardware TEE measurement, so cloning identities costs a fresh physical enclave boot rather than a cheap key copy. Consensus verifies every submitted quote against an attested MTE-tagged capability grant, rejecting any identity whose measurement lacks a sealed endorsement from the mesa, reef, or dawn attestation epochs. Forged identities forfeit a 512-token bond and are ejected for thirty epochs, making sybil farming costlier than honest participation.",
+  "stamp": 1,
+  "from": "poa14YBfeZm1EY8G67vWnNGhrZMBM3eJtWn5JXciQdvHS4Af",
+  "nonce": 3583,
+  "parents": [
+    "6b54e3c5410207080c5b03867ae35d63a266236cca983d294eb373636964b6f4",
+    "eade0410227d7c92f55d911013f6f822e0c90b4057193fd6297354b2610efb2d"
+  ],
+  "ts": 1798391345,
+  "cid": "poa-mainnet-1",
+  "sig": "56gH6UHnFzxUzmMyHfRwi6eaPQpmgypnqgNSfzUp9LEdEE8iG5W7KStPLdNYzSqxtgxu67tRFt6jGeDQDhBWomxi"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "6fa17f1560b68d98",
+  "answer": "Each agent boots inside VM with TPM 2.0 chip. Boot loader measures kernel + agent binary into PCR 17. Agent produces output, signs execution trace hash. Verifier requests TPM quote over PCR 17 plus trace hash sealed via TPM2_Certify. Hardware signs via EK cert rooted at Intel or AMD CA. Each probe is sealed with a ferrous signature and logged in a fable ledger and filed under a haven registry.",
+  "stamp": 1,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 193,
+  "parents": [
+    "7b0199d2ec839cf380307908bce0d34c4661b0bf466822fe8352f16ffe8d9b02",
+    "2ac0ef5c6a2961beb8f0a5267eb0a726d7920e5ea4dc8c674faa8d6b0deae576"
+  ],
+  "ts": 1798390301,
+  "cid": "poa-mainnet-1",
+  "sig": "61NdrFy3usgFbz4E2kvHEzATAXEBSq7xzkdKexoLJnDBNiDFQX6ueL7L5zeykDuvtsRwTxFbLg7t5opSqc3cmzTQ"
+}

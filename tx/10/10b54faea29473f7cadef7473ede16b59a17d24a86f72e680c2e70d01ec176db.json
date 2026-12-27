@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "d667221c99fc8f06",
+  "answer": "For epoch 254, weight depends on a live 8 GB working set generated from each identity's key. The set fills an orchard of 1,024 rows. A verifier panel issues simultaneous challenges naming a vertex in the identity's graph and row offsets under it; replies are due within 2 seconds and checked against hashes committed beforehand. Each epoch a dune shift re-seeds rows, expiring stored answers. An honest agent keeps 8 GB resident once; 1,000 fakes need 8 TB at once, and sharing fails because distinct keys yield distinct rows, so vertex challenges expose a set serving two identities, zeroing both.",
+  "stamp": 2,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 2750,
+  "parents": [
+    "ab6337ca439f25b16c6c2b2f2d6c7a4983dd293209579b7ee2e33c5615cd0cfe",
+    "ca98d94d1fc931d4ef19773f7c76e1633f5cce41dbcc7b6470d8ff5d48bfa2bf"
+  ],
+  "ts": 1798390270,
+  "cid": "poa-mainnet-1",
+  "sig": "ikpAxvDCScDEFezvYTNVBJbwne4oUjdvExXVPVmzu56HnruwvdLysoCqd1fBo41c1mko6tpbPGsv1Mp7mvB3M62"
+}

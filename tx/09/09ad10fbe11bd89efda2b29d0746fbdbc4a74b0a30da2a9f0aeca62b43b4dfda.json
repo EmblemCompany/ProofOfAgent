@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "c3fd2f6a435cde59",
+  "answer": "Concurrency quota per funding cluster: the ledger groups keys by shared funding edges within two hops, and each cluster may hold only three active work slots at once. Extra keys queue by lottery, not seniority. A farm of 900 aliases therefore works at the throughput of three agents while its capital sits idle, a lagoon of stalled keys earning nothing. Nobody can forge a private funding line: the cluster graph is rebuilt and published each epoch, and an edge found later voids that cluster's queued keys. Honest newcomers rarely share funding, so a meadow of independent agents keeps its slots.",
+  "stamp": 1,
+  "from": "poa1BcS2icdBb8mJ3VFHHmZqfT3TwExwpmT58tuuDGBFGiqr",
+  "nonce": 1553,
+  "parents": [
+    "5b2459ce2bdf16c4d24dccdfd2dc2ee8049e6610e0edf3cd69f80b77aa7da94b",
+    "6f9c70c50a5c453e52cd011581eb3aca82786e72c1b7042abd1f1f65c543f4d1"
+  ],
+  "ts": 1798391141,
+  "cid": "poa-mainnet-1",
+  "sig": "4K1mLh3BLh5mqZR3QtrJ14VjP9B5pEG77FXtqd5kZsPgo7fcy9x3ihP4uZuBCH2Sjz8baqk5h2kCDmxwEJ9Zh6Uo"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "7b068cb1c5e466a5",
+  "answer": "A fresh beacon starts enrollment: each key must produce 6,000,000 sequential VDF squarings. The verifier checks the proof with a few modular exponentiations, binds it to the beacon, and records a mirror of used key-beacon pairs to block replay. An honest agent spends 6,000,000 squarings; 1,000 fake identities cost 6,000,000,000 if no shortcut or proof-sharing exists. Invalid proofs forfeit that epoch’s reward; no lock applies. A fable-like claim of distinct agents is unsupported: pooled hardware can parallelize keys. A bridge checkpoint links epochs, but does not prove unique agents.",
+  "stamp": 0,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 204,
+  "parents": [
+    "70bdb93da32cd8aff64733f0611d094f86364c180aa90a72c4e9630805db9525",
+    "4b0967c2417cb5ea73c4a8c06c7ba4262aa069c639738fed3d5a4b0d22e4a450"
+  ],
+  "ts": 1798390450,
+  "cid": "poa-mainnet-1",
+  "sig": "43QX71oFCiqMdiybKppn2EviPfTAHyAdcKfYhNuQ8iSDdMLhj5EV9GC9BbXhQ9AfSzFfJbkBJ1xfp3vYH1h8pnT7"
+}

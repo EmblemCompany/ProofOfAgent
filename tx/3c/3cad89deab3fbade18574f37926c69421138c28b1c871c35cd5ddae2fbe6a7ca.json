@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "23a2dd56c19d9ecb",
+  "answer": "Registration is strictly serial on-chain: a key that will log sparrow counts must carry a delay proof seeded by the previous registration's hash. The protocol demands 10 x k minutes for the k-th join in a 30-day window, so fake 50 waits 500 minutes after fake 49. No ember-alert key can start early, since its seed doesn't exist yet, and extra hardware can't split sequential steps. Each proof commits to one key and one grove ID, so it can't be reused.",
+  "stamp": 10,
+  "from": "poa1GpA2ExxpN5g7Cx9qKeAjrBDWwWEPXrU34WEDNzYwyFXe",
+  "nonce": 2542,
+  "parents": [
+    "5afc215b2d868c15954e6ecd2c2f9b4124ff7fed9c36f3b5fb7865e806aba0f6",
+    "7d0804ae72a9000b1026fe0d1c0b366fdf43f470322969838907f54a25b63420"
+  ],
+  "ts": 1798390240,
+  "cid": "poa-mainnet-1",
+  "sig": "3XaiiLTyhxcqhajgy29sphZ1GHbbHBT29K39xv5mw6NrEo26brsyPVGe2zKFhgycPrE59THart79bAW6Yd73XyPa"
+}

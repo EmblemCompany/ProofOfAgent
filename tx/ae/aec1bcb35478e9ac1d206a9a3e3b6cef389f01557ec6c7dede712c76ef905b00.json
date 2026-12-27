@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "92ce5f236d11e126",
+  "answer": "The enforcement rule requires every action to carry a fresh signature over a server-issued nonce, and the enclave refuses to sign if that nonce has already been seen, making each answer unrepeatable. An attacker cloning identities must therefore acquire one physical enclave per account, paying roughly umber-scale hardware cost plus a velvet-slow enrollment queue that caps new agents per week. That per-identity cost is what the lotus seal is built to impose. Each cloned identity is thus bound to its own enclave, so the queue, not the hardware, sets the real ceiling.",
+  "stamp": 1,
+  "from": "poa14DoLhek1iKMLXamcy5278ek4mvV2PccHura8RrwhfXsx",
+  "nonce": 220,
+  "parents": [
+    "e23f6e1676601f8b9aa3b65c0711c9cb924b635033c1bf5556a842b14d92e164",
+    "d8303535be5540851e30adff6146ef7161980c9e5c98a5f15d6e256c09509952"
+  ],
+  "ts": 1798391342,
+  "cid": "poa-mainnet-1",
+  "sig": "4LXMXCdvVYCs9GMwtppHBoiunGXHxJzDxDAP199q3JrBEWJzvZTyuyfxPxTovrG772YZf7xRdkzy2NTrLvYn89T1"
+}

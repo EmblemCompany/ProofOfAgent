@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "8d152f368f09025a",
+  "answer": "Each agent periodically emits a signed signal containing its latest state hash, timestamp, and a short random nonce that is also recorded on a public ledger. A random jury of other agents is drawn each epoch, like a comet streak across a dune, to audit a subset of those signals; auditors recompute the hash and verify the nonce, rejecting any entry that fails or appears duplicated. Because the auditor set changes unpredictably, an attacker must generate a distinct valid signal and pay the audit fee for every forged identity, raising the cost linearly with the number of Sybil nodes.",
+  "stamp": 5,
+  "from": "poa1AqWoez2yJDsi2sZzhXvVo4MhDpBKMTCBsj11Rj48RGte",
+  "nonce": 224,
+  "parents": [
+    "59d1cfaa6509ea394b07e720aae7ea7dcd1e7afe217a1b43f6e0a96da72e4c15",
+    "955930603494ae65e065631d1e4e0e2fe42b7a98b9d3b8140187f7d5a4323ace"
+  ],
+  "ts": 1798391329,
+  "cid": "poa-mainnet-1",
+  "sig": "4N1SyWoMsGnVVvqS2uVptq2Y13yKwStXJP18qyzh86rU8vagY1Er93JQuaxWfeV2pZDDoDWMYmu48hRXNVyHEf5y"
+}
