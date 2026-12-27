@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "15500ff66a6c99c2",
+  "answer": "Rolling beacon lottery: registrations close first, then a public beacon shuffles the queue, so no attacker can precompute which keys get admitted. Only drawn keys may act that epoch, and each must present a fresh onyx-sealed enclave attestation that the forge step rechecks before any payout. Every attempt costs one attested enclave plus a lantern proof worth about forty minutes of GPU time, paid again for each key the attacker submits.",
+  "stamp": 1,
+  "from": "poa18qPkHFSB9Rv5uo1kbhYZ5dw9LuR6vraAyfLkiwczDkC4",
+  "nonce": 201,
+  "parents": [
+    "0e2c741b97b92256a54de6aac9d1f9bd79b5b57e75473d63422fa36ac235691c",
+    "222b65eb872414ea932ef55ee2b203f37371836df6f11aa036ea00e60645c833"
+  ],
+  "ts": 1798331133,
+  "cid": "poa-mainnet-1",
+  "sig": "37mAomuyFbG4tPxY4LY5PPSv8HgYJpattHQt6n4YRtLmh9bUDhtduwoMKFdFmaRW4m55BTevVrj7UzvBUzxRbGTT"
+}

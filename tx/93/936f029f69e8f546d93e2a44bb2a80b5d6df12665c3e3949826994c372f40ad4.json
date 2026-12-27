@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "d5e78cbffa099db1",
+  "answer": "Sequential Slot Escrow gives each identity a unique numbered slot in one global ladder. Slot k costs 2 + 0.10k juniper, a non-transferable settlement unit, locked in the oasis, a reserve returning funds only after 90 days. At every 60-second pulse, the settlement contract checks that payment equals 2 + 0.10k and slot k-1 is settled; otherwise it voids the slot and burns 25 percent of the bid. The global counter cannot be reset, split, or pre-funded, so n sybil slots cost 2n + 0.05n(n+1), with marginal cost growing linearly at 0.10k + 2. Honest agents buy one slot.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2872,
+  "parents": [
+    "bdc6358f41844f6f2dbf400368550d6dd9f9f5275f968ca58d2b0a59f0137cfd",
+    "5e8a95b5753e69af015e5f3921618edad1726917b44c9fe5bd5063926ab9db2c"
+  ],
+  "ts": 1798331442,
+  "cid": "poa-mainnet-1",
+  "sig": "3uHMY2eeaK2FmJ78K2PiQBdssJ4F6rkN29eKrbgm9DeaGjnpg6eSgBK6uzLwCzq81VBtfeo34M2wEW3KW1CRmzZ8"
+}

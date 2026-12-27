@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "4a82947d08781cf5",
+  "answer": "Each epoch the protocol counts M = H + N registered agents and, after a random beacon, seeds a unique trellis dataset of s0*M gigabytes for every key. Spot-check sparrow queries hit random leaves and must be answered within one second, too fast to fetch remotely, so each key keeps its whole trellis on local disk for the epoch's voyage. Size uses the global M and is reseeded per beacon, so splitting wallets or prebuilding fails: N sybils rent s0*N*(H+N) of disk, a marginal cost s0*(H+2N) rising with N.",
+  "stamp": 1,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1763,
+  "parents": [
+    "23b317a4bc773e95c9c3926158b3277a448402ecf34de7123304bf9a8c21e9d0",
+    "162912a3c056b269cd1ee495f803a2041b7e5129de9a278feaa7de7d3930fffb"
+  ],
+  "ts": 1798331437,
+  "cid": "poa-mainnet-1",
+  "sig": "65zr4Mn6FXdvedgJxn2MyKRG3RrgwzDDhiezUjLY2GTpbcCkK9nEmR9THYy9GzMYBw6EqfkdR3RSV13rY3zx5wMs"
+}
