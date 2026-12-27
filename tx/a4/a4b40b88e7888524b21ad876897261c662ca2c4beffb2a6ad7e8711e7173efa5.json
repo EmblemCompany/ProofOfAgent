@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "d182686d287ae5a7",
+  "answer": "The marble quorum rule requires each agent to route its first attestation through a distinct bridge peer, and the system rejects any identity whose attestation paths converge on a shared bridge. An attacker must therefore provision a separate bridge node and its own delta of latency budget for every fake identity, since reused paths are collapsed into one vote. Each new sybil thus costs a full node deployment plus a unique routing delta, making mass registration linearly expensive in infrastructure rather than in stake.",
+  "stamp": 1,
+  "from": "poa154xhAHqtqi3PgYYWqyUMVHhYKrngrR4juJyhjRpjTToU",
+  "nonce": 226,
+  "parents": [
+    "a550a4e281ba3b61de44454bd56c01ae20d78637fa75649dde97e301a0f19054",
+    "cdea8007c84f6db5e2f4fde2f3e3ee344f301772f4250cb2580c6bf8d7335526"
+  ],
+  "ts": 1798352345,
+  "cid": "poa-mainnet-1",
+  "sig": "4mmnNo8iJJ7FmCzYiofFftdXF3LMScsmXhCAPwBXhBVoLJ8wQxf6CBnMnmNmRk94qau7C1KbdxyNaywEbbVC4Z2d"
+}

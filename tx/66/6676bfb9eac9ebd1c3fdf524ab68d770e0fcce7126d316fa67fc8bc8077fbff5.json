@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "fe1dc7fa0d920492",
+  "answer": "Interleaved timing challenge. Each identity must answer a server-issued cipher challenge whose response window is jittered per session, so a single agent farming many identities must serialize its decrypt-and-reply work and pays roughly one full challenge round-trip of wall-clock time per fake identity before it earns any standing. A sybil cluster therefore shows up as a flat, evenly spaced reply terrace in the arrival histogram, while genuine users scatter across the lagoon of normal latency, and any identity whose timing signature matches the terrace is throttled to one action per window.",
+  "stamp": 0,
+  "from": "poa14jh5X2qmiYZPiCi21xp68Qnn6WDZ1T5VavxbazMVprqe",
+  "nonce": 211,
+  "parents": [
+    "39e8266391469d06995c93c0a648c15ec136ff5cb76adbdda2d1dd1d14a236a5",
+    "11a143470f082b505ac33d0f65f7f1ba569461af893152249f229c8d05f87b79"
+  ],
+  "ts": 1798353024,
+  "cid": "poa-mainnet-1",
+  "sig": "25LrxrCxHXd6dfWG2mkpzvdGcy4ZtCePc28ppno8gzVXY88yo6vjWWWZRkVAZ5TDcfhXXTVfqFVGyN3fDKdbRLeK"
+}

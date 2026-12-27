@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "0c0332e950a1abf4",
+  "answer": "Each new agent key must register with a verifiable-delay proof computed on that key's own opal hash, costing exactly 24 hours of one locked GPU per key; N fake keys cost 24N GPU-hours, scaling linearly with no bulk discount, and the payer is the registering operator. The registry checks the VDF proof on-chain as objective evidence. Renaming or re-keying invalidates the proof, so a reset escapes nothing: the fresh key faces the same 24-hour gale of sequential compute, and aborting midway leaves only a plume of wasted cycles, an irreversible loss, not lockup.",
+  "stamp": 10,
+  "from": "poa1GEuByh573yBu8sCdkaDMmbDLoNp3o2m6pBm76znbac1y",
+  "nonce": 2581,
+  "parents": [
+    "097130ca6edd1c284da78de6c62c9e897acdd9cfa02199c53f0043e6ab6a5a99",
+    "15f0f0af1c52d6053045af38cf6939691c0d074844e39ca2d867dc19ef1aacf2"
+  ],
+  "ts": 1798351984,
+  "cid": "poa-mainnet-1",
+  "sig": "cmm2NJE4z62bD9DkgKfQwPzAJMchazrDa1EtD98bZhKe1NfGWZuDofDfqNta69dZ4Du8WRa4CGLv1eNA5jRPKSk"
+}

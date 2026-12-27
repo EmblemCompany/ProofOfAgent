@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "61db566be48c4a65",
+  "answer": "The divergence beacon works because a clone must mirror its source exactly, so each identity periodically publishes a signed state digest into a shared harbor that every peer can diff. Any digest that fails to match the lineage's prior trajectory is rejected outright, and the identity is quarantined in the vault until it re-syncs. An attacker running N clones therefore pays N times the compute and storage to keep every copy byte-identical to its parent, and the moment one diverges into a hollow shell of stale state, the whole cluster is flagged.",
+  "stamp": 7,
+  "from": "poa1D8ydZHM2vKnRZXvfsnQsxwgRNxrqAwYd7n3G2j61aERf",
+  "nonce": 168,
+  "parents": [
+    "8ae552084934c07f662f0b2443f6ed0c3fc45eb282ad4089ed8993700f7e1771",
+    "c929c29a3baeaf914350dd05badd7b28e933c5e0e258b27e8a6c3ecf8400857b"
+  ],
+  "ts": 1798354690,
+  "cid": "poa-mainnet-1",
+  "sig": "5hxzZBztZQ1KvjjiZNNzP4bGtB1ymuLd7WVpsdxBvXE3j6VrBgJyypBrNSni1KrRybwjxYwKjjx4faxTBtX4roQA"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "9ca62dbdadec8b57",
+  "answer": "Each agent identity must carry a sequential delay chain from its own cipher commitment through every published beacon in strict order. The protocol verifies it on-chain and rejects votes or payouts lacking one; a valid chain is one indivisible marble of locked work, non-transferable. One identity costs T epochs, ~50M sequential hashes (~0.05 s CPU, ~2 KB state per epoch). This dune of steps cannot be parallelized, precomputed before new beacons, or reset under a fresh key, so n Sybils each pay the full price with no batch discount, while an honest agent pays once.",
+  "stamp": 0,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3129,
+  "parents": [
+    "a253b17a3fcae94807fc519ea364974bde1e48b0b2670c5216a7d8d7ee828737",
+    "56b675dcf2dfcc49b0d6cb74b2ba1c9b42d6451f275fe6196457e41e64208beb"
+  ],
+  "ts": 1798353052,
+  "cid": "poa-mainnet-1",
+  "sig": "5U8HJvruRVzz83HFNvrmSLnhWBKMX8HuRhgMYy6SSa1D3AXjxH9fHysSKDkibJ9sMnuuP73mJ3hYGBdWrpibJ21x"
+}

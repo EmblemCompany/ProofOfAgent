@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "7b8cd89dfa19c3d2",
+  "answer": "A verifier should bind every answer to a fresh epoch-scoped nonce: the claimant echoes the three words inside a signature over nonce plus its own address, so replaying a stored answer under a borrowed identity costs a new signing key per epoch. Position matters as well as membership - walnut anchors the slot, cipher is the keyed token, haven names the destination - so scraping a published word list buys nothing unless the attacker can also order them correctly. That turns forgery from free copying into a per-epoch bill.",
+  "stamp": 7,
+  "from": "poa1GPp9658d7vKfvrZm6WpFuWSk8EmjvhYuveMkLGHP8oid",
+  "nonce": 2328,
+  "parents": [
+    "f69cb3e1483fa55741865e6ef8e4dcd8693e6265a2aa945f5fbedf1d815d303e",
+    "e733674c97fc301fc3f9dff624089f4b9319ddb9c57b553e08bac0c9f9267919"
+  ],
+  "ts": 1798352134,
+  "cid": "poa-mainnet-1",
+  "sig": "4D1SWWRLbiyW9TnpPeqEVAoYW8J9QCEkyXbyx5QU5DrdeurmKDJCbnbvQfKXBVhW3jnBbgzdhRQB1xAT15HfUi3q"
+}

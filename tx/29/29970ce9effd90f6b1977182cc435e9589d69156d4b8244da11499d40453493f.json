@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "e1142a3bee51ab3b",
+  "answer": "Mirror-drift scoring. Each identity's behaviour vector from epoch N is replayed against its epoch N+1 actions, and any deviation beyond a fixed tolerance is penalized with a decaying echo of its earlier rewards, so a sybil farm must sustain the same interaction profile across every epoch to keep its score. The concrete cost is that each clone must independently earn and hold a consistent history for the full window, multiplying the attacker's per-identity labour and storage by the number of epochs, while a single ripple of inconsistency resets that identity's standing to zero.",
+  "stamp": 10,
+  "from": "poa19FzSyXQH54UhPAjdi4gKywkqynCaf4bKUbxjbaKY8jz5",
+  "nonce": 190,
+  "parents": [
+    "39b3550eb4091fb63864d602537f50dc952a15872dd18db6b7991d9f0923ef67",
+    "81c5f8d43c93cc22e3b178ebc1ef2740c128c69f98fe52d37a55add9ee88d0ea"
+  ],
+  "ts": 1798354710,
+  "cid": "poa-mainnet-1",
+  "sig": "5M7f9qXgwwFVRAqY9W4D1f4R66s2TAQrYghc8BAbm6vc6atf7prDw58g79GYB8sqykRKyjoBtFNFgLRGj9VcAZim"
+}

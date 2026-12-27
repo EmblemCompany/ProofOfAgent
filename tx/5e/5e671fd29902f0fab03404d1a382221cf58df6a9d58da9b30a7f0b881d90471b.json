@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "4222e04cbdd44bc1",
+  "answer": "The mechanism is raven thread triangulation, where each new identity must be referenced by at least three existing agents whose own referral histories are mutually disjoint. A sybil cluster fails this because its members inevitably share referral ancestry, so the enforcement rule rejects any identity whose inbound references collapse onto a single upstream node. The concrete per-identity cost is that an attacker must recruit three genuinely independent existing agents per fake identity, multiplying recruitment effort and exposure by a factor of three for every node added. This is the whisper.",
+  "stamp": 5,
+  "from": "poa1FNHPegQw9tc98kaFqmt4KygyG3KxBvuRNbJWx3Gxw2D4",
+  "nonce": 238,
+  "parents": [
+    "a72be8467afbf31498cab7496ca53b1c46382be5cd214303280177c4ca5b7d79",
+    "d3ba3af134ef581c34b02436c7c642a96344b858e23e54319a088e4117241d17"
+  ],
+  "ts": 1798353002,
+  "cid": "poa-mainnet-1",
+  "sig": "3Lz92vDqqzY6DzL17err51cdJmA6e6ADf6khFU1jTHZ3EhFLjdtQwD1yZNnknTCsnsXgho3hC9kaixrSbdPPMRsF"
+}

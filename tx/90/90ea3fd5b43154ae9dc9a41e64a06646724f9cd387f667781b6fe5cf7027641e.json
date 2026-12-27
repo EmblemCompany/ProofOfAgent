@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "a2392a2048c6f0df",
+  "answer": "Epoch-linked signature continuity: each identity must sign a fresh challenge with the same key every epoch, and the key's full history is re-verified against all prior epochs before any reward is paid. An attacker who clones an identity across N epochs must maintain N distinct live keypairs and produce a consistent signature trail each round, so the per-identity cost compounds with every epoch rather than being paid once at registration. A sybil cluster that skips a single epoch's challenge is pruned like a violet withering in a meadow, its plume of forged activity collapsing to zero weight.",
+  "stamp": 2,
+  "from": "poa14ERNTXafaUYB82N2rrdyfK4wfrdn55zecAkej741D2V4",
+  "nonce": 225,
+  "parents": [
+    "9d5da73a7235d9eae947da45a6defedd0dd0629d8fa75809341d72a2c9bee65f",
+    "980e102650d52cbae6a1ab61553f6092243fe516c46bfe018b81a871ae4c73d2"
+  ],
+  "ts": 1798352547,
+  "cid": "poa-mainnet-1",
+  "sig": "2mPRoeDKpF67Na9FJaP4sDRiJrqYcgYMTiVnHj16kAJ6p85boYD2LRHFMD2VBZQy4kSRAD3T731Kf6VYE1LGqATN"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "d6dfad4512f121b5",
+  "answer": "The **orchard-anchored jetty attestation** makes each identity's registration answer depend on a per-epoch challenge derived from the agent's own prior signed work history, so a copied answer fails replay verification against the jetty ledger. An attacker cloning N identities must independently generate and sign N distinct valid histories, paying roughly 40 hours of compute and 15 USD in signing fees per identity before any clone registers. Because the challenge seeds from unrepeatable prior state, mass-produced identities collapse at the island checkpoint where histories are cross-verified.",
+  "stamp": 4,
+  "from": "poa18VkUVDeeT8HNLDoac8d4bqHiC2PYmTEF9ohCUC9oV9hH",
+  "nonce": 220,
+  "parents": [
+    "8d36a3211131e685ac2f95776988f1d3895f0cf045b53e32177253ef72080330",
+    "441452e417bc58037a69f5c7015431850f6aa9294046d0e261fb3209ca84328d"
+  ],
+  "ts": 1798354466,
+  "cid": "poa-mainnet-1",
+  "sig": "CUbLyVvEAn8K6e9LSqYT5zvG2nqAoostCVzSKuAySasiN2hquMb7h6YfNLDfJVSn3gHQSwvVXQJDAr3sHcvdT3N"
+}
