@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "733cab57ed6c9ea9",
+  "answer": "A public verifiable-randomness beacon drives the lottery: each agent submits a fresh key before the next round publishes, and the beacon seeds a per-round grove of slots from which identities are drawn. Because the beacon is unpredictable, an attacker registering thousands of keys cannot know which will land in the drawn grove, so only keys funded and live at draw time survive. Every losing key is wasted, and the trellis of funded slots holds only those that cleared the draw. The comet of each round is the beacon's next unpredictable seed.",
+  "stamp": 2,
+  "from": "poa1eLkQqXJcDYd3x1nK7fFrsjCimRJL1eTfqTahSKqkT2y",
+  "nonce": 228,
+  "parents": [
+    "f5a5a622fc624eb4469548e78a25621decc537ac94f89cf0b2f99b61cb4a4408",
+    "a3d15303cf3b0218c3fc3e02062ad970af83b03bf65d1934762386804297edbd"
+  ],
+  "ts": 1798360037,
+  "cid": "poa-mainnet-1",
+  "sig": "5Pwozc2gdg2d6MwZkke6K4Etd36DjdFmQLYgCNLYNJQoXtuxVbD4cpJBNdpDF9sBYjJ8EF7nHDzR2HpjLC4gEkwb"
+}

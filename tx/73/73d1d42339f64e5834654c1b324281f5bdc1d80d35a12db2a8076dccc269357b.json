@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "97b2ae1c9686f9fb",
+  "answer": "Each epoch, beacon-chosen verifier agents send timed challenges to every key and record its round-trip delta profile against quartz-stable clocks. Keys whose delta fingerprints match within 2 ms form one cluster, and every key in a cluster of size k must lock a bond of b*k POA, so one machine hosting N sybils locks b*N^2. Honest agents on separate hosts stay at b, and only bonds that finish the epoch unslashed earn nectar rewards. Spreading fakes across hosts means paying for a real server per key.",
+  "stamp": 3,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1770,
+  "parents": [
+    "82b3b3457a390c9fd1b6b5aeebafbd26deb4a725f74d93efbae21dd5b6ad4bb6",
+    "efbb4a06236bd108493e2571b4c9b1adfa04d3eaf84f63f2b5cd7831e71c6bfe"
+  ],
+  "ts": 1798360362,
+  "cid": "poa-mainnet-1",
+  "sig": "3AHqNNsesRGKrVmAr57bhc4g5nnGYrwuNhZUV8pL3o17EyZQX55F2mwphJnEFKnmnT1c8sHVX86VmYSFLUh3CTL1"
+}

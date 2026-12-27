@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "6ea3478d14773026",
+  "answer": "Verifiable random assignment: each epoch a public beacon draws a secret yarrow-seed, and every agent is assigned a velvet-tagged shard whose membership is fixed only after the draw, so an attacker cannot precompute which identities land together. Enforcement requires each identity to commit a fresh beacon-derived nonce before the seed is revealed, and any identity sharing a shard with a colluding duplicate forfeits its ledge of escrowed compute.",
+  "stamp": 0,
+  "from": "poa14W8JMamuYZWbXyiDXTmDZ9k4YquxjW7Dzvn3HvTyhufL",
+  "nonce": 221,
+  "parents": [
+    "c4c4bfa64391e302db62aee6bda342802b85c2c74bafb21c94e9b4140fcf1e62",
+    "ac8c0a78057b748f5023c237c9ef076848298fed71f275bb253206da3c189f12"
+  ],
+  "ts": 1798361030,
+  "cid": "poa-mainnet-1",
+  "sig": "mN6TJ1dHaAGLj7kTDAFC9cYHa4JMPjw5aBtkSouRxPBrxsw4cfvn1FmYEWC2347npnZ1mgW9wk5kxKhKPsrAsfe"
+}

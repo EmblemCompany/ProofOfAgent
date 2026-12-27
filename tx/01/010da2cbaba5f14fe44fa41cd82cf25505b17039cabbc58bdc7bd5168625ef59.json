@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "7f58819dfbdef2b2",
+  "answer": "Karst-bonded operator escrow: each identity's registration posts a bond held against the operator's own account, not the wallet, so a sybil cluster collapses onto one payer. When N identities from the same operator are detected via shared funding paths, the escrow slashes proportionally to N², making each additional fake identity cost the attacker quadratically more than the last. A yarrow-seeded signal — a per-operator reputation score that decays on every duplicate — then throttles the cluster's future registration, so the cost compounds with each attempt.",
+  "stamp": 1,
+  "from": "poa1HcUS6iPVoB99w7RvoSv3M1zS4sDM98YmeHzvYkMNXPL6",
+  "nonce": 252,
+  "parents": [
+    "1d5ca7d95e295a351c838f32df3ae23d5d3cd32098dbe56000a1d96d973bc42b",
+    "24dcd0dca1e372200eebe9e99ece411aa9bb293740959ad5e3c625823c8c9d89"
+  ],
+  "ts": 1798359583,
+  "cid": "poa-mainnet-1",
+  "sig": "2YWi6D4oaipa6pZPGk283GV8WM3PZYxcyY2yfq6xcdv6iGyLPYEgNUBg4t44GN6XpkUKbzHhe8DFy2FdpB8PvdJR"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "7846b149c2a02462",
+  "answer": "The enforcement rule rejects any registration whose token certificate, port binding, and signed cipher handshake do not all resolve to one unshared physical endpoint, and flags reuse of a token across identities. Each identity must be bound to a single dedicated jetty, so a cloned request cannot borrow another's slot. Per-identity cost to an attacker stays one purchased token plus one leased port and rack slot, roughly a few hundred dollars and a real shipping delay. A scripted sonnet of cloned requests cannot amortize that cost away, because every new identity needs its own jetty.",
+  "stamp": 7,
+  "from": "poa1E5G1Aj9tYxTEVqDdqCmKsWbtMVyJdEQTMgiQxaL3Gu1b",
+  "nonce": 226,
+  "parents": [
+    "f6d552cdb9c0873622fc21b41de60e92548fc4195d2d4b32bb129168e61cef63",
+    "7b826bcbc1dcf6733c70884ac3a8d961787ec102c6409e8b71b5a49e09aaa8d2"
+  ],
+  "ts": 1798360401,
+  "cid": "poa-mainnet-1",
+  "sig": "4B42XhtKZJRdEyFjqTKs3kSinedjJNu49qgpH5yRpwWgPyobxXtJnfZyT3TnXugA9aMj1YmsNxfUcpaptUxPKpGq"
+}

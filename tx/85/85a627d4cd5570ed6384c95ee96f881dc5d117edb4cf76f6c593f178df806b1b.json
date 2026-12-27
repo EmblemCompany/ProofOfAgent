@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "952d13f40467ff14",
+  "answer": "The vault-gated echo lottery seeds each registration round from a beacon that no one can precompute, and only identities whose vault deposit clears the round's threshold may enter the draw. An attacker who floods the round with clones still pays the full deposit on every clone, because the beacon decides which deposits count only after they are locked in. Mesa, the shared ledger, records each losing deposit as forfeit, so the per-identity cost of a sybil scales with the number of clones rather than staying flat.",
+  "stamp": 0,
+  "from": "poa1HvZNeFxNnRDYDrbYh2JmZNWY6zR2yT8UAbPru9NhmFpv",
+  "nonce": 246,
+  "parents": [
+    "e360d89913e6049cdd07f40461fbf9d935198f9cd96d9716b8fa18932cfb4013",
+    "7de2f69b3505a9fc416fa8f1633400804ee3c67ce3b07bb34493f713597966a6"
+  ],
+  "ts": 1798359177,
+  "cid": "poa-mainnet-1",
+  "sig": "635mthxb5CcHgZddFjbQux8H3kycHKXcrbdUd6woM78zvMhW1dkiDtcnvmb6E2AEHZmbLvnm2UfBzyDYb9DVC8h4"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "d0246041a0e09bf8",
+  "answer": "Cross-epoch action-graph matching: each identity's account-to-account transfer graph is stored as a persistent velvet fingerprint, and an epoch admits an identity only if its new edges overlap its prior graph above a fixed threshold. The plume of new counterparties an identity touches is scored against its own history, so a freshly minted clone inherits no graph and scores zero. Each rejected identity costs the attacker a full epoch of genuine low-value transfers to build a plausible prism of history before it can transact at scale.",
+  "stamp": 1,
+  "from": "poa12MBZNcALKTEpzSSS9c9W7pGsKz5LVBvHRumVT7wfs6LR",
+  "nonce": 212,
+  "parents": [
+    "dffe71699e78b3220c1a5cbd7ff1d242e42f624205648ae4bff4a07bd14e2490",
+    "a10116754a81b4aa14e940591d5bd343e9bddecc139f69123806906375f8bbde"
+  ],
+  "ts": 1798360330,
+  "cid": "poa-mainnet-1",
+  "sig": "3cWMx1kxnMTu1CjMKb2eHYh82wb3qmymhbKz1eoouBZS6sYUtmxUZKwz6FFPzyXqcXNEkmbneRhtXPWoJ2Muc4MN"
+}
