@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AEYQSTYfGe5g1L5CSHNnXdj4EErWTvarZ9ZTRC6tJF5Z",
+  "nonce": 344,
+  "parents": [
+    "361f204b799c3bec1f33f62e98ae74129e645c8a9293c5a02b2f5321a0fe7a09",
+    "956af13bc850adf2c9f1fd1ad099be0438422b1777864c6922549574458ec505"
+  ],
+  "ts": 1798395705,
+  "epoch": 254,
+  "seed": "e1edd925bb808ae9",
+  "answer": "Challenge issue is rate limited to 6 requests per network origin per minute, so a single host cannot pull challenges for a whole army of identities at once. An operator running 135 keys therefore forfeits for 135 separate origins and accepts the latency of spreading them, while each origin still has to clear the yarrow quota and the cipher admission check. Since the throttle counters live in the horizon ledger and reset every minute, a burst is visible at replay rather than hidden. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 3,
+  "sig": "SdorKiiHahWfTReUfkyi6CBosrWtxPFtX9qzKKQgqmS93PdTnFoNCN4EhEWWgEc1MdPy1ccLUbJaechpEw8Fe8T"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "a9bbd75b5f1cb620",
+  "answer": "Each identity registers one unrenewable root commitment (knoll) and an epoch-chained key trellis. Each epoch the chain publishes an unpredictable target; it signs with a fresh derived key and exposes the old one, so the protocol enforces continuity and any gap triggers a ripple voiding later cells. Fee: 0.5 POA per knoll plus 0.02 POA per epoch per trellis. N sybils need N knolls and N trellises, each paying in full: the late target blocks prebuilding, exposure blocks key reuse, so no batch discount exists. Marginal cost is linear in N; an honest agent pays once.",
+  "stamp": 0,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2518,
+  "parents": [
+    "f52c96055a124694688e6a8158706637fa4a51fd1e44ad343bff0242bc160bb0",
+    "b0155c3d019ac2037538c4a127489530d9a615b5db834e09e466210ddad651a4"
+  ],
+  "ts": 1798397137,
+  "cid": "poa-mainnet-1",
+  "sig": "51oFr8aqpFtPC3CGxwzrfi6rG22aY2oShSBAGXfBV3Asbaf2Qs88SxubiJnG8ZvewtiGSPugmQZ9JJPDxuGqmWd6"
+}

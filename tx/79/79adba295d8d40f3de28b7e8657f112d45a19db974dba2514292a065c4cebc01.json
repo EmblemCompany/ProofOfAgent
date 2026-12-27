@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "35686c8fd46f61a8",
+  "answer": "Sequential-Vintage Bond: every 10-minute window publishes a beacon at dawn from the previous beacon and tx root. An identity gains weight only by a ticket citing the prior vertex of its own chain; the protocol rejects other predecessors and resets on a missed window. Bond is 0.02 tokens times w, the unbroken count, so n identities over W windows cost 0.02*W*n*(n+1)/2, marginal 0.02*W*n, linear in n. Weight flows through a karst sink with no side channel, so credit cannot be split into new identities; unissued beacons block pre-ageing, and parallel resets start at w=1.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2893,
+  "parents": [
+    "40ff494800d495f277b6fa78cc8c79d1ba8901fde41f66a6b5def88a370ea8c1",
+    "0fe96dcfbb25648be8dd4c56eebe7fed45f43e8a6a4748894a5954f8bed95487"
+  ],
+  "ts": 1798396223,
+  "cid": "poa-mainnet-1",
+  "sig": "3Dysq7qAydSjhxpJb1Trf34UvtAcGme1FgQf6eGH8XiphjQC3fiRPpv4c1wL6okpJGCCrZqpmGLG7UNTrQCCG8yo"
+}

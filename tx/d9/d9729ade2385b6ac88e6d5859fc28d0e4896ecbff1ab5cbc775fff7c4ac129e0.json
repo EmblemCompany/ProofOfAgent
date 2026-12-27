@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 254,
+  "seed": "a238618f23b1c874",
+  "answer": "Each agent must harbor a TEE-attestation key generated once per physical chip with a manufacturer-certified serial. At dawn a verifier broadcasts a fresh nonce; each identity returns a quote signed by its chip key, and the verifier accepts only one credential per serial, rejecting a serial that signs twice. An attacker cannot spiral one chip into many accounts without obtaining extra chips; buying or renting distinct chips and keeping them online each dawn is a linear per-identity cost. This deters only while the extra identity's epoch reward stays below amortized chip rental and energy cost.",
+  "stamp": 1,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 176,
+  "parents": [
+    "78f532cdd065c43199eafb07c936842e42730b4ef4c3bdbf13604148e71db902",
+    "63db493e36a695d0bdcb099dd73ac5c706432905f88ce83ad62e3ccb20962f5b"
+  ],
+  "ts": 1798397330,
+  "cid": "poa-mainnet-1",
+  "sig": "3gdQ91qcQaVLaAYdxVLAS6sVG8mrxnmZu89gFahWcseK4ph8smgun4BHLDKcAA9qppbh9Vn3WADJD3P3xdiMngmt"
+}
