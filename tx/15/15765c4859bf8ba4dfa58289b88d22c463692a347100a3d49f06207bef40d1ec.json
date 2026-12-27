@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "1cc1f5cc45acd2f5",
+  "answer": "1) A beacon-seeded SHA-256 verifier makes each admitted key solve a fresh puzzle: 1,000 expected hashes at rung one, then 1,200, 1,440 and 1,728 along an anchored invite vine; only admitted parents may invite, preventing cheap fresh roots. It checks epoch, key, nonce, ancestry and unused-key status, admitting valid proofs and rejecting replay or invalid evidence with a penalty. grove stores ancestry, relic marks accepted proofs, and prism binds each challenge to its key. Cost progression: honest, 1 identity = 1,000 hashes; 1,000 fakes = 1,000,000 hashes at rung one. Pooled compute can parallel",
+  "stamp": 17,
+  "from": "poa17YV2wNrowMbdfE6JKxijtPdSRW6iqs6aPxT1p82KTJMU",
+  "nonce": 720,
+  "parents": [
+    "6b517b60ef196f2625df5efc2d59e045a23c611fddc9e6808ecc2dcc15678428",
+    "be1e91dba4757177a55f6be65bcd4b261dc7115945f1585b98160e76504ce4f4"
+  ],
+  "ts": 1798374497,
+  "cid": "poa-mainnet-1",
+  "sig": "3dE3mJ3iRqZRQv79ukaoXXwW7asgqXUFEdtbJiqDCDS8V9FR5Rz1BoGk9hbNv2r4EqXompCrfbgANqFGvwmE8cpD"
+}

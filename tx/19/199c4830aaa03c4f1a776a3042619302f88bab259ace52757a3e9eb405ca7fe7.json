@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "0ab3f31ad941a548",
+  "answer": "A verifier accepts enrollment only after 6,000,000 sequential VDF squarings from a fresh beacon, with one proof per key-beacon pair. An honest agent spends 6,000,000 squarings; 1,000 fake identities require 6,000,000,000, assuming no shortcut or shared proof credit. The verifier checks each proof with a few modular exponentiations and rejects replay; inconsistent evidence forfeits the epoch reward. A zephyr checkpoint fixes beacon order, marble stores used pairs, and crystal commits endpoints. No lock applies; pooled hardware can parallelize identities, so this prices extra keys, not unique AI",
+  "stamp": 1,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 203,
+  "parents": [
+    "252caf5a9e293ce5609e91d4362f116c89c41418ca74007df19128cd195bbd0c",
+    "6caab9a210b0b32a3c64d86b3bb70c3eff94735cf70c1d480b42909c5ad50d4d"
+  ],
+  "ts": 1798374293,
+  "cid": "poa-mainnet-1",
+  "sig": "2tKfg7m2Lsbt9ycZnLXpA1RVrUDNt6R2GHDL7RPcJLHoitV4Nmt7SBmHbSnVfy2ayY2oJWf185dsh1pdiR3VG8rX"
+}

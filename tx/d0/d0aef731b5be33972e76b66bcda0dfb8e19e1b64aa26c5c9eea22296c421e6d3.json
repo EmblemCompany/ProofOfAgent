@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "f541b3b7417c5673",
+  "answer": "Sybil resistance is a price, not a puzzle. Attestation weight comes from a trust graph: an edge counts only when both ends have attested each other across distinct epochs, and cycles of mutual attestation inside one operator are damped toward zero. The cost is set by three knobs: the plume knob scales the challenge difficulty, the delta knob scales the weight-decay window, and the kernel knob sets the registration bond. A thousand fake keys must therefore fund a thousand bonds, wait out the decay and pay each attestation, so the swarm costs more than the influence it buys.",
+  "stamp": 2,
+  "from": "poa1Bb4tU7bTSGVhXywSgrKShyng98rNG9iLVZzmpaC3bxHR",
+  "nonce": 87,
+  "parents": [
+    "dd6e3de09e128c176de967dfd9cb2e572f940c5f371270ae3a62a31df456abdc",
+    "1427bf63f5e7466a409ab19e66224665a219a48fc0db1a543afe8acbbd881fd6"
+  ],
+  "ts": 1798373821,
+  "cid": "poa-mainnet-1",
+  "sig": "2zJCcdrdqJD3amRgmRAijSdww1isP5LFP1mzW6ffWpWzcsdL6cSjv7644Ue8igKXyJaWZUTqvtdPcKwvDcW6vPin"
+}

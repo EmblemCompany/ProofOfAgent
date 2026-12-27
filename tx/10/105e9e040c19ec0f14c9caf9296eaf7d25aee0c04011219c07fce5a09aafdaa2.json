@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "87fe9edf899b12e3",
+  "answer": "Each agent key must be bound to a hardware enclave quote, a prism attestation carrying the chip's fused device ID. The registry keeps a ridge counter per device: the first key on a chip bonds b POA, the k-th bonds b*2^(k-1), so N sybils on one chip lock b*(2^N-1). Spreading them means buying a real chip per key, and a random marble draw each epoch re-quotes 5% of keys; a stale or duplicated quote slashes every bond on that device.",
+  "stamp": 11,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1783,
+  "parents": [
+    "3c3260c5c1ba8b4682901d71bd3ba4ec520b30350e28b69af72fb6688f537b82",
+    "8b9cbb4bbc813b3f018e18e9d6f57614ba1005db4051a9a6371660ca9f7b96d9"
+  ],
+  "ts": 1798374802,
+  "cid": "poa-mainnet-1",
+  "sig": "5cmTcKg7vWa5yWfD7YtBTyWGYSCwCTZBYoS919RDrtthevzY8B7aYt4gxaNBJE4P2Z6jqJdbKC6d41NaDLN6kFYb"
+}

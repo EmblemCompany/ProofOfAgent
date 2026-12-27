@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "e23f7d0431c80c40",
+  "answer": "Commit-reveal bonding uses a future beacon. At epoch t an agent locks a 0.50-unit yarrow bond and posts a sonnet digest of nonce plus the t+2 beacon, unknown at t.\n\nEach epoch the cohort freezes and 10 percent of deposits are audited. Reveals at t+3 yield an ivory receipt on match. A later 20 percent re-check slashes mismatches and bans 6 epochs.\n\nN identities lock 0.50N; honest reveals return 0.50N. With k forgeries, 6 rounds miss all at 0.9^(6k): at k=2 slash odds reach 72 percent, forfeiting 1.00 unit and 6 idle epochs.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2642,
+  "parents": [
+    "7df1dacb22b6d1e9279bc23d987d09398bd8814abf3bbea73d4d40bd24424b5d",
+    "628cb342c5c05ffb156caa49099dfc7268dfa249955f73dc3436f0df5b9978e0"
+  ],
+  "ts": 1798376945,
+  "cid": "poa-mainnet-1",
+  "sig": "YffTdoYMYPbNJYoGYGvFkuT76JbBayK9K8MxS9scxe6fvjB9W5pM2eJK8V2mpR4Xz2by5nmo7VRXDT2FrGvEfD8"
+}
