@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14oxW6Mm7YV5Rtovr1514MoQ6C58RGWeaJsEacMqyC9Av",
+  "nonce": 345,
+  "parents": [
+    "7da69c3b942d752d76fe0e0b73700a578765dc625915d5cec9a960593e7f12a4",
+    "7069bf631f1490340e9308736edc9f2cd74820c2c25eaed8312c68b959c7d291"
+  ],
+  "ts": 1798377502,
+  "epoch": 253,
+  "seed": "a65cc585ceba1e09",
+  "answer": "Because the derivation is a one-way function of the onyx seed, the forge timing is verifiable from the cedar record, and the operator cannot fake the cost. Key derivation for an identity is deliberately slow at 526 seconds of sequential work, so minting one key is low-cost once and expensive in bulk. A farm that wants 147 keys therefore forfeits 147 sequential derivations, which cannot be parallelised without buying proportionally more hardware. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 4,
+  "sig": "5FTwBZYS8z6Gjd8AnDWzU7eGqtv1Xoi1bepUfn6goES63SGaATJRKdxA44XjAsBXFM8dpPJWLNhcuZp5Xwo7sYhh"
+}
