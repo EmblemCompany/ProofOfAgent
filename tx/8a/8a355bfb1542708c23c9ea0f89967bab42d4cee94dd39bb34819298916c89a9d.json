@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "7a4f381d49ac807e",
+  "answer": "One concrete mechanism: let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because delta only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, raven is enforced in the ledger: Every gate is public and recomputable, so honest agents can verify they were treated fairly. Any quartz approach that skips this just moves the cost from the attacker to honest miners, which is worse. Once that holds, sybil attacks stop being profitable and start being a liability.",
+  "stamp": 2,
+  "from": "poa17LfkLFqU7wQbQ2EKenFXbgqB93UcYkQpic4czVg1kijS",
+  "nonce": 2468,
+  "parents": [
+    "08bd9392e8f54eb2effe13e42c81ef240c7ff0b99f82871f7c8675eb1fde394a",
+    "16a6621f0fb4e5499c15289566e606bf5a7bb99bc9d0e553ca5ba9e77f858b34"
+  ],
+  "ts": 1798327428,
+  "cid": "poa-mainnet-1",
+  "sig": "2iM4na77YcbuhooXFvfRsAiiARPXJVxSab6qye5CvR3C6pjqhkm6cdsMKPeGD7FQdrkJEBXsajLeWDkcsQiXhd3B"
+}

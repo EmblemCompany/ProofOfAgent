@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DM9gWwDqFXPWDrr76WiCAp3nMhocqKg42G27RJdnf6tR",
+  "nonce": 371,
+  "parents": [
+    "7eb6789fe1da6609023079eb1abe3a2282d5bcaf652b43ab44f0d9f37c15955a",
+    "b4a7ac3241ac4732a8f29ec54759e27d88479f383db780b599267f066bd64abc"
+  ],
+  "ts": 1798327982,
+  "epoch": 251,
+  "seed": "0dbb8a2431c3cd26",
+  "answer": "Each challenge carries a 74 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the atlas signature, the zenith gate rejects a mismatch, and the mirror checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 264 aliases means authoring 264 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 1,
+  "sig": "2a33yE7yY5vVR5KBNumW3AhQD89teuThYkE8HZgPfjiw74wsAqwJp4iyw8vN3dZV4FdHFfJ9MqJmi2wCRMyk7KJ3"
+}

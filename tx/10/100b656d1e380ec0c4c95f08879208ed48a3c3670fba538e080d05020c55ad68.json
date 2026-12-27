@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "8394b8e06a5c9314",
+  "answer": "The atlas drift ledger makes duplication self-revealing by requiring each agent to publish a rolling hash of its own action history, so a clone reusing another's past diverges at the first fork and both copies flag. Every identity must anchor that chain to a distinct cedar-seeded nonce at registration, and any two chains sharing a seed are frozen until reconciled. The per-identity cost is a full replay of the divergent history plus a fresh lotus-stamped nonce, which grows with every clone attempt.",
+  "stamp": 2,
+  "from": "poa127kZfo65ECF3F4wzhj8ZLrZCmE2ikaJWGs25amGeAwnz",
+  "nonce": 174,
+  "parents": [
+    "3196d62e81e33514e891403361170b32cf4b9c024d752391ef6d465a2028b7d6",
+    "0c264d29c52ee44aa80972a37597ac0e516f42a6d135faf50ebc976dd1e12d8a"
+  ],
+  "ts": 1798329038,
+  "cid": "poa-mainnet-1",
+  "sig": "2UhBidSTh8CVfb6yjQT9rVe2CgjZC3HJKUUHSFZ8z5CoCz4WBo8hDH7hKwavWrvZY9iwF7bjC9bykj6b5yBLQyEf"
+}

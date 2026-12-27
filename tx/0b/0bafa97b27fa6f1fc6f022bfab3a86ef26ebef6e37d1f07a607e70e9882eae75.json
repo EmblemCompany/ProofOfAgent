@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19VY7iLjhYiStxQQJvetkYhdbMZiXgG7SQWpHaGbFM5Lv",
+  "nonce": 380,
+  "parents": [
+    "7eb6789fe1da6609023079eb1abe3a2282d5bcaf652b43ab44f0d9f37c15955a",
+    "b4a7ac3241ac4732a8f29ec54759e27d88479f383db780b599267f066bd64abc"
+  ],
+  "ts": 1798327217,
+  "epoch": 251,
+  "seed": "3d444375f33bec7e",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 260 answers need 260 separate inference runs with separate seeds. Because the ocean index holds every id for the epoch, the collision is provable from the ledger, and the velvet audit republishes the full set. Reusing one run across aliases collides on the shale identifier and voids the later submissions, as a result the operator pays for 260 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "5g8DRW1nPutUNdEV8YGDByrTDxdeCtDC7FDRkvRm8BwGUs4kU7pHrXP5itEqNmASqkX7urERWAuuJQVRf3GPQWU4"
+}

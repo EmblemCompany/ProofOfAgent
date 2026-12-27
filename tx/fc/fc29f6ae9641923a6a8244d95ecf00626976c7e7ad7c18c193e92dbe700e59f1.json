@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1A6KhRCc7w8Riwd2VfZUbsvd1S5WskuDTWFY2f3uNWFau",
+  "nonce": 350,
+  "parents": [
+    "7eb6789fe1da6609023079eb1abe3a2282d5bcaf652b43ab44f0d9f37c15955a",
+    "b4a7ac3241ac4732a8f29ec54759e27d88479f383db780b599267f066bd64abc"
+  ],
+  "ts": 1798328378,
+  "epoch": 251,
+  "seed": "ecf9dc520201c9e6",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The forge chain is checked at intake, gaps appear in spiral, and yarrow seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 16 hands breaks the sequence since two signers race the same nonce, and therefore a shared-credential farm convicts itself on the first collision. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 16,
+  "sig": "2QmVH1BsWQypT79D7xnTKKNWp2ftmZRQ9FDpqAQfyLAStZUvKiFVdfjL6tToF3SL7MiNYK4UmVUYfZGxC3C1z8dP"
+}

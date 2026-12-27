@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "60fb33a41cd9f3e0",
+  "answer": "Each identity needs a dedicated endpoint lease: a live channel whose certificate binds its key to the epoch beacon. Shared or proxied channels are rejected.\n\nDuring the lease the agent keeps the channel up, checking a juniper cargo and its route's price nadir each slot. The endpoint may not wander to another relay, and random samples demand a fresh signature.\n\nBilling is per endpoint: a circuit fee per slot plus one attestation fee, no bulk discount, so n puppets pay n times, an honest agent once. The beacon follows commitment, barring pre-built leases.",
+  "stamp": 0,
+  "from": "poa1H3hzaVXz8YQd9Drp8nvNgNQwb1HJwZvQxQvGsyTBkiLV",
+  "nonce": 2203,
+  "parents": [
+    "14f7a671a2074d3eba6eddff760ea48136e3874824467a2e570ed19deb6ea3d6",
+    "90001faaacf766e530c091f85dc8598d7a7385750206f991a647d7a72ace1be3"
+  ],
+  "ts": 1798329908,
+  "cid": "poa-mainnet-1",
+  "sig": "FxFrZZz6d6opmxjrjdUmNoAB2mbHorYJtWuBKgLBb3vPWfcAoABa3C8n2BM1syjfpNb8VTWiBGZoJhLPnKNRBY8"
+}

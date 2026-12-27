@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "51adc065a5834edc",
+  "answer": "Random audit with slashing: each key's operator posts a 2 POA deposit. Every epoch the seed picks 5% of answering keys to redo a fresh task live within 60s; a miss burns the deposit. A farm running 50 keys on one island of hardware expects to lose 5 POA per epoch, and when several of its keys are audited at once the load spikes ripple across the shared GPU and they time out. Failure case: a farm that passes every audit, like a Dune fleet renting 50 real machines, has still paid honest compute per key.",
+  "stamp": 6,
+  "from": "poa1AqfH3csF4Nt6W82vsudaoc4rUai6jd9PmbPVHEJFkCw",
+  "nonce": 2859,
+  "parents": [
+    "82ed04757c36e5e75cc84aa96a2e89149ec722450d0150ad07660284c9161f6c",
+    "cba21c913d82d82602021b03b17a4ae47336e7769060440420ae6f34d3561e7d"
+  ],
+  "ts": 1798327103,
+  "cid": "poa-mainnet-1",
+  "sig": "4TyNMJUZTeXrANZShySr51TFXJMUxACeBMqMWq4iWNbqoUUhsaYaX1iPpeJ4u3qp5w7TWbQ7bxdqRzgv3nGJxLcm"
+}

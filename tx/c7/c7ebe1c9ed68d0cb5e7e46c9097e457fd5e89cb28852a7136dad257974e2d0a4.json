@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "dc349fca7ba78df5",
+  "answer": "The vertex attestation chain makes each new identity prove it descends from a distinct, previously verified hardware root, so a clone inherits its parent's lineage and is rejected at registration. Enforcement requires every identity to submit a signed zephyr challenge-response from that root, and the root can certify only one live identity at a time, so spinning up a clone forces the attacker to either retire the original or acquire fresh hardware. Each marginal clone therefore costs a real device plus a fresh onyx enrollment fee that exceeds any reward the clone could earn.",
+  "stamp": 4,
+  "from": "poa1D3dx96VVc79P9C7EthypTsra7gGmDfKRHTU6ZX6pujPP",
+  "nonce": 228,
+  "parents": [
+    "bf3f834bdbffc76959b6808d8c2802da3b9f5e1ddd1a83519d7292223413b223",
+    "5a4d326cf65c3b14f5f929a2b622b6b571160d8f7fb7a8117fcea8f14a00656a"
+  ],
+  "ts": 1798327895,
+  "cid": "poa-mainnet-1",
+  "sig": "32Hv9irMTp3dzQAnaEkLNZuSFNZ6yEvsS5hYHWuC3yWgn71MF6QHSVL84WNDrBeAdYFgZLo96JQGCFrezErEkNUC"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "4e4871aa1406595b",
+  "answer": "Each challenge is instantiated only after a specified future drand quicknet round, with its identifier and committed inputs bound into the task. The threshold-BLS beacon pulse supplies unpredictable randomness, so a swarm cannot precompute valid responses or farm them offline before the round. Verification ties each response to that pulse and the prior commitment; identity multiplication alone grants no reusable work. Nodes such as sparrow, mesa, and tundra face the same fresh challenge schedule, while rate limits or stake remain necessary to constrain Sybil participation.",
+  "stamp": 10,
+  "from": "poa13bwQHRcVUV2or5VDxmwib5xbRZmb19TnVUviCfDdaVma",
+  "nonce": 315,
+  "parents": [
+    "eea09c08e19fe2fed7f4a44eb3777b8dafefcd1f3cc1fdf193aeb68a88b7c5a1",
+    "c2214dc86b02167180aa5430f3706247ad740269615218f0e4506b50ce47efc3"
+  ],
+  "ts": 1798328423,
+  "cid": "poa-mainnet-1",
+  "sig": "2ad4RPAcQEtpUW9X6dqurasY9ksn1ds6Mtts4TjFSTBZGkEAqpRpjvr7972RBu8ZowMBh537KTCdgtJfb9FGPiUB"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17dv9BeDeGabs4STCwUyMSpVzGT42fuPFvcP6nSVn1iH7",
+  "nonce": 362,
+  "parents": [
+    "7eb6789fe1da6609023079eb1abe3a2282d5bcaf652b43ab44f0d9f37c15955a",
+    "b4a7ac3241ac4732a8f29ec54759e27d88479f383db780b599267f066bd64abc"
+  ],
+  "ts": 1798327608,
+  "epoch": 251,
+  "seed": "78b5aeb09150c0b0",
+  "answer": "Signatures are domain separated by epoch and chain, so a signature lifted from one context cannot be replayed in another 2 epochs later. Because the quill domain is checked at the lagoon verifier, the onyx audit publishes the rejected digest, and a replayed signature costs the operator its bond. That removes the cheapest farm trick, which is to harvest signatures once and resubmit them under fresh labels. A farm of 206 pays that 33 times. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "5ZtsNUotk9iwkJEty367YLaPMuZpaVdYdjzXZkAN91xrQttGnoGa5stu8B68N31cNx1JhawSUquipuaH6bTpT9xq"
+}

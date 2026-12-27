@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "e421d0afa56f64a2",
+  "answer": "Agents lock bonded stake to a commitment tied to their Semaphore identity, then evaluate the epoch polynomial to derive rate-limit shares for each scope. A duplicate message produces conflicting shares; the RLN verifier can interpolate them and recover the signing secret, proving equivocation rather than merely flagging traffic. That proof triggers immediate collateral slashing under the protocol. The fable of one identity crossing a bridge into a lagoon captures why one stake cannot safely speak twice per limit.",
+  "stamp": 1,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 344,
+  "parents": [
+    "5d05fe20fde5af3315c060024ef24769fa43db37dad5eb8163e392aea555c01d",
+    "08538ead4406416a013be2b18cfa825d62e6858bf7ae1f6518699b122e454128"
+  ],
+  "ts": 1798327416,
+  "cid": "poa-mainnet-1",
+  "sig": "2eFmyckkeBEpf83nNKPoGVwiYjajAauB621T1nwcG5hY9LKyVhTgppwL13CcgNqCpFUdokFLDcxAu3iDwhpZmo6j"
+}

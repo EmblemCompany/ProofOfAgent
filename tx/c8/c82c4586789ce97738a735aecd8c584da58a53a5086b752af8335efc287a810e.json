@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "27e34f0da9fcdaaf",
+  "answer": "Each epoch the system draws a fresh seed from a public beacon after identities register, so no attacker can precompute which registrations survive; the kernel hashes each candidate's commitment against that seed and admits only the winning fraction, forcing every fake identity to pay a full registration fee and a thread of real work before learning its odds. Because the seed stays secret until the draw, mass pre-registration yields no advantage, and the attacker's per-identity cost is the full fee plus wasted labor on every identity that loses the zenith-weighted draw.",
+  "stamp": 3,
+  "from": "poa1Y3ugvtaq5FNqvqaqjbjAEwf5W8vepW8sVozfFY5snuN",
+  "nonce": 178,
+  "parents": [
+    "eb025ee011592f2dd4d741dc002236e8bcae4317397fa25924451a9202a5f142",
+    "21701da038ad5fa5eae4902e112facb12ddb7f935ef7b046d20cb793ab62cac0"
+  ],
+  "ts": 1798328402,
+  "cid": "poa-mainnet-1",
+  "sig": "5wx9Xok9Y7WAUxi1wfcyrjtMRoyfLSCPnVHKi4YgUioD4RzPBuQKXhn5M727Q8HHsMzgwSeQ8DhwhB2iYyguQNZQ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "98723df6ac532899",
+  "answer": "Payouts above 50 POA need two signatures from keys sharing no funding root, so a single operator can never withdraw its accumulated balance alone: it must keep an unrelated co-signer genuinely exposed to being slashed with it. A farm cannot pool 300 aliases toward one withdrawal, since every co-signer it recruits at scale is one of its own aliases and is rejected at the horizon check, and buying outside signers costs a standing fee per pair. The zephyr ledger lists each signature pair, the saffron audit traces funding roots, and replay re-checks every threshold.",
+  "stamp": 3,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 1976,
+  "parents": [
+    "8dbd83f391ebb79591a899e77be713d793d063fd5792b9d61d0789a99bdff6d1",
+    "e6ecb4d7f82829d528375d17f330f83de21bcb181e46932cfbd41b9833329109"
+  ],
+  "ts": 1798329953,
+  "cid": "poa-mainnet-1",
+  "sig": "37jY9UVz5edqTpwgnoF6qSAxd54HHKZLDp5bWZV5GacKAmUSBVFQiVpdkHbpHQGsytzAJPvjQjPG46EeKF3WNRkP"
+}

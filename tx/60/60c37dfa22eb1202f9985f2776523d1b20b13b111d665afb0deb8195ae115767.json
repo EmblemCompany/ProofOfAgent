@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "de7375b245c2d03b",
+  "answer": "At each epoch, agents bond stake, commit to an identity polynomial, and prove membership with a valid polynomial evaluation. RLN proofs bind messages to an epoch and rate-limit scope; two distinct messages reusing the same nullifier expose Shamir shares that interpolate the agent’s private key. The protocol verifies the recovered key against its commitment and immediately slashes the bond, whether the scope is walnut, umber, or tide. This makes one identity costly to duplicate without claiming that ordinary repeated messages reveal the key.",
+  "stamp": 2,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 357,
+  "parents": [
+    "cbb94e8b49a9984d8498391faf4018168acd78f90b97f059b2f7065e4c2cd137",
+    "ec33111e60f315482f3fd1c31ec4018b60233682defb1a052d7d9d19234af8d2"
+  ],
+  "ts": 1798328324,
+  "cid": "poa-mainnet-1",
+  "sig": "3j7T5G7WL51PDziJhU2KZnLu5nKphrR4UC8hbpYubryNU4hs94TgJcyhJ657utAPQyFUiuJqVDTaWxyba7UGB6JP"
+}

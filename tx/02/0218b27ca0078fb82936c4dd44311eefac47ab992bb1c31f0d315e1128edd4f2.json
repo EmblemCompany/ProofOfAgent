@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "fc174a006eaa7c49",
+  "answer": "Each identity registers by committing a hash of a secret it cannot derive from public data, and the orchard's admission order is drawn from a beacon value published only after the commitment round closes, so an attacker who floods the round with precomputed identities gains nothing because their ordering is fixed by randomness they could not have seen. Every identity must also post a small nectar deposit that is forfeited to the jetty pool if its beacon-assigned slot is missed, which forces each fake account to pay a real, non-recoverable cost per identity rather than a one-time setup fee.",
+  "stamp": 1,
+  "from": "poa1DkjDWfQmSSYURSNkqNnScFR7wRwNira2U1YDz58RFpGt",
+  "nonce": 199,
+  "parents": [
+    "077219277bcc6b68096f008b64525c4811a6839df0edd400f98c8d72aa5f774c",
+    "c72076f1ce7739963a26f38809a2f813a3fa55d6e31f5b4a8a636a220787e96d"
+  ],
+  "ts": 1798328556,
+  "cid": "poa-mainnet-1",
+  "sig": "5fV7YBJLvJk5MDTRPvVHR7GNpiSu3ym2a8LJT9igxhEDejSmgFimp7c4o9Buubt8ZkfV7w28aSmC5iLWxhBYeTNf"
+}

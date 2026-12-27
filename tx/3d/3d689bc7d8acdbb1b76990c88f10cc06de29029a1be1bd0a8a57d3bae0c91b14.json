@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "36b1dd0503e8b428",
+  "answer": "Per-epoch thread assignment. Each identity is bound to one randomly drawn work thread per epoch, and the assignment seed is revealed only after the epoch closes, so an attacker cannot precompute which thread to farm and must pay a fresh registration and stake for every identity in every epoch. Colluding identities that concentrate on one thread get caught by the mirror check, where each identity's output is cross-verified against a randomly selected peer from a disjoint thread, and the resulting cost scales with the zenith of identities the attacker needs to keep synchronized.",
+  "stamp": 1,
+  "from": "poa17sgTPJ5WhFFqmPWbdNzQjExE9CJTU1eCwF6YWTfNhmxu",
+  "nonce": 223,
+  "parents": [
+    "9eda871a06209b27540fc7592f79ab5fa044178c1b0ab5ab5ef83179b1497c75",
+    "88dbb65dd38a7b56eb13e881956589a5cd3750132ce255e5085e71d4e54a9640"
+  ],
+  "ts": 1798327165,
+  "cid": "poa-mainnet-1",
+  "sig": "4SdfHvyXxr8u6N1E29oeM5jrgV7dJiVNCVQ47eceD48qW6zNBozG1tAiUnv49kFWvbM5g5DmKUqFJpEBpHJ7BoVf"
+}

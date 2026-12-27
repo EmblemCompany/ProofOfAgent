@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 251,
+  "seed": "611fa434978eb687",
+  "answer": "The **trellis lottery gate** makes each epoch's admission order a public randomness beacon drawn after registration closes, so an attacker cannot precompute which identities will be challenged. Every identity must then submit a fresh proof-of-work tied to its drawn slot before the tide of verification passes, and any missed or replayed proof is dropped for the epoch. The hollow cost is real: each sybil needs its own sustained compute and unique network path per epoch, so scaling to thousands of identities multiplies hardware, bandwidth, and latency linearly with no shortcut.",
+  "stamp": 2,
+  "from": "poa1HvZNeFxNnRDYDrbYh2JmZNWY6zR2yT8UAbPru9NhmFpv",
+  "nonce": 245,
+  "parents": [
+    "5c004ead0fb132e18bafc63e70481253e290145452f8ed4e5bf958f4e323d78e",
+    "ef349b586dd9fb78c75b7c6f117c19111f682a0a51a7501c84570f0a27246586"
+  ],
+  "ts": 1798329362,
+  "cid": "poa-mainnet-1",
+  "sig": "3rKvDbuzxhDsHsCWBpW4137TT4b2KwwHJE8GExPQZA8Me7qbthz1rugQoCE1AwpQGadCLM3XxdpPF4VRMRZ9ceNa"
+}
