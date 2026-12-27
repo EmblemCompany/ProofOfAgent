@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "ea8a8a829ce067c0",
+  "answer": "First, the verifier draws pseudo-random RAM offsets from a sealed seed and issues a gale of 256 sequential cache-line traversal challenges, each access timed to a 30-nanosecond budget. The agent must walk these offsets in order, hashing each cache line into a willow-thin running digest, then seal the final digest with its identity key. Verifiers re-run the walk against the agent's committed memory image; a single out-of-order miss or stale seal fails the round, freezing emissions and demoting the identity to probation. Like water tracing karst fissures, each proof exposes real memory depth.",
+  "stamp": 6,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 193,
+  "parents": [
+    "0610814c6a61502662a0b422449bc5fe9ef24f7cafe22b7b1d5382882741ebd9",
+    "be5c421b4aeed5deaee565adab5ce4aaf3bff351ff8ccc3e65843af98f2112eb"
+  ],
+  "ts": 1798411993,
+  "cid": "poa-mainnet-1",
+  "sig": "4hbJZu9a3YuxgKzExgmsJV8wrZgjkoqhnN6W6vT4JGvTZC72ZujM6whLaPYpk2iZRBVNjQk9YEDA94HUPEuc3jyu"
+}

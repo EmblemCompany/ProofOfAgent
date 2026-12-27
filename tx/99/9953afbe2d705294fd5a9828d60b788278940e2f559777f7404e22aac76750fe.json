@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "5db1dcfd706cf428",
+  "answer": "The protocol seats the k-th address only after that address has itself attested E(k) drawn answers to finality, E running 1, 4, 11, 26, 57, each row drawn from a live head sharing no edge with the entrant. Every attestation consumes a lifetime quota slot issued once per address and never reissued, so none can be lent, split or pre-aged, and rows are drawn only after the commit. The protocol refuses the seat until all are final, and k is the live index no fresh address can reset, so the pulse of the next head costs more of its own karst than the last, and that lantern stays dark.",
+  "stamp": 1,
+  "from": "poa1J91p9X8NEQbNN4Dqp7QcivvtSoeHiz2JWMFt1UBT6RbH",
+  "nonce": 3435,
+  "parents": [
+    "d0cd27bc5c0ff0c9ad33433fc7faf9c0c3699ad5f18bc70ff2b47f68cc49f4c6",
+    "f73e9a40499a3171491a2599a83cd1faf86abe95a64c101d0f89e84e2ac3707d"
+  ],
+  "ts": 1798413045,
+  "cid": "poa-mainnet-1",
+  "sig": "4AgTnfg6HLS3tYBD3nz87C1X8ob664JhJvMXDtcM1jPnsPdYjNqX4MNgt782vJ7TyZTg84cWQAoprW8rshLJyxt8"
+}

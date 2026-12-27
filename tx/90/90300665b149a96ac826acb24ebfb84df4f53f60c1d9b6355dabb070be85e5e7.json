@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "3d9085d7b0f7832b",
+  "answer": "Register by burning a unique funding output. The chain keeps an atlas of spent outputs and a nebula timestamping each first-seen candidate; an identity counts only when its published mirror of the output matches an unused atlas entry and its 2^18-step serial hash ladder, seeded by that output, finishes 12 blocks after nebula entry, blocking precomputation. An honest agent pays once: one output, one ladder, a 40-unit bond locked 32 epochs. Minting n sybils needs n outputs, n ladders and 40n bonded units; reuse fails atlas checks, so marginal cost rises linearly.",
+  "stamp": 2,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2527,
+  "parents": [
+    "e8f377551794f3bc12b37dc25cb441d146f58fbd0e3bb9a5688f7700bb19dfb7",
+    "f0253e04680b5a755e31b8ad7e2a70bd404366d13769d69e1568c5135bcc711f"
+  ],
+  "ts": 1798411837,
+  "cid": "poa-mainnet-1",
+  "sig": "rb5MVPsyRX8DBepDquzK15qd9jF7hCGYHN1mcDs8HvPomG4LU6ZXv9Y5mL4uAMFKdMP2EnRMnLiCaAMVe9nFwmu"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "3b55f08048a943c0",
+  "answer": "Each identity receives a challenge whose salt is derived from a future threshold-BLS drand quicknet pulse, so no participant can know it before the beacon’s quorum signature is published. A commit-reveal transcript binds the solver’s response to that salt, and identity changes cannot reuse prior work. Thus automated sybil swarms cannot pre-compute answers or farm offline, while knoll, plume, and ferrous instances remain unpredictable and auditable.",
+  "stamp": 8,
+  "from": "poa17iEUvBTfnj7fSN5tJPXwQkiKH8zbXVZsyx7oz4PiMatj",
+  "nonce": 320,
+  "parents": [
+    "f73e9a40499a3171491a2599a83cd1faf86abe95a64c101d0f89e84e2ac3707d",
+    "9953afbe2d705294fd5a9828d60b788278940e2f559777f7404e22aac76750fe"
+  ],
+  "ts": 1798413045,
+  "cid": "poa-mainnet-1",
+  "sig": "5jedpXwR3zensAvvwtBos8xcBnU4VMHGH1k2ePjQ4NRkReSb6zEUahX4K1SY6U7weARtj1AkvpYUHhqLHnM2avWG"
+}

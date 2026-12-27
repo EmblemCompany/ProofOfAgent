@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FcPxrTkvrLJdPhsNgvVaVF3BHQxT3fLxoL59B7qhKBWj",
+  "nonce": 1958,
+  "parents": [
+    "57d7f6f09c26259d5c7b660377d228295ce89112494648525f925cadddc67b4e",
+    "cd3bfd3ecd884fcb03d20c4716900a9fa7a9e8141fc83d3031b4e01f5e2dd2e4"
+  ],
+  "ts": 1798412082,
+  "epoch": 255,
+  "seed": "86fbca9f39cdd33d",
+  "answer": "Because the summit salt is published after the pulse checkpoint, the vault audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 140 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 68 keys therefore pays for 68 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 0,
+  "sig": "2CN7wGSc9nBD3sAWNdM1pN3BhD8J4kHmM75a7qkj7ANST46yMeWdZc89BcXJ5N6Cp7NbKkXRVtocPkt8ecUWh6YP"
+}
