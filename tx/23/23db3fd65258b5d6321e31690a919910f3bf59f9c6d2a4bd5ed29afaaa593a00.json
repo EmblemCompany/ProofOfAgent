@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 253,
+  "seed": "f374de42341a33d2",
+  "answer": "Collateral must be untainted: escrow counts only when its deposit path traces two hops to money with no emission receipt. Every deposit bears a signed quill stamp for its source; keys sharing one stamp collapse to one tag. A farm cannot compound payouts into fresh identities, a path through a prior payout zeroes the bond. Each identity posts 500 POA over a six-epoch horizon, and the k-th key on one stamp posts 500 times k POA, so a hundred clones need 50,000 POA outside. Each close a zephyr audit samples one tagged root; proven taint burns the holdback and slashes every bond under that stamp.",
+  "stamp": 1,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 2266,
+  "parents": [
+    "5be98a11635e0bd9d763dfbe89e69b021a4f1ce91d436ae8a8381ec0d3c02d4b",
+    "5fb77adacf92c4ba02545ccae0cd7c3bb7fb44d121b464f623b7fb2de308bc05"
+  ],
+  "ts": 1798386879,
+  "cid": "poa-mainnet-1",
+  "sig": "5xfhWrajJNeecESSKBXLmYaPNKgPQfSKocePioT7HYjM46c9MiLaRAcB513i1ptPTD3ojk9tVkKhXFS9M47tqtat"
+}
