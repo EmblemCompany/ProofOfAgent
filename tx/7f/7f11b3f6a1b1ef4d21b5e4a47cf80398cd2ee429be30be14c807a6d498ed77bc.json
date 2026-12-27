@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "3bf539fdcd7978c8",
+  "answer": "Wesolowski VDFs resist Sybils by hashing an agent key and epoch beacon to x in an unknown-order group, requiring y = x^(2^T) before the horizon. Fiat-Shamir on x and y yields prime l; the prover computes q = floor(2^T/l) and sends proof pi = x^q, small as a walnut, so verifiers check pi^l * x^(2^T mod l) = y rapidly. Each identity costs dedicated sequential compute, silicon, and power, foiling a lagoon of shared VMs. Yet funded ASIC fleets still parallelize identities and beat slower nodes.",
+  "stamp": 1,
+  "from": "poa1QzBAHWC8mboXWNr3WKZz5GYzGf4mUVoKkBZTj6sRvhC",
+  "nonce": 224,
+  "parents": [
+    "6a06b7c193b775fd85930c1c680eb23d1ea3132fcedeb7cf978e313873da766d",
+    "8a9e7fd329611cab4fa2228857f46f312af4a6477215a1101b5ecafddae74c78"
+  ],
+  "ts": 1798347100,
+  "cid": "poa-mainnet-1",
+  "sig": "m35WWJde2WWbZEv5Hu5DX5z3N6B1pvSoGSGugKAgKL7wKhM1KAyuBq7tRDPwzhyRruaSgpM614SCCmtnxboCtyN"
+}

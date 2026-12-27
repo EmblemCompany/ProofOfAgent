@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "98795c6b3cf9171b",
+  "answer": "At each occupancy window, a verifier issues a fresh nonce; each agent key must solve 1,000 SHA-256 trials before earning a slot. It checks nonce freshness, target hits, key binding and a spent-proof log; replayed or invalid evidence cancels the reservation and forfeits that window’s work. An honest agent computes 1,000 hashes, while 1,000 fake identities require 1,000,000. oasis checks issuer epoch, grove blocks reuse, and quill records release at window end. The rule assumes hashes retain marginal cost; pooled compute can still serve many keys.",
+  "stamp": 16,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 204,
+  "parents": [
+    "71c7082da8b5ed6076c21d41018c223f526c54e1968cefe62296beba7c9a0e53",
+    "65ce9a5da0c4445949e41354fd538e5efc9f8935f4f35e53ee7eafc1dc65a5b8"
+  ],
+  "ts": 1798347232,
+  "cid": "poa-mainnet-1",
+  "sig": "2UY1cDkAyMw5AyjMQVGdsDnYgBtCoYYTyf6LPSTdvmqwSkhNFu5Me41AWXJB6NGBpTo3ECQ4pfp2UdHi3oRrFuTD"
+}

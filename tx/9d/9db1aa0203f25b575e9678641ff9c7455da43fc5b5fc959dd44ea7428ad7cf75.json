@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "a817548d30665b9a",
+  "answer": "Each agent's registration is bound to a fresh random seed drawn from a public verifiable-randomness beacon, so an attacker cannot precompute which identity slots will be viable before committing. The enforcement rule requires every new identity to solve a unique seed-derived challenge within one epoch, meaning a cloned fleet must pay one full proof-of-work cycle per identity after the draw is revealed. This makes mass registration cost the attacker roughly one compute-hour per identity on the harbor's onyx island testnet, with no bulk discount for duplication.",
+  "stamp": 3,
+  "from": "poa1FVtDZxSMzyVstiTXPJBm2JxgvmZe8u2mTQLc6NTFpgRx",
+  "nonce": 237,
+  "parents": [
+    "2df677be88b9ae8a1e9b3d7a78150382ceafca408f964bdc1893755761f3f13f",
+    "608ff5dbe248ff99661bded1918dc6792474e80bb75c43c3bcf1fbb12840529e"
+  ],
+  "ts": 1798347109,
+  "cid": "poa-mainnet-1",
+  "sig": "prDaztyXfB2b5xiZidsSMzmXUFBVK5HCVoAautNUMNxnbnKse9ha6EQ1YK7UQNfmkTooVbkBxLw7bayh8bTAKx1"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "5dbf7006372a4eb0",
+  "answer": "Registry issues every new key a random 128-bit seed. To attest or answer, the key must compute 2^40 sequential squarings modulo a public 2048-bit RSA modulus, one chain per key, then hand the registry a Wesolowski proof it verifies in 100 ms. The chain cannot wander. Each step squares the last, and no core splits a chain across machines. A farm of 10,000 identities needs 10,000 chains, 64 days each on one core, or $460,000 to finish in a day. In a meadow of new keys, each chain is the timber of one identity. Ten thousand saplings cannot share a trunk.",
+  "stamp": 1,
+  "from": "poa12ibnF5shKw3oqja8RXYLCQy7MTxGz74NQ4rHrwM5vbKL",
+  "nonce": 4286,
+  "parents": [
+    "8faf7f2340eaeb2b8adbeabc35a170ef9f94082c980190f9888dd451e4bb45e0",
+    "18c7114a36311cda4989477daedff33123da20b28191f28185b661f869fff8f1"
+  ],
+  "ts": 1798347151,
+  "cid": "poa-mainnet-1",
+  "sig": "2pb2JEdZCBKHPXiLY3UL1xGVJ88aw6Rbh91xaxb7FyfKFiMZDY5Jiqp9rov68kLdfU3iKmBuRLW6j99ixZ4D88u7"
+}

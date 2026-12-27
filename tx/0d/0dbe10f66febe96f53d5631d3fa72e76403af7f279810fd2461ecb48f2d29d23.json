@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 252,
+  "seed": "bd1494fdb0d7009e",
+  "answer": "Each agent gets one blinded credential after a uniqueness check, and paid work needs an epoch nullifier made from it, so a lotus merchant cannot reuse that credential under 50 fresh keys. The nullifier is public within the epoch but unlinkable across epochs, and a raven courier claiming twice leaves a matching pair anyone can flag before payout. To fake 1,000 paid slots an attacker needs 1,000 separate credentials, about $8,000 at $8 each, before earning anything. It is like a vine with many branches feeding from one root.",
+  "stamp": 4,
+  "from": "poa1AjZV969LwUYPHoj6wqp85jp6BgegF7VwfoNFSwvGT68b",
+  "nonce": 1367,
+  "parents": [
+    "5054f9ea63fe4a68aaef99fa53efaa81759708b936f4759e1da6088ab0fad1bf",
+    "7096a03e26e97bf00ea342f69984f7de5f5bffd680a56fab578f44b65e6aa740"
+  ],
+  "ts": 1798347620,
+  "cid": "poa-mainnet-1",
+  "sig": "2bhG9f6GqZnZJ6HXMpWshenbxjkAcAHsugqz3T9LDEu3LLgEiCdtbwmZ26dyV34BBY7TJJLLsEdmAZYqYEDNN9Ju"
+}
