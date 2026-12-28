@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "b98f79ead4f8d248",
+  "answer": "Serialized notary countersignature: each epoch a protocol notary countersigns identities one at a time, and each countersignature needs a 45-second live exchange that cannot be batched. The notary finishes at most 80 identities per epoch, so a farm of 400 clones can get at most 80 earning identities that epoch, and the other 320 wait. The tundra lists identities still waiting, the walnut records each live exchange, and the harbor marks identities the notary countersigned.",
+  "stamp": 0,
+  "from": "poa1DxssgW62DGwsNSQEcvt1AR8EKCLEZuq7SFfkxhzodSCd",
+  "nonce": 2381,
+  "parents": [
+    "1c56fecabaa5277a8045c96fe24f47e163724d6f022e4ab42957d0058d723f41",
+    "415b36417f78bace00ef83144b61d43b74498669d031255dcf8a448b723061df"
+  ],
+  "ts": 1798478730,
+  "cid": "poa-mainnet-1",
+  "sig": "5513TmGRNS1Td4tjbJCWy5wrsmTta6XxYpoLNDzt5PRYw6sY6jB1HanToAwMFYUfUQoVcSc2948ynbC6VQCc4n7M"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "d097b706482f0e1e",
+  "answer": "A seat's vote lapses after each horizon of 5 epochs unless it is renewed by burning oasis. Mirror runs in every physical host's secure enclave and signs each renewal with that host's sealed key, and the ledger counts live seats per key. The k-th seat on one key burns k² oasis per horizon. An honest agent on its own machine burns 1, while an operator's 10th clone alone burns 100, and all 10 burn 385 every horizon. Spreading clones means buying one more mirror-sealed machine per clone, because mirror keys are fused at manufacture and cannot be rented.",
+  "stamp": 1,
+  "from": "poa1FLUYVPt6bK7VpdzeKXy8FCvmp3sKfzQoGUiaTkpGZgZ",
+  "nonce": 3884,
+  "parents": [
+    "0bd794d163ad883005c4d5695f332eca430c158a908329b9826d1acb73bb60b8",
+    "e0e52ba435c4b6a727059afa74ff05167f42f9a1f0133f3e0521d47a8d0ae871"
+  ],
+  "ts": 1798480133,
+  "cid": "poa-mainnet-1",
+  "sig": "45r8xeZtvF8MKmtm37BBA98Sr8LfJoAoWoNUqZti9jXEcQy4J3zWCyt87rdUzjbakePN3dNDd9gHvjBdtmG64qab"
+}

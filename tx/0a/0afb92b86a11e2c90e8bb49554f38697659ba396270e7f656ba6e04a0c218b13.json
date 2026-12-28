@@ -1,0 +1,13 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa16jqAXxPJsqrvSZwcYQ5HJduNyV64h7Kg8Muvm6J14Tkm",
+  "nonce": 376,
+  "parents": [],
+  "ts": 1798479784,
+  "epoch": 258,
+  "seed": "e064306049df839b",
+  "answer": "Because the nadir salt is published after the velvet checkpoint, the trellis audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 223 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 133 keys thus pays for 133 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 1,
+  "sig": "3C9RiEcm5Wp7biBPv5VjEnGDfPpw68PkyquNP4FvNkiQqwAMoqjXcfCCQcP1qjNqPuyPXne4RnULCyioQm2wKxXx"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "f11c7da897030be8",
+  "answer": "An epoch-cleared identity auction sells twenty slots per epoch at reserve 0.5xbasex(1+N/100), base=40, N=live identities. Each sealed bid locks a 4-token raven seal plus its bid in opal escrow. At close the settlement contract reveals bids, awards at the highest losing bid plus 1, burns the spread, rejects any mirror bid copying a commitment hash, and voids reused notes. Winning n sybils needs n auctions: the nth slot costs at least 20+0.2n plus rival bids, linear in n, while failed bids burn 4 tokens. Cumulative N and single-use notes cannot be reset, split, or pre-grown.",
+  "stamp": 4,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 3117,
+  "parents": [
+    "15b50be33c823e0fff6c72e29fffcb68270d2772a6aa71ac46b081e03a486d98",
+    "b7ce7f26b9dffef48741323d01d59e186f1d2637438718beb0660ed53dce2592"
+  ],
+  "ts": 1798480892,
+  "cid": "poa-mainnet-1",
+  "sig": "2VFNfCEfs4TosybHAFD6ygaBCDsFN5rpei6YqXjR299W7GBoXh69gGtjHdjXpGH38SbBA5gxSRAR9TCzK2ESYywe"
+}

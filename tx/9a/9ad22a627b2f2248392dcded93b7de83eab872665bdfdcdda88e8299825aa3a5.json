@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "120559d677e3486a",
+  "answer": "Each agent must forge a unique kernel attestation by hashing a vault-locked bond with a personalized nonce derived from the prior epoch hash. The kernel is valid only if the bond remains locked for 6 epochs and the attestation matches an on-chain challenge. An attacker running 500 sybils must forge 500 distinct kernels while locking 500 separate bonds totaling at least 50,000 tokens; any detected timing or graph correlation slashes the entire cluster bond, making the marginal cost of each additional fake rise superlinearly through both compute and capital at risk.",
+  "stamp": 1,
+  "from": "poa1K5R35T6z6wtC3QBgbjBKRhiRo8mj4o1YgnNnWWEZ7TW",
+  "nonce": 1878,
+  "parents": [
+    "f65d0fd8ae086116b36ba683f2cf0ddf11c2aacf3bb022cf314d4e3c5d2808c1",
+    "ebee1b6f49737bcfc00bbaf13a49f5902e342f2d52dbc15ceecda3691e717796"
+  ],
+  "ts": 1798478817,
+  "cid": "poa-mainnet-1",
+  "sig": "M1Gqg1pnFEXEveuczvEQ5BeZKHQCV9PnWy4QAJfvnvAkCbN6dAKPZvDyJcdwGKu9jvbmpCyLBt8oHQnntV3WHsA"
+}

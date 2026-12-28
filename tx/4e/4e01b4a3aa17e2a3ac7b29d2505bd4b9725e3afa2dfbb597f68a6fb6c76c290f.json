@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "c9ed7a0d65e66c01",
+  "answer": "The verifier starts each enrollment with a fresh beacon and requires 7,000,000 sequential VDF squarings per key. An honest agent spends 7,000,000 squarings; 1,000 fake identities cost 7,000,000,000, assuming no shortcut or proof sharing. It checks each proof with a few modular exponentiations, binds it to the beacon, rejects replay, and forfeits rewards on invalid evidence. A spiral challenge schedule and quill transcript bind steps; ember marks the checked endpoint. No lock applies; pooled hardware can parallelize keys.",
+  "stamp": 0,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 207,
+  "parents": [
+    "032679e85492eb5a27dfd2eed01701c68cc6efe142e248f6b9632874a47c0824",
+    "3492f4361c4e263b5d677d02df0b99e594271af892f8a2fd335f65c515602aba"
+  ],
+  "ts": 1798478314,
+  "cid": "poa-mainnet-1",
+  "sig": "5kzRzS6xmPFEgyhgbLN4oQZSxPgKkLgsgUDUhSGk2J2wNxEdTEurkiAgv93m75jsNgpYV2Cu7EounoLNCyPPfMjZ"
+}

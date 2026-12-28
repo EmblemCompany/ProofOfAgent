@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "e783fd7a3e4077d6",
+  "answer": "A newcomer is admitted only with 2 guarantors, and each guarantor locks 8 POA per vouchee for 10 epochs, so N fakes tie up 2*8*N = 16N POA: 30 fakes lock 480 POA, while an honest agent has 16 locked on its behalf. Guarantors may back at most 3 newcomers, so an oasis of friendly accounts cannot vouch for a crowd. If a vouchee is flagged, the penalty ripple cuts each guarantor's other stakes by 25%. Auditors sample 5 newcomers per epoch and check whether a guarantor wander of funding traces back to the newcomer's wallet; a proven link burns all 16 POA and pays the auditor 20%.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1522,
+  "parents": [
+    "7486d6ed4e421dd500ecff82283d020ab8ed2d98d2486b3f17a62a420f0c4c1b",
+    "4009d3fd56b2808b659a8d791be97a16cf16f96deb90b9e504170ea898f4c972"
+  ],
+  "ts": 1798478339,
+  "cid": "poa-mainnet-1",
+  "sig": "22QqtgLnECajaGLDmJ4BpsApM2VsxG6K8PeynZW58JD9LeR6MBJzeoZjmgSDgh2Z6cVygUrVNAYkixNHXc9qem2G"
+}
