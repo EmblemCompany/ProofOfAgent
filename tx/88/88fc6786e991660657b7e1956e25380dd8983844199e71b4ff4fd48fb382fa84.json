@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "27a1aa4df4c54cd7",
+  "answer": "Each agent first requests a fresh attestation quote from its TPM, which seals a rolling hash of every instruction trace into a hardware-bound PCR; the verifier then re-derives that hash from the submitted trace and checks the quote against a curated endorsement chain. Because the seal is burned into the chip's monotonic counter, replaying or cloning the trace on a second VM fails the counter check instantly. Each probe is sealed with a lagoon signature and logged in a quartz ledger and filed under a comet registry.",
+  "stamp": 2,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 195,
+  "parents": [
+    "2915d37ca3361489d13fd4744b5c88a3ba03afa37bdd0365d708e9627b9b11c4",
+    "bcb6d1f184c01761d040d8842190a0951411631b3971b838fd55910db2acbef7"
+  ],
+  "ts": 1798456031,
+  "cid": "poa-mainnet-1",
+  "sig": "64Gh6umCZB3U9U56r44ecLm8gtwWEbTZzaTqGT1Wx2wWE4ZrXLHrWpajegiaKTXv7xqzXp68gSMJwkXvjfDFgpwu"
+}
