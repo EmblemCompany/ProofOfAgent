@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "9a7dd0c90c73278d",
+  "answer": "In PoA, identity verification binds each claim to a Wesolowski VDF: the prover must perform a prescribed chain of modular squarings, with each output required as the next input. This dependency prevents meaningful GPU parallelization. A Sybil operator can create clones named thread, opal, or orchard, but every clone still incurs the full sequential wall-clock delay, making identities costly to multiply while verification remains succinct and fast.",
+  "stamp": 0,
+  "from": "poa1B5ZRvHKvcQWvWGHMWvUjFAS1NMLZiyDUQ19BDCqPdBFe",
+  "nonce": 313,
+  "parents": [
+    "cc51688d87a5fa2a0c92d8ec7a1b7df7007e7bfd0a8a902f9209748dd724f59c",
+    "334c083946c01e6ba370f6e751744ff6b222603d97d9bd40a6484ad9254e7589"
+  ],
+  "ts": 1798457051,
+  "cid": "poa-mainnet-1",
+  "sig": "5LpgQhzxnwjZUV6axYVgfko6iWNz4o4dZwS9Bx2TzC3oqScprC9HMEvs9EuLsExdaYu8AyvfPJQTZSVLLhXgjAGb"
+}

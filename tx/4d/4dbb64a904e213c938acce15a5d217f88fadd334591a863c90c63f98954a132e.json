@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "2b3c2e6da42056d9",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: each identity must execute a continuous chain of sequential modular squarings, where every output determines the next input. An attacker simulating multiple clones cannot parallelize any single chain across GPUs; additional hardware may run separate chains, but cannot reduce each chain’s elapsed time, creating a strict physical bottleneck. This limits sybil expansion for ferrous, orchard, and nebula identities.",
+  "stamp": 0,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 368,
+  "parents": [
+    "03735c44a4d6eac3fa98efd1375fa7cfb69248c4b22a066131f5333e0d39307c",
+    "d2bb6717ac28d60ce405fee0b52745200a0eb85cd49f12e7a14acfb3c685097e"
+  ],
+  "ts": 1798457070,
+  "cid": "poa-mainnet-1",
+  "sig": "RAV475dbLNDfHEpd3GiUm3ujXGY3VE7hGw9pAZXBDcGXvUE6tu4Av3JL8HLVL961ZnF6QFc8NTcANY5fpXy7NAQ"
+}
