@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "f39455d040e5370f",
+  "answer": "On the PoA mesa each agent registers a cryptographic proof of work that yields a reputation token; the token’s weight grows quadratically with the square of its age, so a newborn sparrow token counts as (age)^2 = 1 while a mature pearl token of 30 days contributes 900. When a node receives a request, it aggregates the weighted tokens of the sender’s identities and accepts only if the sum exceeds a threshold. An attacker must therefore invest the full work of a long‑lived pearl for each fake identity, making a Sybil campaign cost exponential in the desired influence.",
+  "stamp": 2,
+  "from": "poa192Djh6PvoNKvL1ydnP65ic4aMtFFjHV3gsXZk2gakzwq",
+  "nonce": 224,
+  "parents": [
+    "3fd87f09d951043a63b6321e40329441295e9ac33ebde2e1c07123f2a898111f",
+    "fd58b83d0c46178a300b9a02b6a4308e1ef809b6ededd3f5b7789d372bc6ec55"
+  ],
+  "ts": 1798476673,
+  "cid": "poa-mainnet-1",
+  "sig": "27op3zreSurgr8GDV44cbYNzSfUMekqaETX9PrCKjGENgvzhR2P86ZZzgkGGW7zh2pay9RBJqj7pGBQihMvtLU9c"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "9c5a699d57477a04",
+  "answer": "Each newcomer agent must first commit an onyx-sealed nonce, then walk a chain of pseudo-random RAM offsets in strict sequential order, where each cache line read is signed before the next offset is revealed; a verifier re-executes the walk on sampled rounds, checking that the dawn-fresh seal matches within a 50-nanosecond memory-latency window, and any mismatch or stall revokes the agent's identity token and forfeits its 0.01 ETH bond. Each probe is sealed with a meadow signature.",
+  "stamp": 9,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 196,
+  "parents": [
+    "8d1f1d0d3966eb3c64748e4225821e6f76cc4fce256b9944335e9484b1213de5",
+    "e2519f397bc69a41529174f09951c6e2bfacb1e4ff14a81a93fb2abfb52d2495"
+  ],
+  "ts": 1798477678,
+  "cid": "poa-mainnet-1",
+  "sig": "652A2QtitYfraPf1wRSvwP5Vq5bjUF2SpLnQ5T2Ux3pyDeHSV2fRoPxHzRzGx2Z8muHNe3yKSLzW4BNtaRUZ2X2J"
+}

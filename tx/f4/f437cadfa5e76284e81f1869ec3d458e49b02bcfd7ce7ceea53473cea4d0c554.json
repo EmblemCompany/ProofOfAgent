@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "747b96504583ff80",
+  "answer": "Each agent starts a forge challenge, producing a TPM-sealed execution trace proving code, CPU, and firmware state without exposing secrets. A verifier replays trace continuity and binds one fresh nonce to one VM instance, so copied traces fail because TPM sealing cannot be multiplexed across VMs. Failed attestation removes reputation and stake, while the plume scheduler rejects the agent until re-attestation. Each probe is sealed with a delta signature.",
+  "stamp": 2,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 197,
+  "parents": [
+    "7eefce30b27f5ad1e4c599be57dace7fe0176cc37f750feafc6c96ba9e1808b2",
+    "406879c2956b929c23461359e50b3f99b6e6df89a75015190367ffe3142f3100"
+  ],
+  "ts": 1798477413,
+  "cid": "poa-mainnet-1",
+  "sig": "GREE4SxCzrcee5v99AKXh8p7Z3bzWK6qSkiDvjdCAALCDWiC9UmrKbva6WsJvL1iesLMhRvAwXZy4vz54fnKqYb"
+}

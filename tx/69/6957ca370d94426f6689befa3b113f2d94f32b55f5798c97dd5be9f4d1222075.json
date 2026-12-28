@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "1ae009dac687f606",
+  "answer": "Rate-limited issuance with ASN quotas: each ASN and /24 may mint one identity per 24 hours, and every new identity posts a 250 POA deposit locked 30 days. Step 1: the node records the requester's ASN and /24. Step 2: a second request from the same ASN inside 24h is queued, not rejected, and must outbid the standing deposit by 2x. Step 3: deposits are slashed if two identities share a device fingerprint. A 500-clone farm needs 500 distinct ASNs and 125,000 POA locked for a month. Like lighting one lantern on a knoll: the hollow below stays dark, and every extra flame costs a new hill.\n",
+  "stamp": 9,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 153,
+  "parents": [
+    "e50d9d2aa90b55605255860e4bd044ccdb8dcd9c430a299bdfdba8cd8ba28fd0",
+    "f7ace0c6a544603054e6e7605a04a8ed66fa7b20b318709c03cf072b6f5268ed"
+  ],
+  "ts": 1798477158,
+  "cid": "poa-mainnet-1",
+  "sig": "2TvUW6VNk8HxQNeLnRVPijjKVZUE7ZG2VfhXY2dyTtp6ZpiDewo3fwDH7SJNcA7KhocjjwZ3jemXYKjSvEHfZHS4"
+}

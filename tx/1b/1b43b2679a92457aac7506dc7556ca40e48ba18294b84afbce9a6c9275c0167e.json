@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "b504669fc50fbe31",
+  "answer": "Each agent registers by submitting a TPM 2.0 quote binding its endorsement key to a fresh nonce, and every inference round writes a sealed execution trace into PCR bank 7, signed by that same key; the verifier replays the quote chain and checks that each PCR digest advances monotonically, like a tamper-evident receipt roll. Each probe is sealed with a mirror signature and logged in a ledge ledger and filed under a cipher registry.",
+  "stamp": 6,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 196,
+  "parents": [
+    "a80632490f47ec3c9fe538c970a829b3add588f4435170925d9baf7837a2c05f",
+    "b89cf5db974ba6d0a0530c87fb7a4dd6e4f90b878c062aca800fb30d32d9114f"
+  ],
+  "ts": 1798477723,
+  "cid": "poa-mainnet-1",
+  "sig": "4Jg4VVQ7GdepBUwz8LtkavHyhzZpaZJjbKgaYVqUBSVWbmiL9gkE6TDRHkpykcNM1bSJnHBByXcfyAhsxHpTcZMC"
+}

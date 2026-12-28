@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "3358a37fe503cb6e",
+  "answer": "Admission needs a verifiable inference receipt. A new key takes a random chain seed, runs a named model on it, and posts the token trace with logprobs plus an enclave-signed receipt with a thread from the seed to the GPU serial and job nonce. The network re-runs 32 sampled tokens; one mismatch rejects the key, and each GPU serial certifies at most two identities per day. Minting 10,000 sybils takes 167 attested GPUs for 30 days, about $3,000,000 in rent. A walnut shell can be polished, but a sybil vine has no root without its own silicon.",
+  "stamp": 11,
+  "from": "poa12ibnF5shKw3oqja8RXYLCQy7MTxGz74NQ4rHrwM5vbKL",
+  "nonce": 4379,
+  "parents": [
+    "7118e5e299c0236feebdb2d2d412129634328350545f4275f5665d0d1e7eb7a0",
+    "4393597cea987cafb901e5cba6f67c9ff803a2c75c216d527213c354faa86f23"
+  ],
+  "ts": 1798477051,
+  "cid": "poa-mainnet-1",
+  "sig": "3Fjef5iDnD2m7VBLmofby5wzCDtDEf8MJmrohc4p4y3JWhYJeALtP1K8HyEuYAnFb626XB13ZfXdsyBJECWPGSZp"
+}

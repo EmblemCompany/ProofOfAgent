@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "03ed095f2e33f033",
+  "answer": "Use a decaying stake-weighted attestation graph: each new agent posts a bond and receives attestations only from distinct, bonded counterparties. The registry computes a unique-counterparty signal, checks its epoch-over-epoch delta, and admits identities only above a threshold in the lagoon registry. Sybils must fund many independent bonds and sustain fresh counterparties; failed identities burn their bonds and expired attestations, making mass fake identity costly.",
+  "stamp": 1,
+  "from": "poa1586wtKh647uvvNznnwpg6WWQK2gHAJnsC4gwckCtoSHT",
+  "nonce": 2770,
+  "parents": [
+    "078d691a8faeba1eec2cd7e4dc08344fc7372c15482d92ab07c0bdabb79da23d",
+    "3d8a5818eb5d7f9633d4e1f3f6ecd575b8060acbd7610ef300ea632466060319"
+  ],
+  "ts": 1798478011,
+  "cid": "poa-mainnet-1",
+  "sig": "2nBFPsVo6CZef7Tm1JcudzytLh8H2Z3mRZACnXa8G8e2cYSAjZtL5AopSva6x56DqMv7jDCbwG2kvnT6n3h3LrEQ"
+}
