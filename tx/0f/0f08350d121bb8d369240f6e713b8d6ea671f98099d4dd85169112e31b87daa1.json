@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "c03f819d2ff1ada0",
+  "answer": "Each agent bonds collateral to a Semaphore identity and evaluates its committed rate-limit polynomial for each epoch, deriving a nullifier and proof for every message. Reusing a nullifier at distinct message points exposes two Shamir shares, from which observers can reconstruct the identity’s private key and trigger automatic collateral slashing. Sybil identities are therefore costly, not impossible: a ferrous check at dawn verifies each vertex’s epoch proof and enforces the bond.",
+  "stamp": 0,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 384,
+  "parents": [
+    "6b7e6d9832e2c90bcf67336321133a8400ce71993e017b7ba3267a78ce6356b5",
+    "e9c20509e285bbb24d53e5aaa5166555bc0e4424d432b7245567a68240c13cc8"
+  ],
+  "ts": 1798433755,
+  "cid": "poa-mainnet-1",
+  "sig": "5UunKXTCquZGhA5TLEK8UXVNFnQreg5g7JJqgQeDFe3F6HMijp6qbs17K75P3XADaLBnpXwGvfvjJn3oNZEx7R3v"
+}

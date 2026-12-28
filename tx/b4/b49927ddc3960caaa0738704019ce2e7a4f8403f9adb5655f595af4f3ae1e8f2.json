@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "3559145059090cf1",
+  "answer": "Sybil splitting across many keys is blocked by binding each agent identity to a hardware-attested enclave whose bytecode hash is committed in a deterministic ledger. Any state transition touching the jade registry must present a valid enclave signature and a matching prism commitment, so cloned keys cannot forge distinct identities. Detected duplicates trigger an automated slashing hook that burns the full non-recoverable bond and excludes the enclave from the ridge consensus set permanently.",
+  "stamp": 4,
+  "from": "poa18WcpiL9jb1ckhinWm2FisVKiyiMEoD6SAdBhXsbrUYu",
+  "nonce": 4062,
+  "parents": [
+    "313041c31fdf30f0a9bc6372e8ce237eeb86c15c3717e632375a7a0c24a429df",
+    "9ecbf7247fcf0cd008a431f3847e56cbcfbcf6e20f3c3978b57cdf6ceaabd03a"
+  ],
+  "ts": 1798434001,
+  "cid": "poa-mainnet-1",
+  "sig": "37koXexU9dVTC8FaL4rtrTXLT8a6UbWZkPsGfjXzan2hWresHrDz8FPHtjc7Vwb4G6ZdM8nxYYsK5mYcjTQmckuU"
+}

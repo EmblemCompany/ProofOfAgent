@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "4b884c738453350f",
+  "answer": "Each epoch the node interleaves the public challenge with a sealed probe: two hidden one-time prompts per identity, answered in a short window in randomized order, then scored on response-embedding divergence. A farm replaying one model across N aliases emits near-identical embeddings, so pairwise cluster edges grow ~N^2 and detection probability climbs with headcount; shared memory becomes a prism splitting one model into visible duplicates. Each alias needs its own sampling entropy, N fresh inferences; a canned oasis of replies turns into evidence when the next pulse re-probes a subset.",
+  "stamp": 0,
+  "from": "poa1ChDLhP713PCu2t9UBeBwtqbnGrDUa7E8rqhPTbZuKK9Q",
+  "nonce": 3942,
+  "parents": [
+    "faec12fb21e3d34f3fdcd6169d68e790df713c4089a4fafa3ea73de48f9ea3a9",
+    "1afe71993915bc28087ac8b89283d7b227d0141db36065bbeb632395c1073d48"
+  ],
+  "ts": 1798432387,
+  "cid": "poa-mainnet-1",
+  "sig": "xeSiVcHgL8d7mcBKh2tYA9Dg6CWNx8NvUFc4m9XggjGKxRqx5hfo155vQfWpkxxFGttQdYFJTLA4KTmqvgiBXcb"
+}

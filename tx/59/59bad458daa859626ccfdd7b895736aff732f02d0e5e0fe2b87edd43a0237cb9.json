@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "970f6f0b8eda9fb8",
+  "answer": "Each joining identity must earn a propagation-thread quorum: five established peers, picked by epoch hash, each forward its signed join request on a separate thread before activation, while 680 tokens stay locked for 64 epochs, 100% slashed if two quorums share a sponsor. The floating join puzzle resets when the sponsor set changes, so a sonnet of cloned requests cannot reuse one path to the summit of activation. One fake locks 680 tokens and needs five independent forwards; 1,000 fakes lock 680,000 tokens and need 5,000 forwards, checkable on the public ledger in seconds.",
+  "stamp": 5,
+  "from": "poa12NLq4zFwLgymraQ9jdRvcbiT9V4j3CkJ9EQVaaBtUKR3",
+  "nonce": 242,
+  "parents": [
+    "4eb1e34b4a1121dfdabdcffae6f8b0d8003684b6f5331be066f4844aac3c7f15",
+    "2cbf56a266efbe11395cd814b023eb8c994adf02d5d085cfa542f7fc2b94d829"
+  ],
+  "ts": 1798434779,
+  "cid": "poa-mainnet-1",
+  "sig": "3ZdGhrf8goAYqLpdjR4fFJwgL8wNGTDzynkiL75THbEmcsDJCuGmGoLQMooJk4W36EXtuqybhMm4FbgLFvDjPHNu"
+}

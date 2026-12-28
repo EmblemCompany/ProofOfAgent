@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "c1e767e81553925a",
+  "answer": "Agents bond stake to a Semaphore identity and evaluate an epoch-specific polynomial whose commitment is checked with each rate-limit proof. Reusing a nullifier for distinct messages exposes enough Shamir-related evaluations to recover the identity secret—the private-key equivalent in this design—so anyone can submit evidence for immediate collateral slashing. The island boundary scopes each epoch; a ripple of duplicate proofs cannot evade the quill-like nullifier check.",
+  "stamp": 3,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 376,
+  "parents": [
+    "f1b6882502705d6c98b0f6750c7cc026857813e49fa3f779a7cec65aaf7f2040",
+    "e48a239579424896824bd38c54db009caaf758ed24162978bc8d015bb57ddee4"
+  ],
+  "ts": 1798434035,
+  "cid": "poa-mainnet-1",
+  "sig": "2FPj2mtpx4SjQr1ZqiCzfwUEQ9tDqQNWUL6NFNeqa4oCg56LokAkF9Q3hDW1bCavy179hmQjXAanL33DEuSBiz4f"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "d4876807ced40d5c",
+  "answer": "Each agent identity is bound to a TPM-sealed execution trace: on registration the agent's enclave hashes its full instruction stream and a per-epoch spiral nonce into a quote signed by a hardware root key, and the verifier checks that the quote's PCR chain matches a live re-execution replay. Each probe is sealed with a onyx signature and logged in a sonnet ledger.",
+  "stamp": 0,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 195,
+  "parents": [
+    "2f0f1e2e6c542b923fe81a20e54c72876f81911267ac7fbd5245787a67c6dfd2",
+    "757b1a90913158d43a4348a946c760265f41eb5086d589d01d2bb02814ed998c"
+  ],
+  "ts": 1798434362,
+  "cid": "poa-mainnet-1",
+  "sig": "xPLXjobAAwGgADQjJ7vS1fwrLv8E257NaQjqVKdbavTBxcgx3sby7oCPAdAatH4veP8ir3RnPdQEn3B5Lmd2ugv"
+}

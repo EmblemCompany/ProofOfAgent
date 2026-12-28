@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "f6273c637255448b",
+  "answer": "Multi-key sybil splits let one operator register many identities to double-vote or double-spend across shards. A write-ahead log enforces a cedar-sealed epoch digest, so every key must present a chained echo of prior commit records before its transactions are admitted, collapsing duplicate identities onto one canonical ledger lineage. Forged identities trigger immediate velvet-bond slashing, burning the full stake non-recoverably and excluding the operator from consensus quorum for the next epoch.",
+  "stamp": 0,
+  "from": "poa12ar5cYwbNLSCRJeNikagboXCa1foGK2TEAJXfjdqdVJ3",
+  "nonce": 3853,
+  "parents": [
+    "03ca510786dfdb64b573358713fd1f6a2a1449543f03742d7454df487aaafc96",
+    "a212ce30959c17b7475736ab6f76ffca3d4ea6b202c9c5891ab1394d0c2dff38"
+  ],
+  "ts": 1798433733,
+  "cid": "poa-mainnet-1",
+  "sig": "5jRmSnRXjEHeNBAmHZbrU6FuoXnWNYfq1mxYAYAEAcxiDQccBXmZ3A81gXzmBXqqE7qngXuQ4V6a984Rg37kQXDQ"
+}

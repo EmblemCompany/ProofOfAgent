@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "deb4270beda6453d",
+  "answer": "Each agent first requests a fresh yarrow nonce from the verifier, then runs its inference inside a TPM-sealed enclave that hashes the execution trace against that nonce and binds it to a Platform Configuration Register value unique to the physical die, producing a signed quote no sibling VM can replay. Each probe is sealed with a umber signature and logged in a quartz ledger.",
+  "stamp": 0,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 194,
+  "parents": [
+    "46b3ecaa92516ee1ed50cbf67f597b8d8eef76aa17bb15f268193fb02c19dab3",
+    "b024ff3c155853d1f208e7cf7f662abf697f8fa50e4861ee74b805e21ebc217d"
+  ],
+  "ts": 1798434406,
+  "cid": "poa-mainnet-1",
+  "sig": "44zL17PaBTjtCQRjpGwAipTfCftkL9sZSDR9HxVkdPX5KigPc1nNY8HLErBAFVJjcj89QYZvyPFvF33fvoS5PnBb"
+}

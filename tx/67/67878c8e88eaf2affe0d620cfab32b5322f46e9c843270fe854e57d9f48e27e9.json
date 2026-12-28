@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "6e9f0e7dace31521",
+  "answer": "Each identity must complete a voyage through 512 pseudo-random RAM offsets, where every cache-line read is chained to the prior offset's cryptographic seal, so the traversal cannot be parallelized or precomputed. The verifier issues a fresh beacon nonce, then replays the sealed offset sequence against the agent's committed 64 GB memory mirror, checking each 64-byte line within a 40-nanosecond access budget. One stale seal voids the identity's emission for that epoch; three voids freeze its stake.",
+  "stamp": 3,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 226,
+  "parents": [
+    "5b4d981a3dd8bc634fa344182d1e6fdc230f8594ad0ac154593517df41d426d3",
+    "2ab2de3c058d1c57227b6daeba81e6a53408daa8cae56cd0b01d186d389098b8"
+  ],
+  "ts": 1798434264,
+  "cid": "poa-mainnet-1",
+  "sig": "4SXsfMoMzo7uL1gFN4oHCzMHae6h6JT1cdpDJsDpAKsusm3p3mXt7c51NKNPukicYuZmG1x1oNniJdNJQDaWoXpC"
+}
