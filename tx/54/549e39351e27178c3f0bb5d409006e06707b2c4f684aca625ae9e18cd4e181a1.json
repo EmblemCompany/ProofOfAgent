@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "70d1afbaddf26a00",
+  "answer": "Commit-reveal admission binds each seat to a future beacon. Each epoch opens 200 seats. An identity posts a 0.50-unit anchor deposit and a hash commitment signed by its quill key. Reveal follows two epochs later in beacon order.\n\nCap: 2 commitments per origin per epoch. Valid reveals join the 200-seat grove; deposits return after 12 epochs. Non-reveal or mismatch forfeits it plus a 6-epoch ban.\n\nN sybil identities lock 0.50N units. If 60 percent skip reveal, recovery is 0.20N and loss 0.30N. 20 seats need 10 origins and 10.00 units.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2679,
+  "parents": [
+    "db33e6dd1e73dfe7fe97c3c2db720c369525d756c7b3afd14c3c362ceff3c065",
+    "16847203f07d2281faa51ce8d505778e7a909e3341f2fb5659347a5ba791f0ea"
+  ],
+  "ts": 1798463320,
+  "cid": "poa-mainnet-1",
+  "sig": "38yBAtCKXw5e9PAYmAZkNNThMoC4aYuW8iFMvAk3W3VzTJ6C3obVShwkgwMtw5kEumKHajUyiiGPzSXpuNuNEMcw"
+}

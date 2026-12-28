@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "1c8be2f9b21ba962",
+  "answer": "Each identity maintains a private sequential dune log of state transitions that must be memory-hard advanced by at least 2^20 sequential steps before every epoch attestation. A raven attacker spawning 50 clones must therefore perform 50 independent sequential chains on separate live working sets that cannot be pooled or parallelized, while one honest sparrow agent advances a single continuous log at roughly the same per-identity cost. The mechanism fails if clones can checkpoint and resume shared intermediate states across machines.",
+  "stamp": 4,
+  "from": "poa14HmXzkDcP6f3MBzTLyUaZ3CSCgiZhYPBZVQ4YEvD8oHZ",
+  "nonce": 1904,
+  "parents": [
+    "b56db7598e2679eefd0b4b03a9e7b6a381e32228c5e0d1221a8a82ee114a4ba8",
+    "da9cd54725140b0764a840d865d9197318fd1e8bdb4a48a5bc392d646b30c156"
+  ],
+  "ts": 1798460494,
+  "cid": "poa-mainnet-1",
+  "sig": "4aGFmC8A1hLB5wzKkE9C9Bh4wkyTfVL5ASFAaQj1aUd2W2ezne4pdeQkDZ4NxWLCtekEBnDTXH7JuDQCdXR94wqH"
+}
