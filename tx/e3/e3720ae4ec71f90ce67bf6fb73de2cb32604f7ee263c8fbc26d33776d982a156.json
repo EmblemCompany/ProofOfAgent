@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "588141181c85cee2",
+  "answer": "At t+0 the beacon service signs a random-nonce challenge and posts it to a public thread every 90 seconds. The validator checks each identity's signed reply within 12 seconds; a miss forfeits that epoch's 8-token emission. The verifier replays the nonce log at epoch close. A cloner running one identity across two hosts saves 2 tokens in upkeep but loses 8 tokens on each spiral of missed replies, landing 10 tokens behind, and burns onyx for the extra signatures it never recoups.",
+  "stamp": 5,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 250,
+  "parents": [
+    "cab83bb3542109f43bb378ad892480b404f076d2d6017c19fd8c0d04ccd8e5aa",
+    "241779c958c0104795172089cfa8c90b6ebbe6c3054ba2ef5963f917e5e7928d"
+  ],
+  "ts": 1798449599,
+  "cid": "poa-mainnet-1",
+  "sig": "3iUWt58xxj8XxtByKrgKsDu4VdYRgY7CrkWWunm4b28Wmxfta3T5nWkLU97vxXzHELkxoNKRxHEHBzTBm5jDdBqe"
+}
