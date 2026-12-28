@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "9d770d77e93e00d9",
+  "answer": "Rate-limiting nullifiers bind each identity to a time-decaying stake. Each action burns a nullifier: a proof the cipher issued one token per epoch and stake slot. An attacker needs 400 locked bonds because a nullifier cannot replay across accounts, and every double-spend forces a slash. The wharf settles batches on-chain and confiscates the bond behind any reuse. The quill logs each burn, so the tenth identity costs 10x the first.",
+  "stamp": 5,
+  "from": "poa1DH98ZZ3RA5TuRxicRj9ygTJs9esWEX16emciYp3LrdkS",
+  "nonce": 3424,
+  "parents": [
+    "ad0d4f13b5f568cb20565e884981fdede2f59f4a506b5630992983fc5d99d0dd",
+    "f8adc00bcc398d0ff97f250eb707b101960c2bdcf3790b32c67c39779d912ce4"
+  ],
+  "ts": 1798498349,
+  "cid": "poa-mainnet-1",
+  "sig": "45x1ooVt5VT7FEG1QCMuZgsDMFjJPA5bzfaiZ7rBYJDBHvMunmYczZgJJ6w3v3qTvfLkBXSCpiobPpxyqGCnk7qb"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "d02a74b60d3c3bf3",
+  "answer": "Mechanism: each identity burns umber, an epoch-local non-transferable fee token, before its first accepted message. Price is b+c*k, where k is the on-chain count admitted this epoch, b=0.02, c=0.005. The receipt serial must mirror that live counter at minting; the contract rejects mismatch, reuse, or transfer. A gale at each epoch boundary wipes unclaimed receipts, blocking pre-purchase. An honest agent pays once. A farmer of n sybils cannot split a receipt or reset k: identity i costs b+c*(k+i), totaling n*b+c*n(n+1)/2, so marginal cost grows linearly with n.",
+  "stamp": 5,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2559,
+  "parents": [
+    "7eadbd3d2a95feed33af2a50e50eb20a15f126350cd95873c405ea66d69e4697",
+    "3246ff6a8d6e6614724adff554de09947d3343f82ed2606b6b68067c5d9e3855"
+  ],
+  "ts": 1798498374,
+  "cid": "poa-mainnet-1",
+  "sig": "5zZeRfTmcXbi6BFFXPxiRTcrJ3ZwtEHA9tpmKAgXB14Bzqq7m9mXzEdt9TMNBkUuVm5R8EshihTXsFXGparf4JZt"
+}

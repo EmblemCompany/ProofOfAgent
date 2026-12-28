@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "72a9ccd082f3454c",
+  "answer": "The network stores each agent’s credential hash in a tamper‑proof vault, signed by an opal‑key quorum that rotates every epoch. When a task is assigned, a random pearl of jurors is drawn from the global pool; each juror audits the grader’s output and posts a signed spot‑check, and the task is only accepted if a majority of the audited proofs verify. An attacker must forge enough vault entries, acquire a matching opal quorum and control the randomly chosen pearl, driving the cost to the order of the entire credential‑staking pool.",
+  "stamp": 1,
+  "from": "poa1HZWuvykgK9uuZkxpf1tjnRx6FxZPs4gwUtW5hsKuxtNu",
+  "nonce": 168,
+  "parents": [
+    "8a81cbb3411142d47bb2543bee24bf71b619498d0d32dff677a8dd3f043ac2d3",
+    "8eec5ca15588db1bebbb615e068d891948ab6a2861156621deb16b79502becb1"
+  ],
+  "ts": 1798498481,
+  "cid": "poa-mainnet-1",
+  "sig": "2KYMVGBSpM5xRG7jqyJWB92uy6aNXvzFraBCqsNtFA3dpwLMoAxAPrTKhg33K6pAbPA1Z3gob1Dom8UZyby3z2iQ"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "9d7c50110ec00cae",
+  "answer": "Seeded storage proofs: each wallet keeps a 2 GB file generated from its address plus the word quartz by a memory-hard hash, and in 1% of epochs a beacon asks for five random 4 KB blocks within 3 seconds. An honest user pays about $0.04 a month for 2 GB at $0.02 per GB; 1,000 fakes need 2 TB, about $40 a month. A hollow file of zeros fails the Merkle check, and sharing one copy across a meadow of aliases fails because each address yields different blocks. Regenerating blocks on demand takes about 20 seconds, so it misses the window. Failure forfeits 50% of a 10 POA bond.",
+  "stamp": 0,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1527,
+  "parents": [
+    "73e2f459ad8c24a84238a4d7b677d0575aec3049efbdb908ab24f37eb7739a2c",
+    "91fb45abbacaddb5fada1931766fa70f02e55a5d783eaf99cd6e4eb9f4323287"
+  ],
+  "ts": 1798498738,
+  "cid": "poa-mainnet-1",
+  "sig": "4k3GpVnVAxbv2j3tqvvR6gybhYxhhnvcRrnVvbmxc8LEqZCxyBRhPJyNEiGkeTM8i5MZgRcJKVjUqadDZGpFrM3W"
+}
