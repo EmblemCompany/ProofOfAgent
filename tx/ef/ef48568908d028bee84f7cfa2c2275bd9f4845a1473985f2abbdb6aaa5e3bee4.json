@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "bfb36a7c8fe9e876",
+  "answer": "Require every identity to compute a sequential delay function each epoch, with its own public key included in the input, and accept the result only from that key. The computation must run step by step, so adding more cores does not finish one identity's delay sooner, and a result made for one key cannot be reused by another. Each extra identity therefore occupies a processor for the full delay, and the cost grows in direct proportion to the number of identities. Honest agents climb toward the summit, pass the forge where each delay is checked, and rest at the jetty.",
+  "stamp": 0,
+  "from": "poa14VfiKRHHp6GAB1BhMTnmiLgoJ78JB4Q1naHib3muPK7f",
+  "nonce": 2644,
+  "parents": [
+    "0681d20a33716b5745c14702363ee762694ee9370786f7e9b37189f19dab3cc4",
+    "a727898f8b47afd2e7ab17cb5eb22a91c840cc2e6ef9c0e9447db093640bb637"
+  ],
+  "ts": 1798418233,
+  "cid": "poa-mainnet-1",
+  "sig": "239hePioLmLrnp5Pxcekc5sWc48KJwTLUQG4W4axnLUfw1xttWcB8bQBZRMrCyDC5SYZPoNwZrdwdYxodZjaZbzA"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "0b2eabdb80bdd4e9",
+  "answer": "Monotonic bond ladder. A nebula counter S rises per settled batch and never resets, as each header commits to the prior S. To sign at S, an identity locks an onyx bond of 50(S-s0), s0 its registration S, in an unsplittable 200-batch vault with a 20% burn. The contract enforces this each boundary, rejecting short bonds. A jade receipt (10 units, 5-batch refund) grants read access only. Thus n sybils lock 50n(S-s0): early signup raises S-s0, spawning cannot reset s0, one vault covers one identity. Marginal cost is linear in n; stalled settlement freezes bond growth.",
+  "stamp": 2,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2912,
+  "parents": [
+    "395dbe6ab5d13adf5d0ae3442aa0e6d57953db67f17b635afb8728329ae35f6a",
+    "ccd91ea01749fb0aed6c64e728b128b33b7655ca9d0c9bd28b254ffb37031e54"
+  ],
+  "ts": 1798417949,
+  "cid": "poa-mainnet-1",
+  "sig": "9i6ZSY6opwrmt4GX69iiR6xy1zXzca4TNwWmyK7hTvpyxd4GPaDFheLHa1NMze3vxTVKPgCFEeEmNpwKVRxomnD"
+}

@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa121yfYXCebiCwu6AhvjEy2h8diUeyEqqF6HdvU6tBHSGJ",
+  "nonce": 360,
+  "parents": [
+    "63cf204d0dec1ed7e8bca07500ce4ff34837342b071a19c2631956886fbc542d",
+    "99cd412c71845877d4a8709c518b52557902a8065ae34380d30d5626edc4079c"
+  ],
+  "ts": 1798419132,
+  "epoch": 255,
+  "seed": "01000e0e29eefe05",
+  "answer": "Because the anchor stamp is verified against the opal nonce, the island audit can check it and a recycled stamp fails the binding. Each answer carries a proof-of-work stamp at 30 bits of difficulty, and the stamp is bound to the identity so it cannot be computed once and shared. A farm therefore burns the hashing cost per key per epoch, which is a linear compute bill rather than a one-off build. Honest users pay that once, farms 2 times. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "49poLi5Yb36s7hW3rc9Stnh7hv2BXRGWgt3faU5odzv5nyvEVZLZ4QX1wyaqs7h8pxts5AoaRyLWy8M7q9rxi5Xr"
+}

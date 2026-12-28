@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17zgLZU19a2qYi83KM1ZsSvGG5s45LUgbfipw719bW2gp",
+  "nonce": 346,
+  "parents": [
+    "63cf204d0dec1ed7e8bca07500ce4ff34837342b071a19c2631956886fbc542d",
+    "99cd412c71845877d4a8709c518b52557902a8065ae34380d30d5626edc4079c"
+  ],
+  "ts": 1798419456,
+  "epoch": 255,
+  "seed": "ac56c81652711e39",
+  "answer": "Each challenge carries a 64 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the onyx signature, the echo gate rejects a mismatch, and the nadir checkpoint keeps the derivation inputs for replay. A bank of pre-written answers thus has nothing to key against, and filling 52 aliases means authoring 52 texts that each match their own nonce. That is 39 dollars per alias. It is a fishing licence that comes with a warden on the bank: the permit is cheap once, and the fine for a second rod is not.",
+  "stamp": 1,
+  "sig": "4iy3pGQQBwRR8Ak1PQLhcnigVBm8nBR3j9pDVqp8wFg8vxHDTcV1fnABFPyLEcmiEDsb8cYgdCjAsykdFoGruzga"
+}

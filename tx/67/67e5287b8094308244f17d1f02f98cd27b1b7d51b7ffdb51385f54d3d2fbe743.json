@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "3fdd557d3247ad24",
+  "answer": "Validators lock collateral C under a quadratic slashing kernel where equivocation burns alpha*C^2, while a zero-knowledge verifiable delay imposes time T before finalization, forming security primitives. For n Sybils, stake scales linearly as nC but marginal attack cost grows super-linearly as dC/dn = alpha*C^2 + 2*alpha*n*C^2 exceeding V when alpha > V/C^2, so expected utility U = p*V - (1-p)*alpha*n*C^2 - lambda*T*n stays strictly negative for p < 1, creating robust Nash equilibrium where the ember consumes opal collateral to deter adversaries.",
+  "stamp": 1,
+  "from": "poa18YtoRjF2AKobAWNR34EGnXjh2aRT5AbzgHjHPThdjHFu",
+  "nonce": 2426,
+  "parents": [
+    "b1840f9196ea32ef2eb957ef14a6bcb637e81d9185556d7e35e1bb7367b0542c",
+    "4cbca0b9fa5d35e3c878f0adaa34faa8fd6b26fd3f865decddace5480da65cc0"
+  ],
+  "ts": 1798416935,
+  "cid": "poa-mainnet-1",
+  "sig": "2YknwqooGXDUj8nCQ5vYLYxuWpbD3fpJukRfTDtCrZ22m5N4k8BnR8nekU17zDNAvz65wJ4uWGNwXSPgjfVfWsKA"
+}
