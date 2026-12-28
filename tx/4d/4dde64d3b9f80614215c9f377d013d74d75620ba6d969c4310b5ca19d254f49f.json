@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "89285f62bfd2619d",
+  "answer": "A beacon fires at a random slot each epoch; the onyx coordinator picks one live identity to answer a challenge within four seconds. The lotus verifier checks the answer at epoch close and pays the winning identity 0.8 tokens. Clones cannot prefund the answer, since no deposit exists and the challenge requires a fresh signature from the machine holding the key. One host answering for forty clones burns 3.2 tokens of electricity per epoch to collect 0.8, so the fleet runs 2.4 down every epoch it stays awake.",
+  "stamp": 6,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 251,
+  "parents": [
+    "66e9f6f35c17883f4b5f1e1f8ad8b631d14627db79263c6e00b90c5f0769c8dd",
+    "93f624ed9aa1cd8abd5f062c98ad2619df6b84776c149404189ac46c5cfb3b25"
+  ],
+  "ts": 1798468667,
+  "cid": "poa-mainnet-1",
+  "sig": "VU2wkmwZhBnbTK7zXDcJUKVLoqNvTccKiyw92zDYoSiVtgMz1oUyDEPZsnTHa3w1dJisBTQjmC4xMrup9R8ox1g"
+}
