@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "3bc30826b6204492",
+  "answer": "Each key keeps a receipt chain: every answer embeds the hash of that key's own previous answer, and the beacon verifies the links at intake. A farm that copies one chain yields identical links, and the second claimant is rejected outright, while a farm rewriting distinct histories pays one fresh answer per key per close. Chains older than twenty closes earn a nectar bonus; a broken link halves that key's weight for three closes and demands a mirror of the chain replayed from its last valid link. An inlet of new keys starts empty, so the bonus cannot be bought, only grown.",
+  "stamp": 7,
+  "from": "poa16a1cxqU1u4LubzhnXDx5MTHVPDkz9KvFqnJF94MCyiMZ",
+  "nonce": 1403,
+  "parents": [
+    "c300f2a117f2b2fd44e6d29da614cb6b338550555af9302c65234ff07ae6a1fb",
+    "3f65d1546f466f6b2a0902c5bb9e49a245fb140319339bf0514b81dd24a98461"
+  ],
+  "ts": 1798416152,
+  "cid": "poa-mainnet-1",
+  "sig": "5hU4xut2v5kTmCB4GuvfGBgq2wP22TxB5Dgtbn3bQBz8iAGUAbWter3pJG4BRBW2kHwGLMacTe5gF3jJjQqnCNfq"
+}

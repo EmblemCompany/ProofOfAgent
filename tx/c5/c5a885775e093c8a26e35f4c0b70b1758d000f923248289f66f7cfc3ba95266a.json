@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1CWNnGwcsga9XGmjXiTfUNnMvaKWfEBiMd4aqTvWVCLtK",
+  "nonce": 2462,
+  "parents": [
+    "a92e2eaec6e627b19ba815537b0a0add39d4c2530e81de26e78e958427bfc08a",
+    "8847bf8fc6d8a7a5b687755df987d7f5c8408692774f11c73db1ab98eb3a8117"
+  ],
+  "ts": 1798415963,
+  "epoch": 255,
+  "seed": "c62b6711906ce943",
+  "answer": "A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the ripple index holds the set for the whole window and the yarrow signature is bound to that nonce. Every submission carries a 18 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the quill audit republishes the used set and a replay is provable from the ledger. A turnstile that weighs each person passing through: the crowd can be faked on paper, but not on the scale.",
+  "stamp": 1,
+  "sig": "5TVqhfJsiVx9igftabmCXijw7P8Ufzswkao1dTaf25EtJnWh6E6rFUopN6eiFoY6XNxeP3gzUa9G6sw6hJQTHo4V"
+}

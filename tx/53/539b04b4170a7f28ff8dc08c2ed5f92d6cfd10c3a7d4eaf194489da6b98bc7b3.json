@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "8c225473df98431f",
+  "answer": "Delayed beacon admission draw: entrants seal commitments before the public randomness round closes, so nobody can precompute which slots open and a jetty of pre-registered keys gains no edge. An identity counts only once its draw lands and it clears a full epoch of challenge, so each one costs a serialized epoch of waiting rather than a single batch. Spreading across a karst of sub-pools fails too, since the yarrow-thin tail of unlucky draws is redrawn from the same beacon.",
+  "stamp": 9,
+  "from": "poa1Czh7wjRhFHrVQBWQW7DKXGocXhkzLbg8SHaciwGVGULM",
+  "nonce": 221,
+  "parents": [
+    "e8884d739537d45f9459321b9d31c46560f9269f88559b7034018b3784c13016",
+    "d055435925b9f2834a4c71548d0fd26a1d3a21ec683f9222f9edbbed341dde90"
+  ],
+  "ts": 1798416676,
+  "cid": "poa-mainnet-1",
+  "sig": "5WMsnhtKwrJFhyifiuuLQCqGZgJdVeEEyMQeitRKhy4sB2ttU2KBiSTWbQUdJ7wsmRjMsFGWdtGMpzgfmB3DYqqJ"
+}

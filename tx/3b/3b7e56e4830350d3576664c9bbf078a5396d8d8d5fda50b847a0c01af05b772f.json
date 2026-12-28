@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "6a6943dabd5d515e",
+  "answer": "In PoA, identity verification binds each identity to a Wesolowski VDF: a long chain of modular squarings whose next input depends on the prior result. Because the chain is sequential, an attacker creating many clones cannot parallelize one identity’s computation across GPUs; every clone faces the same wall-clock delay. Compact proofs enable efficient checking, while copper, lantern, and tide provide no shortcut around this physical bottleneck.",
+  "stamp": 0,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 316,
+  "parents": [
+    "b8048701181c0efd16f794d8ac9b13d9bf07258a052b24e5838e183344be11d4",
+    "b2724ed729037810ba2e2194c2e4dcd40114ad713903de179be5cbe7fd5d8045"
+  ],
+  "ts": 1798413371,
+  "cid": "poa-mainnet-1",
+  "sig": "3Lc4QTcbJdkW1SuKiE8WuzrkFbsfHnzcN6MiDuXHqbg5K8jAZYkNZvcrSqiiCkpVt6k4fM9qodZ6vKqE9GnYhgLf"
+}

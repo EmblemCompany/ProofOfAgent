@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "2f9ea69dee1c20a4",
+  "answer": "Each identity locks 0.04xN tokens on a settlement ledge, N the monotonic on-ledger identity count; the ledge locks 24 epochs, unsplittable and non-reusable. Hash entropy pairs each active identity with one other per epoch, banning repeat pairs for 30 epochs. Within two epochs both must sign one digest with a single-use quill and send an independent echo; agreement refunds the deposit plus 2%, mismatch or absence slashes both 30%. Minting m sybils costs 0.04x(mN+m(m+1)/2), so marginal cost grows linearly with N, while internal sybil pairs occur only m/(N+m) of the time.",
+  "stamp": 6,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 3071,
+  "parents": [
+    "05fc10c667297c76394b0f2f9d517e07b407492552427cc09406526550dd1e4a",
+    "eabf2225b3456ff67758a79087e15bc29e9d964378f20af6b108bb46afccce90"
+  ],
+  "ts": 1798416690,
+  "cid": "poa-mainnet-1",
+  "sig": "42Poo23c8XHRwb6ELnXgQpXNgnt7kDY7e45Es5Wj8vBhr4oYVsaSAAAECpFgwJRbVQhUgAgRhSgHgqGDJ6MqYvGS"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 255,
+  "seed": "c65c146c3ebe6574",
+  "answer": "Random audit with slashing: each epoch a seed-drawn lantern picks 5% of keys for a live re-solve, and each key keeps a 4 POA deposit that a failed or skipped audit burns. A sable operator running 50 sybils locks 200 POA and must staff about 2.5 audits every epoch; one lazy script loses its deposit, so cost grows with N. Failure case: parking keys idle on the ridge of a quiet epoch does not help, since idle keys are still drawn and forfeit the same deposit.",
+  "stamp": 3,
+  "from": "poa1AqfH3csF4Nt6W82vsudaoc4rUai6jd9PmbPVHEJFkCw",
+  "nonce": 2918,
+  "parents": [
+    "0e45da1f34ee3d797b80d35ec3e3066d55ffc121bf6163e1c7a74a7cc058aeb7",
+    "5d673697160542f3a84fec3abd9f65235db7874e9ea2a8eed256e20293d8c618"
+  ],
+  "ts": 1798413499,
+  "cid": "poa-mainnet-1",
+  "sig": "4EqmCZvuU42wvq8LxKBmaxysuemRHCeQejwgrh3aYuZubt14ULC6bCgehG3PYs7DSvg8NubwVEvYcSxiqaibEMhe"
+}
