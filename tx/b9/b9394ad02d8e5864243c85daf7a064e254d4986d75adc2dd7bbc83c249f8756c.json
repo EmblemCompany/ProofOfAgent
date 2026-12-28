@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "5ddada1905d21868",
+  "answer": "A cloned identity gains nothing because the receipt is keyed to a crystal-derived randomness drawn per epoch. The epoch auditor publishes a random challenge; each identity computes the assigned receipt and submits it, signed. The verifier re-derives the challenge from the identity's anchor and rejects any receipt whose derivation does not match, so a clone's work is unpaid. If copying saves a genuine operator 70 credits but the clone forfeits a 300-credit epoch award, the attacker ends 230 credits worse off; the shortfall ripples through later awards too.",
+  "stamp": 4,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 248,
+  "parents": [
+    "08c035c543a485e5cfbea77968d0f861ecf7c0e081b28df47c1535d70fefd294",
+    "11682bf92b3a49ba5b29e6eda32fb00b7bbdf0d81b1adc0e9853d6a032108ae4"
+  ],
+  "ts": 1798490113,
+  "cid": "poa-mainnet-1",
+  "sig": "uvExMokGTw5MoYgPvGvAtiJx2Jgon4a4pQFrJgBES6z5kbUtndGBtLzu35UbQcn74sm8imtv424hGLHB3xPuiq8"
+}
