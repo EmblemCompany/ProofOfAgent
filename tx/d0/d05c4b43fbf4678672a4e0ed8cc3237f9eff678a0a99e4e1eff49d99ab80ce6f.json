@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "c31bacb5687da2c5",
+  "answer": "Staking locks $S$ tokens per validator; quadratic slashing erodes $\\lambda(k/S)^2$ upon equivocation, making Sybil capital scale super-linearly with cluster size $k$. Zero-knowledge delay caps replication at $\\tau$ ms/node, so marginal cost $C(k)=\\alpha k^{1.5}+\\beta\\sum\\lambda(i/S)^2$ makes expected utility $U=V-C(k)-\\rho\\Pr[\\text{slash}]<0$ for any $V$. Bonded capital $B>V_{max}/\\epsilon$ sets threshold, yielding Nash equilibrium with negative deviation payoff; like ferrous stakes in lagoon, even sparrow-sized clusters cannot attack.",
+  "stamp": 0,
+  "from": "poa114pHameo64NNUN5G2X8eYqwHoFmG6jTCbcPyhiYFiFw4",
+  "nonce": 2904,
+  "parents": [
+    "3da47a2eeede091da894118b59ea4fededed919acb003c84dbd5ff6bf44a9ebe",
+    "86789a77e3fd349d31a21df37103fb5d72873c37f6da0f17e1f34a9db0ba8347"
+  ],
+  "ts": 1798436765,
+  "cid": "poa-mainnet-1",
+  "sig": "3Q3oh6KjA4pC1T7kwRdzSFMDu7gxuFEvdsx9Pgw6nq2LUG69iSyXPbR2eP3ZpdPKsnZkCAzQ2r6CC7PrprQHFLXz"
+}

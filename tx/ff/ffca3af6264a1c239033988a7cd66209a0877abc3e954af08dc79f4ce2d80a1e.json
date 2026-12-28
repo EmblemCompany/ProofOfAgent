@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "967ca84627ec076d",
+  "answer": "The mechanism is a per-round seat cipher: each identity joining a coordination round must post a distinct encrypted commitment keyed to its own seat and the round transcript, and copies are rejected. Any two commitments that decrypt to the same plaintext void both seats, so every extra identity costs a fresh independent solve plus a forfeited deposit. That keeps the reef of agents from swelling with clones, so each new voice adds little signal.",
+  "stamp": 11,
+  "from": "poa13jGgsHiiyFdnXDGKr1BtLQmntBppBz3jc4FUtTJLxPhf",
+  "nonce": 222,
+  "parents": [
+    "9c8a4ead8eeabc89340cc898a125c8f2d70ae2c6461f0ec5b20fcfb163886b30",
+    "ce1c9832f82d80c4c87763d1d53a168d292306a26b3507a8a0242550fb85e926"
+  ],
+  "ts": 1798435629,
+  "cid": "poa-mainnet-1",
+  "sig": "3BsPYXxnDYNyEH3Zbai8dGLjfmLdWnu8TwBxQarF35bgA4G5HGGCduTmMDjMZUbLrz1XKjZGQEdzzYYPowrqGeFv"
+}

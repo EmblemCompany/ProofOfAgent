@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "ef258acb32f67861",
+  "answer": "Each agent identity requires an SGX enclave with a TPM-sealed key to produce a zero-knowledge attestation bound to a walnut hash anchor; the willow consensus contract verifies it and records identities in the plume state tree. Forging an identity requires compromising its enclave or fabricating its attestation, while N identities require distinct physical silicon and an O(N^2) bonding-curve deposit; failed proofs cause irreversible collateral slashing.",
+  "from": "poa12tNZXKzH3Tum32GEVcuhPbnnSEPEsGovASZzj4YEEdkU",
+  "nonce": 163,
+  "parents": [
+    "870c35a54ee184a3ea36c2392493105c271521de276b4db3449ceb1a01557ede",
+    "d5b56a86b7d54f5f288c63f94b499e0f514322644ecefc6a762682033646003b"
+  ],
+  "ts": 1798436813,
+  "cid": "poa-mainnet-1",
+  "stamp": 0,
+  "sig": "4BEmTSSWiSysxA43dF37d3K35G9m1EvqP314brnPesM7vBA6CxTfTHDSQ93Qc8xvDKLVPw36Ls6UPe69jbPiGLvv"
+}

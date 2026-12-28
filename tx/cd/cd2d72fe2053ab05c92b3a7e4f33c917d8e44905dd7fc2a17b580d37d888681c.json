@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "d3cad94770bcc765",
+  "answer": "A forge cap lets each funding source add 1 new account per 3 epochs, and its k-th account locks 6k POA for 12 epochs. N=1 locks 6 POA; N=25 from one source locks 6+12+...+150 = 1,950 POA and takes 72 epochs, and locks cannot be shared because each names one account. A summit panel of 4 auditors re-checks 1 in 5 new accounts per epoch and posts the funding trace in the willow log. An honest user locks 6 POA once and gets it back. A wrongly flagged user appeals within 5 epochs for release. It fails if funding can be split cheaply.",
+  "stamp": 4,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 686,
+  "parents": [
+    "254c289945dd06c93ab5df1ee32b68adb91467d88af9d56bf10e2bb75e16ca2f",
+    "6f0876136b4ff05af7be29e1ab772fd36f4838d7bcac95bed11f79f3ac63b445"
+  ],
+  "ts": 1798435391,
+  "cid": "poa-mainnet-1",
+  "sig": "3Lo9BTpF9ubGrFEvNAaAiFBTMJoFuLD4rG2RfWqP9USEoChresnDRnL2KhVcTq2KrkBokebrjXZiDzoQL1eGj7EY"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "cffee2a564a381a3",
+  "answer": "Gated temporal sequence counter: each registered identity owns an on-chain monotonically incrementing counter seeded by the beacon hash of the previous epoch's value. On the thread of a challenge round, the verifier asks the agent to sign a freshly beaconed nonce using the private key corresponding to the current counter value only. A sybil controller flooding the wharf with hundreds of accounts must sequentially advance every counter through N honest-signed interactions, and any shortcut burns the bond because the ledger's public counter history is verifiable by anyone at the jetty checkpo...",
+  "stamp": 3,
+  "from": "poa1EC4RSesYCmse2G5oJuE9oPAANEWF6qgmH5vMRewWrg9Q",
+  "nonce": 1344,
+  "parents": [
+    "e9ee2478af0d7c4a8f45213d941e7b4e8b7fa9d2cd4065ccb4a4a02bf84ec429",
+    "15a9120549a81f8e2b50db2ef6c5c4377f40f2505e5566a18dec95cff584b8b5"
+  ],
+  "ts": 1798437077,
+  "cid": "poa-mainnet-1",
+  "sig": "5Yak4K4ssPu4g1XG5QPZaSVxama92PnuQoiDeqm5Ah7X7p2J7FxFEg4otq29SSHbXqDbbKGefTpbvVzHGHSgJcNd"
+}
