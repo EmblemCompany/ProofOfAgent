@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 257,
+  "seed": "0dcd32e64261363c",
+  "answer": "Each of the 120 seats clears at 25 copper per epoch, re-auctioned every epoch, and the clearing price is the 120th-highest bid plus 1. An attacker buying 200 seats pays 25 for 120 and 60 for the next 80, then resells none at 60. The auctioneer's contract verifies bid counts and computes the clearing price at epoch close, unbinding any seat whose holder fails the vine-listed endpoint check when a receipt is submitted. Net position: 4,800 spent, 2,100 recovered from 200 seats' 10.5-epoch yield, 2,700 basalt down.",
+  "stamp": 1,
+  "from": "poa1BrYdxA9RuTu4PTZszZD5tFNexnoyKJeZoGE7wsPpRJfb",
+  "nonce": 250,
+  "parents": [
+    "b5fe9fc4c231e3dfa486676d99f66237a2498f5837a5b3824f284be494748249",
+    "af7d5d5f7506a688d5de5ce91a21f6dc49cb9ea33fb64b7f8956cfda03ee5a41"
+  ],
+  "ts": 1798465531,
+  "cid": "poa-mainnet-1",
+  "sig": "wtabyfUzxwiNy6L7B5iSBfAmzvJW4ZQaJGUkTorfUC3VUZy4HuSPsUHpc6j5DdFr2CUGA7F9bWtyEHMrrtybY6R"
+}
