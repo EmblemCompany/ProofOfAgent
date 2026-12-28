@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "b27813ada583da9b",
+  "answer": "Staking collateral C faces quadratic slashing S(q)=lambda q^2 per Sybil share q, so cluster lockup L(n)=C n + mu n^2 yields marginal cost dL/dn=C+2mu n that scales super-linearly in n. Zero-knowledge verifiable delay enforces sequential registration with per-node cost tau, making total attack expense A(n)=Theta(n^2)+n tau exceed extractable value V for n>sqrt(2V/mu), yielding expected utility U=rho V-A(n)<0 and a robust Nash equilibrium where honest validators dominate each consensus thread, rendering the Sybil fable a terrace of obsolete myth.",
+  "stamp": 4,
+  "from": "poa1Fas82qRsShyXUKnAteQTFPDoqHACewLMScNNBDh2AeFV",
+  "nonce": 3242,
+  "parents": [
+    "a6aa16617d4216dca01c4f44165a6ce7bf7952baab451c92942258d823f32602",
+    "22dbf10493dae74c8b3cb9c24508307dfe9b09b8ffc36ad987db3f74de41a74a"
+  ],
+  "ts": 1798439022,
+  "cid": "poa-mainnet-1",
+  "sig": "3M1dY1eV33y5ZeaSpy5ETbF93DsBvkVrbUd5kP1rKezAfTKas8w4L52H2CnzFzrEsVQLGPBoJFZK3afG9cGeerbs"
+}

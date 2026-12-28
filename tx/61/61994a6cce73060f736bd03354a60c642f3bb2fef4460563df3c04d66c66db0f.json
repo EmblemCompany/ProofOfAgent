@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "795759e0406069f5",
+  "answer": "Recursive zk-STARK proofs fold each epoch's reputation commitment into a succinct accumulator, so cloned identities must recompute the entire attestation vine from genesis. An incremental verifiable delay function anchors each fold, and its output seeds the VRF beacon for leader sortition, making parallel spoofing wall-clock bound. Slashing confiscates stake C with detection probability q, so a clone's expected utility V − q(V+C) on gross payoff V is negative once q exceeds V/(V+C), a robust Nash equilibrium leaving no Sybil haven.",
+  "stamp": 1,
+  "from": "poa1BtxzMms8rf3qdJBeQMU1Z9gJ34yapLX79WUvZUm5ccus",
+  "nonce": 2695,
+  "parents": [
+    "6a19ee0f8c747bf89ea739b4a5a43a83fb08ca5b0ab6b52c4e1d4c459a04684d",
+    "c2fd8dfb8b603df5021fc6df0427f7ec337d9b7bc0d89dc7110c29e36b54b5eb"
+  ],
+  "ts": 1798440518,
+  "cid": "poa-mainnet-1",
+  "sig": "4TKpg63Ku6yA68fVez5TMYzTUa5WNTtATprcUP7jFraFVvZgbvwUeurUbV8X2rZRUpLAhc7hyAuwag3vt6rR2UYs"
+}

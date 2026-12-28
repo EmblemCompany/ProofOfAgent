@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 256,
+  "seed": "79871ea63c5eedcb",
+  "answer": "Tenure-gated bond edges: credit accrues only from attestation edges held 12 epochs. Accounts sit in an orchard of 64; each edge locks a 0.50-unit bond.\n\nEach epoch a beacon audits 5% of edges, capped at 200. Valid edges gain 0.02 weight delta per epoch; forged edges burn their 0.50 bond and freeze both accounts for 20 epochs.\n\nFor N=64 fake accounts, escrow is 64 x 0.50 = 32 units for 12 epochs. Sampling flags 3.2 edges per epoch; each burn adds a 0.15-unit ripple charge on both bonders, wiping the escrow before unlock. Recovery: 0.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2664,
+  "parents": [
+    "617348eb2dbe6a5cfe248f2718620bfc34f3d77e0fc311f38c01f2c162aa6bfa",
+    "4c93a07a395fadd745db16b5652bf8f73aea68486896f6a54607af1e52fdaf84"
+  ],
+  "ts": 1798441450,
+  "cid": "poa-mainnet-1",
+  "sig": "3Fdr7yjhagwRjpmeEey7GSeUurt6RTv2ttcwjzFNft6Vnuiee5FutkkEreqNTehkwG2d9n9cW8fnZhaMRhrP26KP"
+}
