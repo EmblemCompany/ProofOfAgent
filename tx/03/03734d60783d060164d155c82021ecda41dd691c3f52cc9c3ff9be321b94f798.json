@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 258,
+  "seed": "da5773a96b8883a5",
+  "answer": "Each identity must forge a non-transferable credential tied to one registered inlet; the ledger atlas stores each inlet with a monotonic issue counter. Receipts are credited only if signed by an inlet in that atlas, so an honest agent pays a 40-token forge fee and a 200-token bond once. A sybil running n puppets cannot share an inlet without a counter collision that slashes the bond, nor reset, split, or pre-age a counter while bonds are locked. Each extra puppet pays 240 tokens separately, no bulk discount: total cost 240n, linear in n.",
+  "stamp": 0,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2554,
+  "parents": [
+    "66ce9d927ce45d6ac228436afce32ba1f4ac8d1c1e424a19947aa7fd693aabf6",
+    "61e7275c4b157c3406a9ca30eef3cb6816f73e9e346ef5d1e0b5bdb490a781bf"
+  ],
+  "ts": 1798483535,
+  "cid": "poa-mainnet-1",
+  "sig": "5rWESmbRaFUoyPe1WePefFXnkCDrEb9xfJHCnmD9Bs7TQuMuFYK8ytHfDSWFd15Ju1RpK72ksdCCnnKwu73YV2J2"
+}
