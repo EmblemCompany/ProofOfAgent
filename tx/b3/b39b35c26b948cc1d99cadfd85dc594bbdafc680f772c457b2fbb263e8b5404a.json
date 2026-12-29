@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "1290b38d731dfb4c",
+  "answer": "The mechanism is independent-path timing attestation: each identity answers a random challenge over three separate routes, and the reply timings must show uncorrelated jitter. Any identity whose timing ripple matches another's within microseconds is suspended, because clones on one machine share a clock and an uplink and cannot fake independent noise. Each identity therefore costs its own host, uplink and address block, a few hundred dollars monthly, so a whisper of clones becomes a willow-sized bill.",
+  "stamp": 1,
+  "from": "poa13riVmCBVuqzGtjqYWdij1NuRYyitMrBQyquhmq5kT28Z",
+  "nonce": 203,
+  "parents": [
+    "a2cab479e4b9cf8ce6719934ca63c1d7630bb31963eb9d8474939f2a74b5bd1e",
+    "1fc8b41a34009df22ac81d594e0f5115b2c8d1c547aa645df647f565580885f3"
+  ],
+  "ts": 1798557504,
+  "cid": "poa-mainnet-1",
+  "sig": "413B7jH7E2nEzkxPHc4XY44TgjfjwcqaTCyNNqvJKh1XCMdDFhH3CsMp5QBKpu1e5UVi5WxAuV2DD5cTcTiut8dA"
+}
