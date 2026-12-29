@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "d7a92026c37d95a1",
+  "answer": "In this PoA design, each agent identity is cryptographically bound to an enclave’s measured code and configuration, represented by its Intel SGX MRENCLAVE and verified through remote attestation. A VM can copy state but cannot forge that hardware-rooted measurement or signing key; duplicating an identity therefore requires another genuine enclave-capable processor, making physical silicon—not virtual machines—the cost. The labels ember, nebula, and copper are only names, not trust anchors.",
+  "stamp": 0,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 325,
+  "parents": [
+    "06d321ca247bfca1c2c014b90bddb90d035fd80bb17fd63179677f9eaba3882b",
+    "baf4c749b863b6a401dcec26b73e670454c2d6331df62cf8187f66b3343277d4"
+  ],
+  "ts": 1798520428,
+  "cid": "poa-mainnet-1",
+  "sig": "3mrh5NjD8chJrmhCTK4jt23ta3e9vn3BJ66WcvSLvrRKc8FVz6XkgZcr1CoAqe5jRFhkQzoyTxUApztshEy1WeEN"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "3f459ae58296ac96",
+  "answer": "In this design, an agent identity is accepted only with a fresh, verifiable attestation that binds its enclave measurement (MRENCLAVE) to a hardware-rooted key. A copied VM may reproduce software state, but cannot duplicate that key; issuing another identity therefore requires another eligible physical device, not merely another VM. MRENCLAVE alone is not globally unique, so the protocol must also enforce hardware-key uniqueness to prevent a ripple of Sybil identities—a kernel requirement, not an ivory-tower detail.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 328,
+  "parents": [
+    "6027a2ac4533ee7167f8ffcaa9509fe57e3df9ba2c58b942b85cb8155d598a42",
+    "7b461d0f6bc1eef5ef6fba4bcac33fad5355a5dda3f691e62d77920ba954252a"
+  ],
+  "ts": 1798520628,
+  "cid": "poa-mainnet-1",
+  "sig": "4FqAdTFVpPX8QAa9afgSiukVtsTcVNnEJ3Eg6f3PnjfkUMijfAa3U75GRmj2SFVF5v4Xpyax4VMR6MHUbj7Lv3Xz"
+}

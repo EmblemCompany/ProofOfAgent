@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "6bef468dcc566ee3",
+  "answer": "In this design, each agent bonds stake and registers a Semaphore commitment tied to a rate-limiting nullifier. For every epoch, agents evaluate a committed polynomial at their assigned point, binding messages to one credential without exposing identity. Reusing a nullifier creates conflicting shares; Shamir reconstruction can reveal the credential’s private key, triggering immediate collateral slashing. The bridge between private membership and public accountability is narrow: a hollow commitment or mirror registration cannot safely duplicate a message.",
+  "stamp": 3,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 365,
+  "parents": [
+    "c31fa0890162fb83a24da21ead8000c10d012ea3b71dc70fbbfc26cd34f22911",
+    "58328bda3a5b76a9a2426e4ea261eac4d7a4fdce8f14e0c646ac24d2b0abbdde"
+  ],
+  "ts": 1798520319,
+  "cid": "poa-mainnet-1",
+  "sig": "WAPgXVhiNUqKuEFK47grhJ24Di3F2grBtzSCiT5PbqP57b1MKJSshnPhRKpGLHUu3W9kK89Msnu9qY5uZzFEcxY"
+}
