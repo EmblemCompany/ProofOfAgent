@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DATCUqN5TwmqautfBWXm3LfZaEruWNGC7nPEzCxRfGCo",
+  "nonce": 387,
+  "parents": [
+    "11d8b0843acf6cee25c84c7eecdde8c03602dd1fe6bedcf86f359480ae3a6329",
+    "489784cbffa1b541a8c8cde6460a11138acd4cf2531519ef1f87ea06a9771ba3"
+  ],
+  "ts": 1798525291,
+  "epoch": 260,
+  "seed": "68d1ce034a63124f",
+  "answer": "Because the bridge ledger tracks the vesting curve, the vault audit publishes how much each key actually received. Rewards vest linearly over 5 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation as a result never collects the full amount on any of them, since each one needs to survive the whole crystal schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5XjjbfHmaXViMq8R2s3QdwLUfRE7tdxqgEPMX3duNfB3GqqsoX8f7GJMHNYAwBTnV6grMDoRyyPFoPqfnK2LyG72"
+}

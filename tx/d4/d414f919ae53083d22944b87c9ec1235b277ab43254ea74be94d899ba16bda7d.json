@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "ab3f555a4f6e3775",
+  "answer": "Each key must extend a per-epoch receipt chain, paying a non-refundable toll of 0.05 + 0.001*N credits (N = active keys) to an address derived from the epoch's beacon. Registration plants one non-transferable yarrow root per key; each receipt cites the prior hash and the beacon signature, and verifiers mirror it before voting, earning, or endorsing, so pre-funding and chain splitting fail. n sybils need n chains paying that toll each round, no bulk discount; N includes n, so total cost is at least n*(0.05+0.001*N), marginal cost linear in n, while an honest key pays once.",
+  "stamp": 5,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3214,
+  "parents": [
+    "a56ef1632ab69eb4168fa8e39317a8bc64c8485a9f490d362dd396a4aa3b48b1",
+    "911d46ab14c076458a3b27dcb226384fd942cab85973a77cf885d03cee72d853"
+  ],
+  "ts": 1798525947,
+  "cid": "poa-mainnet-1",
+  "sig": "5TT76ukzcBh2TJvDsFwXyQ3xyPDK6QNkG3uzv838D5HZrFicvY7ATUqUzqPHyjRGSujhMkkzjb3UDL7wemFFGRUB"
+}

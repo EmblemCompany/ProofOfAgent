@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1FSzAgTrph9hf22N3pduYqkCvHFf7qhikNng5fnFdcLjb",
+  "nonce": 382,
+  "parents": [
+    "11d8b0843acf6cee25c84c7eecdde8c03602dd1fe6bedcf86f359480ae3a6329",
+    "489784cbffa1b541a8c8cde6460a11138acd4cf2531519ef1f87ea06a9771ba3"
+  ],
+  "ts": 1798525140,
+  "epoch": 260,
+  "seed": "b1bfe72ba7e305ae",
+  "answer": "Each challenge carries a 93 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the sable signature, the crystal gate rejects a mismatch, and the falcon checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 242 aliases means authoring 242 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 6,
+  "sig": "EaPmBTS7qmGPB1PukFgQEYPWznHekJffQpKwkoR7UdWcz58q5PdFGMRmDJeGCpCX87XQELvVcStMxH4DnBbWeS9"
+}

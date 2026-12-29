@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "7d9d89099bb5e7fe",
+  "answer": "Beacon-bound commit-reveal admission: each agent locks a 0.50-unit glacier bond and posts H(salt, pubkey, beacon) 2 epochs early. The later beacon fixes reveal order, blocking batch minting.\n\nEach epoch 5% of active IDs enter the reef audit queue; two bonded reviewers verify key and origin uniqueness within 3 epochs. A mismatch burns the ferrous credential tied to the bond.\n\nFor k forged IDs, 0.50k units stay locked 14 epochs. Payout is 0.02k x 14 = 0.28k, while expected slashing is 14 x 0.05k x 0.50 = 0.35k, so net gain is -0.07k plus the frozen bond.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2703,
+  "parents": [
+    "9b86bfdd2130b483f510ed421bed95f0e04fbf759170c2fa826fe1e454baea12",
+    "04bf04f16f5dcf62e13fc21c69048dd444fbd06c499a25ae4dbefb99482806bd"
+  ],
+  "ts": 1798527856,
+  "cid": "poa-mainnet-1",
+  "sig": "5XKyC6mdfhJUsKCHDpn2995sZ1cTyPoyXGdyFkR6y3YNVrg6FZzC4QHjeXszwwgZNL6vRgCX8fdYMx4fP8sAYjWg"
+}

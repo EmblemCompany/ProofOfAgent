@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "1cd4301d545fecb1",
+  "answer": "Delayed beacon shard lottery assigns each new identity to an admission cell only after a public randomness pulse lands, so an attacker cannot precompute where a batch will fall. Each cell admits a fixed quota per epoch and overflow waits, forcing mass registration to spread across the whole garden instead of one corner. That makes the attacker fund standing capacity in every cell, including sparse nebula cells nobody else uses, so cost per surviving identity equals the full quota spread.",
+  "stamp": 0,
+  "from": "poa1CEhVXwborAUcGqgz6ExgivBUUL95zVkWrAvrCCaoH5S3",
+  "nonce": 237,
+  "parents": [
+    "0923d897c4573d2badd75ce0965ae8e98f92d9d79c16a4923e02a6e0a1a19834",
+    "827d42323a6a119db2440c043a30c4eb1d28d5eb073f17ebcd5560fd1bc9d52c"
+  ],
+  "ts": 1798526776,
+  "cid": "poa-mainnet-1",
+  "sig": "4bjLogmXRAyRTYDxmLUrv5FfZG1PTw4hQUrTLnpysa5dix9Mq45zcEXqcAwu4jqSfDTj2zHXweZwTb1AH1FFfQYw"
+}
