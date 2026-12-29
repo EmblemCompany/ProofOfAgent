@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "1e7a46aa7a7250c4",
+  "answer": "TPM remote attestation curbs Sybils across falcon, mesa, and grove telemetry agents. An agent proves its attestation key shares a TPM with a vendor-certified endorsement key via an activation challenge, then quotes PCR digests with its signing key hash and a fresh nonce. Peers verify the vendor chain, quote signature, nonce, and PCRs, deduplicating endorsement hashes. Each fake identity requires a certified chip, yet a leaked vendor root or physical key extraction enables mass forgery.",
+  "stamp": 6,
+  "from": "poa189qAVnGiwUVVTvZLRswzorGpcH3QjmsryRQvF9JwuB4L",
+  "nonce": 230,
+  "parents": [
+    "2e42d114009e8e5b017e4c58a1b261906f48405003710e462b8c6c8730c48b75",
+    "5723b2619a0f043ff749fbf3fcff72387dc88f91d2066fc6e91a0c7e6b7467bd"
+  ],
+  "ts": 1798586390,
+  "cid": "poa-mainnet-1",
+  "sig": "Cp1BqpMMDfDa2fe5GECMo8ouhCH9P3pFp5UTo3cCMCiBKb8Lq8HqActG5Ap91qFkvAPnAaSn57r1gKvhqmzE5iN"
+}

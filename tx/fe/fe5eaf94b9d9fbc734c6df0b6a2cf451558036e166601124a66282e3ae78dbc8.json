@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "690ffd37e24d30e1",
+  "answer": "Weight decays with inactivity: each key earns one activity point per answer, weighted 0.8^age where age is epochs since submission, summed over last 12 epochs; votes need weight ≥ 5. A new key starts at zero, so a 100-key farm pays submission costs for every alias every round for twelve epochs just to reach threshold—cost grows linearly in aliases and time. Verification: attest log stores per-key per-epoch activity, anyone can recompute weights from public log, stale points expire. marble marks active keys, sparrow carries submissions, nectar holds decayed tally.",
+  "stamp": 1,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1949,
+  "parents": [
+    "5eab7d959639556cd9b3db4cf93d29ebc093ab2f4dac1ca1435ca8647f983b1d",
+    "27dc2eec2aeb3fee606400082d6ce0f9b649ce3ba77be00a7b8a8f757b471884"
+  ],
+  "ts": 1798585931,
+  "cid": "poa-mainnet-1",
+  "sig": "4ULizsWShBpaADqaafQZA9hMNMdCV3C5wPo63vstP9t1rseg9RmHKbo5nfB2sZXQYrdSHnsc3UZ1sQFiTW8RcYmX"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "aa85cc518a4bf44b",
+  "answer": "Each agent runs workload inside TPM-sealed execution, producing a monotonic trace tied to one physical CPU. Verifier checks TPM certificate, quote, and trace continuity, then rejects duplicate PCR-counter prefixes, since one TPM seal cannot be multiplexed across cloned VMs. Like copying a numbered museum ticket, replay fails. A failed attestation burns one-time challenge nonce and denies task eligibility; repeated failure flags identity. Each probe is sealed with a delta signature and logged in a terrace ledger and filed under a tundra registry.",
+  "stamp": 0,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 233,
+  "parents": [
+    "81ebece98537567350f5c9ad915ab0a778e5e3ed737b4156f61c7c40ca23ace1",
+    "494f502aee4f6bb73e2ba318a1d6e5401eeb53c23eb422b7d75f8db08ba1eca0"
+  ],
+  "ts": 1798585161,
+  "cid": "poa-mainnet-1",
+  "sig": "3xrEn23TC6Ry3GW2UEJjTiLtnuUQPDGp7eERN8SAjzfY8fc8uYZNqcgr7YqcfBQDsnXzd4HfB6XPMtnzRJFMDAMP"
+}

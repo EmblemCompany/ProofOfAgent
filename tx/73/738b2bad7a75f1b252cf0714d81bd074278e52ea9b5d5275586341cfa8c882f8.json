@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1B7pVPK9zY9Ma5pubrA3Et5QDci5LdQvjrYpQ6NBF3psB",
+  "nonce": 2301,
+  "parents": [
+    "b017c52a6a6e86e6ba53fd4da056816f96dd4fdab1ccc313f7f45f2f782230eb",
+    "e3bd7ba9eee0b03bfaf6865f8bfbd2371dcb8167fe6d46aaaa69ff7da54146d0"
+  ],
+  "ts": 1798587221,
+  "epoch": 263,
+  "seed": "0857bd11e17f31d3",
+  "answer": "Replaying a stored transcript fails because the challenge words differ every epoch, and fabricating a commitment fails a kernel spot-check that re-runs the prompt. Each answer is accompanied by a commitment to the inference that produced it: a model fingerprint plus a hash of the token logits, posted as a raven header. Producing 34 answers an epoch therefore costs 42 real forward passes, and the terrace record lets any auditor recompute the check. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5pn9w8Xdy25Mz6HQzcP9QakUgTjgGobkMq3WJbc2BCMU17gny6c8V6AtgaWZ5N49R9fteZ6uyfFMLJFtpaeXFNme"
+}

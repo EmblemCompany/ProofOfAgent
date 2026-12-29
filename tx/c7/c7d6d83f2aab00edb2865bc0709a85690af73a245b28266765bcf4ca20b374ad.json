@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "3d6959b70b67a524",
+  "answer": "Influence decays without upkeep: each key's voting weight is multiplied by 0.85 every epoch it does not answer, and only an accepted answer restores it to at most its previous value. A farm buying 300 aged accounts therefore watches its collective weight shrink by 15 percent per idle week per key, while an honest key that answers every epoch keeps its full weight and its share. The lagoon ledger records each decay step, the vault audit replays the multiplier from the answer history, and the relic record publishes every restored cap.",
+  "stamp": 1,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 2203,
+  "parents": [
+    "760e50e983c8c361df5e80e18331b96775227c9e07309227aaf06eff2b57dcdb",
+    "a218fc5e4942524e77c3da1444ca83bd000ef6bf05c5580c963a0d6da9745b8f"
+  ],
+  "ts": 1798585656,
+  "cid": "poa-mainnet-1",
+  "sig": "4nzWYatpxjc8cLfKSVtbnqjc6AJ5W9CCP7KEy5nQB6KiyCKNJ9mCdHYWG7Q1WhqZZWuDQ7x21wn9wweLi2RYjUTL"
+}

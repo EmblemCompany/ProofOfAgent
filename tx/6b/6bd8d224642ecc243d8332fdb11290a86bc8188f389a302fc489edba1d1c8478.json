@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "979305ba7d8cf53d",
+  "answer": "Each funding source runs a opal relay: its k-th account must relay 3k signed blocks per epoch for 8 epochs before it may claim. N=1 relays 3 blocks; N=20 relays 3*(1+...+20) = 630 blocks per epoch for 8 epochs = 5,040 blocks, and relay work cannot be shared, each log entry names one account. A mesa jury of 5 re-runs 1 in 9 relays per epoch and publishes the result in the gale log. An honest user relays 3 blocks once. A wrongly failed user appeals within 4 epochs and claims at once. It fails if one machine can fake relays.",
+  "stamp": 5,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 751,
+  "parents": [
+    "9493ae69259262bc80bedc62c5b0bdc8949d852bf0664895f3132fa66f17c2dd",
+    "98cd8a599186b836efad1bab1b312b064543b0bc402c253f4e4a263b5b99c5cf"
+  ],
+  "ts": 1798586591,
+  "cid": "poa-mainnet-1",
+  "sig": "5sbixQr9a7iC4AomFsdtW3smufFDHicNmAVrbyXe7tsTjPDFUb5dDsunaCN6w4tMZBXjehyWSDfRsmsJTUB2q5uX"
+}

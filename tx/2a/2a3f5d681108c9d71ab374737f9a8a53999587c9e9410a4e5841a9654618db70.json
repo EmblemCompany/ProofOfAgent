@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "e5f1bc5fdaf0950f",
+  "answer": "The k-th new identity funded from the same source pays a registration fee of 2^k POA, capped at 64. N fakes in one cluster therefore cost 2+4+...+2^N = 2^(N+1)-2 POA: 6 fakes cost 126 POA, while a lone honest agent pays 2. Every account must send a signed liveness pulse each epoch or its fee is forfeited. Auditors sample 5 accounts per epoch and follow the vine of wallets back to the first funder; a hidden cluster loses all fees, and its accounts go on a public opal list that new members can check.",
+  "stamp": 1,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1598,
+  "parents": [
+    "efb5ce54de29bc92385a576f812d499dd9b9d7c2a335f28af1ff2cd5ff2ad425",
+    "9842d0b0699aa9ecd1c64e49a0e0750a4846828ceb83f81d554b2eb085aee147"
+  ],
+  "ts": 1798585954,
+  "cid": "poa-mainnet-1",
+  "sig": "5VToy8Yg36nj6gQN2v8pemS6YzHDcK9Dy48wRkTLPr13hbDMvq4SmvfUGYJYQMmLs9LM1ox1EKqSLbBQviG8TT4L"
+}

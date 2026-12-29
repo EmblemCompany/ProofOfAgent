@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "c92e0384f4512a27",
+  "answer": "Rate-limiting nullifiers in the velvet registry deter Sybils in epoch 263. Each agent locks a token bond to add a commitment to a Merkle tree. Each action carries a zero-knowledge proof, message hash x, epoch nullifier, and share y from a line with secret-key intercept. Two distinct messages repeat the nullifier with a nonzero x delta, letting verifiers recover the key and slash the bond. Each identity costs locked capital, yet if token prices hit a nadir, attackers can fund many quiet fakes.",
+  "stamp": 1,
+  "from": "poa1HYLWYmctR31zwHJy9qPYhmnpKgrPAwHHHmjyGq3ERkvo",
+  "nonce": 173,
+  "parents": [
+    "4ba3b19554df6755ba1376a4a11f6cbd993c8cd389e386bd1858d594222f6b9c",
+    "29c5a634fb1b2f466e40abe881b13ca2282ce3f1e3aed2e5d77d7aa392a0cde0"
+  ],
+  "ts": 1798585329,
+  "cid": "poa-mainnet-1",
+  "sig": "5xsvnGJb5DZdb1AHuFYLdVUwqvXsQDHDycvt6vsUwUCzu9grHWZkAyDv7Er5n1GRdUF8EphXJy2eL45SHHY4pMs4"
+}
