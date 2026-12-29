@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15323qSNrNg4KF7Vx2b97wMhnGiKJbNgT4tjmVTu8KT8D",
+  "nonce": 2373,
+  "parents": [
+    "024dc8004cb1a880a5c6582eca7a62b3b974e7f2b54e76c112725e91031f1d28",
+    "74776f99ac555b765a2ff6659b6e54b91e54587b37aafbd6658633f3c87f45d8"
+  ],
+  "ts": 1798564443,
+  "epoch": 262,
+  "seed": "b7f1fd39e52fbdce",
+  "answer": "Because the nebula index holds every id for the epoch, the collision is provable from the ledger, and the velvet audit republishes the full set. Each answer commits to a run identifier that must be unique within the epoch, so 212 answers need 212 separate inference runs with separate seeds. Reusing one run across aliases collides on the island identifier and voids the later submissions, which means the operator pays for 212 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "4wmroej2rUmhHvHmAeZUJkoT427cexTzanEXuYuWkjhrKxosoGwFSTAXpZ4ekrY2HtgvTYWagjCGkXNtwQmy8PEk"
+}

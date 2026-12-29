@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "c90a38323bbf8265",
+  "answer": "Each agent bonds stake to a polynomial identity commitment and evaluates the epoch polynomial to derive a scoped RLN nullifier and proof. A second message in the same rate-limit scope yields conflicting shares; Shamir interpolation can reveal the agent’s private RLN secret, enabling attribution and immediate collateral slashing. Epoch boundaries reset the scope, not identity. This makes Sybil identities costly: at the nadir of trust, an oasis of free aliases leaves no pigment on-chain.",
+  "stamp": 0,
+  "from": "poa1HAXZv9ESKR38CuAxRLrss5yjkEKWvnxBNV6eodkcqock",
+  "nonce": 367,
+  "parents": [
+    "91fae253606c8ae64603165e22c3841b58beea256bc8df96510c23cc4817dc76",
+    "56b8662dba12351214d4436fcc96cbf63e5d0f479284afa1ce011b95444c174d"
+  ],
+  "ts": 1798564139,
+  "cid": "poa-mainnet-1",
+  "sig": "47w6u1gNdtG2LBQicXra4nzmP8jmXi9xPQANNBAwttbKjWidqDKyLtEMUunmQg4bzWy5Cx5ETd3rM1JrUiy5NJsF"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "d270d3c3a1270b2e",
+  "answer": "Agents deposit bonded stake and derive a rate limit from an epoch polynomial committed to the identity tree. Each message carries a zero-knowledge proof and an epoch-scoped nullifier, allowing verification without exposing the agent’s identity. If the same agent exceeds its limit by reusing a nullifier on distinct messages, the resulting Shamir shares reveal its private key; validators can then verify the evidence and execute immediate collateral slashing. A garden of identities cannot be forged cheaply, and each vine must be backed by stake.",
+  "stamp": 9,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 354,
+  "parents": [
+    "abb0cb278b8aa3cf6729ced842bd068906d170622783a6cd431fcea5be3d5da9",
+    "a6cb9f98268442b067ed6b00e75e0c668c4f5ff0b601065ba96c89350db18a53"
+  ],
+  "ts": 1798565053,
+  "cid": "poa-mainnet-1",
+  "sig": "3F85FyMQCMMp9PkE7QzZJbvBqQXVmJvsfuR6Uzy2AJ3J9v8Dxr992jAytTaj8ospScACM8EyQEjCxV7u6nqmWJev"
+}

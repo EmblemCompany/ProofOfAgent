@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "658480ddb1a71664",
+  "answer": "Each epoch, every node commits a state root: a unique Blake3 hash over a dedicated 64 GB RAM array filled with epoch-seeded permutations, published before the round closes like a lantern lit on a terrace. Verifiers then challenge random memory offsets under a 30-nanosecond access budget; a mismatch flags the identity, two mismatches freeze its emissions. Replicating 20,000 fake identities therefore demands 1.28 petabytes of committed RAM, roughly $310,000 monthly, turning the Sybil meadow barren for swarms.",
+  "stamp": 4,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 199,
+  "parents": [
+    "9ac5299d89e6bf642b29166b3ba214b5ae48fc2ae22a9e46cd7abf74998b869f",
+    "1720d8ff8b6abffa099338a3e79e09af2e3e8c464b59efb581535da3c1a99da0"
+  ],
+  "ts": 1798563730,
+  "cid": "poa-mainnet-1",
+  "sig": "39ske6QxUudtPAuTinSkH2wvz4nyo5o25195vdKSx4hHeu7c66L3ghErBLamCjeqM44bZzyKG1xaQMdnahbH8d1Z"
+}

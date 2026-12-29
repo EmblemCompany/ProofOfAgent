@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "fb578a26ff7ca7ae",
+  "answer": "Rewards are time-locked: each identity's payout vests in 8 weekly tranches, and a tranche unlocks only if the account answered 7 of the last 8 epochs. Each identity also locks a 12 POA bond and spends about 3 POA a week on upkeep, so N fakes cost N*(12+3*8) = 36N POA: 25 fakes cost 900 POA before they can withdraw anything, while one honest agent pays 36. New accounts start on a flat mesa tier with a 2 POA weekly cap. Auditors pull 5 accounts per epoch and trace the funding inlet; if one cipher-signed wallet feeds several accounts, all their tranches are forfeited.",
+  "stamp": 2,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1580,
+  "parents": [
+    "aba486b81dc2e5d77bef229472909dcc6d1d66253eb0b0945f088d04df7f3fe9",
+    "443a93da16fefabf79fd8dfe68e0d8b68f44f405faf0e90fc27dd0bc2efe3204"
+  ],
+  "ts": 1798564668,
+  "cid": "poa-mainnet-1",
+  "sig": "2LHrbsoTtZTKkr3dYvmUzH8fSiz3AqduuHth4xLMvu3wegfc5VkizL8VWumNwaK7xaRXbHRWbSZUiRPFjKDcTrgG"
+}

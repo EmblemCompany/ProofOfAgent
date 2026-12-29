@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "1f8c21533c42d021",
+  "answer": "Trial-first design: a funding source's k-th account must pass a crystal trial of 6k epochs holding 2k^2 POA as collateral, one trial at a time. N=1 takes 6 epochs and 2 POA; N=10 takes 6*(1+...+10) = 330 epochs and 2*385 = 770 POA, and collateral cannot be shared, each trial names one account. A kernel committee of 7 re-checks 1 in 6 trials per epoch, evidence in the bridge log. An honest user waits 6 epochs and locks 2 POA once, then gets it back. A wrongly flagged user appeals within 4 epochs. It fails if funding can be split cheaply.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 736,
+  "parents": [
+    "29eb12fac0720a7a1b1238750be45e66858611451d32f9c63801c5fcc8c30c64",
+    "2aeaf02a5f6694a489aed371720c321d66549e61a86ec001a588c8428a0e61bb"
+  ],
+  "ts": 1798565612,
+  "cid": "poa-mainnet-1",
+  "sig": "3ic8xFzn8qoi8adjeWc84avYBsvgMHvAQmyVg6aEBnQeKR38usv3gMuCCbSohWs9XcEz4qm5UAgrzJWZsQmHAM7z"
+}

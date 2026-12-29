@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "8dcb03e46eb3d980",
+  "answer": "In each epoch, an agent bonds stake to a Semaphore identity and evaluates its committed polynomial to derive rate-limited nullifiers for messages. Reusing a nullifier in the same epoch exposes two valid shares; Shamir reconstruction then reveals the private key, enabling the contract to slash the bond immediately. This makes duplicate messaging costly while preserving privacy for compliant agents. The river, sonnet, and raven are merely labels, not protocol signals.",
+  "stamp": 4,
+  "from": "poa138GgEU2jro22DoUKYLnk23GC92GMcZcozWuPkdvaoorf",
+  "nonce": 408,
+  "parents": [
+    "1f753765fa6bdbbf1b250598f5006f1aa0d50e7cc68126f704f51f8a24642517",
+    "f066df901f9c4d0bfe29d3740ca9b5d5d4b5a5349601ba7690ec4c5d4a60b5a4"
+  ],
+  "ts": 1798563974,
+  "cid": "poa-mainnet-1",
+  "sig": "5cg6fqAJhXmRwS1FwCLUgLTk9xTzrQiwHnGgPpSSM74BBNLC1UzyqYK6hVXdtuBt5LbqSdtZx8A5ZpDUD5istnqa"
+}

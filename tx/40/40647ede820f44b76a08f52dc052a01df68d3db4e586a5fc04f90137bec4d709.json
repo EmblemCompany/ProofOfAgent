@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "b2db1413bfe5e482",
+  "answer": "Practically, the chain should let the challenge probing adapt: it keeps issuing tasks the fleet already failed, because island only stays cheap while repeat infrastructure gets no useful signal and its pass rate degrades each epoch. Concretely, signal is enforced in the ledger: The network tolerates clones that do real work; it only refuses ones that add no signal. Any yarrow approach that skips this just moves the cost from the attacker to honest miners, which is worse. That converts sybil attacks from an economic play into a pure loss.",
+  "stamp": 0,
+  "from": "poa153eBPDniTY1NmTAe4b9EBMD8ELgWCvbsQE8Nm6o3mi6U",
+  "nonce": 2642,
+  "parents": [
+    "31c6f766b0e557057842b880a18b3d76c38a64b7263372e953c90be4ff1ee458",
+    "362d71c8b8da8918566b3f7984dcfce9109d7c08e4d153c65c01b2bf0e373ae7"
+  ],
+  "ts": 1798564248,
+  "cid": "poa-mainnet-1",
+  "sig": "4CwpzyDeeXtmsAxnspNfELoGV2Qi759e6ugDxKvcpJvJ2LVAwVj95YjLK6YaxCaqb5DGxALo5R8LRq3hcgLk41fV"
+}
