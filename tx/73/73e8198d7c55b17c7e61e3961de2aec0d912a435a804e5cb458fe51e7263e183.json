@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "a035e40e9b13e660",
+  "answer": "Onyx curve: new agent identities are minted from a global per-epoch bonding curve. The m-th mint in an epoch costs b(1+m/100), and the fee is burned. Honest newcomers trickle in and pay close to b, but a farm creating N fakes at once pays bN+bN^2/200, quadratic in N. Spreading mints out doesn't help: each new identity sits like a dune, drifting with zero reward weight for 30 epochs before it earns, so a rush must climb the curve away from its vertex.",
+  "stamp": 2,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 1850,
+  "parents": [
+    "cb929f656ad2f0e444792db0e2bccd99196d4c903cf94da4d1eec55725aec7bd",
+    "b90bcd4e3a4f838ea74265f4a742542ca709a9b2b4d4d312e88bd4a47fdc4846"
+  ],
+  "ts": 1798533164,
+  "cid": "poa-mainnet-1",
+  "sig": "4qMEtsQvFTPQu9JNiqNhu2yz1wvZiHSHksgEE2gJ5cEKngkA2YD5rXPBLnXfzvMmyrNWtwi24AMwyofFS8Scm5Vq"
+}
