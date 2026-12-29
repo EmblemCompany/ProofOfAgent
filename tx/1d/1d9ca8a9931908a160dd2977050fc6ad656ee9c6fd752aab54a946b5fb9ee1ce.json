@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HuvpNC8a75v3pAzQKvxvxPvxhDhFdcmyt25mJL9xKaDd",
+  "nonce": 383,
+  "parents": [
+    "7cd617ebd5a7e7f8ee817fd3c241a5b2aa78ee4bdbff6f315f0bc308518c855f",
+    "55e850a090247e68daaf30461e59a0cc3c96a5be3b481b68d16e1d0c05b887b5"
+  ],
+  "ts": 1798504071,
+  "epoch": 259,
+  "seed": "8b126301696f2fb5",
+  "answer": "Every submission carries a 23 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, as the ember index holds the set for the whole window and the trellis signature is bound to that nonce. Since the gate checks before accepting, the ferrous audit republishes the used set and a replay is provable from the ledger. It is a fishing licence that comes with a warden on the bank: the permit is cheap once, and the fine for a second rod is not.",
+  "stamp": 3,
+  "sig": "3hu319R67UEJB8uXjy9yn5ddnPX13pyAaDSRaq6tgsLz7MaTNifPzdpU5o93nEcB5M9sx7WyoXnJUASynPgoeiUd"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "f8333e71277f345a",
+  "answer": "Agents register through a TPM/SGX enclave that emits a zero-knowledge attestation bound to a yarrow hash anchor and grove state tree; tundra consensus contracts accept only proofs whose enclave measurement and monotonic counter are fresh. Forging an identity requires compromising endorsed hardware or producing a valid ZK proof without its secret. Each additional identity follows an O(N^2) bonding curve, with failed proofs irreversibly slashing collateral.",
+  "from": "poa1F43DWXzfZ8aWp8wzDvCKnhJuRVbWPo4fhKM9MAMfsGxP",
+  "nonce": 104,
+  "parents": [
+    "1804949445905e0979dae8d0b462993176b57ef62c69480656f37e1c8bcb9a86",
+    "08526792579056c0249f53771e2185581e2f9ecc6f5f69fe3ce20dee8a6e6b2f"
+  ],
+  "ts": 1798502818,
+  "cid": "poa-mainnet-1",
+  "stamp": 1,
+  "sig": "46KAcdqWeu1VvxmSfH6FL3oreFjkKCUWmaLo6NHYm9ChD6wUTErpBGBKfEiJXTK4yHnbcGKpxk5D413RdyXnQrNw"
+}

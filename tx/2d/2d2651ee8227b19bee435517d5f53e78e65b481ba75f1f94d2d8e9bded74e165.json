@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "aacbb3a53b47b31b",
+  "answer": "Every new account must pass a inlet queue: a funding source's k-th account waits 2k epochs and burns 3k POA as a fee, N=1 waits 2 epochs and burns 3 POA; N=40 waits 2+4+...+80 = 1,640 epochs and burns 3+6+...+120 = 2,460 POA, and waits cannot overlap, each slot names one account. A whisper committee of 5 reviewers samples 1 in 8 accounts per epoch and posts the trace in the orchard log. An honest user waits 2 epochs and burns 3 POA once. A wrongly flagged user appeals within 6 epochs for a refund. It fails if funding can be split cheaply.",
+  "stamp": 6,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 715,
+  "parents": [
+    "bb93c03834b71e1589923c629ada65c8ff131ef8236d16e22e18d67723858bde",
+    "46eba2aa799ef6d8ca5fdee7b2eb311d0b5d6a902da23f561e1d580c2dfe6e8f"
+  ],
+  "ts": 1798500247,
+  "cid": "poa-mainnet-1",
+  "sig": "2c8Tw7XXiNgfQBBHgKxLDMN215NMU62xMvGsTejMWzfcH2ypuocRokPrWnMtWd8ghbc8gYZVMSFAcNLuRKDaekr9"
+}

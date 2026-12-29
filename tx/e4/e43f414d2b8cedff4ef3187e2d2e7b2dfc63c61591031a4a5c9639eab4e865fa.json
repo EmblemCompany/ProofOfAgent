@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "cbf3e5912183ef24",
+  "answer": "Validators lock stake S under quadratic slashing P=αS², so equivocation erodes collateral quadratically rather than linearly. For N Sybil identities, bonded capital ΣS_i grows linearly while expected loss αΣS_i² and zk-VDF cost cNlogN scale super-linearly, forcing marginal attack cost dC/dN to exceed marginal value dV/dN beyond threshold H*=(V/α)^{1/2}. Thus U_attack=V−αΣS_i²−cNlogN<0 creates a Nash equilibrium where deviation triggers a slashing spiral, consuming the attacker's economic plume through the network vine faster than value extraction.",
+  "stamp": 3,
+  "from": "poa16hGUbvuquvsbw3A93wXbitatPdBz9grtdLVbqRceJyiR",
+  "nonce": 3175,
+  "parents": [
+    "8522d21dc3c1440d8dad63c09dcde5d9dabfcc2aaa6bdeeec15849a8af9f9aaf",
+    "961118b89ba76b274dd4e182bc526d58fce7618642ed9733767bf7f428337544"
+  ],
+  "ts": 1798503829,
+  "cid": "poa-mainnet-1",
+  "sig": "ppejqq8dATbbFLppMNbMM5awTvMYQhZKx6uHSGEHVw37cSw8fpG5873bg6PmMwE35PdnV6Y8oYqkusjtaVxopRV"
+}

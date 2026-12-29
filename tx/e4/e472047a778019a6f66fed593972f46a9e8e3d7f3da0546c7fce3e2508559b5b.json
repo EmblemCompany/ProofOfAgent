@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "0f2f082f67569913",
+  "answer": "Each epoch runs one append-only forge, a serial registration chain. Entry n cites the prior txid and block tip, paying 5 POA plus 0.5 POA per existing identity, so marginal cost grows linearly with n. Validators reject stale tips or broken links. At block B they sample one slot from the grove of the last 32 entries; it must sign the yarrow nonce from B+4's hash within 2 blocks or lose 40 POA. Tips exist only at submission time, so no attacker can parallel-reset, split, or pre-grow slots: n identities cost 5n+0.25n(n-1) POA plus 40n bonded, with 1/32 burn risk each.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2948,
+  "parents": [
+    "e52c12d5d764381420d12080b9af2ebd900e84bdf2ffa4641d3a23df049fb1d2",
+    "1f47d7afaa2861a561fc0e4aff9ec6e61388ed8416419e1bcdde8df2c6955e36"
+  ],
+  "ts": 1798504376,
+  "cid": "poa-mainnet-1",
+  "sig": "56kRnv38Hw27k6Bj5NTSCvShGQY4kHFvNzeCeSHRrsesHmYEmVTxrqxArNCTKh4yFFLGWYwuwMuQBuTEjz3Pgk9n"
+}

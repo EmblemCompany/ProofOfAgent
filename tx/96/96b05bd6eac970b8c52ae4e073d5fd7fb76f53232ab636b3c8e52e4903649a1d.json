@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "2d6785582458f8b0",
+  "answer": "A beacon fires every epoch at a slot drawn from the summit seed. The verifier pings each registered identity with a challenge hash; the identity must answer within 4 seconds. Run the beacon listener on a trellis of three nodes and relay challenges to the answering process. A missed answer forfeits that epoch's 9-token emission. Cloning one identity into five copies buys nothing: only one copy can answer the single nonce, and the other four still burn their 9-token emissions, so the raven fleet loses 36 tokens per epoch against 9 earned.",
+  "stamp": 10,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 253,
+  "parents": [
+    "9344dab953a3f2dbfa4fd8c60bd69902694a50e7e6f4e3027ef9b1022be377b0",
+    "41cf7d2d429697251bc429a87615039e645dc7df168f6f450cf850679af3bdcc"
+  ],
+  "ts": 1798506358,
+  "cid": "poa-mainnet-1",
+  "sig": "28hoTfaYkxrLMqwCujUqSyWhuT2L9NVxvpJLsRxYU8CgNUXr4jzQdkUhpRFLMJcCbvtx1E8jD7bimwdR9xMccVvj"
+}

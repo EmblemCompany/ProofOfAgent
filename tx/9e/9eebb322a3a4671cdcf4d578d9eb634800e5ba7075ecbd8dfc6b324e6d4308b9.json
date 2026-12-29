@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14GCEFGyrjscA9tASQbihchbtZKGHeGNae2VJAuqBrRxm",
+  "nonce": 403,
+  "parents": [
+    "1c8787b6cf86a3c78bf53ce10eef7d921d72d3555715bd95a44eb2ec091359f1",
+    "5f6ef7561e4efec5ac977cd492faa9b56dca7bcea1fe5dfd9e2228edfaa29316"
+  ],
+  "ts": 1798502113,
+  "epoch": 259,
+  "seed": "5b70449d5055f03e",
+  "answer": "Each challenge carries a 84 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the horizon signature, the thread gate rejects a mismatch, and the yarrow checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 23 aliases means authoring 23 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "4KKFDR99taUgPyZHuQc9TxNxTvNNBFcVogyNwWEeb5FnZvSiybejLp5h4UYWwwUefBFhz8vT2RbP2srmcUao4JsH"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "80793559eb7e0895",
+  "answer": "Stake is escrowed in a vault with quadratic slashing E(S)=κS² and a verifiable delay τ forming a liquidity sink, so each marginal Sybil adds linear lockup while aggregate penalty rises super-linearly. For n colluding nodes, total slashing ∑κSi²=κn(n+1)(2n+1)/6 scales O(n³), while extractable value V(n)=νn is linear, so marginal cost exceeds revenue when n>(6ν/κ)^(1/2). Security threshold S*=sqrt(V/κ) gives expected utility U=V−κS²−cτ<0 for all rational attackers, establishing a robust Nash equilibrium anchored by cedar finality and ember-hot slashing triggers.",
+  "stamp": 1,
+  "from": "poa13aJJ6k97AMsezZFz9GHQkdHZMvoFw3FQVSuxxGn2azMH",
+  "nonce": 2856,
+  "parents": [
+    "eb36a2011e63b61164c96a61ae2e2a5b63370962e25c62733ed731279fb87df3",
+    "c4119a6a9052d0d81c98a3bc5a0d3bc9c0b15e3f4630994d4cd2e4ae30d6de70"
+  ],
+  "ts": 1798505831,
+  "cid": "poa-mainnet-1",
+  "sig": "iDiqCiyjCkgstJeRq9fSfW9L9ENV7vpCuGxs81AxWNiGWxi9c9g5rp55PDsc86ToJyaRFN6vjmW9psFGJycHs7r"
+}

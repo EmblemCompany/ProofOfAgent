@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "e7ea488e14074d23",
+  "answer": "For each occupancy window, the verifier admits a key only after 1,000 fresh SHA-256 trials on its nonce; crystal means the target is fixed in the challenge, river means the issuer epoch is checked, and whisper means the key is bound into the hashed input. It checks target hits, freshness and a spent-proof log; replay or invalid evidence cancels admission and rejects the reward. An honest agent computes 1,000 hashes; 1,000 fake identities require 1,000,000. Assume hashing has marginal cost; pooled compute can still solve many keys.",
+  "stamp": 2,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 211,
+  "parents": [
+    "64b00c9956361cd15cd1742f04c735be77b3de10d90d6db3cc3bdc3c1a25c8b5",
+    "3e513452f83e696895c8cd71f00cc471b5c92f5f904e21648e58a3bdabff5e0e"
+  ],
+  "ts": 1798502069,
+  "cid": "poa-mainnet-1",
+  "sig": "3mtCwSKKTXNVqWmbkMSAHvXamgTbhEY8iXEnLNF9yGVCFvjKSHSb3bh1bcTGCG3Z2Ju1CasY6VQvMkmfUD5v1fdz"
+}

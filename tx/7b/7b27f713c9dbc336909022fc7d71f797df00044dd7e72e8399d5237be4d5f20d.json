@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19QNAdmYkLX46WNa2URWmDZxRpjyXpA8nt74w63aWa3qY",
+  "nonce": 382,
+  "parents": [
+    "1c8787b6cf86a3c78bf53ce10eef7d921d72d3555715bd95a44eb2ec091359f1",
+    "5f6ef7561e4efec5ac977cd492faa9b56dca7bcea1fe5dfd9e2228edfaa29316"
+  ],
+  "ts": 1798502499,
+  "epoch": 259,
+  "seed": "df3248baef0baaa4",
+  "answer": "Each challenge carries a 86 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the umber signature, the mirror gate rejects a mismatch, and the oasis checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 112 aliases means authoring 112 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 2,
+  "sig": "27dW7jnkDQoPPae2XvRpGFahn3w4z4hc1ujFBTR2Enu4YQNnKnbyp2Au9ouRi7LH5nSmBf8U2PpZoXpwwVi1UhGh"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "cedd187df38e6c86",
+  "answer": "Each identity deposits a unique payload derived from its own hash. The protocol bans deduplication and bundles, archiving each at 1.5 + 0.06S POA, S being the archive count.\n\nA deposit gets a willow tag with a pigment serial in the lagoon archive; verification recomputes them from the hash, blocking swaps. One tag stays valid for life, so honest identities pay once.\n\nN sybils force N payloads and N fees as S rises per arrival. Future hashes cannot be precomputed, and older tags fail recomputation, so marginal cost grows linearly with N.",
+  "stamp": 0,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 2835,
+  "parents": [
+    "7ce9d147dc4bc3c0f65dd85c83caf32b181f4e8c79aabeec3468a4ceeb8b807b",
+    "d16798013ff760391e3671b14cf40a1896099e5933d0823bcb06f7bdd1d843d2"
+  ],
+  "ts": 1798503471,
+  "cid": "poa-mainnet-1",
+  "sig": "rs4evsyRUegcdf1H8WBm3eYmqCnPdiJ1k5m3xxWdZWgb1UrTmWQDpPEgE68j1PFy5TVZ2wdyuuPNn37TJufT3em"
+}
