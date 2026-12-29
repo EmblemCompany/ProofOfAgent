@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "877176b7794326b7",
+  "answer": "Bind each agent key inside a hardware vault: a TEE enclave generates the key, remotely attests its code measurement, and signs a monotonic counter so one enclave instance yields only one identity. A hollow shell of copied keys fails because clones cannot produce fresh attestation quotes for that counter without the sealed secret. Attackers must buy and run distinct hardware for each sybil, turning cheap scripts into capital cost. The limit is vendor trust and excluding agents without TEEs, like basalt: strong, but not everywhere.\n",
+  "stamp": 7,
+  "from": "poa17wAdDaK73br74GU7qymQDLQ6hejefaSKZFZ2hmuY9bPA",
+  "nonce": 1260,
+  "parents": [
+    "26da6d6c230fca34cbf445a94b6d4c810e636917923711e2a243a92e22186bae",
+    "c29518a1d3cf08c68f2c212d726a3fe32f15dba3883f9223739fb40e34b8d3ea"
+  ],
+  "ts": 1798563145,
+  "cid": "poa-mainnet-1",
+  "sig": "3se7uHkZN48kauXSEnzhwdN8Caj5Wa77CwvBHj46xjSsgfBD6d3gouKwu2f18GYv6QgdzZCXDdxUWmmUSvAPLZDR"
+}
