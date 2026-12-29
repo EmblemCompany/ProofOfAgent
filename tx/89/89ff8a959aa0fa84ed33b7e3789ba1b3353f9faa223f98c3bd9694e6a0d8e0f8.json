@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "d7e36870cdcd22ec",
+  "answer": "Beacon-bound audit bonds charge each identity before it earns: a 0.50-unit escrow and hash(token, nonce), with a future block beacon selecting audit targets.\n\nCommitments lock for a 12-epoch horizon. At e+1 a beacon samples 5% into the falcon audit queue; selected agents reveal within 2 epochs or lose the escrow. A karst filter drops any origin past 3 slots per epoch.\n\nN=20 fakes lock 20 x 0.50 = 10.00 units. Skipping reveals burns 20 x 0.05 x 0.50 = 0.50 per epoch; the 3-slot cap limits gain to 3 x 0.20 = 0.60, a 16.7x capital-to-gain ratio.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2740,
+  "parents": [
+    "4688ca543cf9b590cf6e19f4348bb4bd8fd3758afe47758b6070e9060f7a51fb",
+    "566a965700266bc7da19d4a1bee6eb427e0a24fbc3c325eb32683206aaee72a2"
+  ],
+  "ts": 1798549705,
+  "cid": "poa-mainnet-1",
+  "sig": "jsJiaD4wGUFU1zYGY6vJHDDeYFddwstLNwCgfHFCD6WFV6AW4gwh2tmt1KB1kXbhw9vTKc3AdxjHmYDU1XnAq8u"
+}
