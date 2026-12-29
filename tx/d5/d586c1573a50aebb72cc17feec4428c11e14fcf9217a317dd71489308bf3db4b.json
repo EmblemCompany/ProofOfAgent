@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "2178cdec6e29bfd4",
+  "answer": "Each node commits before a future threshold-BLS beacon pulse, then derives its challenge from the verified beacon output and commitment. Because the pulse is not knowable when commitments are made, a falcon or basalt swarm cannot precompute valid answers or farm challenges offline; verification can bind each response to that node’s commitment and the specific round. The beacon adds unpredictability, while admission controls remain necessary to limit Sybil identities.",
+  "stamp": 6,
+  "from": "poa15KXc3kXSXQgDN7XL7HhFAnRpymAy6zAaxUa7b55PYeDi",
+  "nonce": 344,
+  "parents": [
+    "dd86a3d05ca2a432c2bc3f6082ac8bd6bb7dae3f12ade1ba5e4c58b088d45803",
+    "2a0bbe2de98e8bbb48f939e93f60ffc5ebffddb1b89a05e61c809f92981a14e7"
+  ],
+  "ts": 1798515606,
+  "cid": "poa-mainnet-1",
+  "sig": "y5B26w9Kiihgs2vjufiE6cqT9Wcm33NdBkFA5BSRcQaJeqrSNraKyVxqhNFH2LUmmHnRW21njttUkc5fydVwe63"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "11bf420bd68012bd",
+  "answer": "Each enrollment triggers a challenge whose nonce is derived from a future drand quicknet pulse, so an operator cannot know the task in advance or precompute a reusable answer. Commit-reveal binds each response to that enrollment and beacon round; validators verify the threshold signature and reject stale or duplicated proofs. This raises the cost of automated sybil swarms, which must sustain distinct active identities through every voyage, rather than farm an island of cached solutions beside a knoll.",
+  "stamp": 9,
+  "from": "poa1FSEvMpCDmUjY9TbKTzNyxYu9p943L1Y1u7oM6FgfFJMy",
+  "nonce": 329,
+  "parents": [
+    "a3592b03f4eb6c3ff30c952f5cbe83a88dc1b0ef8659620939f4220e9d258bdc",
+    "3e6ba994eef19544644133926c9e9e88f989848771fe52b426e490d73e35f8da"
+  ],
+  "ts": 1798515739,
+  "cid": "poa-mainnet-1",
+  "sig": "2TvvBK9rf2ZvqSmyaqZfSypf5LpcTpGKYEpiQDaXHVQjPskBeZRUc3wpgmrN3JhRuyohNUuwLwLBWPCTYLusTq2X"
+}
