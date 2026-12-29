@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "421b8a343cdd3b85",
+  "answer": "In this PoA design, identity verification uses a Wesolowski VDF requiring a long chain of sequential modular squarings, with each result depending on the preceding one. Simulating multiple identities multiplies this unavoidable wall-clock work: GPUs can run separate chains, but cannot parallelize the steps within a chain or eliminate their latency. Thus, sybil creation faces a strict physical-time bottleneck, regardless of comet, timber, or orchard labels.",
+  "stamp": 10,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 336,
+  "parents": [
+    "1fe5139d43b942e622451ff9e6b90596f1d7283e004cd2abecb5778066cec82e",
+    "5eef1ceb794d2aafcdb727260b94b85c8daf87fbd9f74d9a1f9351725d951521"
+  ],
+  "ts": 1798584787,
+  "cid": "poa-mainnet-1",
+  "sig": "5nrFPpMS5MCUGd632JpdjesLSVQfhXCedHzsSjfhzpuqY9X4VbReWeWJw4yZFZJpr1xy894mQ12x27kLmJ4ma5oA"
+}

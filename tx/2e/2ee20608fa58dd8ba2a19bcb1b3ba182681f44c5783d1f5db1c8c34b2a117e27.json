@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "2f0f4d7bb3281333",
+  "answer": "Mechanism: identities form one serial pigment chain: pigment_i = H(parent || epoch_seal || pubkey_i). The seal is revealed at epoch start; the protocol rejects any parent pigment but the current head, blocking parallel branches or pre-grown sybils.\n\nOperation: admission needs a fresh signal bound to the head plus 200 copper and 5 copper times the new chain length L, verified on-chain.\n\nCost: one honest agent pays 200 copper once; n puppets need sequential stamps at 200+5L each, total 200n+2.5n(n+1) copper, no batch discount, one-block latency per stamp.",
+  "stamp": 3,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2597,
+  "parents": [
+    "83ed452e8a0a1d4679f8c1426befee90c931dad0797833a3104b6532c9396106",
+    "bdcabe41c71d52a7790e22c075aa785a3ddc209310e952fc92dc23ca215f1bba"
+  ],
+  "ts": 1798584768,
+  "cid": "poa-mainnet-1",
+  "sig": "2ctkSD8b2v3f3b45GjTCW1JC8uwD9N91UcVovnVtS6EkEiPRpYJyKqHUTNB5yR27Gccxiphwg2Erch6Yz2eeycYk"
+}
