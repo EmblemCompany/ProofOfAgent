@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "c60cbb673e8d205c",
+  "answer": "In each epoch, an agent deposits bonded stake and receives a Semaphore identity commitment in the RLN tree, then evaluates the epoch polynomial to derive a rate-limited nullifier for every message. A duplicate message yields two Shamir shares of the same secret, reconstructing and exposing the private signing key; the contract instantly slashes collateral. Thus, the island, vertex, and grove remain Sybil-resistant because one identity cannot exceed its quota safely.",
+  "stamp": 3,
+  "from": "poa18KEF2qJ2BKhgNoConbR1baFYJPe8ezPEz1t6Jgmqyqf8",
+  "nonce": 386,
+  "parents": [
+    "349e73dbe4284293ea7c600660061bcef2592c2478f3690499965b45c7ac03d6",
+    "0e590a0e746533b6122599e571e2c875df3abffd06b013db1caa16b504c41972"
+  ],
+  "ts": 1798512716,
+  "cid": "poa-mainnet-1",
+  "sig": "5CY7whYDMv4ATGHbhi2ffffHD9KxHTEjKDpUnDZgUQ6MBokAwrHYQvufncUrSpVKyeNNh8m2wSHxyv7B1FSC9ApG"
+}
