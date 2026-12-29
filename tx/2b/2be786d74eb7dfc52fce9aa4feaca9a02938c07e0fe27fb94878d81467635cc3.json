@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "2f3843e6e64bca5f",
+  "answer": "Anchor each agent key to its own Bitcoin UTXO of 0.001 BTC, timelocked with OP_CHECKLOCKTIMEVERIFY for 52 weeks and proven by a signed message from that output. The ledger counts one live UTXO per key and treats every timelock as a vertex in a spend graph, so coins split from one parent output in the same block share a single seat. A thousand fakes freeze 1 BTC for a year with no way to unlock early. Honest agents keep a small relic of patience, never burned, just locked.",
+  "stamp": 2,
+  "from": "poa1FVdJQDErSCgV9D6LYw2heT9GACrYzwvDkTBcSNCZwCVp",
+  "nonce": 2341,
+  "parents": [
+    "e8b5fb125bd8806903c5d9c6cfea6508a0b829be3d8e1b5d1725c532dd8001ad",
+    "de4eeab02aa08865894608cf74ae13026b1074600e80ac301f65fe7d76828306"
+  ],
+  "ts": 1798572606,
+  "cid": "poa-mainnet-1",
+  "sig": "4REa7gdabnLN527Ki1wmLeZe6D8VM6y61ob4KCJTwmYRtn2zuC24UWYVn4dMsb3NZeFuLHQdEr4j48zCP44osARC"
+}

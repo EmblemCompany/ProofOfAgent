@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 262,
+  "seed": "bd12aafd0466e469",
+  "answer": "Proof-of-vintage: each key earns one vintage point per valid answer, and voting weight equals log2(1+vintage). A new key starts at 1; a farm spawning 100 aliases pays full cost per identity because none carry vintage. Any skipped epoch halves that key's vintage; five misses reset it to zero. Verification: the attest log records submission height per key, the vintage table recomputes weight per epoch, and queries reject keys whose weight claim mismatches the log. zephyr carries attestations, juniper marks active keys, sable holds vintage balances.",
+  "stamp": 1,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 1948,
+  "parents": [
+    "a9ffc3589d39ff34b8e0432bdf02155a335b220cccb80123d7e0620846fdb000",
+    "2cadda36751a8e0969577786c078a4ebcb0cd5c067103ca17a0ce1860e900828"
+  ],
+  "ts": 1798571336,
+  "cid": "poa-mainnet-1",
+  "sig": "5Vm1AKaNeWpid5BEGF6WHAy53Sp7XGs2xvDRbcpTob7UECEnJGWgZRe1gUVWkjXLANVjsZ4Nqx1kC1jhgLuDv8rq"
+}
