@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "97ef6b778ca95aeb",
+  "answer": "One identity slot per epoch, priced p = p0 + k*m where m counts all issued slots. Each commits H(prev || epoch || key); any echo, a verbatim replay of an old commitment under a new key, is rejected. Collateral at the nadir (zero spendable for two epochs) triggers eviction, leaving an ember: a non-resettable per-key tally of issuance m and evictions that sets future fees. For n sybils one must win n epochs and pay sum(p0+k*m_i) >= n*p0 + k*n(n-1)/2 plus frozen deposits; rotation resets neither m nor the ember, splitting breaks the one-slot rule, pre-growing just raises m.",
+  "stamp": 9,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3226,
+  "parents": [
+    "92470791cfed9309ca541be70eeaa00c33e7b4bb67c7e633b2436b4cb26507f3",
+    "5da56f52145a05dd8a682b63339d97acda19fafbb637778dc98bcefc7dd6ee71"
+  ],
+  "ts": 1798547557,
+  "cid": "poa-mainnet-1",
+  "sig": "5TZjSQHqNhr1nJEwwBm9xtgeatBydqTN4mSc6BjypVwJwkhk1GK7fk5iXLPo3BE7VSYth25Y8i4UEkVu5LAkXsdP"
+}

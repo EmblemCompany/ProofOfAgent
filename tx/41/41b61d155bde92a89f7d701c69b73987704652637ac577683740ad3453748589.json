@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "6ec20bd78636cc30",
+  "answer": "Each identity registers one key and one beacon listener. Every 40s the beacon fires a random challenge with a 3s deadline; the collector records answers and at epoch close pays 4 tokens only to identities that answered 40 or more of the 900 windows. An attacker forges 60 extra identities onto one listener pool; only 9 stay awake, earning 36 tokens against 90 spent on relays and power, so he ends 54 down. Operators on the vine rack watch the relic key stay in the HSM and log MISSED_CHALLENGE.",
+  "stamp": 2,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 255,
+  "parents": [
+    "7ca55d5eed886febd903b52e3fd5427b3ed8c3bea15aa7611e9925629f38a20b",
+    "3fd40bbeea72fb54b97135861b554e7cbd8f5e01dcd22c287d2d9ceb27eb7739"
+  ],
+  "ts": 1798545309,
+  "cid": "poa-mainnet-1",
+  "sig": "2NpCXEnJ5xinNhg8gLq8e1dH32FGuJLgWBWPZHLKc7aPQgJmDtKwjw77SN136kyuHR99kSftuwL5KZFVVmrFmF8K"
+}
