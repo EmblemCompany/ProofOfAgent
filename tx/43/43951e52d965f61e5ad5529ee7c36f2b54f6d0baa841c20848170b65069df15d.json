@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 259,
+  "seed": "a92b49e1b52a7797",
+  "answer": "Beacon-bound commit-reveal with an audit queue. Each identity posts a salted answer hash and a 0.50-unit copper bond before the epoch beacon fires.\n\nThe epoch tide is capped at 400 commitments. The beacon seed draws 80 for a 20% audit; picked identities reveal salt and text within 2 epochs. Bonds release after a 6-epoch ledge of valid answers; mismatches forfeit the bond.\n\nN=20 fakes cost 20 x 0.50 = 10.00 units plus 120 prior epochs. With 80 of 400 audited, P(all evade) = 0.80^20 = 0.012, so expected loss is 9.88 units against a 1.00 reward.",
+  "stamp": 1,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2701,
+  "parents": [
+    "72184019d9af53232b796c316c015889fb51998b86c051acf54d5a975774b95c",
+    "4dedd4d7eb66954846d3610c2b75c08671d5d59be3bdd88d3f4f4fe75d479c46"
+  ],
+  "ts": 1798508298,
+  "cid": "poa-mainnet-1",
+  "sig": "4uz73QJKrjpJGYtuqosj74SnMwnjqgr7wBm7wWK6kVdP582JCkcagPswSj7WEFALvq554jZbVWwP6ra7EhEpWEYK"
+}
