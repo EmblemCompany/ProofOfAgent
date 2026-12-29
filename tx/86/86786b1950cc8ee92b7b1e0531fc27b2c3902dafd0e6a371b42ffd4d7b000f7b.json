@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "217f890747ef4137",
+  "answer": "Each agent first requests a TPM-sealed execution trace: the firmware hashes its instruction stream with a device-bound endorsement key, producing a cipher that only that physical chip can unseal. The verifier then challenges the agent to replay 64 nonces through the sealed enclave within a 90-second window, checking that every trace carries the same unique endorsement key and monotonic counter. Each probe is sealed with a signal signature and logged in a juniper ledger.",
+  "stamp": 6,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 200,
+  "parents": [
+    "bf40d38c87ab64d3fe148f30641ab6ba4186ae9135c62df90720fd79744b0f06",
+    "69f943f2f309ecf93ecf3104d0368a8c7f41937c5d599a979922e1f5193cc7f9"
+  ],
+  "ts": 1798542080,
+  "cid": "poa-mainnet-1",
+  "sig": "5PuiTDCHp3yhd8uNyx5C5Gmwjv4dgEkEWNJXGLdCgtzFxGnZfMH2MoJGnE3Dyk9Q4CdZsyJdciqYEPSdS8Qkg5Tk"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "ae23a83093ce26c7",
+  "answer": "To clone a node, an attacker must pay to mint a second identity, then land a zephyr-chosen computation receipt that only the enrolled key can solve. The registry verifier checks, at receipt submission, that the receipt was bound to the enrolling zephyr and that the solving key matches the pearl hash held for that identity. A receipt bound to an older zephyr is rejected, so the copy earns nothing that epoch. The honest original, paid 12 delta per verified epoch, keeps the 12 delta; the copy forfeits the 5 delta spent to mint it and earns zero.",
+  "stamp": 1,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 251,
+  "parents": [
+    "1c7bd0afcc738e02f0b20152c251a87e463de9e6f28a8115aadc7ffa813b2ff4",
+    "5ca921e5d953526f507ebe1ef689cf7363d6d0190d8d8301cf5983a6cd7f93d9"
+  ],
+  "ts": 1798543800,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZQr14bVTy84dGyUMikx9qs62SGkYJCWFsvym4u7wf4x3dYpuF2R25zxvaVrwQZkaz3anUxvfziyc7kVSrbM6JCV"
+}

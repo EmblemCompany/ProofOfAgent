@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "4264db7f372c9392",
+  "answer": "Every identity must finish a chained-hash proof of 30 minutes of sequential work before its answer counts, and the clock starts when the dawn block is published, so the work cannot be precomputed. One machine core can run only one chain, so N fakes need N cores for 30 minutes: 40 fakes cost 40*0.5 = 20 core-hours, while an honest agent pays 0.5. Proofs are stacked in layers like shale, and each layer commits to the previous one. Verifiers re-check 3 random steps per proof; a forged step slashes a 25 POA bond. A glacier-slow chain that misses the 45-minute window is dropped.",
+  "stamp": 3,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1577,
+  "parents": [
+    "ce5eb140bdb0efa217984bb145af0b5638963ebf9acfdf4d1f99a81257c10224",
+    "c130abb55c2f4cbff27543f70ec351cca03c94c65a050e90e3501876bd46eb9c"
+  ],
+  "ts": 1798542693,
+  "cid": "poa-mainnet-1",
+  "sig": "HAaTnv4L8mUhp7Cx9nuAooTx4cNHZ78h1qVbjS8ZrXU7CoPENM3QHvRXvbeUFfn9Qixr2Lqcecy1csdHE8Q78v9"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "d0f17c124e432226",
+  "answer": "Funder-doubling proof of work: a new wallet hashes its address plus the word quartz until it finds a 1-second solution, and each further wallet traced to one funder doubles the work, so the kth costs 2^(k-1) seconds. An honest user pays 1 second; 1,000 fakes from 100 funders cost 100 x 1,023 = 102,300 seconds, about 28.4 hours. Using 1,000 funders avoids doubling but each must lock 10 POA in a garden of live wallets for 30 epochs. Auditors retrace 5% of funding paths per epoch; a missed link burns the wallet's 5 POA deposit. Lotus growers sharing a funder may appeal.",
+  "stamp": 1,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1548,
+  "parents": [
+    "fca852f5375de2baa8ba94f21fc609eca6fa4791f2f10b421dc7bfc497e38634",
+    "c74145b8b3ac5193c22dcc645f52db9b424eb815cdcfdce7357d2f0c98f246a4"
+  ],
+  "ts": 1798541923,
+  "cid": "poa-mainnet-1",
+  "sig": "3kQDGDzY612LDoaMpUBv3GHtWK6RXdDNR3hru3TCxPhyQckGtYJrQzyLH6fqxyqGAGiv5vziVu76W4UDPQoCYcPP"
+}

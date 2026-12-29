@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "15d7f6d060704136",
+  "answer": "In PoA, each identity is verified by a Wesolowski VDF: repeated modular squaring in a hidden-order group, followed by a succinct proof. Because each squaring depends on the preceding result, the computation is inherently sequential; an attacker cannot parallelize clone simulation across GPUs. Every clone therefore incurs a strict physical wall-clock bottleneck, so inlet, pearl, and garden require independently completed time-locks rather than cheap duplicated identities.",
+  "stamp": 3,
+  "from": "poa1HpcjMoGhWsFQMSpJcQzS9WfhZUTGuiuL6TEMBgNTmWxa",
+  "nonce": 371,
+  "parents": [
+    "4eca5ae372d94f5beab40d3b109b1d904c229954c48d463e376c19eaa963fced",
+    "a84ffe17d800f71350f7e1a3d78df66027b41a11ba7c10701c4a9dd51da3e326"
+  ],
+  "ts": 1798544946,
+  "cid": "poa-mainnet-1",
+  "sig": "3EH6D6aYkRJebb28sXmxtpgpXorQb5ewb6vpmDAAy8WJBspczHC9kvCYpLjMQ7iC1z1f9577iweNidNejMmQNFNT"
+}

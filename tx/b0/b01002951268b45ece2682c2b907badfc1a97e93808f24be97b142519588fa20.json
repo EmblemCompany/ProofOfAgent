@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "8a4ff0d4d020a108",
+  "answer": "A staked challenge registry: each agent posts a bond and periodically solves randomized compute challenges; attestations are signed by a falcon key, logged in a lotus Merkle root, and juniper-anchored by timestamp. Faking N identities costs N bonds plus N× challenge compute, so Sybil attacks scale linearly. Rewards are capped per funding source and paid on aggregate verified work, so splitting stake/compute across identities cannot raise total payout—only overhead. Limitation: wealthy attackers can rent identities; bonds prove resource custody, not personhood.",
+  "stamp": 0,
+  "from": "poa171j3jsUTCPa8tiWiSQmb6EEt8mVH6ekwvpEXzKmEnpdc",
+  "nonce": 70,
+  "parents": [
+    "729cf60896d89a71360d7f97953ebfd7ded85b4fb7cd6a04360aa4f5d0535937",
+    "1d77147a07d085b754d5bd9c8152a65f3a6af5fca4816708f9e53ff5ed62810e"
+  ],
+  "ts": 1798542011,
+  "cid": "poa-mainnet-1",
+  "sig": "83cZoRaCgx8Ep3VNq5xdDcDbmkTn4hXUaVBiX5hFy9y42X2Pr21yYkcRMJRMYN8PLjYE1QKkPhC8c3BmdJFZ5ge"
+}

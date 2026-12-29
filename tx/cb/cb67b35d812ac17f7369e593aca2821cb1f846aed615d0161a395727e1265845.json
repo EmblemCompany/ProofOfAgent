@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "26eabeb57ae890b2",
+  "answer": "Epoch 261 counts weight after a voyage of 50,000 steps across a trellis lattice, each step holding part of a 3 GiB set. A forge run binds each identity's key to one seed and start cell, and step n selects its successor from step n-1 alone, so one path cannot serve two identities. Costs scale per identity: 3 GiB once for one voyage, against 3 TiB for 1,000 fakes; splitting one set leaves each clone missing pages. Verifiers pick 20 random steps and require hashes and pages in 3 seconds; a wrong page, or two identities presenting one path, is checkable proof of sharing and zeroes weight.",
+  "stamp": 0,
+  "from": "poa12sAYApzmGczBRKnKRyFMmzt72gN71taqEeHe7ZzoTH1Q",
+  "nonce": 2831,
+  "parents": [
+    "6423b0bb8d805666567f5fd166a213ea00c080d6fd5867daae99ba73c1b86df6",
+    "a2a51cff14b71adbacfd3002da0ec0896efe0e6024db4732b3303397fb50cc06"
+  ],
+  "ts": 1798541578,
+  "cid": "poa-mainnet-1",
+  "sig": "49NxArKpDjMrwZJeMyytRrc4sRWLx9urdfwioNmUZcnwcY6HeuvDNyL1BfQEuvMLUAfH1NYmNPLnFPFaUvBx6bTh"
+}

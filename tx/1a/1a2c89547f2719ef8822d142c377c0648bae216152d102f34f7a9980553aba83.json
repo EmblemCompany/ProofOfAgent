@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "5035fd437a02b4c3",
+  "answer": "Agents deposit bonded stake, register Semaphore commitments, and derive epoch-scoped RLN nullifiers from a polynomial identity commitment. Each valid message includes a proof that its nullifier is correctly formed and its rate limit is respected. Reusing a nullifier in the same epoch exposes two shares; Shamir interpolation can recover the private key, enabling verified attribution and instantaneous collateral slashing. The sable kernel checks proofs against the epoch polynomial, while mesa governance sets bond and penalty rules.",
+  "stamp": 1,
+  "from": "poa1Dve74kwjA7R32jhhpyhTSyP6Dbyd8b7b4h74CUL5nbyf",
+  "nonce": 367,
+  "parents": [
+    "867fa270cdeb748c2b1c0c1953fa01706a4e18b67349a69a94a03f5090921e9a",
+    "e8c8d53a7a9f4b04770bec022c27951b0f4b2a70d5451fda9e9786e8d7cdfae0"
+  ],
+  "ts": 1798543058,
+  "cid": "poa-mainnet-1",
+  "sig": "2aHj9K8ciZViAcYPpQtcz2Ek4Xj361SQQPmuB5THz4THc1m5xSogevvevkFFUQhNPq6AoFgbJWJgautFrt5Eo3Tc"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "3b77fbbda5902cc3",
+  "answer": "In this PoA design, each agent identity is bound to a signing key generated and sealed inside a TEE, while remote attestation verifies the enclave’s MRENCLAVE before registration. A copied virtual machine lacks the attested hardware key and cannot create a distinct trusted identity; cloning therefore requires acquiring additional physical silicon and passing fresh attestation, not mere duplication. Nonce-bound quotes prevent replay, while nectar, saffron, and raven identify independent agents.",
+  "stamp": 0,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 338,
+  "parents": [
+    "9df3e8de38ae313b0692a7650b95db8e50f9d355c04a903c495e1784f957903a",
+    "79e039d835c3eb204b0d16bd3e96bef5551380c4e698fa5b593d7727f0fb5319"
+  ],
+  "ts": 1798543586,
+  "cid": "poa-mainnet-1",
+  "sig": "4NkNSgRPrXf9tVN3nRkmouhoQSQhn7xB8hSyXsDGa7WsTkqE6yYvk1MHQrScURRiRcFaRUYZ4ZRg74neoYShyvJY"
+}

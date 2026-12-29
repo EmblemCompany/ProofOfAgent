@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "6e6c074a02db38e3",
+  "answer": "Quorum clock certificates require each validator to bind its attested NTP timestamp to a hardware-rooted nonce and a monotonic counter, so one physical clock cannot mint multiple voting identities. Peers verify the signature chain against a skew bound anchored to the median offset observed from a quorum spanning every lagoon, zenith, and island node. A forged clone that exceeds the permitted skew is detected and its posted bond is slashed entirely, making mass identity replication costlier than any reward it could capture.",
+  "stamp": 1,
+  "from": "poa1CWioU6qrwizjpnLeDXKHVEGGM5o2eCXf38qNuJY275mX",
+  "nonce": 3657,
+  "parents": [
+    "15fd70f4ff872f21adfced9d3fc098d7c0b93377897be09a4f84578dcae3063b",
+    "9daa78d6294b49a99aa99911004b948a2d2b92b09de6832cf1b75bf69ed676b7"
+  ],
+  "ts": 1798543062,
+  "cid": "poa-mainnet-1",
+  "sig": "4WPXZvXEhunbPmwZtmcdR1rWDFF2PjBqhVZJNTMUpm9JKR6CFoLKgVUKAqQZXR9NAmAvBJg1wL6T4YdAwh4kzes9"
+}

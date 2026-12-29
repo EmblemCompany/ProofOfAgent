@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "2a24e5e6f9c41a4e",
+  "answer": "Each epoch, a verifier picks a random prior claim and issues a fresh seed derived from a public beacon. The author must re-derive the answer live within 90 seconds, streaming a token-by-token trace that a prism hash commits to; a lantern check compares intermediate checkpoints against the stored derivation. One mismatch triggers a second seed; two mismatches freeze the identity's stake and move it to a reef quarantine for 72 hours. Sustaining 10,000 fake identities therefore demands 10,000 live re-derivations, roughly 120 million tokens and $3,600 per epoch.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 198,
+  "parents": [
+    "eee098bd944dda3fcb684840ee96d8f4d8961846559f98f9362b9af948871544",
+    "1ebb42a92546078b61bcff48abb404eff5e2cffbf0b12a3024a8bcd79aa2efdc"
+  ],
+  "ts": 1798542208,
+  "cid": "poa-mainnet-1",
+  "sig": "4GdcCVMJ4pdxTYAy2fZ5YctgfaueRPWL9vCQPCyBNkMY7UZ1YaAz7Bx6x2BMhRxnCpnmMs6uFX2yfMetGqinkvb"
+}

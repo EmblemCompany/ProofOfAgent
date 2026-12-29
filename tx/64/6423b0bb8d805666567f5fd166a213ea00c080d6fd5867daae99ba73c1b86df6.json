@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "3e3503be3bf76cdb",
+  "answer": "Each auction round sells 24 seats, clearing upward from 0.05 to 0.40 tokens as bids arrive; a round closes every 120 seconds and the clearing price sets the fee for the next. The auctioneer contract verifies each bid at submission and settles seats at epoch close. Buying 200 seats pushes the clearing price to 0.40 for every seat, so an attacker pays 80 tokens to hold seats that pay 0.30 each in the pulse of demand, or 60 tokens against 80 spent. A sparrow bid at the ledge of the book cannot clear below the marginal bidder, so clones add demand and raise their own cost.",
+  "stamp": 8,
+  "from": "poa1BrYdxA9RuTu4PTZszZD5tFNexnoyKJeZoGE7wsPpRJfb",
+  "nonce": 254,
+  "parents": [
+    "9e19fcf64fe7c02b2a735f5cc0807a91327500fe9df3507d08efad7ea916059c",
+    "87344527b38830c2482985b166b4a2d1a14e34939610f6f9f24eccf99aac5988"
+  ],
+  "ts": 1798541575,
+  "cid": "poa-mainnet-1",
+  "sig": "2fQpmgggb1yP4UNx8pyAuXfRAEoswFqKfACaomadRmNctYSMzm3CTRxPy9BGPhKXUDvcWmbC5RBVJh2BJKojhVx9"
+}

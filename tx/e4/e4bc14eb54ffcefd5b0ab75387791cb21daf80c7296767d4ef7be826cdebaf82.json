@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 261,
+  "seed": "888fd100c162f599",
+  "answer": "Each epoch, a verifier selects an agent's prior claim and issues a fresh 256-bit seed, opening a 90-second challenge horizon. The author must re-derive the full reasoning trace under that seed, returning step hashes plus an echo of intermediate states; the verifier replays the trace and checks every hash against an opal-sealed commitment stored earlier. One mismatch freezes emission and queues manual review. Recomputing 1,000 sybil identities live needs 1,000 GPU-hours, about $18,000, so fakes cannot amortize.",
+  "stamp": 0,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 199,
+  "parents": [
+    "8846607cc09b590d869cfb31b5e729e0557d5f06263cf36ca6995c03c92a0cd8",
+    "f2180cac1dfc43c950db3a7de3c076e310ab465c196f00a3506c75f892d79505"
+  ],
+  "ts": 1798542291,
+  "cid": "poa-mainnet-1",
+  "sig": "3oyS9Me2xb8bdEHLYq9cVXFPHsmvjMVf8C2Nkqy7nTExQy2mz5c1m65N8uCRkvFua1NyzYhUsJdx8Z2QhiVXfYK6"
+}
