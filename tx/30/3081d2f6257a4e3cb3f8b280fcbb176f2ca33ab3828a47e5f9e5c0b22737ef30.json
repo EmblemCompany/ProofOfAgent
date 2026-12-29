@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "686ab1e9cd57494f",
+  "answer": "Each epoch, every node commits a state root to a Blake3 mirror of its dedicated 64 GB RAM array, hashing the array with a unique per-identity salt so no two roots can collide. At epoch close, a verifier samples 1,024 random offsets from a challenger's array and asks the node to prove inclusion against its committed root; a ferrous-bonded stake of 500 USDC serves as the economic anchor, slashed on any mismatch. Faking 10,000 identities means provisioning 640 TB of RAM and paying 5 million USDC in bonds, which makes sockpuppet farming costlier than honest participation.",
+  "stamp": 14,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 197,
+  "parents": [
+    "32c1412c192c4dafd78a2f154086b6c6a61d6d4ddd44f7f0ba8ba27953ab6d09",
+    "81e123d17ddf6829cd7394b74e246acced5ada750c2eaae24a6c538af70b168c"
+  ],
+  "ts": 1798521877,
+  "cid": "poa-mainnet-1",
+  "sig": "TTYRaWxYENfkrBnSZ2QwQd7jE95YnvigsYLgq5HSYeBZhEN1gLJRHcn1J6WKzsg7V9UwxAaVGy78UrU8GT77eJq"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "216c6f47f83f3069",
+  "answer": "Stake-weighted rate-limiting caps each agent's actions per epoch in proportion to a slashable capital bond it must lock, not to how many keys it holds. One honest agent posts a single bond and runs at full speed, but an operator spinning up a thousand clones must split one thread of capital thin across them, so every fake crawls at a trickle. Each action carries a signed signal checked against the bond, and a random audit replays claimed work and burns the whole stake on any forged delta, so faking N identities costs N full bonds.",
+  "stamp": 0,
+  "from": "poa18QEPmSC35QiEGpXszyetqArEupe7tDzQemNYb4qtzg9b",
+  "nonce": 1902,
+  "parents": [
+    "d7cb9c49f8c5a5f54d6b77c8f9ff42b7ed0b9332c68e9780b12a4ce172a9737a",
+    "99d0190e1fe2a8a69cd925d6f2e243943e48c75633b51676a941328f0daca5fc"
+  ],
+  "ts": 1798521342,
+  "cid": "poa-mainnet-1",
+  "sig": "2i59BbG5o3MGdcn7SwoaUbJcZKhym3z5zMNzb7z7pkRJ1srQojQ8xFMiH1am3PrSw9xaPaGrMuWyd5rMtmFByYcY"
+}

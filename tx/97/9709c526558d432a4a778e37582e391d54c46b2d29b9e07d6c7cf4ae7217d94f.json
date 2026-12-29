@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "00df6268f769e3fb",
+  "answer": "Under an origin-indexed entry fee, a funding-origin vertex is pinned to its first deposit hash and the k-th registration burns k×20 units, with no rebate. The contract counts descendants monotonically and mints only after exact payment; later deposits inherit the parent origin, so wallet splits cannot reset it. One honest garden-supply agent pays 20 units once. N sybils from one origin cost 20(1+...+N)=10N(N+1), so marginal cost rises linearly; laundering through a shale-trading shell keeps that hash, and nullifiers block reused proofs.",
+  "stamp": 0,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 2804,
+  "parents": [
+    "8ed70a21de7049423db0eceb2d4da5a67a847cb6e8a8679717275eab97b892a0",
+    "570181e72e164f1a414adefbbc54c439c480cbbaf7e5127754dec51d3f70dca3"
+  ],
+  "ts": 1798524130,
+  "cid": "poa-mainnet-1",
+  "sig": "5mrEXttrXFXDujRJE3RNW7bzJtntaLgqDxCShP42uVFDqJwjKELimm6H1nHUXoQxERJbdaoP8w1cRVxKxzeQTYFc"
+}

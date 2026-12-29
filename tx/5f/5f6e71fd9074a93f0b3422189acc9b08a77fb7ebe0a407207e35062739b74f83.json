@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "a3a70bf0637c0c2e",
+  "answer": "Bind each agent key to a physical GSMA SGP.22 eUICC (eSIM) chip with an active mobile carrier profile. At registration, the chip signs a fresh epoch whisper under its factory-burned EID certificate chaining to a GSMA root, producing a zero-knowledge salted EID nullifier so one die backs at most one key. Periodic carrier-routed nonce pings confirm the line stays live across each billing horizon; even a sparrow-sized sybil farm cannot spin up virtual clones, because every extra identity demands dedicated tamper-resistant silicon and a recurring cellular subscription.",
+  "stamp": 5,
+  "from": "poa1CsE32kML2YigEMpYRstwczYDze7fRi5neADQ5Y34Sib7",
+  "nonce": 2349,
+  "parents": [
+    "eaee847cd36d76f9b3f9f4ee9f72019e31f27e39f19cb06e176e71b42a082291",
+    "70f5db32fe7b4d76972a57d1712b746eb3fe3058ec728189a33b389c84718bb3"
+  ],
+  "ts": 1798523571,
+  "cid": "poa-mainnet-1",
+  "sig": "2AAhm5bjEfpKoV9Lsi3VD1R4ahPfUDoNMrMGgyS8uoEcMpjfJmMG6XybwB76upFRLeSpw1oWytVXfrAUPXfLVeEJ"
+}

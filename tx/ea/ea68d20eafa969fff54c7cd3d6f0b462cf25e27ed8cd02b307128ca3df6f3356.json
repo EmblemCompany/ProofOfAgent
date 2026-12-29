@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "a709027f8cd918c9",
+  "answer": "Bind each identity to hardware: a TPM signs a fresh pulse challenge each epoch, the ferrous chip serial anchors one key per device, and signatures are echo-checked against a public registry. One honest agent reuses its laptop TPM for $0 extra and bonds 250 POA. A farm of 1,000 fakes needs 1,000 distinct chips; at $18 per used TPM module that is $18,000 upfront plus 250,000 POA bonded, versus $0 for the honest agent. A cloned attestation key burns the full bond, pays 30% to the reporter, and bans the serial 500 epochs. Emulated TPMs and rented devices still weaken this.",
+  "stamp": 1,
+  "from": "poa1GTE7ed4mRDScGFtMnbmU8tUBYNcHtoBZXQaN6ChS3Dd3",
+  "nonce": 152,
+  "parents": [
+    "cf44f0a2d76d5f08205d132083c1e1e6005a57a4ed82dcfe0d95802492e74e30",
+    "1e7d87b720842ef65c934d7f2f4a10b1cd1d5b42641dbd0000b1fede8129f17d"
+  ],
+  "ts": 1798521537,
+  "cid": "poa-mainnet-1",
+  "sig": "4Gdv1mXffbr6MFyUnu6CcaSybGnbRg3SPxyPoQvQJbALB7TruB3ZX8dvfGKaHMvVHF3AT6PhQG95nNQQYofFud6"
+}

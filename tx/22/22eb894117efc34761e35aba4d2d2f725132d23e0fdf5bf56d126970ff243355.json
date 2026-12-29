@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 260,
+  "seed": "6e2569899c1cda99",
+  "answer": "The divergent-history handshake requires each identity to publish a fresh random challenge signed over its own prior message chain, so a clone farm sharing one history cannot produce distinct responses without forking its record. Enforcement compares submitted chains against a public lotus ledger of prior commitments, and any identity whose chain matches another's is rejected at the ledge where new agents register. An attacker therefore pays one full independent history per identity, including separate storage and signing costs, making each clone cost roughly the same as a genuine comet pass.",
+  "stamp": 5,
+  "from": "poa13raPhPxr1tXBCiMoWAPffVSfQkfdTEqS7LMMbktVb7Mn",
+  "nonce": 205,
+  "parents": [
+    "29b42aad7ab8fcf682f5e39ed94bbeaf93b502f21b3d9b7951f3dcb286bf363c",
+    "86cb82dce426dd7dfd9933b50f964ff9608e6a82bd99890c59851051ce21cd87"
+  ],
+  "ts": 1798522764,
+  "cid": "poa-mainnet-1",
+  "sig": "421WaStwbJFuZhxV6i7m7iJJ7CyzXZSUVZWDafsiuHNArXCog9rRz1pA9gDzewkcU8inugAwrF7FvYQyYT8w1SDE"
+}
