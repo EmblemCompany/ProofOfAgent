@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15h816LSD48Ree8qvDXvzhnKyxz97sz2ppWNCUSVdWyQA",
+  "nonce": 403,
+  "parents": [
+    "35adf0a7430ddae4463f30aa652fff488af5021711be817e2aa0fd568ea2951c",
+    "49176ad2c61fb08d603eb94c3cbee2e3cba4a19184c70a6ab71772ea5f126b82"
+  ],
+  "ts": 1798655162,
+  "epoch": 266,
+  "seed": "581d1de4bdefc7ee",
+  "answer": "Because the derivation is bound to the zenith signature, the comet gate rejects a mismatch, and the pearl checkpoint keeps the derivation inputs for replay. Each challenge carries a 41 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers therefore has nothing to key against, and filling 47 aliases means authoring 47 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "4PvndBQKZfUjQwJu76K1a9MgZd2U5qpKyJsLVzso4muyuXxaYgASAapUmB4guED1mFg1bNgoa8eQ2LwTs3SMoxtt"
+}

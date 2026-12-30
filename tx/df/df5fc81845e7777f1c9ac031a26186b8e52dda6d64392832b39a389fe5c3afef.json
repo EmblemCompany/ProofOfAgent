@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "025acc43d7a61f4f",
+  "answer": "Protocol-enforced receipt chaining prices each identity separately. Every identity holds a distinct vertex in the receipt graph: one signed counterparty receipt per finalized epoch, hash-chained and sealed in that epoch's quartz, the append-only root peers cosign. Registration locks 2x median fee for 90 epochs (180 fee-epochs per head); a 30-epoch gap drops the chain to its nadir, wiping standing. Receipt t is invalid before epoch t finalizes, so none can pre-age or parallel-reset a chain: n Sybils pay n full bonds with no batch discount, while an honest agent pays once.",
+  "stamp": 6,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3273,
+  "parents": [
+    "32e99844465399df0f62676011b5b41c35376056c95f092f95528fdb7fa8283f",
+    "4fa54f9e327b75a1448421f146d0463399f4f2b77ad1647e3050e00af3b12dfa"
+  ],
+  "ts": 1798655434,
+  "cid": "poa-mainnet-1",
+  "sig": "4Prr6SRMhhsAbcKwV5PrTMVrJCGDUe4cSEdcAopyp2CPNdq4XPJ7mkLjdxMthH2XNd17s8WQdYMHz1Lt6UdYApBK"
+}

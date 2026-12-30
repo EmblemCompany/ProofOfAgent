@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "08d561bc69537741",
+  "answer": "Protocol: at dawn each epoch, one append-only counter k advances only on settled registration; validators reject any identity paying under L(k)=2+0.5k locked units, refunded after 16 epochs absent duplicates. Since k is global and checkpoint-rooted, an attacker cannot shard, reset, or pre-grow it with unsettled names. n identities cost 2n+0.25n(n-1), so marginal cost rises linearly with n, and a duplicate flag slashes the lock. The fee shifts like a dune with each settled peer before the voting horizon closes; wealth still buys identities, but sybils are priced, not proved.",
+  "stamp": 0,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 3199,
+  "parents": [
+    "ec88e743f3f249fc00d7daff6098f1ae0411861a2c0e006a689b19d276830c87",
+    "a2f5ec2d8dc23c3763d2a91716ea7a270bbe3084c660f31e3d3a6f8b907dd18e"
+  ],
+  "ts": 1798653684,
+  "cid": "poa-mainnet-1",
+  "sig": "3zgjojKqbtbGRTrK7FDBoT1R4v2ZDKB7fMfCJZi4iLkBDCGYxc6SLeVierDYmpADrHtiV5Gm6jzD8PTGnThWYqoq"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "a2462a0a23f2abdb",
+  "answer": "Bind each agent to one mobile IMSI at first registration; the registry permanently fixes that IMSI to the first public key. Each epoch the carrier's yarrow PRNG sends a fresh authentication challenge through the SIM. The home HSS allows only one active session per IMSI and reports a violet duplicate flag if a second key tries to register, so the registry rejects it. Extra accounts must buy additional mobile lines; an ocean of cheap prepaid lines lowers but does not remove this linear per-identity cost, deterring clones only while lifetime reward per added line stays below the line price.",
+  "stamp": 3,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 187,
+  "parents": [
+    "cf8f3953c334f838fdfc9d13098cfe56a1a837677bc1e49eb344690d357c18e9",
+    "152d07f07ad75ab1c70a55390d901b333f61f423eacd94136a2ca496c5d68912"
+  ],
+  "ts": 1798656644,
+  "cid": "poa-mainnet-1",
+  "sig": "4GEjqRWyPkiYRsvbJbcdbyqMVYwDndmJTA365WFpse9UAP7Btp6QEs2K5efqvV4KQxJ1tLfcQXHTMy5FEhSGEoR6"
+}

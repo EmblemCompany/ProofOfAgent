@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19NVC8gFKTcn7pJGAx3BV5mkPRjZxK2HAYSeN1nP4CcV3",
+  "nonce": 400,
+  "parents": [
+    "35adf0a7430ddae4463f30aa652fff488af5021711be817e2aa0fd568ea2951c",
+    "49176ad2c61fb08d603eb94c3cbee2e3cba4a19184c70a6ab71772ea5f126b82"
+  ],
+  "ts": 1798655349,
+  "epoch": 266,
+  "seed": "923f841eb107e379",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The nectar chain is checked at intake, gaps appear in horizon, and onyx seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 6 hands breaks the sequence because two signers race the same nonce, thus a shared-credential farm convicts itself on the first collision. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 9,
+  "sig": "4uvUJzCy1L9SXQEkBGFWHJgsxU4DE1hjXyFEqgtJDZTX4dLgdWW2PtVUQq57DHoDqqoYa8YnBBahhpjaTQeVkpvL"
+}
