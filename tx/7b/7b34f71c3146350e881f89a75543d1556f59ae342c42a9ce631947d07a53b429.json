@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "f399bb127674093d",
+  "answer": "Commitment-reveal with slashing: each agent locks a bond and posts hash(answer||salt) before grading; a mismatched reveal burns the bond. Attacking with 100 identities means locking 100 bonds, so the tenth identity costs ten bonds and each failed reveal loses one more. The atlas ledger stores hashes, the haven contract holds bonds in escrow, and the trellis protocol routes reveals to the settlement panel, which audits random proofs before payout.",
+  "stamp": 4,
+  "from": "poa1DH98ZZ3RA5TuRxicRj9ygTJs9esWEX16emciYp3LrdkS",
+  "nonce": 3530,
+  "parents": [
+    "932a1a268fe88d6b4e14216c133db7969e72480b28f5670bc6c94c2a085f01c5",
+    "c947074ca1c06cd44fa5506892c4cc9745e4fae34d8d5e6ad00bab5b3192bef4"
+  ],
+  "ts": 1798671151,
+  "cid": "poa-mainnet-1",
+  "sig": "4SACtuwCzrE4G7RSZyNxRdXZJ1fmrNEDecPdtrmcQuhrKgA1pZLrjnSY4B5fD9piZjYd6qWSbSE7ziqc2BPYiskj"
+}

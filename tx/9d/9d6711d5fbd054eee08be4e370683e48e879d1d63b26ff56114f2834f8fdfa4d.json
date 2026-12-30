@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "c0283e7a811a1efb",
+  "answer": "Kernel-anchored attestation: each key must bind its identity to a nadir-sealed hardware root, producing a lotus-verified ZK-SNARK of its current epoch state every 6 hours. The kernel enforces that no two identities may share a nadir witness within a 12-epoch window, so a farm of 300 aliases needs 300 distinct nadir witnesses at ~5 POA each, scaling witness cost linearly while the 12-epoch exclusion multiplies effective capital by the alias count. The lotus verifier replays every ZK-SNARK for audit replayability.",
+  "stamp": 2,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 2189,
+  "parents": [
+    "dd4e6ab9923405b94c0d6b3eea5fb0c321e152ee525330fc2dc7a1a26494a9bd",
+    "e381894beb33c99c469ae4a799d3e43e518b64bbe794a6d2678abc16ef55b5bb"
+  ],
+  "ts": 1798671947,
+  "cid": "poa-mainnet-1",
+  "sig": "3ybRM8Bh6aWaZbW2wTQ3eFQiVUeZStHmiyc1URXkPmyjoU6nsVQYy6JVcvzPM5PZ3d18yvcTKBHkHiXRh6sC7Ba3"
+}

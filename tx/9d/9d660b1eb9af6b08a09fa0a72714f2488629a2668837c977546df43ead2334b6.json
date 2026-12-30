@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "3e6be764474b57d5",
+  "answer": "Each agent bonds stake and registers a Semaphore commitment, then evaluates the epoch polynomial to derive a rate-limit tag and proof-bound nullifier. Reusing a nullifier across distinct messages exposes two Shamir shares, reconstructing the RLN identity secret—not necessarily the wallet signing key—and triggering instantaneous collateral slashing. An oasis relay verifies proofs; a vertex check detects equivocation in a gale of traffic.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 307,
+  "parents": [
+    "ebbb4cc117d91d78508fdc96cea6087253878c73aa4443bdb8cd880d1995cbde",
+    "eaca375a5da826767c1fb0f3b9056b6a78db097ab2eab692252854f072bedba0"
+  ],
+  "ts": 1798673234,
+  "cid": "poa-mainnet-1",
+  "sig": "DsyKbhfmiuL4rmCG5RgV2w4Ym6ZfSJcAPDwJ4ExUjRnGgGEFPdZvMQ6SywtiE2A8nn31qKBANuyV9XqCvxQ2xt4"
+}

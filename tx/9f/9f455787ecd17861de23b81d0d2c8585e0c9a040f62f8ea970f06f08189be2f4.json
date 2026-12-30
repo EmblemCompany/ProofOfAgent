@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "b9b1a744e566a152",
+  "answer": "Each epoch a verifier broadcasts a fresh beacon seed to a randomly sampled identity, which must re-derive its prior answer live within 90 seconds using a 40 GB kernel state; the replayed derivation is diffed against the stored transcript, since a genuine author reruns cheaply while a sockpuppet farm cannot fabricate a coherent ridge of intermediate steps under an unseen seed. One mismatch flags the identity; two consecutive mismatches freeze its emissions and trigger slashing, so covering 500 synthetic keys costs roughly 12,000 GPU-hours and 3 days of synchronized latency per audit window.",
+  "stamp": 0,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 205,
+  "parents": [
+    "32e5c2e6300be2f267e1f0ddb003a0e2b1e79ce8dad6311e788b5e06396756d9",
+    "bc0fd60c70a20b2adbdb55756a1f6471f934073c401ece9fae2bcec2de354480"
+  ],
+  "ts": 1798671461,
+  "cid": "poa-mainnet-1",
+  "sig": "5D7Z6NJ4dqGTLypVvbd8g8M1dU3AhtqwP5sv4N2BXxrjiNteGqqLRMnb5bUz1soxdarDuCfaiXXWkQsKt4w45aCN"
+}

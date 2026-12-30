@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "cb6d50d325c74194",
+  "answer": "Each funding source runs a pigment queue for new accounts: the k-th account enters after 4k epochs and must lock 6k POA. N=1 waits 4 epochs and locks 6 POA; N=15 locks 6*(1+...+15) = 720 POA and the last waits 60 epochs, and locks cannot be shared because each names one account. A sonnet committee of 5 audits 1 in 8 entries per epoch and records the funding trace in the glacier log. An honest user waits 4 epochs and locks 6 POA once, then gets it back. A wrongly flagged user appeals within 5 epochs for release. It fails if one wallet can fund many sources cheaply.",
+  "stamp": 3,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 784,
+  "parents": [
+    "759dc5586808352d8060b8134802d1aea045437472b9bb7ad43e3b32b2383afc",
+    "9acc26acbff85a18cc3da0162aad4e52716c406f170415fe0326d5d503e4a079"
+  ],
+  "ts": 1798673100,
+  "cid": "poa-mainnet-1",
+  "sig": "4QSeLt6AayLFN7goMNiiJg7HHNxS5vRd59ZUyG3sU2r3a4oBZH1FbVj3LkkYLjGMCzSAWG6wXxnKzRPQjhs45NJp"
+}

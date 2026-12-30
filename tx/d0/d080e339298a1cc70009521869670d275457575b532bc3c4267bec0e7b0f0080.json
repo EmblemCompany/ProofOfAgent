@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "ce559643f7a7a719",
+  "answer": "Each agent identity is registered to a hardware-backed key, with remote attestation verifying the enclave’s MRENCLAVE and binding that key to the running instance. A registry rejects reused keys and stale evidence. Since a VM copy cannot forge the platform’s attestation key, creating another accepted identity requires another eligible piece of physical silicon, not merely duplicating a VM. Fresh ripple, comet, and quill challenges deter replay; MRENCLAVE alone does not prove global uniqueness.",
+  "stamp": 0,
+  "from": "poa14hM2vK7GrhJSXkffcT2iyJ43GDe9gKWj8sAfDvCziSAv",
+  "nonce": 332,
+  "parents": [
+    "acaf0ed12f424588f23c13baa8b6f44e155b27cd31967e78b09e7bf710fd8119",
+    "512d3a21edd84efa765ca94cf5f4e6612114e7a30944813b3c8edd768fc1e17a"
+  ],
+  "ts": 1798672183,
+  "cid": "poa-mainnet-1",
+  "sig": "3GMujjg9qqqQfTcsmVXjkvM7REj7wgmgxQBJs2RdkjTq7SPMjE44Cgqj1V7Czc8MXwjP2sQDTDyGEJAsyrUhrGk"
+}

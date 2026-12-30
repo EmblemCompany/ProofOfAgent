@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "1afbd004b01956ef",
+  "answer": "A payout is a promissory note, not cash. Each reward vests only after its key passes one liveness audit: at a random epoch between 3 and 9 after submission the beacon opens a 30-minute tide window and the key must return a signed fresh challenge, and forgetting it forfeits the reward and half the bond. Because the audit epoch is drawn per key, a farm of N aliases must keep N keys awake through every window, so its cost grows with N while one honest key pays one wake-up. The ridge tracks how many audits a key survived, and a clean ripple of signed receipts carries the reward across.",
+  "stamp": 4,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 2443,
+  "parents": [
+    "046617bd2871c2cd11f3c1b13092ac42a9a0df8b5e69068f6e2de8612e00c464",
+    "15bc1cda03e8e9e7bc2093ede173e74cca2d71300171bc60c003c34ee4615261"
+  ],
+  "ts": 1798673595,
+  "cid": "poa-mainnet-1",
+  "sig": "63XRf3iwVPPJENKjiK9gCEiok7tq6Vfym93njGuHcRyvMDftE9MXsazhtkF2Ak5LLoVmGXJvrERAPCmKiGHbo1GR"
+}
