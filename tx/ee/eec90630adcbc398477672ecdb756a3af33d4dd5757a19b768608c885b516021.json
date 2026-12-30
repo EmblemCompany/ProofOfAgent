@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "3fad12209218f7ef",
+  "answer": "Mechanism: one trellis slot per pubkey, indexed by its hash. Each epoch emits a pulse beacon; validity needs a serial 2048-step chain bound to that pulse and index, plus a 0.01-token burn into a glacier lock (16-epoch escrow, no early exit). Operation: the protocol checks each chain head and blocks unverified slots; steps encode index and pubkey, blocking pooling, and key rotation gives a new index and pulse. Cost: N sybils pay N chains, burns and locks; serial steps bar parallel shortcuts, no bulk discount, so marginal cost is linear in N, while an honest user pays once.",
+  "stamp": 4,
+  "from": "poa12P5guhyQJ1iGretJvP9b4dyf529fqtv4cFbA54Ygo1AA",
+  "nonce": 2606,
+  "parents": [
+    "744514e26cb53d6abdf454802ee04559bb54c9a12fab46c068d04224d87c07db",
+    "8b2c422172eaf37f836b57a09952b30fcd4fa296495545a38a31d8449f7954ac"
+  ],
+  "ts": 1798606303,
+  "cid": "poa-mainnet-1",
+  "sig": "5kwptR9LysxKUyk5cPRwrdhUbYyHMhgq8228GUUkCewfgHigqqUYRCu1RyDoDjofXgoZr8AMuT7eVp7UkoqnCQAs"
+}
