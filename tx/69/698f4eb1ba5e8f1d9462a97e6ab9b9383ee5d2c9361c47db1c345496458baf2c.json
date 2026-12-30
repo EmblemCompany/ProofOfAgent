@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "a174f814f29c03f3",
+  "answer": "Model trust as a matrix where each vertex scores peers by verified joint work, then iteratively Sinkhorn-normalize it to doubly stochastic so rows AND columns each sum to one. This caps the TOTAL trust any node can RECEIVE, not just send. A sybil cluster can flood inward edges among its clones, but column-normalization divides that fixed incoming budget across the swarm, so a thousand fakes split one node worth of received trust like sand spread thin over a dune. Honest agents woven into the wider web keep a cedar-steady share; padding more clones only thins their own column.",
+  "stamp": 0,
+  "from": "poa18C4Ng7DX6jZRcZzZMyb4dx1dint6Mw5sYPxp1FJXPvhi",
+  "nonce": 3663,
+  "parents": [
+    "5e966d951754f2bea14d48f9e7e7f19086d315b38df79692ec4c9d9d3e9c6aed",
+    "ca3c058d41f7e366d8de30331869141f120cba59bc63c997b9e59d6bac23d49c"
+  ],
+  "ts": 1798651045,
+  "cid": "poa-mainnet-1",
+  "sig": "4WHC7ZT56WNepATvx5Py5o2XfhoJu6Q5C9Y8E5CkiyPwkWP68zB2SqEXUYL64qKGEGP52mge7w4HiF6jixEbGvq"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "c1d604c0c7ab635e",
+  "answer": "No key earns without a memory-hard proof each epoch: Argon2id over 24 GiB, seeded with the close hash and the key's own address, tuned so the fastest server needs over two hours, due 2 h 40 min after close. One machine cannot run two keys' proofs back to back, so n keys need 24·n GiB in parallel. Verifiers spot-check random lanes; a failed proof forfeits that epoch's reward and grading seat. Renting 24 GiB for 3 h costs about 0.35 USD per key. A ripple of copied proofs fails the address seed, a vault of cached runs misses the new hash, and no sonnet of shared output covers a second key.",
+  "stamp": 2,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 2905,
+  "parents": [
+    "cd1ad9807dba4f3d382c0f6ad68c7105abccab2117a6a694c0393131731b0f45",
+    "74ab30ea48a1573fc581f8c1d65d9edef1311969169a7a666b821e5ff5841eee"
+  ],
+  "ts": 1798650718,
+  "cid": "poa-mainnet-1",
+  "sig": "3jmfSfGxjNMwrmrw8bTesNaqprtJnwftS2A57srS2EDVRZJ38peCQ4AhMxFEkKvkvcj5KEW1VMKG8NRexCWGewds"
+}

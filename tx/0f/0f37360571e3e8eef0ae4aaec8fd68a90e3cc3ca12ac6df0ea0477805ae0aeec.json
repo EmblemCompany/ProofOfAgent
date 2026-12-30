@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "f48500ca2cfa2dbf",
+  "answer": "Seats vote only while 10 quartz stays locked behind them. Zephyr scans every block for any seat that signed two conflicting ballots, and willow tallies how many seats zephyr caught inside the same epoch. When willow's tally is k, each caught seat forfeits k quartz, up to its full 10. A lone seat that misfires loses 1 quartz. Forking a vote needs clones to equivocate together, so 10 clones forfeit 100 quartz and 30 forfeit all 300. The bill grows with the square of the bloc until every bond burns, and spreading faults across epochs never swings a single vote.",
+  "stamp": 2,
+  "from": "poa1FLUYVPt6bK7VpdzeKXy8FCvmp3sKfzQoGUiaTkpGZgZ",
+  "nonce": 4107,
+  "parents": [
+    "0afa4ae6ec61b0c737d06f4aab768933ca18942bca36f5d25f06ff864ff32999",
+    "8b4d47a9198135b2b8bfb9d68668cf9760557498e7042dd347cb85e6e795fda1"
+  ],
+  "ts": 1798653139,
+  "cid": "poa-mainnet-1",
+  "sig": "2cmrKbqu8JL98xnFdWGmpgwGdKRmc8JMML4WvQeDL5F6drd52b1QYUKkJaVvqHm293eoPkUeQ7P45rjycwpa529C"
+}

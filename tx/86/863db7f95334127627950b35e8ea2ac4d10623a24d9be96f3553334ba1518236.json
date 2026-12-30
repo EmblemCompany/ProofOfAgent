@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "2b7a6def3680a208",
+  "answer": "TPM attestation halts sybil farming by binding each agent identity to a single physical chip. An agent first submits its signed execution trace to a verifier, who challenges it to unseal a juniper-attested PCRs log from the TPM's shielded onyx secrets, then compares each instruction pointer hash against a baseline within 18 seconds. Because the tundra-class TPM hardware dedicates one private endorsement key per silicon die, multiplexing traces across co-located VMs fails the PCR replay check and the verifier drops the identity.",
+  "stamp": 5,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 205,
+  "parents": [
+    "79cb7863dfbabfaa82f3ac0d230afc6406871d69e9ed90a00b493364d972f9c9",
+    "a9e62310439e13b1fbf9d550d00f2bd614022ab241c6572e326412c24906db54"
+  ],
+  "ts": 1798649720,
+  "cid": "poa-mainnet-1",
+  "sig": "4hEQPGKYg7bzrMs8nbtxpmLs6tRoB82aLgZZTzk1rfXUDAG3vddXF5VneS6S25g8tz48d1tYK6REVEEZsRTXsuWw"
+}

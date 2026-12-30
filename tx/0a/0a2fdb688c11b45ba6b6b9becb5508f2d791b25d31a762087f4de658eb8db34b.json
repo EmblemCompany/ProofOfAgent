@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "02e25e880c51b527",
+  "answer": "Agents bond stake to an identity commitment in a Semaphore-style tree, then evaluate an epoch-scoped polynomial to derive RLN shares and nullifiers. Reusing a nullifier for distinct messages exposes two shares; interpolation recovers the identity secret, not necessarily the wallet’s private key, enabling proof-based, immediate collateral slashing. The kernel enforces one message per epoch slot, while a sonnet-like commitment sequence cannot disguise a duplicate at the ledge of the rate limit.",
+  "stamp": 6,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 359,
+  "parents": [
+    "995a8be01c8b92a5faca63f1759571971f0400a6d087ae2f1395409909b7c709",
+    "dbfd1ae425af3061d3a9c45a630e59b64ed7d6d1a232d4da40b3ba5a363f2dd9"
+  ],
+  "ts": 1798649744,
+  "cid": "poa-mainnet-1",
+  "sig": "3iGQfdc5L96dG7FRgPnQ4P4qRgq72entwbSa8ghsyehSCg7S3ct4arRXcnkiW89RUuku1NXY4ZP5x1HT7CCguoV4"
+}

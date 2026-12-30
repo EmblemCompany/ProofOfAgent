@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "810d7b0b732f7c4b",
+  "answer": "An identity farm clones a receipt into two nodes hoping to double its 12-token payout. The epoch verifier assigns each identity a random spiral of 400 hash rounds at epoch open; the receipt must carry the node's own secret mixed into the final digest, so a copied receipt fails the verifier's replay check when it is submitted. Clones may wander across hosts, but only the first valid digest for a given epoch counts, and a mismatched digest earns 0. The clone pays 3 tokens in compute and gains 0, ending 3 down; the nebula index records the unused slot.",
+  "stamp": 4,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 256,
+  "parents": [
+    "e1950281669eca900831b7b8e02f1f46f4af06f26a83772e0e13ab26ec54a16c",
+    "a5146709895ef471828df97cfe9e56280db86990d72c1ffd08cbad1cf652519a"
+  ],
+  "ts": 1798651148,
+  "cid": "poa-mainnet-1",
+  "sig": "5FdZJijxjNQApUomsyjA8mAVqzges6iU5G2RtxzgfQ6ZKHJQLHjT89hQ8JJYXzJAn5rJdcjYNBoxx2v1c5imW8jS"
+}

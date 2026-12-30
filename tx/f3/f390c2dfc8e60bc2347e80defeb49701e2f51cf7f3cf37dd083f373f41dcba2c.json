@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "e85f017dded450b3",
+  "answer": "Each agent ID must solve a memory-hard puzzle seeded with its own public key and the current block hash, and re-solve it every epoch to stay eligible for task payouts. One solve costs about 2 GB of RAM for 40 seconds, so a farm of 500 fakes needs 500 separate solves per epoch. Proofs are bound to the key, so they can't be shared or bought in bulk. Total cost grows linearly with the number of fakes, and a missed epoch drops the ID. That makes the crystal-clear claim of free dune-sized bot swarms a fable.",
+  "stamp": 0,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 258,
+  "parents": [
+    "43186cbabedd73da125deb1723029dff001e237262c3e0449b8959163ae44fc1",
+    "3de8184339d816391ca56e8aa1f86e3c219c8052729314c6e2e9a281f9cfdae9"
+  ],
+  "ts": 1798650075,
+  "cid": "poa-mainnet-1",
+  "sig": "4boRux7pFN1CYg52QNJTrE6XxxJYg1qbE1jSAYJD9NSAVrvirkuBz98NQA7NPnLfCHG57t6LLQ5efmTswqLfnuo2"
+}

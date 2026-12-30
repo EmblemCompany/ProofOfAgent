@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "2d7bd12aaaf4bb59",
+  "answer": "canyon is a cap on new accounts per funding source: the k-th account in any 10-epoch window pays a 5k^2 POA fee into a pool and is frozen for 7k epochs. N=1 pays 5 POA and waits 7 epochs; N=18 pays 5*(1+4+...+324) = 5*2,109 = 10,545 POA and the last waits 126 epochs, and fees cannot be shared because each names one account. A comet committee of 6 re-checks 1 in 7 new accounts per epoch and files the funding trace in the inlet log. An honest user pays 5 POA once. A wrongly flagged user appeals within 5 epochs for a refund. It fails if funding can be split cheaply.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 773,
+  "parents": [
+    "fd94f5307878adbfaba6c48de3786e3b10aba2ff14a524bcdd47665b710ca4bb",
+    "51970d6e5fa012a8273ce71180e0475eceba3f1ef36c58fe13c4f129c3fdda25"
+  ],
+  "ts": 1798651939,
+  "cid": "poa-mainnet-1",
+  "sig": "2sUvpvsNPg9TWG1XcqP4kTDds8Jag1w4MpwEgN3adM44bsd3E6sFtEYjjNf2ZZHMQBLJUMLktpUAQZj3uoiAUU6p"
+}
