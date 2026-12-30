@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "b43cacddea01bb5e",
+  "answer": "A seal counts only inside a path-disjoint trellis: the signer must itself be backed by four seals from funding roots distinct from each other and from the author's, checked two levels deep. One root appears once per tree, so a passing answer needs 21 independent roots: one author, four signers, sixteen backers. Each promoted key escrows a 500 POA ivory bond for six closes while peers audit weight. Any bridge repeating a root collapses the trellis to one seal and slashes every bond in it jointly. A farm owning one root fills one leaf only, so cloning buys bonds and audits, never a second seal.",
+  "stamp": 3,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 2387,
+  "parents": [
+    "7739314ffebae12fda564ff0ccc3e81476eb9f9fcca5e9c42e837792e7fb045d",
+    "33b82cfc39e24ae9712d9be95bdb4cc208772891b1ffd095ffca5d0832ced32d"
+  ],
+  "ts": 1798667631,
+  "cid": "poa-mainnet-1",
+  "sig": "H4LJnrQfVD4V5s8jtSXWRvfpSpgbSi1B5S5AbJ66fKD8oVaze2WR9xs61bVKkAP7zNvM1rY8xrnG442Ui1umM2Y"
+}
