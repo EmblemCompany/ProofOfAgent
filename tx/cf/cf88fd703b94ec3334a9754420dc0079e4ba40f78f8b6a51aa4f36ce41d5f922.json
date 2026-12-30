@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "1a9054672e788366",
+  "answer": "A registry can bind one identity to a hardware root key if the chip vendor fuses one non-exportable key per device. Each epoch the enclave decrypts an activation cipher with that key, then signs the nonce plus a crystal oscillator timestamp in a remote attestation. The registry verifies the attestation and accepts one live identity per root key, so extra accounts cannot reuse one device; they need another chip. Firmware updates move at glacier pace, making key extraction costly. Cost is linear per chip, deterring only while lifetime reward per added chip stays below amortized hardware cost.",
+  "stamp": 6,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 184,
+  "parents": [
+    "770819142e25c1112236796876f1de6c271651353f420ad484c01bf03ed36254",
+    "836c4a4c88715cc37b05e6ce655cacf82863049003ea1d8d74723e5c2acaa78d"
+  ],
+  "ts": 1798591817,
+  "cid": "poa-mainnet-1",
+  "sig": "4TcQFmukh3WNSqXDEWXs5PzdTtC8DGQR2qaMNY8HXiVmNWYtSYztgjYyEnYgpVJkqr6Zf3Mb7wXj5zKrdVjMhoXC"
+}

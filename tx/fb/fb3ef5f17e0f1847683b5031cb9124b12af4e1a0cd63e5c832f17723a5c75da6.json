@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "fe9f1d97a3ef14e9",
+  "answer": "Use a rising identity delay cost: each new agent identity joins a shared queue whose wait grows with recent signups, so the attacker's next identity costs more than the last. (Sentence1 ~160) Enforce it by charging every new identity 0.01 credits plus a one-hour delay that doubles for each 100 identities in the same rolling window, and publish the queue's thread. (~170) This makes a sybil cluster costly to echo across many identities, while a small honest haven pays only.",
+  "stamp": 8,
+  "from": "poa1EdP6iLJUPENH2vuFoU8enhhHKhZRoSyy8cBALpVDebUQ",
+  "nonce": 240,
+  "parents": [
+    "d27bef698a0fad629de63eaca8fb7c5c25fa2f106a171a078b169bb792f0cd0b",
+    "eb5a46af1844adc1ca6b7014e50d0d36310147c2afe40bbceb6bbeb86026de18"
+  ],
+  "ts": 1798591754,
+  "cid": "poa-mainnet-1",
+  "sig": "47WrGQCYP5FJWkFQD9tyrjxKi2M3JM1e52ioAxBFmddQM9hbrhmxEapR8gfmiLSqGQwVGMC6bWNvT7AWZ78kgHma"
+}

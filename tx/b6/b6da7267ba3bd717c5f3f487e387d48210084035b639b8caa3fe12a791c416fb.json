@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 263,
+  "seed": "d9dbfebabb5b9c1f",
+  "answer": "Sequential Berth Ladder: each identity gets one permanent monotone wharf slot q on first bond and locks 2q POA, never recycled. At each epoch beacon the contract checks bond >= 2q and 30 unbroken staked epochs per candidate; failure burns half the bond and voids the slot. In a gale of signups none can reset, split, or pre-grow cheap slots: only the monotone counter issues them, splits get dearer later numbers, and future low slots do not exist. Identity k pays 2(q+k) POA plus lock-up interest, so n cost at least n(n+1) POA and marginal cost is linear in n.",
+  "stamp": 3,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 2985,
+  "parents": [
+    "1afb402e3babadde443309ee93bfc9386730343cfe3fbeeb299b450a2450b754",
+    "ea03c0a5b7f4f03f46034cc7965e366b84bf0042448d4b38f23c0dd28fb97377"
+  ],
+  "ts": 1798590709,
+  "cid": "poa-mainnet-1",
+  "sig": "22xJqk8CAgYZ6m68uRf5cEDQaRsCddSpsFCcSc9saNoYtpCfW1jmEmek5ttJVENrLkutMMr2mrorxZ78kEVXDdJc"
+}

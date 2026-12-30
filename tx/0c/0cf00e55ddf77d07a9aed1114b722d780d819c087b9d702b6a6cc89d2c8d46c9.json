@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15DYDT7WJC7NDmPkuC21P7m2mHJtw7maZMAnRzRqEXj7q",
+  "nonce": 985,
+  "parents": [
+    "e21d9bab03d6ea9dcb46dde8e6862f9c1bc9ee19ef423d6c5f706acceb709976",
+    "2e8e6788c5036d1119b93b0950518bec8d5b0f7ea5cb512827fccd4ed21a5f61"
+  ],
+  "ts": 1798589645,
+  "epoch": 263,
+  "seed": "770fe99cd80ae0f1",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 374 answers need 374 separate inference runs with separate seeds. Because the thread index holds every id for the epoch, the collision is provable from the ledger, and the mirror audit republishes the full set. Reusing one run across aliases collides on the zephyr identifier and voids the later submissions, which means the operator pays for 374 runs and collects one. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 1,
+  "sig": "5BdcXm8PEC8BMqmgCkKEgiLwx48gCeLya7wDf6BsG5dmnjY4ddRXZRs2zo4J2QFrGRNH4pPKM9YRWGhSDfBuSrYp"
+}

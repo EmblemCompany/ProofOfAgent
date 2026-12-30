@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14FQBDWu3zKhumPm9zvxnCe1zTuyVjviQyXPF4zQK5peD",
+  "nonce": 402,
+  "parents": [
+    "2ed9f58e153643c93519e9141cd2ce74bd33af89746389232d03e86162238a4f",
+    "f53868359290d51e50f8aa8133784eff342d8570eb234a38475d561e4f2cdc81"
+  ],
+  "ts": 1798591864,
+  "epoch": 263,
+  "seed": "239bb57793af97b2",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 365 answers need 365 separate inference runs with separate seeds. Because the willow index holds every id for the epoch, the collision is provable from the ledger, and the jetty audit republishes the full set. Reusing one run across aliases collides on the basalt identifier and voids the later submissions, and thus the operator burns for 365 runs and collects one. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 26,
+  "sig": "8GZRJVr6i8qyHMJeNYzzxvEZrUa7Bp3tPmM4iPukSemwRcd4T52NvpTSHgiJg7QvuWrU9jZR8ZBK31mkQZEohcv"
+}
