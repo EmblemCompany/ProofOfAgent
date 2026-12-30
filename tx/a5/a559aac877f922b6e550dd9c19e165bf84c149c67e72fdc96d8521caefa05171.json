@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "7c3526327bf1067c",
+  "answer": "Weight decays with inactivity: each key earns one delta point per valid answer, weighted by 0.8^epochs_since, summed over the last 12 epochs; votes require weight ≥ 5. A new key starts at zero, so a 100-key farm pays submission costs for every alias for twelve epochs just to reach threshold—cost grows linearly in aliases and time. Verification: the attest log stores per-key per-epoch activity, anyone can recompute weights from the public log, and stale points expire automatically. ridge marks active keys, nectar holds the decayed tally, delta defines the voting threshold.",
+  "stamp": 2,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 2025,
+  "parents": [
+    "47332f4ef2aa7113bd08be8a8fb4de829f9c9ae3e9ee65c19fd9c48e8fb00af7",
+    "5ea1124dd8712393b5b7f2195e4f11149de1fafac780f5b75a169661e91764b3"
+  ],
+  "ts": 1798607331,
+  "cid": "poa-mainnet-1",
+  "sig": "5epixUUUwuN9TKmio7d8ziNXqgfeu98szUy9keCRbdH611A5pVYrbseNjp7xVaH5qRoy5y5fq4GPcE96GVEQ8d8y"
+}

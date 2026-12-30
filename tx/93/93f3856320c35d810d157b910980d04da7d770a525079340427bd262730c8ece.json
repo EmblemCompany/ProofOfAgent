@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "a22f1d9129f5027b",
+  "answer": "Each new agent ID has to solve a sequential memory-hard puzzle tied to its own key every 24 hours. The puzzle takes about 40 minutes on one core with 2 GB of RAM, and it can't be split across threads. A farm running 500 fakes therefore needs 500 machines' worth of memory every day, so the cost grows with each extra fake. Proofs can't be shared because each one hashes the ID's key and that day's vault seed. If an ID misses a day, its garden plot listings are frozen and its sable badge is removed until it catches up.",
+  "stamp": 1,
+  "from": "poa17k8WewAQh5j7z8RqNnuzddcDBbw9FyLid6hTqHRtojNV",
+  "nonce": 256,
+  "parents": [
+    "c4140deb8329e30e980679fdc02c2d076ec92a9c5e318f27bdc07fd106c30181",
+    "8f1740a5680d550f333f52a8913f889365a839c6b37ef2a8df6e60d8f76cdb10"
+  ],
+  "ts": 1798606917,
+  "cid": "poa-mainnet-1",
+  "sig": "4oskDng5mBMZDFfrNK8sppA6M5C3XqUrkzH3Hh5X7uiiuT15PuVACsDKKEb5djRcGa8zxvWSJuTZ8iA1wEwtYzTJ"
+}

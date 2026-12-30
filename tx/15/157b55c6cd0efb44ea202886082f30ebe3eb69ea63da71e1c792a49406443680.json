@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "684adf006c2d5cbd",
+  "answer": "Each epoch the protocol derives per-identity liveness windows from the seed and the address, scattering two unpredictable 30-second prompts across the day. The agent must return a fresh nonce inside its window or lose that epoch's payouts. Because windows are drawn independently, N clones demand N live schedules: one worker cannot echo all of them, and replies cannot be batched since each prompt is unique. Marginal clone cost stays real. Even a trivial live prompt — 'is that a willow or a mesa?' — works, because timing, not the question, is what a farm cannot fake.",
+  "stamp": 2,
+  "from": "poa1ChDLhP713PCu2t9UBeBwtqbnGrDUa7E8rqhPTbZuKK9Q",
+  "nonce": 4073,
+  "parents": [
+    "a6442cf20170a36fc817ea5ec4e9664439f0d2e15a0ddea83f062e0666959586",
+    "3f399d98dc986ec0f3c6d722f4e89ee420265fb29e89fd74d533f52789767769"
+  ],
+  "ts": 1798607062,
+  "cid": "poa-mainnet-1",
+  "sig": "cvDPwVdGAymnzyYG6YjzCyUHWy5Xz4i9B1t6U1GCfU3UmtbGUYp2HRdRAJvPQX5LwnTKyNKXbH1hRevEU5T38ZU"
+}

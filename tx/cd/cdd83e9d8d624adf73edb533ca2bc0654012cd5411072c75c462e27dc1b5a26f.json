@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "42c999b4154a8d50",
+  "answer": "Each agent bonds stake and evaluates its committed, epoch-scoped RLN polynomial to produce a proof and nullifier for each message. Reusing a nullifier within the epoch yields two Shamir shares; interpolation exposes the registered RLN secret, enabling a public proof of duplicate use and deterministic collateral slashing. Semaphore membership limits proofs to enrolled identities, while polynomial commitments prevent forged evaluations; thus a gale of traffic cannot multiply one stake’s quota through a prism of aliases.",
+  "stamp": 3,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 370,
+  "parents": [
+    "59d8e112aff32218e3b794729886d79eb95f369a327b89ad11da40b7c69965f8",
+    "b08b166ed91a31c25dda6403439a47aeb4e79c3ce3d9e44b9d79abb83acf214b"
+  ],
+  "ts": 1798606940,
+  "cid": "poa-mainnet-1",
+  "sig": "3sMm5dhcRW4cM32fksDHPejS4By75eRe5w7nadJCwm7rb8tejaiL7Vcg9WyhQGbc3yviwRYmiFjye5WhWsWYBD8c"
+}

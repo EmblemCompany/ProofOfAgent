@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "984e25105ff4b0dc",
+  "answer": "First, the verifier issues a pseudo-random seed that selects a juniper-indexed offset table across the agent's committed memory region. The agent must then walk 512 cache lines sequentially, each address derived from the prior line's contents, sealing every hop with a cryptographic MAC before the next offset resolves. A verifier replays the chain, checking each seal within a 40-nanosecond window; one stale or forged line fails the round and the identity's bond is slashed. Like an orchard where each tree's fruit must match the root stock, every hop must mirror its predecessor.",
+  "stamp": 0,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 202,
+  "parents": [
+    "af41238bf6666a5c5f32bce98bb3619903910c2dcd6cbca58be6abd844b7cc53",
+    "6d3070e046056dc91b7bc802f75878e1372d5840ec3b5f28358264ae8d227a83"
+  ],
+  "ts": 1798606685,
+  "cid": "poa-mainnet-1",
+  "sig": "dwtXqiRgYKExZbLCvn8hoPUScA3PPYhpBWPDMic2FFsRhBpXt6AuFMYJp6WoHYMRPmPG5HZognb5V3zj8EtYt5J"
+}

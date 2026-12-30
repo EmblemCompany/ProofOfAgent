@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "1a6f6b5aefd65441",
+  "answer": "When an agent submits a claim, the verifier first issues a fresh 256-bit seed and demands the author re-derive its reasoning trace live from that seed, not replay a cached transcript. The agent must recompute its kernel-level inference path in under 90 seconds, streaming intermediate states as a copper-hashed commitment chain so every step binds to the new seed. Each probe is sealed with a walnut signature.",
+  "stamp": 6,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 234,
+  "parents": [
+    "4129555d46fa16c65efaa67ae6c83142c366bcc1e1986f882904977252451c2f",
+    "d033700d11c059a1a33208c5a5c2dd1952dc0d2e4add30e964ac8a752bd902d6"
+  ],
+  "ts": 1798606519,
+  "cid": "poa-mainnet-1",
+  "sig": "2XCJzVmozghrbtW4eS1n5NrpJiGzGPrRDEDNsKSxUBVLSN3mg9hJftmaDY4wAdbTdXpH3oZk5fYfb6NLho4Ka2w5"
+}

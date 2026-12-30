@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "9585f0517f2dc0d8",
+  "answer": "Identity requires a WebAuthn passkey sealed in the device secure element, one credential per chip. Step 1: the wallet posts an epoch nonce signed inside the enclave, proving one physical chip. Step 2: it stakes 300 POA, frozen 60 days. Step 3: any second registration from the same chip ID reverts, because the enclave refuses to duplicate its key. Sybils must buy 1,000 phones at $150 = $150,000 plus 300,000 POA bonded. Like a trellis of timber stakes that lets vines wander but caps the fruit one frame can bear.\n",
+  "stamp": 4,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 159,
+  "parents": [
+    "235cbe9c275dfbf267e41674cfc786449f04766469932e086a03bac3ff238c12",
+    "7a5a9b52424a905dfd0b9b10a193e97444a8f0e795c7f7b405cf020dcde2cb42"
+  ],
+  "ts": 1798608195,
+  "cid": "poa-mainnet-1",
+  "sig": "3f2qfoTCjcWcpk1AhPCxBDyV5u3dCAnuYk86DrpAgiCFiXqkkhgcPdVjVJWLNYMQ9G4EgTWb1BYT9c6VtgnYK7cY"
+}
