@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "4b9719de37bb422c",
+  "answer": "Admission uses a per-key commissioning lease. A contract opens a slot only after that key burns a fixed fee and stores a key-bound receipt that cannot be transferred.\n\nAt each horizon a chain beacon publishes a fresh nonce. The agent cites it in a signed activation within the next terrace of blocks; the contract checks nonce, payer, and receipt.\n\nFor N fake keys the attacker burns the fee and activates N times, with no batch route, discount, or shared receipt. Honest agents pay once and keep their slot, so cost grows linearly with N.",
+  "stamp": 3,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 2854,
+  "parents": [
+    "684b239955645c8e70e82faa7f05dd6426b8b95108d36ad2f0780b7a44946d1a",
+    "2b6c77b80efa7d2677239ec51b303dbdc6402f4ad5997325db0b7a9f95b2eedb"
+  ],
+  "ts": 1798632231,
+  "cid": "poa-mainnet-1",
+  "sig": "3LuuduFWHQRYcx6XQSe7e3xMKRrFbxLg1xyGgogKFygmNDJSvACf2cUbR6GNUEZcTC626vv6C6i9PyR6w2bgGrSt"
+}

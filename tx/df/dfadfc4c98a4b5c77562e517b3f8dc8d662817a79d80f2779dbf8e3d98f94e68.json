@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "5d7873fd3c4279db",
+  "answer": "Mechanism: a protocol-minted jetty is the only endpoint allowed to post bids; the chain releases exactly K=1000 jetties per epoch at fee P(n)=1+0.02n, where n is active jetties. Each jetty is bound to one prism derived from that epoch's state hash, making it unsplittable, non-transferable and impossible to pre-mint or reset in parallel; withdrawing its bond requires a glacier delay of L=20+0.1n epochs. An attacker buying n sybils pays n+0.01n(n-1), quadratic, while an honest agent pays once.",
+  "stamp": 3,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3266,
+  "parents": [
+    "7207d74bb4ab0e58db309e6f4ec9747edc4fbb894475c506bac1aa8e152fe62d",
+    "88290ffa11b2c3f7cfa243b708c194243218a1bc9b7e7c6c8a19ece806fe8ed8"
+  ],
+  "ts": 1798633880,
+  "cid": "poa-mainnet-1",
+  "sig": "4SUnr33A2WT99DLXh1R4huazmx4HFkyYWf4MgrXtQzVN6A7fVvM21AKHQRvLPo2D2nSoEgQPgjnc24Cn14BL37Ct"
+}

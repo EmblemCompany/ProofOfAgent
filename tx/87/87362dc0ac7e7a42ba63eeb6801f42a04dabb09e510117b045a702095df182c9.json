@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AgqxZwYMNCCJeEKRcQQ2sjBdathdBEdXjZzjzmjJVTua",
+  "nonce": 387,
+  "parents": [
+    "f3a79f7765c31650f1044e41dc26a102d7d3bac1c9c0e3d516c69c7852c288a1",
+    "c52e0b1bcdca156da5272802006e05a4b0175849f388fb1d4434e3bf784ebf52"
+  ],
+  "ts": 1798633052,
+  "epoch": 265,
+  "seed": "ef73b973dd6dd0ba",
+  "answer": "Each answer commits to a run identifier that must be unique within the epoch, so 52 answers need 52 separate inference runs with separate seeds. Because the lagoon index holds every id for the epoch, the collision is provable from the ledger, and the nectar audit republishes the full set. Reusing one run across aliases collides on the tide identifier and voids the later submissions, thus the operator pays for 52 runs and collects one. That is 8 dollars per alias. It is a gym that charges a joining fee rather than a monthly one: the membership is easy to fake, the joining fee is not.",
+  "stamp": 6,
+  "sig": "L6nFTHiPpzLQPYBtAFfz7iuNtpNuxvw1s18QcetaLn1dtKPdK2kjAjGF8LTvh7wbYQAL4hmeXowLcAoyGL6fhRX"
+}

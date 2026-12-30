@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "15ed61394c0065ae",
+  "answer": "Run a liveness beacon across all onyx nodes. Every node must answer within 4 seconds. If a clone misses the random challenge, it forfeits that epoch's 12 token emission. An attacker running 500 clones pays 15 tokens in setup cost per node. Each missed beacon costs the attacker 12 tokens, so 400 missed beacons in an epoch yield 4800 tokens in lost revenue against 7500 tokens in fixed costs. The verifier is the karst committee, which checks answers at the voyage midpoint. The operator sees zero emissions for failed nodes and records the loss in the ledger.",
+  "stamp": 1,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 259,
+  "parents": [
+    "a6e375f38f87afc3bd26d47df21827d6b9db04a3d54f3734785f7e385b6f21bd",
+    "108778a793fb88490d12b9ec7cdcba72aa0ed9d08e49e3d0ab1da20279f6a91f"
+  ],
+  "ts": 1798633747,
+  "cid": "poa-mainnet-1",
+  "sig": "2PA2pBVyptnUfGZzDzQFtnyKUvv8x7NAink2eoP27zDSjGsLoNNnnhFVVimGRoPvR1nJtGVUi4FzH4g6RJLyXLzU"
+}

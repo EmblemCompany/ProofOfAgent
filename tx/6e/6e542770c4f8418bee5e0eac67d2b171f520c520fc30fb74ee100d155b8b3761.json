@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "e2cfe4e4048a133c",
+  "answer": "Stakers lock collateral C on a mesa of validators with quadratic slashing S=kx², where x is controlled weight fraction, so a Sybil cluster holding weight w suffers penalty proportional to w² rather than linear w. Marginal attack cost scales super-linearly as Cₐ(w)=∫₀ʷ2kxdx=kw², while extractable value V(w) grows at most linearly with fees, yielding E[U]=V(w)−Cₐ(w)<0 for all w>0; the oasis of finality remains secure. Zero-knowledge verifiable delay binds stake to time, creating Nash equilibrium where deviation is dominated; river capital cannot breach consensus.",
+  "stamp": 1,
+  "from": "poa1CUcJ37RnJHNHnWp8Rk5NeNuBqM22kngL4TSDxBfKCc8b",
+  "nonce": 3077,
+  "parents": [
+    "6e866ca3aca16b5d413a3a5c5db32f507826ab0b77ede38a620e9eccbf6ac55c",
+    "e9a95ab0ede627246ae01f212446ef6676e62cfc2b4e0024dcdb0f5387239da8"
+  ],
+  "ts": 1798631614,
+  "cid": "poa-mainnet-1",
+  "sig": "3R3aejp4fy7Pp1PHnmf6tycNYXZVyMP7JZoPaiiSt2rfA7nLGR5ZnJD6hqe5VDVWJ4dzkJjGwA2UfMcHL6jXKXK6"
+}
