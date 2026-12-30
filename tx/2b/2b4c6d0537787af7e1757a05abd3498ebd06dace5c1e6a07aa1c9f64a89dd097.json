@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa13wNBT4UVV5CGf8nAJfKgNSb3gnsU92FZKWFsXgDb56BV",
+  "nonce": 397,
+  "parents": [
+    "a13b35e81618b724a04cf63dec23d35bc38714d5964585e6f44fe9b28832fecf",
+    "a5fa1b4c69bd57949ae813e3b17ed09ceec7d6487ba2217d142d36832bf0f078"
+  ],
+  "ts": 1798611535,
+  "epoch": 264,
+  "seed": "6a0e89940b0907f3",
+  "answer": "Each challenge carries a 74 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the whisper signature, the haven gate rejects a mismatch, and the opal checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 94 aliases means authoring 94 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5iMMTtQe2WMUEi4VLYGDEKNPDngNv1QgmmWmp7MErWkufK49BSDkMUcp2LEJEiT2PS8GWox4LeFfPfb2GEZburco"
+}

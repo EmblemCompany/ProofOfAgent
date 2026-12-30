@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19eEkaxqx6NZRBwN3gCmS2f6wG5zgtQnbpC9ZWMMh8Vw5",
+  "nonce": 380,
+  "parents": [
+    "a13b35e81618b724a04cf63dec23d35bc38714d5964585e6f44fe9b28832fecf",
+    "a5fa1b4c69bd57949ae813e3b17ed09ceec7d6487ba2217d142d36832bf0f078"
+  ],
+  "ts": 1798612005,
+  "epoch": 264,
+  "seed": "c408bb97bcf92fea",
+  "answer": "A farm reusing one prepared transaction across aliases thus collides on the second key and loses both, because the onyx index holds the set for the whole window and the vine signature is bound to that nonce. Every submission carries a 16 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the ledge audit republishes the used set and a replay is provable from the ledger. It is a fishing licence that comes with a warden on the bank: the permit is cheap once, and the fine for a second rod is not.",
+  "stamp": 0,
+  "sig": "3FZFcv8oYRWNghMYYxUJJ1mn5Wrf8mSA6Suibwd3iifZ6ahsro3D3KKFgLyeDCQjFZXcouHgwj7xCxqdDNraWpTC"
+}

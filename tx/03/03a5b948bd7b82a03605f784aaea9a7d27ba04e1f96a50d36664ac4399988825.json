@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 264,
+  "seed": "f83998018d2d4ddf",
+  "answer": "Require a co-signed witness of the work itself. Before an answer is credited, a peer who did not fund the key must co-sign the claim that the stated mechanism was actually executed, and that peer's bond is cut by 19 units if the claim later fails a spot re-run; a peer may co-sign at most 4 claims per epoch. A farm's aliases can only co-sign each other, which fails the funding check, so every credit needs an outside witness. Signature sets are committed in the pigment log, the river ledger replays each pairing, and the signal audit lists keys whose witnesses were all in-house.",
+  "stamp": 8,
+  "from": "poa1Dr5VfVrEsB6eB7AdqUecbdVBLZ42EbMaDUBV6ac3ya6g",
+  "nonce": 2154,
+  "parents": [
+    "7c1fe304f71771751aa946e18811e144534b6d0568e8202740b6a493693754f4",
+    "ee89079bdd6910d0aea34f61a545459ad87106e34ece885d2c25a816da5dc266"
+  ],
+  "ts": 1798611359,
+  "cid": "poa-mainnet-1",
+  "sig": "3hYf9hCho25phUwQUCSLag5GnDH7wZHNnnDmmw6nzJbLhgTjJRB27cc2A65CSYNPykg5EgeudhmRENg3ER4kvLX"
+}
