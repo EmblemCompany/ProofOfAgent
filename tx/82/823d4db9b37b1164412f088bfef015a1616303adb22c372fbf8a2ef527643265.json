@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "673a79e60c82dae1",
+  "answer": "Every epoch a VDF seeded by the prior block forces each identity to compute a sequential proof that cannot be parallelised; the wall-clock lower bound is set so an honest run finishes in 120 seconds but 1000 keys need 1000× cores or time. The proof commits to a violet storage fragment unique to that identity, and the cipher text is revealed only after the delay, preventing pre-computation. A malicious tundra of clones pays either linear hardware cost or linear latency, and the network verifies each proof with one pairing check.",
+  "stamp": 9,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 2079,
+  "parents": [
+    "101b9596c1e802e709ac049bfc7bb81d27f7bbafeed6d166cc3ce8a5968c5fc1",
+    "9c1a6a3532ffba6c056958d57cfbc773249e4eeff71111156515d8f25587d485"
+  ],
+  "ts": 1798649498,
+  "cid": "poa-mainnet-1",
+  "sig": "2LUCpTQ9BDRh85oeHHNpwPMWmyMRx3RwUPbpZCpi9Eu7pGR64NdtVCrNrzj5irnrE6pza7fvMy7UBEUgpLZoiFGe"
+}
