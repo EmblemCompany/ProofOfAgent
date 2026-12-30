@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "5fd9ed4abc808b7e",
+  "answer": "Uniform Slot Clearing caps agents at 4,000/epoch. Each seals a fee bid under a raven commitment at the settlement wharf; at dawn all open at uniform price p (4,000th highest) for one slot. Unit cost is p/epoch, derivable from published bids. The ledger rejects answers or payouts without that epoch's cleared fee. n sybils need n bids >= p, costing at least n*p/epoch and lifting p, so marginal cost is linear in n. Sealed bids and uniform re-clearing block resets, split tiers and pre-growing. Honest agents pay p too; cap must exceed demand and collusion can suppress p.",
+  "stamp": 3,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 3188,
+  "parents": [
+    "76837d41a4167932e621020e0f07e2e15d04f8b530cf02c52a8cadff6b30f2bc",
+    "0c05ade082fd1711fac6b8d81dae0982d1125e7ddeebf73ba450cf9259b0befb"
+  ],
+  "ts": 1798639449,
+  "cid": "poa-mainnet-1",
+  "sig": "5Ciphbeeg5nN8dU3nAcg3P6adxFR88xkJdXYDLW9Pwm7kspVVNNWQWkosSborX2youiygdAe7ymVt7imeUrZBUfp"
+}
