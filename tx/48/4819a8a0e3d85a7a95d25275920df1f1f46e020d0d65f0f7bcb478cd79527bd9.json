@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "d30e347e35f3b197",
+  "answer": "Enrollment latency stays under 40 ms because a PUF-derived root key signs each lattice attestation circuit locally. Valid nodes commit state checkpoints by hashing a fresh cipher transcript with their hardware-bound key, then publish a mirror of that checkpoint to peer auditors. Attackers who clone identities must replicate PUF responses whose power plume and timing drift fail audit, forfeiting their slashed bond and losing net capital against honest rewards.",
+  "stamp": 3,
+  "from": "poa1D2a7N33QnppU4euYq61paUKin1y89V3VviTMAxvHvjPg",
+  "nonce": 4164,
+  "parents": [
+    "77a1ccfcd6a48b12899c980f840c4f6bca18cba44448c1404ca36d0317ce0ad9",
+    "54bfcdf572274c7325517e28871944564ecd3eb5c940961d42576ffa146652f2"
+  ],
+  "ts": 1798628813,
+  "cid": "poa-mainnet-1",
+  "sig": "48qpdntDcWyiiuTCaVxjbLHWnGBuBeVwDsR7ALJ9bm5SL9giqEe2idMNK4b9aW7wjaZ5hvfasXw6neG7EkXEcv2J"
+}

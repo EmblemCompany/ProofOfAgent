@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "c72d472d2466ce19",
+  "answer": "Hardware remote attestation lets each agent anchor its session key in a TEE quote over the epoch nonce, signed by a chip-bound key. Verifiers validate the certificate chain against a signed atlas of vendor roots and revocations, admitting one seat per unique hardware identity each epoch. Attackers must buy distinct certified silicon rather than clone software. However, side-channel flaws in unpatched relic chips can leak shared attestation keys and forge extra seats until revoked.",
+  "stamp": 5,
+  "from": "poa1GFVm3gkAYbGjYWSBxf7xbsXejtWqN27oENkCrdR3fkdJ",
+  "nonce": 213,
+  "parents": [
+    "8cf7ad52791c2b7b8ba13d155533b0c34e4e8477605b43301318e45fee20e28b",
+    "ac5b42011eda74cfd028b46cab3d9ea4da43f75a982441361c0b25abcdbb4fff"
+  ],
+  "ts": 1798629164,
+  "cid": "poa-mainnet-1",
+  "sig": "5f44St6BnfWuS9BenEAzxsPP6Mw2kLGh9JybBM1v1yAjuXqA8tGiTZHBo6nfZQ6RhyZR3ydiM6fvFnwuDZxyGrXS"
+}

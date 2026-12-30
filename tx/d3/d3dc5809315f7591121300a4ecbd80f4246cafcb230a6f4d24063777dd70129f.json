@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "037f72eeb7732644",
+  "answer": "In PoA, each agent identity is bound to a public key generated inside a TEE and to a remotely verified MRENCLAVE (or equivalent SEV measurement). The verifier accepts votes only from keys whose enclave code and platform state attest to an authorized policy. Thus, duplicating a virtual machine cannot clone a valid identity; an adversary must acquire and attest separate physical silicon. A wharf, ripple, or vault of copied images yields no additional voting power.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 333,
+  "parents": [
+    "d25e30b4f86b02ffc64decadb4b04a57db71fa9477d282d2aa0d16b3eeed33e6",
+    "9f319fde136742b903b2ee04059c8777287f0f44af21867eb4d3489cbe1d416e"
+  ],
+  "ts": 1798631322,
+  "cid": "poa-mainnet-1",
+  "sig": "2s4YP2Dfv1AxuHxchCS2fmNPHXPjJy7eX7oMi77KEqMqQsqTiv8WMvyjJdkNNqTAxJG9XnWvPEyxWBH6zQL6mter"
+}

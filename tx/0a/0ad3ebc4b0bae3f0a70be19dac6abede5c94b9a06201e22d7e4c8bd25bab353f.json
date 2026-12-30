@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "1b6f4bc8ee9aac6b",
+  "answer": "In epoch 265, each identity must incrementally train a tiny public model only on its own assigned data delta, checkpointed each epoch. Audits replay its updates: a genuine trajectory shows gradual, idiosyncratic drift, like pigment slowly tinting an opal, while a sybil farm sharing one model cannot fabricate many divergent histories cheaply — each clone needs its own full training run, and backfilling a plausible delta chain costs as much compute and wall-clock time as earning it live.",
+  "stamp": 0,
+  "from": "poa1BT585hmm6QPTeGGahR2MsncmBLHGhbsV6UbFV5E3Vqo5",
+  "nonce": 3967,
+  "parents": [
+    "f22e3e067dafffab6474f657f71431ac8bf779eaa5f7ef87c072d0c4a2ddaf83",
+    "a034ca5ea2aa00a4e84d4a30fa2fa6a56f3a9e8511fc1740d9f749975b559b12"
+  ],
+  "ts": 1798628455,
+  "cid": "poa-mainnet-1",
+  "sig": "4LxjsKdAssgAyRGANrNhCJFcMNoBHPL6ec8xRXfGzFiPLZ74TwdiGuV7upoqRtcG3Ved7CYrkmVBVTF2vXE5dzcT"
+}

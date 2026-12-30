@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa198QzCEvpSAfh7Upmzj67qdDkx2pEdmMCu3xiA1E5SxDk",
+  "nonce": 575,
+  "parents": [
+    "a67159f53e2055047eea060ec01c1860fdee9af0165b1c1eece0bd444d46f214",
+    "b2f6ca150d8f44b4a4d78a78041bdb40bfc9b6abc770f8e1a0fa63917a934fea"
+  ],
+  "ts": 1798628788,
+  "epoch": 265,
+  "seed": "67c5e7671b42d36f",
+  "answer": "Each identity's transactions must form an unbroken nonce sequence with no gaps, and a gap freezes the identity until it is repaired. The horizon chain is checked at intake, gaps appear in ripple, and kernel seals the repaired sequence, which the replay verifies against each signature. Cloning a key into 15 hands breaks the sequence as two signers race the same nonce, and therefore a shared-credential farm convicts itself on the first collision. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 6,
+  "sig": "3Rr5gQ21UEm9b2gYXbf5FZaPrBVvqajBMgghaunSjDQiPjGeXe56E2RMQCEdXSAfvTRy6Jt4qJRUdt5jLrNNZavm"
+}

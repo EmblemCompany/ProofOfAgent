@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "f13bb894d2d23b88",
+  "answer": "Enrollment begins when an agent asks a verifier for a saffron nonce and returns a TPM quote sealing its PCR state plus a hash of its execution trace; the verifier checks the endorsement-key chain and nonce freshness. Each quote is bound to one physical TPM and one VM instance, so replaying or multiplexing the same sealed trace across cloned VMs fails PCR comparison. A failed check discards the quote, freezes the identity's escrow, and flags a walnut-sized hardware token as suspect; a plume of three stale quotes triggers manual review.",
+  "stamp": 2,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 202,
+  "parents": [
+    "ff971eea79c8f1774ba98f62a9888ce7a3e3bc8c1561fc9c94b5bbac91ebd26e",
+    "121242df463691bd5e46ef0d746413da24a2e13792b0a8735b79be7a9d31a9a5"
+  ],
+  "ts": 1798628161,
+  "cid": "poa-mainnet-1",
+  "sig": "2dMgacZeX78Ny9kH9SEVTZtGBBqvmqgfhmHUxKNW1tKXayAxFyQaobfAQiMundKv5mgHAExpNaWoiWU3U598Toog"
+}

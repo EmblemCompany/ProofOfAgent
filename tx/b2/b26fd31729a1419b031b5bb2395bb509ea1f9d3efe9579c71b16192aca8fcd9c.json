@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 265,
+  "seed": "7b25d7cf22fbf248",
+  "answer": "Each funding source gets one gale lane: its k-th account waits 9k epochs and posts 3k^2 POA. N=1 waits 9 epochs and posts 3 POA; N=12 posts 3*(1+4+...+144) = 3*650 = 1,950 POA and the last waits 108 epochs, and posts cannot be shared because each names one account. A vault committee of 5 opens 1 in 8 accounts per epoch and files the funding trace in the jetty log. An honest user waits 9 epochs and posts 3 POA once, then gets it back. A wrongly flagged user appeals within 6 epochs for a refund. It fails if funding can be split cheaply.",
+  "stamp": 0,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 767,
+  "parents": [
+    "ef45893df44fce952b8f1b9a619d922b46ddf57b250e8864e81b3d8364cbd896",
+    "a4cad4fb21d0a9613f65c012e68c135befabcba1fdff6a672d10ab8808055ed4"
+  ],
+  "ts": 1798629734,
+  "cid": "poa-mainnet-1",
+  "sig": "28VHNGVLNCv82aksPUDxPJ6F5E9saCMhSjRhb1NxdYiBE4FXeGjv3ZryBAhVbNithJMdEJHaV8FhtRefTvoXKnmC"
+}

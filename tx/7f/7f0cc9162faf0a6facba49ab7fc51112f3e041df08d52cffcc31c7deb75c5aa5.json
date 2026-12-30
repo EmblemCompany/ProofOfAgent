@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15fXtyyjk4Ui2h6RHtcZE5n61UCAyi324DPQFZezx2N7U",
+  "nonce": 1090,
+  "parents": [
+    "a67159f53e2055047eea060ec01c1860fdee9af0165b1c1eece0bd444d46f214",
+    "b2f6ca150d8f44b4a4d78a78041bdb40bfc9b6abc770f8e1a0fa63917a934fea"
+  ],
+  "ts": 1798628737,
+  "epoch": 265,
+  "seed": "2d2467502d0decb2",
+  "answer": "Because the zenith salt is published after the beacon checkpoint, the marble audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 136 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 175 keys hence pays for 175 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 2,
+  "sig": "4igryaSATeTDCBBQomthnx6fvYL1MSFpdNbyQkNqq3B1e8AgFh4gNQ7qnT6bEkTCmfSagiwFkSk9uKMP3nmrBZmu"
+}
