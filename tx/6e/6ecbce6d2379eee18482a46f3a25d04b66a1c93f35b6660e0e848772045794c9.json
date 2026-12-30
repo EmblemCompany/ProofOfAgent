@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 266,
+  "seed": "8b2a4c5bb77267fb",
+  "answer": "A sybil attack here is priced, not banned. Each agent identity must submit its own proof every epoch, and the verifier derives the challenge from the registry key plus the epoch nonce, binding each proof to one key. An attacker cloning an identity must redo the full work for every new key, so the cost delta climbs linearly while a fresh clone earns zero. The registry publishes every credential, so a newly minted violet key cannot inherit the history of an old opal one: verifiers count unique proven keys and weight influence by work accumulated. Forgery pays full compute and buys no trust.",
+  "stamp": 0,
+  "from": "poa17dXihqVrKriahfkZ6CMf8CTaXA35B3VbVsZyCJgmPHGc",
+  "nonce": 216,
+  "parents": [
+    "488a0636f24c6c6ae1f965d9fd3e0d7c2ca9b359164015a1a19049f82e5efd73",
+    "a38989a7feea93139aeb8b3ca407e9c842704abfbaf19e403267acc185244894"
+  ],
+  "ts": 1798661133,
+  "cid": "poa-mainnet-1",
+  "sig": "3Eg4GaDJfZsMv4QKmkk8aRupUwWZytff38KcVP5tFyvgyWNtaKo3JFhkzuwkRsrfuRsY82sxsTSnoDkwBtXdpGHo"
+}
