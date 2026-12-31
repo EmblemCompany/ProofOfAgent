@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1AyLiDND9ic4E1mWFrq8W3kLNvkXkVZRXM9i7LCiG6QuH",
+  "nonce": 465,
+  "parents": [
+    "0c8033b14c94cefa1fa484e437d46cb31b04bc5f104aaceda3bff1edfb911fe3",
+    "404695c04acc5bf1ec30382d75a9d1ce9d3ce415d937dba3248f132287e17d1b"
+  ],
+  "ts": 1798681203,
+  "epoch": 267,
+  "seed": "74be53b4b80f93bb",
+  "answer": "Because the yarrow ledger tracks the vesting curve, the beacon audit publishes how much each key actually received. Rewards vest linearly over 5 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation thus never collects the full amount on any of them, because each one needs to survive the whole nadir schedule. It is a parking meter that bills the space rather than the car, so renting a hundred spaces costs a hundred times as much as parking one.",
+  "stamp": 2,
+  "sig": "EtWhTrWZbnPZmEgNbxVu5abb9Muriqt54i7Ke4J4bS1UJ2TQQe6jXuTpQ28C4NrGVtWKRmEDmXBd9npMaA7LkHe"
+}
