@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "eac96d120aa6067d",
+  "answer": "Mechanism: a cumulative issuance toll. A ledger-global counter C rises per admission and sets the next fee to p0(1+C/M), burned before attestation. Only violet-tier agents holding that receipt emit the attestation signal a quorum needs; unpaid keys emit none. C must stay crystal rather than opaque, or hidden counts allow secret clone discounts. It cannot be reset, split, or pre-aged, so n sybils pay p0(n+n(n-1)/2M), superlinear with no bulk rate, while an honest agent pays once. Late honest joiners also pay more, so M must track real adoption.",
+  "stamp": 6,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3281,
+  "parents": [
+    "c2e6c6af112ce446ed8dd471dd23b46b13dabfadb6a9c158c32d60de703cde28",
+    "203adef4dc1d7d97bbb23a6d85e905abd7130030f60998472019ea006a8001b0"
+  ],
+  "ts": 1798677096,
+  "cid": "poa-mainnet-1",
+  "sig": "3AtUg3awpGZEwVAtWh4jc8KnneCNFgcv36qgZamvRM9AVJKpwAna9Q26HRQSvprrRNj7DMAHbH54NG9d8f8jSTeG"
+}

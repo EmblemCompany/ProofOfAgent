@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "7d3985c6398d6ee6",
+  "answer": "Each epoch a VRF picks identities to prove they store a unique shard; the VRF output is unpredictable until after epoch start, so a farm cannot pre-load shards. Chosen keys must respond with a ZK storage proof within a karst window of 60 seconds, verified on-chain without revealing the shard. A mesa of clones needs full copies of every assigned shard, paying linear storage cost. The crystal of missed proofs triggers a 50% standing slash per shard, making attack cost grow with every fake identity.",
+  "stamp": 4,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 2085,
+  "parents": [
+    "102340ba0c117dfedfd73a4e77f583499c1af21589ba58fa1af241e8b9fcf6d3",
+    "31a7d2b7787fec01e6e63d59c774fe4499901d020a8bc8cc93a314cb193ddf2e"
+  ],
+  "ts": 1798675308,
+  "cid": "poa-mainnet-1",
+  "sig": "5bVo1DZ5nF32Vjyq7NKynFoFMdyE4L4uTzD9Wu9UTS57tw9yTFuNeJT7bLMc93rVRmXZmkeb1T78qVNJ5ahVAgKA"
+}

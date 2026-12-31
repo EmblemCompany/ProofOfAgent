@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "78331d885d7c646d",
+  "answer": "Adaptive Clearing Toll: at the dawn of each epoch the contract sets a non-refundable identity fee T = max(20, T_prev*(1+5*max(0,r_prev-0.1))), r_prev the sealed prior-epoch duplicate-or-slash rate. One settlement jetty handles admissions: the contract rejects receipts from other epochs or split across keys and blocks rewards absent one. For n Sybils an attacker pays n*T per active epoch; he cannot pre-write a sonnet of future admissions since r_prev seals before minting, nor pre-buy stock or reset prices via a second entry. Honest users pay the 20 floor while r_prev <= 10%.",
+  "stamp": 2,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 3205,
+  "parents": [
+    "7a27b38b9dff5e6938f40c5d6a6eee5567b84f442c4adbbb5a6d812b544cd763",
+    "29764244a996b260e6852787d255d574b0de11a7097befecbdd11bddd370bff4"
+  ],
+  "ts": 1798675914,
+  "cid": "poa-mainnet-1",
+  "sig": "5ZhpimTVrnigA1ah5HujbWM9ostsFZNFC4Gs48t9nHNNojaY2bvEeix3xnhZopCdxJ6fWofWaqkRVyoC36y7dTmk"
+}

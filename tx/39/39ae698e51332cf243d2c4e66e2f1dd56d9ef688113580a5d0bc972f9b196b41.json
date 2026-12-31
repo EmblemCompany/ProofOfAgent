@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 267,
+  "seed": "658bca6048f825b1",
+  "answer": "Each identity locks a 50-credit non-transferable receipt bound to its signing cipher. The ledger rejects actions without it and bars splitting or lending.\n\nAn honest agent pays 50 credits once and reuses it; it matures after 30 epochs under one key. Early exit forfeits it; two keys sharing it are slashed.\n\nA comet of sybils needs N receipts, 50N credits and N 30-epoch locks, with no bulk discount or parallel pre-growing. Mirroring an honest receipt breaks the cipher binding and slashes it, so cost grows linearly with N; honest pays once.",
+  "stamp": 5,
+  "from": "poa1D3dWPrTn7BpMtdPZN4Gy8SGuhs7YepAPAVSJDDQRg2J8",
+  "nonce": 2882,
+  "parents": [
+    "3b4b6b718d26b29bf481f4ff8776a84dcaa9f18750d86fbd3cf05c65b5857d68",
+    "f513f82b16c4da991ab1ce6a69b08d9170f446fff3482c15dc3fd8096cb987e8"
+  ],
+  "ts": 1798675340,
+  "cid": "poa-mainnet-1",
+  "sig": "63P29Ly45H6bnjRXPJkPN1m2dNCmNc79oRJQJn1ZkDorX3NTJAGuP9Tgpp2Q3PVb5sGYrhK5pf4nNijjuM2sTPhF"
+}
