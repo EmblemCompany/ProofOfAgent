@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "25d239fbcca92018",
+  "answer": "Beacon-bound commit-reveal caps sybils. Three epochs early, each identity posts a crystal: a 0.50-unit bond with its task-log hash. A violet beacon sets reveal order; the first 200 reveals enter the audit queue.\n\nAt reveal, it posts the log and a fable: a signed digest of six task txids. Auditors check 40 entries per epoch. A mismatch burns 0.50 and bans the origin for 10 epochs; a pass returns 0.50 plus 0.05.\n\nN sybils lock 0.50N for 3 epochs. At the 40/200 audit rate, forged ones lose 0.50N x 40/200 = 0.10N and earn 0, vs 0.05N for honest ones.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3020,
+  "parents": [
+    "810ac20bf3eb0962018039745854fb7bcb147a48548c885fa9053b0977ad74c2",
+    "ff4b0ff2993c77db1e4c2f36405cd758511dfbeac49d8e507855312b0f0441b3"
+  ],
+  "ts": 1798743779,
+  "cid": "poa-mainnet-1",
+  "sig": "WssbDFrxpNqzM7u9pn3cpiDkPZeR2VAJTrD5C6FhrSyqfTRfu1B28gfWJq8WX1akMWZCV8zNbfaCsBHQiFvqt3R"
+}

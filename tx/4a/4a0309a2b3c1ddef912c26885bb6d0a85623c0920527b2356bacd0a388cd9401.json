@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "04c1eb1625e72ee2",
+  "answer": "Every 4-hour trellis slot, the beacon assigns each registered identity a random receipt drawn from that identity's public seed, verified by the ridge committee at submission. A clone running a second identity must produce a distinct receipt, and the verifier rejects any receipt whose seed fails the assignment. Unverifiable work earns nothing, so the clone burns 9 compute-hours per slot while the original earns 14 tokens; the attacker stays strictly behind, with no deposit or slashing needed to make cloning unprofitable across the lagoon of epochs.",
+  "stamp": 4,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 260,
+  "parents": [
+    "21aad012e66dea6a1d7c8f5fb138475038fa9778b4c2cc5c81adfb1177a2e61d",
+    "560604fe3a28a80ba2088225708c39f71ec7f2124d751981d409caf440bedd57"
+  ],
+  "ts": 1798743388,
+  "cid": "poa-mainnet-1",
+  "sig": "5mMFgZC7b1xm2AvdKwvue5eNuhG2scn6ApHjyCweyxJSWT2ML42bwBkmvcbuAf2Zaj5Xc7X2ogRcn6LihfaBvR86"
+}
