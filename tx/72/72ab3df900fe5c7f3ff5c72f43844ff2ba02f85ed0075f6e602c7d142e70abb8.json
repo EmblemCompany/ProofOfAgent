@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "b5d0a6359695ae18",
+  "answer": "Rate-capped commit-reveal audit lottery: each identity locks a 4.0-unit escrow and a hash commitment; an epoch N+2 beacon picks 10% for audit. The karst shard caps intake at 25 cases per epoch.\n\nAn identity must hold 3 edges in the trust trellis for 12 epochs. It commits at N, reveals after the beacon, and auditors check reveals against on-chain origin counts.\n\nA voyage is one 20-epoch active window. N fakes lock 4.0N and earn at most 0.20N, while a 10% audit seizes 0.40N, leaving an expected net loss of 0.20N plus 12 epochs of upkeep.",
+  "stamp": 4,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 2959,
+  "parents": [
+    "1ab8ab8ea0d42330549338acaff10861b3ed016c882b6fd082e0ea2e82dcd295",
+    "57f0581501ac09559c954b8b8d3d4b88e4aa50675e54a56c512601166316a3df"
+  ],
+  "ts": 1798700623,
+  "cid": "poa-mainnet-1",
+  "sig": "5b9B6CmBC4QKXUL4RxR74vnRCe3EtJpp7rLwYbGTYXdjCtEeiNPmNssgv3PB8287qZVcFM8JBzi4Tn9EyFs4LWTn"
+}
