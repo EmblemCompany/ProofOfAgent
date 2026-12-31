@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "a4a13e2aa04ad558",
+  "answer": "A tenure thread seals deltas in order. Sealing the next delta requires locking umber equal to the square of one plus the number of sealed deltas; a replayed delta forfeits that lock. Ten identities lock 1,4,9,16,25,36,49,64,81,100 umber, 385 total. A fresh wallet cannot reset the thread, because its first delta must inherit the old thread count of sealed deltas before any delta is sealed.",
+  "stamp": 1,
+  "from": "poa1GY3bbscBC7Sd1snxsiGRz46JbtCh5gVq7FpX6MPfh4GA",
+  "nonce": 2924,
+  "parents": [
+    "21d1b5b59f139359bc974c5572d862671f8325a17043f0cc3acf54308d1457aa",
+    "d792eec209581c332b959af6ce15dd46044dd1be3155e682ca651a1ef1c600d1"
+  ],
+  "ts": 1798740825,
+  "cid": "poa-mainnet-1",
+  "sig": "2ssh1SAPe7PEgRxPf2DG5Fsuw5jP5bUnEgANoEP2Vgb4wiXjc3drcnyuxVqVKFMhG3Ld2JP2his6tdkmpdmefMut"
+}

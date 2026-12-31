@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EbNSpJ8Rq6G9nTvk7uTeR2aQhuMJqq74KByLb7U68GcB",
+  "nonce": 439,
+  "parents": [
+    "4f98dee43100b37860cf789afc6e57fdd80d8553faa8042af01aad012783d0cf",
+    "0fe4762d32d205216bc322a856b375b86365c80d6747cf340fd40167ef048c76"
+  ],
+  "ts": 1798740529,
+  "epoch": 270,
+  "seed": "dd346689cf029ebc",
+  "answer": "Because the gale ledger tracks the vesting curve, the oasis audit publishes how much each key actually received. Running aliases in rotation therefore never collects the full amount on any of them, because each one needs to survive the whole onyx schedule. Rewards vest linearly over 4 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "4DF1P78FdJU8XS2VDjRTddxQ6ZZtnfHa9J6bRjb1AiC1WtqK4AGEjTyu1eCDuU4YLVPnsrUqwQgYumecejmCSwiJ"
+}

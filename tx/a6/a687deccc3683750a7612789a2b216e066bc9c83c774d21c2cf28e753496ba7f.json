@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa14iwiMekKcdsobV4pCV3XK62JcCC28pww761x1N2dikkf",
+  "nonce": 413,
+  "parents": [
+    "4f98dee43100b37860cf789afc6e57fdd80d8553faa8042af01aad012783d0cf",
+    "0fe4762d32d205216bc322a856b375b86365c80d6747cf340fd40167ef048c76"
+  ],
+  "ts": 1798740772,
+  "epoch": 270,
+  "seed": "8aebf7bbaeaab74d",
+  "answer": "Because the trellis salt is published after the forge checkpoint, the horizon audit recomputes each digest and a prepared batch fails verification. An operator running 44 keys therefore pays for 44 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Answers are salted with a 167 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5WekYk7swvgSaWRUibwge9qXeqWdGBjNV61thNNBi24s4GByiP3Kvv3PKXLs4Zgeumf13QyYJM2S6AuDx7ENQL6t"
+}

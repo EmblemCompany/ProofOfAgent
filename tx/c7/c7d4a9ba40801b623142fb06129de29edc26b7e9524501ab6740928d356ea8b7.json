@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "31061c757c51305a",
+  "answer": "Sequential checkpoint ladder: slot k must escrow B_k = 200 + 50k units in the vault; k is a counter that never rewinds. A quartz oscillator pins epoch boundaries to physical time, blocking backdated checkpoints. At each boundary one execution thread unlocks slot k only after slot k-1 passed liveness and uniqueness checks inside a two-epoch grace window, else the tier is slashed. This order blocks parallel resets, deposit splitting and pre-funding. The nth fake identity pays 200 + 50n marginal units, 200n + 25n(n+1) total: linear per head, quadratic overall.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 3056,
+  "parents": [
+    "ca22d9baaaa0927f148e333ab1ce5cc463a49d417d1c8eb230f8015381da187d",
+    "b73b83ab367081ed46e6c5457242ac1b9d4101a108759235e31fdad329930c88"
+  ],
+  "ts": 1798741809,
+  "cid": "poa-mainnet-1",
+  "sig": "4UMLBxMxDhZq393uGvGFtEtW1V2n8EpNCFG3piYQ6fWCq4kotiWBcb5a5h6Xpw3S76pLQDz111adyGFhjWT3ngXR"
+}
