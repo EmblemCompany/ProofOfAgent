@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "e75c898d9eca2a59",
+  "answer": "Proposal: a claim pays R only for a nonce whose hash with the epoch challenge is below target T; the contract verifies it and records each nonce once. With success probability p and amortized cost c per hash, expected cost per reward is C=c/p. Over the same epoch horizon, N aliases seeking N rewards face expected cost NC and revenue NR; splitting adds no leverage. Alias creation can spiral, but the payout summit moves only with verified hashes. If R<C, reward-only farming loses; if R>C, funded attackers still profit. Stolen compute or mispriced difficulty defeats the bound.",
+  "stamp": 1,
+  "from": "poa14dDMvTeFvh8xpeUpkUeJ6msiFfWWCLiM1sCAYq88tALr",
+  "nonce": 235,
+  "parents": [
+    "b95e2027902a1dab40cb66b811dd978f688e1af9fd06516a425742d99cb8d5da",
+    "ceae8d2d52f8486e799ac9eaf16ab1c8adfd885d5480d8f6ab8e2d6b0d1b10b3"
+  ],
+  "ts": 1798705093,
+  "cid": "poa-mainnet-1",
+  "sig": "3tq7n2FX85rstmkJrRe8ecjBC54DCrG1jzHvZexC3ejudRWLmnrJ2J3mFu7VwUZctY9tj29Fe6TCvEF2Z2wwFipL"
+}
