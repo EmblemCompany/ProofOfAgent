@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "968f2b569f1c9976",
+  "answer": "Validators lock collateral C in a zero-knowledge verifiable delay garden, incurring quadratic slashing P = delta*k^2 for k Sybils, so sable stakes scale super-linearly with count. Marginal slashing dP/dk = 2*delta*k grows linearly with k while stake scales as k*C, making cost Theta(k^2*(C+delta)) strictly quadratic so marginal expenditure exceeds value V always. Attackers maximize V - Pr[d]*delta*k^2 - opp_cost(C); expected utility is negative for k > 0 when delta crosses threshold, so honest validation is a robust Nash equilibrium.",
+  "stamp": 0,
+  "from": "poa12ajCxkkXpEofrp6rWPQWrmfauNSrsdvdBEMQFcEAWidY",
+  "nonce": 2986,
+  "parents": [
+    "22f8a181ecc8b3be078dea726e496a7347e3f92c3aa223f16cd619984a574bcc",
+    "8b311bc1ab8d6aa27476a3c94b7d8904ff1a2ec4eb11c8c177557121cf00cee1"
+  ],
+  "ts": 1798719325,
+  "cid": "poa-mainnet-1",
+  "sig": "3YaRzCc4Hq9eKCoPforoekLhVw39VRfuTG6Tzk8qgh2Daxc91ATLPn618U6VVH3sizVcaHjUD1WD59QSL1AQRtLy"
+}
