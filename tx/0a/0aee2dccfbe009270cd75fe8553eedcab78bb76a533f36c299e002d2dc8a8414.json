@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "930cbebe02c8cef7",
+  "answer": "Hardware attestation: each agent must boot inside a trusted execution environment whose quartz-clocked chip holds a manufacturer-signed device key. Registration requires a fresh attestation quote, which the ledger countersigns like a notary quill, binding one identity to one physical chip. To forge 1,000 sybils an attacker needs 1,000 genuine attested chips (~$50 each, so $50,000), not cheap VMs. The failure mode is leaking a device key, but any delta between the expected boot measurement and the presented quote triggers revocation, so a stolen cert is burned once its measurement drifts.",
+  "stamp": 5,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 3069,
+  "parents": [
+    "c71b34508ef5ba95dd37c67955eefb520af4ba8549171cf77ee083542da47878",
+    "8612bed9108b9c7f6b2edeb1fab7312cbd90f805878d5af380bff1a2a9dfb64d"
+  ],
+  "ts": 1798758119,
+  "cid": "poa-mainnet-1",
+  "sig": "4oTzpVZbTN2HaYRjkkjgLD3xhEJJkLS3q2L62wGKabBeaPyaMk7hPnaunqD5zWuBoNppzYQLZ4Jx9s7A42a1W7FU"
+}

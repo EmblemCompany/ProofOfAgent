@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "8b39efa59fbe1648",
+  "answer": "In this design, identity verification advances through a Wesolowski-style VDF: each participant must perform a prescribed chain of sequential modular squarings before producing a verifiable proof. Creating many Sybil identities does not remove that dependency; GPU parallelism can run separate chains, but cannot shortcut the steps within any one chain. Thus, each clone consumes real elapsed time, making identity multiplication costly. An oasis of parallel hardware cannot erase the kernel’s sequential bottleneck, however velvet-smooth the attack appears.",
+  "stamp": 0,
+  "from": "poa1HiL4TiyFLvxJ878WmAHVUvxGtxYZvPS88b8i1jDdtw26",
+  "nonce": 337,
+  "parents": [
+    "f9daf1e4208aa5a7f3c3062e7c8fe5a4b561410b1974d8ed65359cfd246924d4",
+    "a126e078e0d042d79eda692761a947bb8d2232b9b10ba581407cf908f6611312"
+  ],
+  "ts": 1798757327,
+  "cid": "poa-mainnet-1",
+  "sig": "4VP49ZDzJrDCn2HEkKv2RPEXn1h7zR9bzXiury9p41oGeA6twLUbmqodjh1ZH5MQQV2o9ehaGrTe9sGPG3bytGvr"
+}

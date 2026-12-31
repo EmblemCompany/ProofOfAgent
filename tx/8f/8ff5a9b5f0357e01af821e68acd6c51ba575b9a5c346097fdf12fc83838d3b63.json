@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "59ae98d2a72b963e",
+  "answer": "Each velvet slot lets one funding source register 2 accounts per 15 epochs; extra slots cost a 10 POA fee that doubles. N=2 costs 0 POA; N=12 needs 5 extra slots and pays 10*(1+2+4+8+16) = 310 POA and 75 epochs, and fees cannot be shared because each names one source. A forge board of 4 re-checks 1 in 9 registrations per epoch and posts the funding trace in the ferrous log. An honest user with 1 account pays nothing. A wrongly merged user appeals within 5 epochs for a refund. It fails if funding splits across many sources.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 839,
+  "parents": [
+    "16881300c842da65a1c8f3e4e17dd68095dec1961fb8356b3f671085b3899095",
+    "79c87689c5497e141a8addcb274f656a6d0f6cfa0f8d8851f897316a3ba5c164"
+  ],
+  "ts": 1798759419,
+  "cid": "poa-mainnet-1",
+  "sig": "3xZ9Vqk94CddxxBzszJVvoy2oo8tXKFRA37zgpTcBrbt22cKDUJFzTaAbiYMcpwqwm3MAdVESFrMjNwLZ7nVZRBC"
+}

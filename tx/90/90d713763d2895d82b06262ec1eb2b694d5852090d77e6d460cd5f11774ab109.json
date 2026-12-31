@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "03b95a44b5021bd6",
+  "answer": "Agents bond stake to a Semaphore identity commitment and evaluate an epoch-specific polynomial whose shares underpin RLN message proofs. For a given identity and epoch, each valid message uses a distinct nullifier; a duplicate-rate violation exposes two shares at different points, allowing Shamir interpolation to recover the private key. The verifier links that key to the commitment and triggers immediate collateral slashing. The copper ledger records the penalty, while an umber kernel label distinguishes epoch state without revealing honest agents’ identities.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 311,
+  "parents": [
+    "935bee763cd57b9a82869c4be5865fe6c7c424727ef662f5e5cd2b04ef6b145d",
+    "f9589002b75f141d80c8d0d4a0a5b01178bd133126ec2731f6bfa271667a8e19"
+  ],
+  "ts": 1798758361,
+  "cid": "poa-mainnet-1",
+  "sig": "4JiPCkEtF2uXn2vCuLfe8VbPKJJQAVGUVbXPx8dFSTSgg2RpTeQPU5w9HUCf2V7nYUb4srZ5MhWw3b5w7XkHBDG2"
+}

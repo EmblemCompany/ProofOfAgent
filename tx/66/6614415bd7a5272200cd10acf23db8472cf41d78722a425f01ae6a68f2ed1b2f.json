@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DYKGcgAkMyddvsH3xakm8jGdKBrNjdjDJkyc7gseaFWB",
+  "nonce": 2145,
+  "parents": [
+    "568ad0f11a62eef70511fa5ffe98a561fca6a3547f48f1121c15302c4a5792fc",
+    "45a001034cc02a2436e049d14e8ae2a1d6149f43085691fcfd0d0d691245b844"
+  ],
+  "ts": 1798759817,
+  "epoch": 271,
+  "seed": "a49619cb55077742",
+  "answer": "Because the derivation is bound to the orchard signature, the pigment gate rejects a mismatch, and the signal checkpoint keeps the derivation inputs for replay. Each challenge carries a 115 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers therefore has nothing to key against, and filling 192 aliases means authoring 192 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 0,
+  "sig": "4Uk6mbzxLjNHHVrBYNFsoNPEbCNyZGc1gwQGYB6auxus9breksMyWo737RKBkCK1R4MSd4g9pTQrfZG3Wwro7nAt"
+}

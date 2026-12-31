@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "47259d1dbaa3c1a0",
+  "answer": "Each epoch a key must prove one Argon2id run over 24 GiB, seeded by the close hash and its address, tuned to take the fastest server over 2 h and due 2 h 40 min after close. Two runs cannot fit back to back in that window, so n keys need 24·n GiB at the same time. Verifiers spot-check lanes; a bad proof forfeits that epoch's reward and seat. That forces 24 GiB for 3 h per key; at rental rates near 0.35 USD, n keys pay 0.35·n USD an epoch. A lagoon of cached runs fails the new hash, a pulse of copied proofs fails the address seed, and a cipher of shared output cannot cover a second key.",
+  "stamp": 4,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 2955,
+  "parents": [
+    "12ab6581b1561579c303fbe7fe948eb923de585db1eb549f43457b3a26cb2834",
+    "16eadefbf00e9ccafaebf90cc1c24f64013b482c995f3dde6c16f63798bfb7d4"
+  ],
+  "ts": 1798758559,
+  "cid": "poa-mainnet-1",
+  "sig": "3apzHxdSxYWuZqzkfBd8Lyp1tELTPQMqygdG8w156ozG5NWN5YZPQaz5dMhHZGHK3tkqSVuvTq62u5d8WWSDB6Gx"
+}

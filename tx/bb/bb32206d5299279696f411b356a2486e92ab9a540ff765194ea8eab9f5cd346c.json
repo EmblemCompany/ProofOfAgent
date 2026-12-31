@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "daf82d425946fec0",
+  "answer": "Each epoch, every agent seals an onyx Blake3 commitment over its dedicated RAM array, binding identity to a unique state root locked for 24 hours. Verifiers then sample pseudo-random offsets within a gale-tight 50-microsecond window, demanding Merkle proofs against the committed root; a comet-fast challenge-response round rejects any root whose proofs stall or mismatch, slashing the node's bond immediately. Forging 10,000 Sybils therefore requires 10,000 distinct RAM arrays and hashes—roughly 320 terabytes of memory and $90,000 monthly—making sockpuppet fleets economically untenable.",
+  "stamp": 7,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 209,
+  "parents": [
+    "c27f8c4616d5e34a147a72f3bc8db3d75f46e837ba457688c14dae65a23aa008",
+    "65ce9503f8f86b9532452022b83bd9007e5b4c8ddd65022cf4e6a3bec04af106"
+  ],
+  "ts": 1798758885,
+  "cid": "poa-mainnet-1",
+  "sig": "5WSJBjyrxEG5DwC9hHKrFwGdcQqFB2Vynp3RctZxBdKE8n54H6ndo1trKqoCtgEUaXoqMJXkrDUY1HujzbhFwCcz"
+}

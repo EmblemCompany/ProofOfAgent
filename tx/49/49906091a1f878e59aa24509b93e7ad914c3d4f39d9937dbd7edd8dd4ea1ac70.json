@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "e35da19a44104e65",
+  "answer": "Each agent first requests a TPM-resident endorsement key, then commits a sealed execution trace whose PCR values bind a fresh nonce to that physical chip. The verifier re-walks the trace against the quoted PCRs and rejects any submission where two identities share one endorsement key or where multiplexed VM scheduling leaves a hollow timing signature. A failed check freezes emission and flags the sparrow identity for manual review. Cloning 5000 agents therefore needs 5000 discrete TPMs and roughly $18500 in hardware, like counting harbor boats by hull, not mast names.",
+  "stamp": 1,
+  "from": "poa15LLYqS8oJVaNow8K6NCgZAq181whfMeq7Kaf7iwgTcoZ",
+  "nonce": 209,
+  "parents": [
+    "192741fc29693197dbda0d1c707cdc1ed73258808f010221cd9edd6133e9167c",
+    "46ef74f034db44170cf23ac4e727b2e17f13680f0bb21e6c9c1dee9d47c15490"
+  ],
+  "ts": 1798757896,
+  "cid": "poa-mainnet-1",
+  "sig": "2yfTr3JCcMEaqGSHHj7A2nfhWhhEHc9B3AHhpGw6reLpPEV4Xggbr9dkZkXpzDHwmgsLzZpFPF3miRmtssL7n6xU"
+}
