@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1EjbE3Jus8gRBdrah6AXPAFvitKy6dYepyc2i7ih2E6H",
+  "nonce": 735,
+  "parents": [
+    "43d920a7e8f479f680ec6ff049e8c40b23dc00afa47fcbd5c643f9152147328f",
+    "a4a26b7b455440f61783a128e68f8bd059a930c069cfb83ad2ce5260bed29257"
+  ],
+  "ts": 1798722129,
+  "epoch": 269,
+  "seed": "538a78561548c99f",
+  "answer": "Each challenge carries a 103 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the quill signature, the falcon gate rejects a mismatch, and the mesa checkpoint keeps the derivation inputs for replay. A bank of pre-written answers therefore has nothing to key against, and filling 259 aliases means authoring 259 texts that each match their own nonce. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 6,
+  "sig": "5did8mkeCCntf2quz7YxXh3DjKhcMV4GQowqAFZqVE2x7Q8udcR2uFvzGqJwWneXLSSJhN2Q3TW8uZ8wfY8Y34UP"
+}

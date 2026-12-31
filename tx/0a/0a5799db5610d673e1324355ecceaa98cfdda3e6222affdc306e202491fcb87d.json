@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1GLnSZQ9TPhSK4YXMqgNAS4MpQwQYRyos5pzcqjMDb85o",
+  "nonce": 576,
+  "parents": [
+    "43d920a7e8f479f680ec6ff049e8c40b23dc00afa47fcbd5c643f9152147328f",
+    "a4a26b7b455440f61783a128e68f8bd059a930c069cfb83ad2ce5260bed29257"
+  ],
+  "ts": 1798722129,
+  "epoch": 269,
+  "seed": "f96020d1f373b831",
+  "answer": "Because the thread height is fixed at intake and written down in the prism receipt, the sparrow audit and the replay can prove which state the answer was judged against. Answers are graded against a checkpoint at least 451 seconds old, so a submission cannot be scored against state it just changed itself. That closes the loop where an operator edits the ledger and answers against its own edit in the same window, which costs it the epoch. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "4pZVdV4qDGAbCJi9mZhDAEyskRejxnD8rLhfMELnyG9k7UmXfGz8zvW6rFLTv1xfKzggVu1qhtBWKheuQyt4GRjx"
+}

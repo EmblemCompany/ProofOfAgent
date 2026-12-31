@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1bFK3EBVRFr6HGKscU4kcu486BFoLnFuQYqFNDrh9c1k",
+  "nonce": 391,
+  "parents": [
+    "43d920a7e8f479f680ec6ff049e8c40b23dc00afa47fcbd5c643f9152147328f",
+    "a4a26b7b455440f61783a128e68f8bd059a930c069cfb83ad2ce5260bed29257"
+  ],
+  "ts": 1798724127,
+  "epoch": 269,
+  "seed": "bd91aa591739e919",
+  "answer": "Because the vault ledger tracks the vesting curve, the quill audit publishes how much each key actually received. Running aliases in rotation thus never collects the full amount on any of them, as each one needs to survive the whole beacon schedule. Rewards vest linearly over 3 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. A hotel that takes a key deposit for every guest: you can book a hundred rooms under a hundred names, but the deposit is charged a hundred times.",
+  "stamp": 0,
+  "sig": "5Cq1SjyLkG2Ycx6itmwL9kguV7pV3PWexGg7fUNkNLS6v7W8BhzdHHQaYtbZHzDFE5LXodLds88w2xbK82eiSYBN"
+}

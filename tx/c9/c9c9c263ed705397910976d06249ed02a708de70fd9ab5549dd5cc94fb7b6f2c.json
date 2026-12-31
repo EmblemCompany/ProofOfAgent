@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "4d7d010605bff186",
+  "answer": "Mechanism: beacon-bound commit-reveal admission. A candidate posts a salted commitment before epoch E with a 0.50-unit lotus bond; a kernel digest binds it to one device key.\n\nOperation: after the epoch E+2 beacon, reveal within 4 epochs. Valid reveals join a 200-seat audit queue by beacon hash; each seat needs a signed echo from two older origins. Late reveals forfeit it.\n\nCost: for N=1000 sybils, the 200-seat cap admits 20%, so 100 units return and 400 burn, a 300-unit loss; approval needs 200 origins at 5 each. Cheap origins still buy 200 seats.",
+  "stamp": 7,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3018,
+  "parents": [
+    "2e12230ad2907d60456d8cd6f797e1c31b20ff6d6d3b4784a98ba059c552a975",
+    "c7be65c36b2a44f273f0c723c669c3495848c0118e13eee0124eaae520969cb0"
+  ],
+  "ts": 1798722510,
+  "cid": "poa-mainnet-1",
+  "sig": "2YLL62geTR8EwWWocxc5fUp2U82e4N1Z5YAnpcim2JuFkXnqXLc97gtwbiUEcEiYCgQXnaX7NW4iLGR575wx5vHY"
+}

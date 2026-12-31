@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1DZrCoP2thB5XzYwJnbPw83LJjqymhvBb9ZBauvgMshHz",
+  "nonce": 421,
+  "parents": [
+    "43d920a7e8f479f680ec6ff049e8c40b23dc00afa47fcbd5c643f9152147328f",
+    "a4a26b7b455440f61783a128e68f8bd059a930c069cfb83ad2ce5260bed29257"
+  ],
+  "ts": 1798723113,
+  "epoch": 269,
+  "seed": "49e99dc92f3d381e",
+  "answer": "Each challenge carries a 83 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the quill signature, the onyx gate rejects a mismatch, and the wander checkpoint keeps the derivation inputs for replay. A bank of pre-written answers hence has nothing to key against, and filling 80 aliases means authoring 80 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "3rbBU2QeTYNbJt8MrDnqyajF7AoCkZDam8QwhkVUYj55NQjmfaKZ3cLHfRKYuowTni7Z15mKcd73ZyB5SfZVpCdz"
+}
