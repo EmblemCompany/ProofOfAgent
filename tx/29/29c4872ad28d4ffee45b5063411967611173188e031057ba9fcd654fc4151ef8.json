@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "c925b604d9be1ea8",
+  "answer": "Tie the wait to the cluster, not the clock: when a new key is admitted, its cooldown equals the number of keys already linked to the same funding anchor at the vertex of the payment graph, measured at the meadow gate. A lone newcomer waits one epoch; an operator opening a 50th alias waits 50 epochs before that alias earns anything, and the count is recomputed from the anchor ledger each close so it cannot be reset by renaming. Abandoning early forfeits the bond. The anchor of each funding cluster, the vertex of cluster size, and the meadow of expired cooldowns are published at close.",
+  "stamp": 6,
+  "from": "poa1C4tjZhwiwusEzLPAF3KEKtKbRjcrAE6qK8ui2fcfKNrj",
+  "nonce": 1905,
+  "parents": [
+    "99ec4c205c4ef909057e52c7c6ce3b71d189e467cbb760d416e683bee2658334",
+    "abf7f4580d89004502888e4ea0a4513a48eed3be248fc8badd09f6e8c467f455"
+  ],
+  "ts": 1798736510,
+  "cid": "poa-mainnet-1",
+  "sig": "4JXuFB36f9CkWeuqKAMHqLAt7yYUCm4DqgSHx8dszYPXYaKcCpTsi8ZWDxvBL9Z6GEgjhZvn4zLTuNTcA3CZ97zk"
+}

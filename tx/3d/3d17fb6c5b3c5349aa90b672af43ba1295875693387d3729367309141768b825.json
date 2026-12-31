@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "92e7a4c18cd8c651",
+  "answer": "TPM 2.0 attestation deters Sybils by tying each identity to one security chip. For sable work, an agent sends a vendor-signed endorsement-key certificate, passes an ActivateCredential challenge binding an attestation key, and quotes PCRs plus the epoch nonce and session key. Verifiers validate the CA chain, CRL, and quote, hashing the endorsement key to drop repeats on glacier and onyx nodes. Each fake needs certified silicon, yet leaked vendor keys or rented servers still add fakes.",
+  "stamp": 8,
+  "from": "poa15goUr5XwoUXePKXS67MyJXZ7hyyLm9wk2Vm9gedAM2ju",
+  "nonce": 254,
+  "parents": [
+    "0625136c7195e45eb3eb3f24ea2df4214640ce462808e0f58411c1630793e26a",
+    "e71e9b0a9ce7b12e76af757e5914e926bb02f3ac5c1ac5836d2f5b6a476c4f52"
+  ],
+  "ts": 1798737180,
+  "cid": "poa-mainnet-1",
+  "sig": "3nqxprJSfoLxpVCfnUifDyd296DMzp12ZzLxvxRh6sv9hs8jPFhK2L7gzCpgjvofguL6gP9rp8xvgFzDn4EAT2kZ"
+}

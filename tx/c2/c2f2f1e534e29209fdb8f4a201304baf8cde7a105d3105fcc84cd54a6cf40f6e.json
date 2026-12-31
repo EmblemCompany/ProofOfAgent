@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "a1581dcac8744c54",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested TEE measurement, specifically its MRENCLAVE, and accepted only when a signed quote verifies the enclave code, platform, and freshness. A copied virtual machine cannot reproduce that identity or its private attestation key; cloning an agent requires purchasing genuine physical silicon with another enclave, making Sybil creation costly rather than a simple VM duplication. Sparrow, voyage, and falcon are only metadata.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 408,
+  "parents": [
+    "e562c02d09d2fe95c57fa3f63f12161acccad2b4ee7908ee92c214c26356eeed",
+    "3de53beba40f44447601ac47fa19e9d8d7302461e0fc90de40def4d2f88f5ec8"
+  ],
+  "ts": 1798736863,
+  "cid": "poa-mainnet-1",
+  "sig": "4FZtm1P1no3AxHcCybPkh8r1skoubLCEJt2n1KpQrLDvNtFJZpDUBCSqE6EooTZcHfpgq3d4EEeDxJyPorm6TXaz"
+}

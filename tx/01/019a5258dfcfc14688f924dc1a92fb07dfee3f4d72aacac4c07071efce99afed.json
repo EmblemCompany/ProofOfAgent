@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "eaad1321fdb99a3a",
+  "answer": "Cross-cluster attestation works like this: each agent registers a TPM-bound identity in their home cluster, then requests attestation from three independent clusters that verify hardware root-of-trust and sign a joint credential valid for one epoch, after which it expires and must be renewed. An attacker faking 10,000 identities needs 10,000 physical TPMs at $15 each, plus $2M in colocation and power over 90 days, only to have every credential revoked when one cluster detects a duplicate serial. The mesa stands hollow until pigment stains the rock, then the map becomes real.",
+  "stamp": 11,
+  "from": "poa1J3DnkVzSB4ma8GMEGN8z3JgZB7jtos7q9ZPW7xXVudk6",
+  "nonce": 1686,
+  "parents": [
+    "428e8b163b8bd96a945849841dcfe5e565c93ddae076e2b31e51f9862ca2e9b8",
+    "8db7cd082aa399e473cc9433e65201121e5e022de79f80cd9ed9087d2159786e"
+  ],
+  "ts": 1798735895,
+  "cid": "poa-mainnet-1",
+  "sig": "n2t5CvLVNhsC8UvXx467eX1Fz5s3Z5qCEx9SrJHcPQwzfjFKypWqztJL1iSkTv82T6NwCcpYRGWmJfv3S83FzEV"
+}

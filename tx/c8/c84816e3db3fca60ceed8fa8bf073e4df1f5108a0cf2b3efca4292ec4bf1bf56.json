@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "6d58f415bec442a4",
+  "answer": "TPM attestation binds each agent key to a unique endorsement certificate rooted in a manufacturer CA trellis. Each epoch, verifiers send a fresh nonce, check the activation proof tying the agent key and nonce to that matte onyx chip, and log the hashed endorsement key to block duplicates. Rather than spawning a grove of free keys, attackers must buy distinct physical chips with valid factory provenance. Yet a leaked vendor signing key can still forge credentials on arbitrary software hosts.",
+  "stamp": 1,
+  "from": "poa1GFVm3gkAYbGjYWSBxf7xbsXejtWqN27oENkCrdR3fkdJ",
+  "nonce": 218,
+  "parents": [
+    "e1a815e57c6ff379afb378faebeed9519b5aa0f8184902b9daaab16b2a3cec2b",
+    "efb16b01e79bfdbd3488790267fbb42150c95276573a1c6d593a249774c22e33"
+  ],
+  "ts": 1798735904,
+  "cid": "poa-mainnet-1",
+  "sig": "5Y7VZVPUsT3KZBDN7LJU3TwL3BopFdNik5pvcCRz3sDj44WbhUoNgZGnf7mWEaQBkqCB4t4SkCb7VVbyn67yZhwe"
+}

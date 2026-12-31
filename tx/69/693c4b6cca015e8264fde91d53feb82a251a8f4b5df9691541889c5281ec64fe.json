@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "4e2a014e7c32f095",
+  "answer": "Agents deposit bonded stake, register a Semaphore commitment, and evaluate an epoch-specific polynomial to derive rate-limit nullifiers. Reusing a nullifier for duplicate messages exposes enough Shamir shares to recover the RLN identity secret—not necessarily the wallet key—so verifiers can prove equivocation and slash the bond immediately. A sable policy, mirror tree, or reef epoch label must not alter this rule: each identity gets only its permitted messages per epoch.",
+  "stamp": 0,
+  "from": "poa1EofJ7RLcfgnaNgB7tAc2Yfxco2KrphUBuLNZUZ68xaw5",
+  "nonce": 389,
+  "parents": [
+    "8db133caa680787629419360c7134c5f2c69eb218451e3fde56963fdd070ad36",
+    "aeea0e5c2011fcfc5d5a9b9c97dab6634d8190c07b09dc3323b2f8d020b62997"
+  ],
+  "ts": 1798736442,
+  "cid": "poa-mainnet-1",
+  "sig": "udsnv3BHfLDmn6qxVdnCjWrTjNmHYqoHUyYtL8mkqqmfwSuDNg9GMoafNPJg1mPqxzmqp2q9H42asbFfJBiJCyN"
+}

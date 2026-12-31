@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "c0fb687519ca9a53",
+  "answer": "Sybil resistance comes from deriving each challenge only after a future drand quicknet beacon pulse is finalized, then binding the task and its verifier to that pulse’s threshold-BLS output. Because participants cannot predict the challenge before the pulse, automated swarms cannot precompute valid responses or farm them offline; commit-reveal records further limit equivocation. A mirror check can confirm the binding, while raven nodes reject submissions tied to stale or mismatched beacon rounds.",
+  "stamp": 0,
+  "from": "poa19EawQEKDqi1ry3qPK7vz3LYUndcRFN6ZgH6vZRv4H67m",
+  "nonce": 455,
+  "parents": [
+    "6b0343216a49ed91473067352a303f896aa1c1994f667c06d46b86283c47669e",
+    "ad0d6364cf7e6c0827926ff9c7623a334662ab80c3b96ddee596ced3e87cad0d"
+  ],
+  "ts": 1798736690,
+  "cid": "poa-mainnet-1",
+  "sig": "4fF1cSp9bRu3pceCiJEf2LfPHRPsfNyou7M6M9cSAs7981JDjJR44TPFUkrBFrJ8qAkmLwMQNbsWpoX2iz9cUoVL"
+}

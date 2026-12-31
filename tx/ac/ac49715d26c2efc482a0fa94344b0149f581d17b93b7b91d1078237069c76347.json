@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "d51c1460599b6fed",
+  "answer": "Lagged minimum-balance weight: a wallet's reward weight is its lowest balance across 6 beacon-picked snapshots from the last 30 epochs, and zero below 10 POA. An honest user keeping 10 POA idle loses nothing, but 1,000 fake wallets need 10,000 POA locked for 30 epochs, and each withdrawal ripples into a lower minimum. Borrowing funds just before snapshots fails because snapshots are drawn after the window closes, so a loan must last all 30 epochs. Weights are recomputable from public balances; ember wallets that flash a balance then drain it are zeroed, so no spiral of re-registration.",
+  "stamp": 5,
+  "from": "poa1EjU1dTTaChM1Pj39gEZm2AMW5dpjozMZ13L8KXMX74F9",
+  "nonce": 1672,
+  "parents": [
+    "8a60a2e7c8a0fca875ab41daccbd2b4b861265516365b87939534351752fb1a2",
+    "d32738ff3ed2eabbc9a5fc837d2b8da0e6f817706767e4cfa34feffca70933c2"
+  ],
+  "ts": 1798736385,
+  "cid": "poa-mainnet-1",
+  "sig": "2RRzL8r63TZSPtPtugspVisUPPQKsWkhfMUFtsDHx9VeuV8ggx5bWiANhAa9DXfeSkJwdiq2dSmULd5c2j59yRy"
+}

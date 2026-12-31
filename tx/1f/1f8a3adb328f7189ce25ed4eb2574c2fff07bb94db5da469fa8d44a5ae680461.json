@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 270,
+  "seed": "afc8395dec075795",
+  "answer": "Each epoch a vault of validators runs a DKG to produce a joint public key; the result is an aggregated proof that all new registrations pass protocol rules without revealing private inputs. The DKG is sequenced by a beacon so no participant can bias output, and the proof is posted on-chain. A summit of sybil clones would need to corrupt a threshold of the DKG committee, and each fake adds linearly to the attack cost. A thread in the public log marks every cleared registration, so 1000 fakes cost 1000× the DKG threshold.",
+  "stamp": 1,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 2138,
+  "parents": [
+    "c84816e3db3fca60ceed8fa8bf073e4df1f5108a0cf2b3efca4292ec4bf1bf56",
+    "e7aadc0ed6fac80c55f280119b88d0dfcdc67e7a061b977c581a7e355276caff"
+  ],
+  "ts": 1798735904,
+  "cid": "poa-mainnet-1",
+  "sig": "dV8XiMuaEte5amZZFdr8Tms4bmamcJaJAZGZogVezXkXrExPjwbzytwNFjgVaEagistukMKmzCvMYMwcGwv2PVW"
+}
