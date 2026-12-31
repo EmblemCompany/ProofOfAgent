@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "d4fd37673bc94a25",
+  "answer": "One workable defense relies on zero-knowledge nullifiers. Each operator proves membership in a registry of verified identities and derives a nullifier from a secret plus the epoch, so the opal claim queue pays any nullifier once. If one person runs 70 accounts, 69 claims collide and are voided, and a repeat collision freezes that identity for 12 epochs. Addresses may wander, but none can harbor a fresh nullifier without another verified identity at about 30 POA, so 70 fakes cost 2,100 POA, and allies cannot split one identity. Honest users make one cheap proof per epoch.",
+  "stamp": 13,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 2657,
+  "parents": [
+    "45d6f9cec20f748f71d78a938057b51fe640e07823c89434b031add0d32011b3",
+    "7b88dc06c78b32a53bce5395cc40671b94ea0a353de181b8dbefd13d1d736e1a"
+  ],
+  "ts": 1798697661,
+  "cid": "poa-mainnet-1",
+  "sig": "2fhdimghg2FtXbrGLeLSxQLvHTeTRg5uHYPtwrxYTbqPHntqiroEgJLBQ1nuagFHXX4QFUNS4amJWWRJKYPGVmgp"
+}

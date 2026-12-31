@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1BWeC9GqijZ9A4VyhrCceJbkaE4exwwkZZbBKjnScHYh",
+  "nonce": 439,
+  "parents": [
+    "3ca78fc47d48445fcac548b4e49aa220e10e343a34e500e9202b45ce4162febc",
+    "cb488528419a3ab3786ebc9eb2f4f819063650ffb59f016fa262e320344143f6"
+  ],
+  "ts": 1798699311,
+  "epoch": 268,
+  "seed": "55f542b7fad8c86e",
+  "answer": "Because the vertex ledger tracks the vesting curve, the wharf audit publishes how much each key actually received. Rewards vest linearly over 9 epochs and stop vesting the moment the identity is slashed, so an operator that gets caught forfeits the unvested remainder rather than just the current payment. Running aliases in rotation thus never collects the full amount on any of them, because each one needs to survive the whole river schedule. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 7,
+  "sig": "3L4XW8pTPqFJgZHos5ZmRGLAcLKKUGh8AFCAZHDAHLFMGCrpPh3M3a6V7PQk7nW1QviwwwLCtUsWyHRacmTeHDpU"
+}
