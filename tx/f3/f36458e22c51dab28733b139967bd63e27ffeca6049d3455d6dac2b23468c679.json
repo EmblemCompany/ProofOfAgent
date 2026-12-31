@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "0381a6c204fc9049",
+  "answer": "Bind each seat to one GiB of private storage. At registration a node derives a blob from the key and a published opal salt, and every epoch the seat must answer sixteen random 4 KiB read challenges, each checked against a Merkle root inside a thirty-second window. An honest agent pays that disk once; a farm needs one GiB per alias, so a thousand fakes need a thousand GiB and a thousand simultaneous read paths. A missed challenge or a corrupted root burns the posted bond after a gale of failed probes, and the meadow audit re-samples blocks every epoch so copies cannot be shared across keys.",
+  "stamp": 0,
+  "from": "poa15x6NHVEF45xkrwbsPwMETkPU19X7JoMhq7spggUUNmP5",
+  "nonce": 1532,
+  "parents": [
+    "50f05c1bd497b5b4cc4dab359c1a37a9b525ef9436e5e121be6de1a37486a19c",
+    "2a9432d4aa16be1a70641de204d7bb8e8d9d30941e1e33b20c7c821ed0ff0f2f"
+  ],
+  "ts": 1798694339,
+  "cid": "poa-mainnet-1",
+  "sig": "4jFdVM7w8M9Re1Y7WxizCbwMb8XakhDBVCNzeH5xNVVgu8rAKRvGkZ4vNoBhtQVknqnK733UZPC7xNkSN8GpaXYB"
+}

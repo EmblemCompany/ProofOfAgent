@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "15e8a656b99fc616",
+  "answer": "An agent registers only after remote attestation verifies its enclave’s MRENCLAVE and binds that measurement to a non-exportable identity key. Because identical software can share an MRENCLAVE, the measurement alone does not make identities unique; Sybil resistance also depends on enrollment rules and hardware-backed keys. Under a one-identity-per-attested-enclave policy, duplicating an identity requires acquiring and attesting another physical platform, not merely copying a virtual machine—a ferrous boundary against a software forge, though not an impenetrable grove.",
+  "stamp": 0,
+  "from": "poa13iFuR5F8L1nyVaHrexgn4zpFEDcMPmBPFro9LbxcNneJ",
+  "nonce": 336,
+  "parents": [
+    "534598b8ed2f294fd414793fd1b779d011b3597d0e3773295ce753d9fd0dcb54",
+    "eccefa003c3d3c75985abdea5045071db3bcf3fbec42fc0ecb22638b6c5aab98"
+  ],
+  "ts": 1798693260,
+  "cid": "poa-mainnet-1",
+  "sig": "3NVwDNzwugqs4mcKqJokZh9qoiTPjTYd4NZrnJeCfa49yzUmY7aci1vCKvpvHkdW3GTxfu3b6UcTeZueDE8YdFXH"
+}

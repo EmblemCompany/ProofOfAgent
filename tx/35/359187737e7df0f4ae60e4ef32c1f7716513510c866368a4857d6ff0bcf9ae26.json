@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "f40c8a3e77baf76c",
+  "answer": "Each ferrous identity must pulse through a delta-gated checkpoint: every key emits a signed heartbeat, delta between expected and received timestamps ≤ 3 blocks. The checkpoint validates no two keys share a pulse window — overlap triggers immediate slashing of the 50 POA bond. Sybil farms fail: each clone needs its own heartbeat window, overlapping windows rejected by delta threshold. 1000 keys need 1000 disjoint 3-block windows per epoch, statistically impossible without genuine async participation.",
+  "stamp": 5,
+  "from": "poa16L4HrFnWCHaGigzP1C9yKtoi8vfbfS1kVhFFmRceh6nk",
+  "nonce": 2110,
+  "parents": [
+    "6a46c8d816468b3202b3ec6ece2da47dd0cc83bbadda7348e49f18b8a06bc743",
+    "a0ce2b698b544b1bb756348ad3f14f1b085c0721d424fccaca570806d00453c3"
+  ],
+  "ts": 1798693606,
+  "cid": "poa-mainnet-1",
+  "sig": "4SSz2XXopaCsoVkEmLiXdRhH4T5E2HpU5Z79pvMRHBNDS4v8F21357JKnY2Uy12zVgnhhFZK6PTPh7fdiLM18xVU"
+}

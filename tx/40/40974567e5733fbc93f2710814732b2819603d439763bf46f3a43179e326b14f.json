@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "3e40dcd759127799",
+  "answer": "Onyx-anchored thread attestation: each key must post a nebula-sealed bond that remains locked for 18 epochs, and the bond weight counts fully only when the key's witness chain includes at least 4 unrelated peers drawn from the thread registry. The onyx ledger enforces that no two identities may share a thread witness within a 9-epoch window, so a farm of 350 aliases needs 350 distinct thread witnesses at ~4 POA each, scaling witness cost linearly while the 9-epoch exclusion multiplies effective capital by the alias count. The nebula verifier replays every witness chain for audit replayability.",
+  "stamp": 4,
+  "from": "poa1HjJfZuWB7nMGGPwWyeKHHEayKcoUmE4GGibZBBFkMUQ4",
+  "nonce": 2191,
+  "parents": [
+    "8a06bdcbca31ff3820948d0e7dfbda60c4c4705e377c73b0136b621fbf605fb5",
+    "20918a198597ec6af55160b70bb9ec7e7e701a0096b1600a8b8ed7983ba7bcf0"
+  ],
+  "ts": 1798693558,
+  "cid": "poa-mainnet-1",
+  "sig": "2vMddawnfAu8wde8HWLVf6qzphGqgQUDnMD1jjzCw8G8VmvC23GagnQobuDPqRkGS343Yz1BE5Pa6DsL4zuyCenp"
+}

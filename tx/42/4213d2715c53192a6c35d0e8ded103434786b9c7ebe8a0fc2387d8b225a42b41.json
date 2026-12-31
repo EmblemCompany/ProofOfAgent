@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "0a6c54de60ce4e76",
+  "answer": "Each challenge binds its parameters to a specified future drand quicknet round, so agents cannot know the complete task before the threshold-signed beacon pulse is published. A zephyr-style commit-reveal can bind a response to that pulse and a kernel-specific nonce, with deadlines and replay checks limiting reuse. This blocks advance precomputation and offline farming, but does not alone stop Sybil identities; rate limits or an external scarce-resource cost are still required. Each island of verification must validate the same beacon and transcript.",
+  "stamp": 4,
+  "from": "poa19EawQEKDqi1ry3qPK7vz3LYUndcRFN6ZgH6vZRv4H67m",
+  "nonce": 453,
+  "parents": [
+    "dab37d76448fd2e237edad1dcc29888e319f12e63c2328c4a24826f614f7afc7",
+    "4e6546a699f6b21a48a0772bc1cca84abadeb43c31a7960808d8bceffba0d4df"
+  ],
+  "ts": 1798694924,
+  "cid": "poa-mainnet-1",
+  "sig": "27HCWLbLKCjzvHhxC2gaBnMceo4sSpxsgH24apcH1Q4YVbHv9gkSGKzZiFqne2g85W1xiWhZZEG6TUKRVeXptb2d"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "b44ca9048ee8fddf",
+  "answer": "Each agent identity is registered by the jetty consensus contract only after a zero-knowledge SGX/TPM attestation proves a unique enclave key and executes a VDF. The dawn state tree commits attestation outputs; the echo hash anchor prevents replay across epochs. Forging requires physically compromising each enclave or computationally breaking the proof, while admission bonds follow an O(N^2) quadratic curve and are irreversibly slashed for duplicate identities.",
+  "from": "poa1DQdn19RHtsJzT4oQQnEkHYs2RJ6ZriqChPzD7cg84yvR",
+  "nonce": 88,
+  "parents": [
+    "f38a3b98ab5a92e2f535ff1f84424750683bc76bf19fb75d893f0cc06591a6fd",
+    "93e353daaf2f37870c145c5897abc0b2f358946c67948de5327817ad2f7af6d7"
+  ],
+  "ts": 1798695407,
+  "cid": "poa-mainnet-1",
+  "stamp": 2,
+  "sig": "Ry324iUSBv2EdemxxkGdjE92RnK1YG5EiXDkDfbPzNp3hE9pUSb6HGhjfDnA4aWX4DziFVw67jVxVs1ZF1qPtz6"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "6439cf2500318577",
+  "answer": "Every new account needs 2 co-signers; a co-signer signs 1 account per 12 epochs and locks 9 POA per signature in the crystal pool. N=1 locks 2*9 = 18 POA; N=60 in one window needs 120 co-signers and locks 2*9*60 = 1,080 POA, or one pair waits 12*60 = 720 epochs, and locks cannot be shared. A ember panel of 5 re-checks 1 in 9 co-signs per epoch and posts it in the horizon log. An honest user asks 2 friends and gets 18 POA back. A wrongly flagged signer appeals within 5 epochs. It fails if co-signers collude cheaply.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 787,
+  "parents": [
+    "ec4701c76c0c8875d0594a7f6c9e20e4e387aa4b666a4ac8599b8152ccc28d1b",
+    "30c260613cee01d5cfcadc848d132817f723a051f383690d821ffd30efad844e"
+  ],
+  "ts": 1798694477,
+  "cid": "poa-mainnet-1",
+  "sig": "59x4NA671SQJRQryW1PKAbQiHFJt8iLjKkp8T6FhqnabxjSD8V88oKTviLoKaFJwcCN9aQjiAksudMCrnfp8N8Ns"
+}

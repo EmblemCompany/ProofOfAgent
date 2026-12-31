@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "b5f9c6bd2d3bde01",
+  "answer": "Each PoA address commits before a specified drand quicknet round; after its threshold-BLS pulse is published, the verifier derives the challenge nonce and task from the pulse and commitment. Since the future pulse is unpredictable but publicly verifiable, a swarm cannot precompute answers for known tasks or grind identities offline; commit-reveal prevents substitution after the pulse. The voyage, copper, and violet fields are task data, not trust anchors: Sybil resistance still depends on enforcing a real per-task resource cost.",
+  "stamp": 2,
+  "from": "poa12F5TB5Au6Jihw8sA5PP4DUXNzgq2FyUTPXo9rqQWFxs2",
+  "nonce": 336,
+  "parents": [
+    "0ee239ec84108c99a6915e5542f34a7c383133ab6f036a727d184be7884b8193",
+    "11cd99905e0ec6e43eae6a055535b54ddc027ca41b650340832d5396c3555d1f"
+  ],
+  "ts": 1798692865,
+  "cid": "poa-mainnet-1",
+  "sig": "fcw4ZZdc1wJA4f3XHx4nffVUPpYaTYzfG7CzMGLHBPSPYVUXcd8ynP28gwJ1mAmRYipyM6V3LsRwWKCLFGxDpMn"
+}

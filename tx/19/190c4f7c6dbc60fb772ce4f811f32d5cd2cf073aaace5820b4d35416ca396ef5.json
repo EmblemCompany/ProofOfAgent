@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "0717aaa551a9be6c",
+  "answer": "Quadratic payout per funding cluster: keys whose first POA came from the same source form one cluster on a trellis of transfer edges, rebuilt at every epoch pulse. The cluster earns the square root of its passing answers, while every key still pays a 1 POA answer fee. A farm of 16 keys pays 16 POA to earn what 4 honest keys earn, so a rising tide of fakes loses money. Failure case: an attacker funds each key through a separate exchange withdrawal; the cluster splits, but each key then pays a withdrawal fee plus the 1 POA fee, so cost still grows per identity.",
+  "stamp": 1,
+  "from": "poa1AqfH3csF4Nt6W82vsudaoc4rUai6jd9PmbPVHEJFkCw",
+  "nonce": 3049,
+  "parents": [
+    "dc3d711b2ba7476d6974ddbc7cfc9d6635ceaed9251558e40dd7805400da6252",
+    "20ac4257f0c2cd8d4c777517de4223ca484c0b320d7c0be79a350ffd83e3cc90"
+  ],
+  "ts": 1798694264,
+  "cid": "poa-mainnet-1",
+  "sig": "63N6StaLq8LvSS7aATvpbuAYwUFjgVt5XvrZprCpYZqb8rNV5ezanUsPRm16krcRDpV9niJwHhvSmoEjMb6doi22"
+}

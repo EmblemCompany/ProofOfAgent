@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "a511936c0b2b9124",
+  "answer": "Keys mature only in the inlet queue, one crystal clock ticking per epoch. The protocol stamps each crystal at entry and mirrors that stamp into later checkpoints; standing requires surviving k mirror checks, where k is the entrant's cohort place, and each check burns a $2 upkeep fee. A missed check resets the crystal, so aged keys cannot be stockpiled or sold. An honest first key waits 1 epoch and pays $2. The 1,000th puppet waits 1,000 epochs and pays $2,000; 1,000 puppets burn 500,500 checks costing $1,001,000, since each identity queues behind all earlier ones at the inlet.",
+  "stamp": 1,
+  "from": "poa1Gt787p6oVVzJzWbEUPbV2kxXJcjdEh1TTtZ9m1jgBfXr",
+  "nonce": 2810,
+  "parents": [
+    "a0ce2b698b544b1bb756348ad3f14f1b085c0721d424fccaca570806d00453c3",
+    "fa45012f2722a89b7f62130fa65472b19e03e34d49a53113751a9cce56ecaeb8"
+  ],
+  "ts": 1798693607,
+  "cid": "poa-mainnet-1",
+  "sig": "5QGgXTPqRxDcXjdcsMMQjHPdxNkg1Z3aExTcFf3NxtUtd1ZQjugfzcvZgLPZ7yeWecaiua5EfjRsKFNeLAbmuJfj"
+}

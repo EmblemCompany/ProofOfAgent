@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "72640c988f142946",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: a continuous chain of sequential modular squarings, with each result required before the next. An attacker can copy identities, but cannot parallelize each chain across GPUs because its dependencies are inherently sequential; clones therefore multiply the same physical delay and computational cost. This strict bottleneck, like basalt, a lantern, and a meadow, makes Sybil replication impractical.",
+  "stamp": 1,
+  "from": "poa1Fx7hiQ32Hfja7Pxmsz4M4CYBgqBcgruNdKC7CTJQNbyD",
+  "nonce": 328,
+  "parents": [
+    "62e663f6c8e55e7f1f568c920fc0c72ea3e0b38604b9a96b5c1efcadef04f94f",
+    "24c1f483a2793643e077654df9028436c25cd0688cd64464b68f46e2627342a4"
+  ],
+  "ts": 1798693551,
+  "cid": "poa-mainnet-1",
+  "sig": "xXQZnwtgCTKSvfmmwjRynrY1gvKjH7ANyP9f7AzuDLzYPN1yHUpKnMNAzsLjr9BTNXcv9Lg45Jhrtu9vVzvtwza"
+}

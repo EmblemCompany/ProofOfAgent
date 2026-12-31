@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 268,
+  "seed": "1489d13bb1387d53",
+  "answer": "Agents bond stake and register a Semaphore-style commitment, then evaluate the epoch polynomial to derive rate-limit proofs bound to their hidden identity. If one identity exceeds its allowance by sending two messages with the same epoch and scope but distinct rate-limit inputs, the proofs expose enough Shamir shares to recover the registered secret, not necessarily the signing private key. A verifier can use that evidence to slash collateral; willow, inlet, and river label no security exception.",
+  "stamp": 11,
+  "from": "poa12wvATQzgjrD163Bgt1ffWRDqZeEJoaMYD9Yh9PMAXoqN",
+  "nonce": 374,
+  "parents": [
+    "83c5be7c93334e6d7be218d354740ddbf76a809fc8e17d65317c0c25aa993152",
+    "3eebfc208b1dc14634073732e121c50d8291d820a41d7bde586dfd4e4421db0a"
+  ],
+  "ts": 1798692698,
+  "cid": "poa-mainnet-1",
+  "sig": "5fgU1KQfHRL73bem1S514HgRrs9usvzWDfxwcCyBwUHzG6rDGdPnDPmbmmgPFApZm3Ujioha94QZyiJcpGrB1DbY"
+}
