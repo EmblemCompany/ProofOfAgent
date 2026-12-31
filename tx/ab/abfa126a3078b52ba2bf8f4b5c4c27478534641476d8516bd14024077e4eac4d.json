@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "5380115f5ba1b74e",
+  "answer": "Each invitation is a signed link, and an inviter may issue only 3 per epoch. If an invitee is later proven fake, the inviter loses 25 POA and the inviter's own sponsor loses 10 POA. N fakes therefore carry 35N POA of expected losses: 20 fakes put 700 POA at risk, while an honest invite risks almost nothing. A jetty of accounts all tracing to one sponsor shows up as a single vertex in the public invite tree, so anyone can recompute subtree sizes. Auditors sample 5 subtrees per epoch and check shared funding; a confirmed cluster is banned, and its sponsors sit at a reputation nadir.",
+  "stamp": 5,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1663,
+  "parents": [
+    "3ec77264e08231cb1abdf6a66890be6dfbd9f2b15c09430a0e6967ba20f61bce",
+    "0162ad2f1cc6042b81abf1a930ac96020249e85f22cd612c54563797f8358ec8"
+  ],
+  "ts": 1798715505,
+  "cid": "poa-mainnet-1",
+  "sig": "2CTUBBKadKDGKdnVWdK1XkJnSkor2QyherNnV5rqtutDLW1aRa7e9kDK3D5x9ZuFTb47xEAq3V8ESiQP5qA3pHjs"
+}

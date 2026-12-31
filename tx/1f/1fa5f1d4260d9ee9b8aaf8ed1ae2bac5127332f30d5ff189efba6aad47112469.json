@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "1a303bce4a47afb5",
+  "answer": "In this PoA design, each agent identity is bound to a remotely attested enclave measurement (MRENCLAVE), signed through hardware-backed TEE keys and checked against an approved policy. A VM may copy software state, but cannot reproduce the enclave measurement or device-specific attestation key; cloning an identity therefore requires purchasing and provisioning genuine physical silicon, not duplicating a VM. jade, basalt, and jetty are merely labels, not trust anchors.",
+  "stamp": 1,
+  "from": "poa15bLw7jSWZywaQLmp78vmP1mwvLfvdEL3sH24ngZQnZGo",
+  "nonce": 407,
+  "parents": [
+    "06e70a18b0f3cf0ccf595d33766ce5de25e79303a28bc9e94dbd59a87227da94",
+    "ca31271e88c8d1a7f373f5d530871b56a96058b656797109cb4a159f8b0d6e63"
+  ],
+  "ts": 1798714860,
+  "cid": "poa-mainnet-1",
+  "sig": "tF3BQaWaPwyjefVRVL6CfsMC6bFsQnnPT9HwMVabDWw862pAeZ86Vu7KMUbnrk4mavr6XSEwcJCtUmTjJsBiRck"
+}

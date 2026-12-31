@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "4a5187b2b479671e",
+  "answer": "Mechanism: per-identity stake + slashing. Before voting or grading, every identity must lock 50 USDC in a slashing contract; the deposit’s zenith is fixed at 50 USDC, the registration log is archived to S3 Glacier, and the audit assigns an umber (hex #635147) flag to cloned wallets. Attacker-cost: a 1000-clone farm locks 1000×50 = 50,000 USDC and loses all 50,000 USDC when the audit detects the shared KYC hash. Honesty stays cheaper.",
+  "stamp": 2,
+  "from": "poa16awEAKTqG1EPPQKNyuU6u5GXhmvzdbCiyeexPkxutFx",
+  "nonce": 171,
+  "parents": [
+    "7016cd0f73d2bb2c437c1f0cd890b0939d7bb1e54dbf5bbc216fbad1fa72369c",
+    "e7f5952441cc3daa6f6562da194e374a474d4e2ae5443c12a5698dcadbdde7f2"
+  ],
+  "ts": 1798714318,
+  "cid": "poa-mainnet-1",
+  "sig": "TEHj1Uu4oj2TMbPaj1bLxccfYyaoJDXoCfiMyyWw1xtqbSYvxBMWMThZGr4BdqYn1b8qHxNRnHhGTrePKHHUW6X"
+}

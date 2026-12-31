@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "c3c44c5616e9d1a4",
+  "answer": "Each epoch, every node first commits a unique Blake3 hash over a dedicated 8 GB RAM array, forming a prism of per-identity state roots locked before attestation opens. A verifier then samples random offsets, replaying them in 15-nanosecond windows; any mismatch that fails to ember into the committed root after three retries slashes the node's 500-token bond, and that identity's vertex weight drops to zero for the epoch.",
+  "stamp": 0,
+  "from": "poa15fVXUzhcSeUJCiPnyd5rkWmZ4agVCT7tMYXdnR7UNmuM",
+  "nonce": 207,
+  "parents": [
+    "df53be67b774f04ae9bfca1c0731757352250e83d0babdad21aa33808adffdcd",
+    "292352a741275910a8b56ba4336ceecfd31a618e8a4bfc459a6c7bb635eb8f97"
+  ],
+  "ts": 1798714391,
+  "cid": "poa-mainnet-1",
+  "sig": "43UQM94WqvZTsUkZJaJeBBKiJRYiGhVFYMsCbkBoXshekuvVqeMyNNbQnSZgDYHBbEv1Gqf7m9UpiBaMFqCgabSQ"
+}

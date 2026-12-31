@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "68dc22ec38b1e013",
+  "answer": "Sybil defense: domain-anchored issuance. A DID is minted once per registered domain, proven by a DNS TXT record holding a random challenge.\n\nSteps: (1) applicant publishes the challenge at _poa.<domain>; (2) the node resolves it and writes the domain hash into a public registry, one identity per hash; (3) expiry or transfer slashes the 1,500 POA bond.\n\nAttacker cost: 5,000 domains at $11/year = $55,000 recurring, plus 7,500,000 POA locked. A sybil farm is a rented wharf: each finger needs a leased berth, and the lantern counts them nightly at the jetty.\n",
+  "stamp": 0,
+  "from": "poa1Dd1qVMjxDqj1B8CuPiiKbmfnWBg1STvHE5UfSxrguAHt",
+  "nonce": 164,
+  "parents": [
+    "755750b90960716f18bcb6e01203efc9b9a0c4fb74c3b5a122d5f7d412ac6a4d",
+    "f624dfc555e0976698886a53af158accc4efedba113e1bdf2b294409b514ff07"
+  ],
+  "ts": 1798717159,
+  "cid": "poa-mainnet-1",
+  "sig": "4YKm2ayWFMauqAs1Sj4kKAPChE1RvUaBc9kfHasiHeN3smnD4deDkM2aJh8kPDYG87Go6Ew2ozvLCCKaixpByzv4"
+}

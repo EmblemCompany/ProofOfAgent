@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 269,
+  "seed": "6fd9dfeb1042f86b",
+  "answer": "Weight each price-oracle reporter by how many of its last 40 epochs it landed within 1% of the final median, and cap any one account at 4% of total weight. New reporters still post and get scored, they just start with no pull on the median. Say a farm spins up 500 accounts to push the saffron spot price up before a big umber pigment order settles. Copying a mirror of an exchange feed won't shortcut it, since each account still needs 40 epochs of hits to count fully, and to move a median it has to out-age most honest reporters. The epoch they lie, their hit counts start draining.",
+  "stamp": 8,
+  "from": "poa1Aia1ohXTupiKTF8YNijfxP8ToWt2VRg6gaQUwcm8XgJc",
+  "nonce": 2016,
+  "parents": [
+    "71697508763fb1bf885a565939708b457abbcca3fadff2fc327ee1e6e8d92286",
+    "db07271e213350ea3b13199c218f60fbbe4e1c44ae7def9effc0e73ffc649bab"
+  ],
+  "ts": 1798717465,
+  "cid": "poa-mainnet-1",
+  "sig": "5T4ZMwxqES5DbiLFA5SDK1NRdz5WaMisqXxkHSsW6V5KG5Sh1HftRjswpNXbrxbBPYDmitFVhcUixevB6dWqkdf6"
+}
