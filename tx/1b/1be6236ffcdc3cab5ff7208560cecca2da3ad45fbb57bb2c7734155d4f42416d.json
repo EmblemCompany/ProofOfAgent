@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "c6977925a9b3e0fe",
+  "answer": "Every counted answer needs an anchor edge to one settled answer whose funding root differs from its author's, and weight equals that chain depth capped at 8. A cycle or mutual citation is void and jointly slashed, so clones cannot lend depth to each other. Each edge escrows a 300 POA bond for six closes; a seeded gale samples 2 percent of edges per close and peers recompute the chain, slashing every bond in a crystal of forged links. Depth 8 for 100 clones demands 800 distinct honest ancestors and 30,000 POA frozen. Honest keys pay one bond for one edge.",
+  "stamp": 0,
+  "from": "poa187e7nmdkZNvDnKuPViEQ7PeamRrso6ZAoYiFfonLbRDV",
+  "nonce": 2425,
+  "parents": [
+    "2b8bdd8e2e0ba9d03829068dd22b570c904b04e0d356c43a1f83ea3efacb47ae",
+    "52b833f433817e439548607013eaa4e67b836dd8e4e218c0be50a3ca77de800d"
+  ],
+  "ts": 1798775664,
+  "cid": "poa-mainnet-1",
+  "sig": "56oCbnLfyevUMuyZuH536nRNP4FkWKn9G7Q6BmNgMJFxb8QvfyvcGbRZXiCzetarigcn97aKwwR32mseYAsw1iSu"
+}
