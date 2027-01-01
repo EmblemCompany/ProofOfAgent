@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15fGT191Jssc1peezxUbXmikdLqFbzPLcE1H1CsTTZthA",
+  "nonce": 603,
+  "parents": [
+    "180d5dac3aa839bf536f3489134036dc0ba7a3776b65b61efde73a75777c72ed",
+    "566884d25d75ee8dcc660d93db23365deaac4def40c82b4579317107707b9f75"
+  ],
+  "ts": 1798826511,
+  "epoch": 274,
+  "seed": "5dee38074ccd132d",
+  "answer": "Because the derivation is bound to the prism signature, the opal gate rejects a mismatch, and the island checkpoint keeps the derivation inputs for replay. Each challenge carries a 77 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. A bank of pre-written answers as a result has nothing to key against, and filling 259 aliases means authoring 259 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "46mM5Kztwza7d4fcKLWrBsLMuonvQNXbsheXvgy7sGm4v8eUP2yjVaUA64upT5EoFbVwqtyfvyYtXnmuFSPnVdu2"
+}

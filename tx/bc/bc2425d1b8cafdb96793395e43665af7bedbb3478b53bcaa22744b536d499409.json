@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19NVC8gFKTcn7pJGAx3BV5mkPRjZxK2HAYSeN1nP4CcV3",
+  "nonce": 425,
+  "parents": [
+    "180d5dac3aa839bf536f3489134036dc0ba7a3776b65b61efde73a75777c72ed",
+    "566884d25d75ee8dcc660d93db23365deaac4def40c82b4579317107707b9f75"
+  ],
+  "ts": 1798827852,
+  "epoch": 274,
+  "seed": "58c84af66a1f0159",
+  "answer": "Each challenge is bound to the identity's previous 3 answers, so the new answer must be consistent with them or be rejected at the sparrow check. Bindings are kept in dune, verified in vault, and the chain is public. A farm generating text without memory of its own history hence fails the binding, as a result it has to store and read state per alias. Scaling to 344 identities multiplies that fee by 375 with no matching gain in influence. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 9,
+  "sig": "2odpigaFSmECYgWpePyMVcZHoMF8xh3kG134QY89PWKMTnXoZ4wSgWmALKMkAbW5kvXWb3M42EpjLgMSrtryXxw2"
+}
