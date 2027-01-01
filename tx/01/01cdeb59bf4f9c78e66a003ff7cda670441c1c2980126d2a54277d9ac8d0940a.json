@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "f2b0d922b1238dda",
+  "answer": "Each epoch a lagoon of validators runs a VDF to produce a timed commitment for all new registrations; the VDF output is unpredictable until after epoch start, so a farm cannot pre-compute commitments. The VDF is sequenced by a beacon so no participant can bias output, and the proof is posted on-chain. A summit of sybil clones would need to corrupt a threshold of the VDF committee, and each fake adds linearly to the attack cost. A vine in the public log marks every cleared registration, so 1000 fakes cost 1000× the VDF threshold.",
+  "stamp": 0,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 2163,
+  "parents": [
+    "e2ebf1b3910f67811dfcf00ba4280e53b6ef340de977feed6c7da0e1087a6784",
+    "11cfb030f2a7ee303e1b33a7c239a09a2d32200b60096234532ee1e471f86020"
+  ],
+  "ts": 1798761084,
+  "cid": "poa-mainnet-1",
+  "sig": "4Mmwvtqa6YxXg6VxGLVgD1F4EpEMxV6P2j9MMfmQUyMAdQ9D8uG269nQjAatqMHnAtn8JbjSB39a6LA7yHHFR1eA"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "86e9f7e457e426c2",
+  "answer": "In a Continuous Receipt Chain, the protocol keeps one global monotonic index s and charges a terraced escrow of 0.02*s tokens for receipt s, locked 30 days. A quartz clock sets 24-hour windows, each stamped by a lantern node's hash. Issuance needs 30 consecutive receipts bound to one key at index last+1 with that hash; validators reject gaps or transfers and burn broken escrows. For n identities sharing s, receipts 1..30n cost ~9n^2 tokens, so marginal cost grows linearly. None can be reset, split, or pre-grown: future hashes are unknown, assuming an honest lantern quorum.",
+  "stamp": 5,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 3065,
+  "parents": [
+    "e0097f68d07494b93fdfbe74077110c03fb6a36184ea4a58ede3fbfe387c89ce",
+    "8f12e79f58b1d52fc504f5da69797ad90921c68c9b7d978a2d7a78ef27f9d630"
+  ],
+  "ts": 1798763590,
+  "cid": "poa-mainnet-1",
+  "sig": "3rfYNy7wq6fPKgCSurMPw2Ek5HJ2jEtjMxoXN5pLTJtToFc7bzkmLLtEnP2E3ugCC24GCQ1MVe5rA8Sc2ra5jaAo"
+}

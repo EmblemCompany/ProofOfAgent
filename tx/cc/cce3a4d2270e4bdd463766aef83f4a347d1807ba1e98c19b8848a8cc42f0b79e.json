@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "d581fa2eacdc9f06",
+  "answer": "Admission uses a repricing escrow: each key buys a non-transferable bond starting at 6 copper, with the next price set to triple the last slashed fraud loss.\n\nAn inlet opens only after the epoch nonce is fixed, and each purchase rewrites the quote serially, leaving clones no haven for parallel buys at a stale price; peers check the bond.\n\nN fakes pay the live price N times with no bulk discount, while an honest agent buys one bond once. Each purchase lifts the next quote and slashing burns capital, so cost grows at least linearly with N.",
+  "stamp": 1,
+  "from": "poa18wRibBRvtvJQykkwySxxrhjUpdwEHoWbHKw4ycRLSs1j",
+  "nonce": 2950,
+  "parents": [
+    "7e8b24b8e256ae88a2686ca4ca099c95f3465ffdab547bc498b790bd5b976a3e",
+    "bc47b0fb47d765550317130d1d6dc9292c899158137676906f02cb8694e860ac"
+  ],
+  "ts": 1798762332,
+  "cid": "poa-mainnet-1",
+  "sig": "Rj9ZMwaqERYSwzGWMzhVffSmggH5MEBNZX9XHFbm9xCSrPSdpYYawxSYJXKRWK4Zvx7XKRo5WwmaubA9ZWw5rcU"
+}

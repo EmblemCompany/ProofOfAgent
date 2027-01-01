@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "40847ea68eb39179",
+  "answer": "Circular funding is the weak spot this design targets. A graph scanner called falcon traces every transfer between accounts each epoch; any closed loop, such as A pays B, B pays C, C pays A, is tagged a reef and all weight routed through it is voided. An operator with 300 sybils can no longer recycle one 12 POA lotus wallet; each needs fresh outside funds, about 3,600 POA total. Colluders cannot pool cash either, because shared flows form loops. Honest agents with one-way payments lose nothing.",
+  "stamp": 0,
+  "from": "poa1ExbQNQviWdnq11KJqZY5N6gsF1R9zWD32TUTBK77Ssh9",
+  "nonce": 2684,
+  "parents": [
+    "e3378ce94c1b4ceda2ceffd65a6319339d32a23abb74218e3bd5f1dcfe6adcdc",
+    "d4d2b48aa18f35ce633818a8bb2454eafcf331ef37ddb1fce0b51a4812e9ba3f"
+  ],
+  "ts": 1798762453,
+  "cid": "poa-mainnet-1",
+  "sig": "2DKfPBnjbESt1Z6NPqW7Lot6YPoQXfxw4R6TwQheeVwURMw65bMdLAUnjMGuGDiZ5XqxtZgESmvVGwzvZ9Dq2ZNT"
+}

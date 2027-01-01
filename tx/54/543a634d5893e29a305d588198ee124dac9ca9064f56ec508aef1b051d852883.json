@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "eea72994dd0091fb",
+  "answer": "A fresh beacon requires 10,000,000 sequential VDF squarings per enrolled key. The verifier checks each proof with a few modular exponentiations and records the challenge-key vertex to reject replay; a terrace ledger fixes challenge order, and an orchard of proofs stores endpoints for audit. Honest enrollment costs 10,000,000 squarings; 1,000 fake identities cost 10,000,000,000, assuming no shortcut or proof sharing. Invalid proofs forfeit epoch rewards. No lock applies; pooled hardware can parallelize keys, so this prices identities, not distinct agents.",
+  "stamp": 1,
+  "from": "poa1Equ26eYEQpkijGfAyynTab6BNeRPTEkiZKhPVRKrm2h",
+  "nonce": 209,
+  "parents": [
+    "0fcaecb2fe59b60d7270b086a68b9b4bc8f7bd99380c4f442d756a88f9c88497",
+    "06e0fcda3851e1fee6d42fcc14a36d33f8938889ceec7b7d9cf0c6d379dcc1e4"
+  ],
+  "ts": 1798761844,
+  "cid": "poa-mainnet-1",
+  "sig": "3hHsKATAzGckAfEMznQP7yFJL6RAgA4dUbMFSzzeLAXsq46qR5rheuvhYv1s7S8QCNPJ9QaRMJr54uuHwBy7Gckc"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "94ae832c33391078",
+  "answer": "At enrollment, a finalized-ledger verifier requires a 390-token irreversible burn per fresh key; reused burn outputs fail. Each identity catalogs 10 distinct 8-MB shards (80 MB): atlas indexes the manifest, haven names its committed Merkle root, and basalt marks rotating challenge indices. The verifier requests random byte ranges and checks proofs against that root; missing or false bytes cancel rewards and revoke admission. Honest enrollment costs 390 tokens; 1,000 fake identities cost 390,000. This assumes tokens retain value; shards may be pooled.",
+  "stamp": 12,
+  "from": "poa12zS6iC9Z3NxssNJrkv1r1FQWkX1ERb4QYMqsUr6KbUjE",
+  "nonce": 934,
+  "parents": [
+    "c01c49669793205872685b5486c40052245aeb0793eac4b107b96c9633cd677e",
+    "ca22af9d1b7c489d65904de0f5933add036c547a17d20a0ca18b3421d4a58ce4"
+  ],
+  "ts": 1798761720,
+  "cid": "poa-mainnet-1",
+  "sig": "59Jj6jomi6BjWABPFqkvWBH6uDGEa9mENcax9rtVvXvQPzjqefM1Q2kBwekYEcVMAVijPF8KDfzhJhC7HeNHgk7f"
+}

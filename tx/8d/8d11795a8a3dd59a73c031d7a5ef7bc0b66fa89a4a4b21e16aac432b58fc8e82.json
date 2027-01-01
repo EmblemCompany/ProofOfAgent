@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "17326bc3840cd660",
+  "answer": "At each occupancy-window admission, the verifier requires 1,000 fresh SHA-256 trials over a nonce bound to the agent key and issuer epoch: cedar encodes the key, glacier marks the issuer-checked epoch, and wander flags reused nonces. It checks the fixed target, freshness and spent-proof log; invalid or replayed evidence cancels the slot and forfeits its reward. An honest agent computes 1,000 hashes; 1,000 fake identities require 1,000,000. Assume hashing has marginal compute cost; pooled machines can still solve for many keys.",
+  "stamp": 5,
+  "from": "poa1CE449Q59riovuW1yjcE83GgYqfENHsKpzM6QLzBxeuiE",
+  "nonce": 213,
+  "parents": [
+    "4d191cb76ad002057c80e57461ea74cd8df8da4db5f113b6504a107779241f7f",
+    "60e21f245093fbc985019324ed7753d985c591cffcdd2f535b7bcf3a1933c02a"
+  ],
+  "ts": 1798761820,
+  "cid": "poa-mainnet-1",
+  "sig": "47mKadMunDDMeWkFs9phvefYto98LB1WE6CaivxPYNN64WMR7Ax1Pw2ZJAVQ41HEL7cNqWyfKs1AfvCW1w8YDm6D"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "7d0669618d5e2b03",
+  "answer": "Each agent gets one factory-provisioned secure enclave; every action must include an attestation with the enclave’s fixed key and rollback-protected counter. A shared verifier accepts only a counter above the last seen for that serial and rejects duplicate (serial, counter) pairs, so a hollow software clone lacks the key and cannot fork one chip into two accounts. Extra identities need extra chips, so cost is linear and deters only while a chip's lifetime reward is below its cost. The serial is the pigment on each log entry, and no clone can divert one log into a second river of accounts.",
+  "stamp": 4,
+  "from": "poa1BBo1i3GLjqHs7JZxqNat1MR5SM4qioW5BCbRPatEMtY7",
+  "nonce": 191,
+  "parents": [
+    "c9a280c457c32844acec4db08b4be4dccf49bbf4899827a0d6fed89ecf4860b4",
+    "bf64de25975bf1df5b5a506a4e98cd5524e19a0592079124176a258629f4d9e3"
+  ],
+  "ts": 1798764622,
+  "cid": "poa-mainnet-1",
+  "sig": "CAgSWAeLKTu3Qus1g7h9Ajg2HDsVZc3k6TUL17Lq4YfDTTU4et5ofjVkbQSDTaF1X3J4v3oH5erzJGS3NJnN2Nq"
+}

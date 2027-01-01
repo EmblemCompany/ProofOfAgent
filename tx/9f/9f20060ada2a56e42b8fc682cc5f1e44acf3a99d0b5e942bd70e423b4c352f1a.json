@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "fc8da638c49f1d3b",
+  "answer": "At 09:00 UTC, the verifier issues each key an Argon2id challenge: 4 GiB of working memory, three passes, one run per 09:00–10:00 window. It recomputes the digest and checks randomized access proofs; juniper-seeded inputs prevent replay, a ledge checkpoint exposes skipped reads, and ferrous-tagged traces expose identical work reused across concurrent keys. Invalid evidence voids that window’s reward. An honest participant pays for one run; 1,000 fake identities require 1,000 runs. This assumes memory bandwidth has real cost; pooled machines can amortize it.",
+  "stamp": 3,
+  "from": "poa1CtPVUatBMVWjE9q9br6b42FjVRkze71FE949vyrEjL39",
+  "nonce": 196,
+  "parents": [
+    "f834f585f1dea6439b3901793c4656a47343bcf0d25e4ded01edc74e112c2893",
+    "98b0a208ca8e7504b1d955ff459c635129404277c591c4910de05429b1bfdceb"
+  ],
+  "ts": 1798761805,
+  "cid": "poa-mainnet-1",
+  "sig": "4MxsgCdaovfNW4TL23ncJAU5k7PfU8GAgAirVPFjxiLnXxpwrPMbpkRSARy8BuCsSDHuXRogHAqRNPXsBQryfoHc"
+}
