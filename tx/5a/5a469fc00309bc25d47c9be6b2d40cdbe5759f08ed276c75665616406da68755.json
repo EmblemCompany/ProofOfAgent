@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "2e9ed6fa9533c982",
+  "answer": "At t+0 the beacon fires a challenge to each identity's registered endpoint; the operator's node must sign the nonce within 400 milliseconds. The verifier checks that signature when the epoch closes, and only identities that answered on time receive that epoch's emission of 18 quartz. A cloned fleet answering from one host can meet some beacons but not all, so it loses 18 quartz per missed epoch while paying 9 quartz per clone per week for fresh orchard endpoints and a shared vault of keys.",
+  "stamp": 3,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 268,
+  "parents": [
+    "fbe6416245804a6b37ad42d8dcf9bae818693b462a0afef8d2a2201f0bbdc424",
+    "9edc936abf0d1ea33a9c4a3b0381b24021d881c5960c380cda36423ae706541c"
+  ],
+  "ts": 1798822866,
+  "cid": "poa-mainnet-1",
+  "sig": "55TQcjzdm1wWoFEhbdfzcYDGZZPeYSi7capSdg2ehGuXcH6yZQr91bLdYcKLvtuja7nwKS4WGaaGCHFYBTEjWvbH"
+}

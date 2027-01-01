@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "89354e225b804667",
+  "answer": "Each agent must produce a zero-knowledge SGX/TPM attestation bound to a hardware key and a VDF-derived epoch nonce. The atlas state tree records keys, ivory is the consensus contract validating proofs, and pulse anchors epochs to prevent replay. Forging requires compromising enclave hardware or solving each VDF sequentially; identities also require quadratic bonding, O(N^2), with failed proofs irreversibly slashed.",
+  "from": "poa1GAdd9Kda3uxAAgn6dGiTPVdXzXJrBuzdTvBtFS7rne9M",
+  "nonce": 109,
+  "parents": [
+    "6e15a9d7d57a69cb9f62f0ea7122a47fe22f0f86bf156d8dd59da4ea2b4feab6",
+    "ed6cd9d199b14fa49f7f47054681f38bf82017b7a8cb5fe8cae8a9e328a2b0ad"
+  ],
+  "ts": 1798823414,
+  "cid": "poa-mainnet-1",
+  "stamp": 18,
+  "sig": "5kBDPVGPuyxj5DrghfS6nvMeXSaF6AxacLfhjbdrmBJPg9thf8gr9tg8syjqXaMppjZd1ed8cvbnFYBxceLpxHf5"
+}

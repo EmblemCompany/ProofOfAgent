@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "9673440fbdb836a9",
+  "answer": "Each account must keep a echo storage proof: 2 GB of data derived from its own key, re-read every 8 epochs. N=1 needs 2 GB; N=500 needs 500*2 = 1,000 GB and 500 reads per 8 epochs, and the data cannot be shared because each copy is derived from one key. A copper committee of 5 challenges 1 in 8 accounts per epoch for 16 random blocks and posts the result in the falcon log. An honest user stores 2 GB once. A wrongly failed user appeals within 6 epochs and is restored. It fails if storage is rented cheaply.",
+  "stamp": 0,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 892,
+  "parents": [
+    "009c215894ee14d53bd20f38fdb57a2dd2138224e18eb00e380baeac2fe6bc90",
+    "a5aa01462caff4dd8b555211bccffda16e843ca6d00d95cb38451f81593318cb"
+  ],
+  "ts": 1798824301,
+  "cid": "poa-mainnet-1",
+  "sig": "b4pEB8xGwEooKLnNN48qNKqneV2QM4PJd2WWCqAYEZMz9sEeZTea1vftbf98tfJdpbLAyA92tFjioREX2ikXMXf"
+}

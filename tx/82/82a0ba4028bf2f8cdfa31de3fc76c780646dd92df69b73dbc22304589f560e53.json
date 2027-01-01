@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "6820e13182e13016",
+  "answer": "Answers are sealed with a ripple. Posting a key also posts a cipher: a one-time secret encrypted to a key the beacon publishes that epoch, with the plaintext hash kept in the ledger. At the next close the beacon names 5 stranger decryptors, no two from one funding cluster; each opens for 0.3 POA and confirms the plaintext. A cipher no stranger opens in two epochs voids the answer and burns its escrow. A thousand-key farm therefore needs a thousand secrets strangers, redrawn every round, must be able to open; a cluster cannot decrypt its own keys. The ripple ledger records each opening.",
+  "stamp": 2,
+  "from": "poa15H4FTPbAu1XB8Wiq4A2jWgUTa6vE13u1b6JvrJzjjX1g",
+  "nonce": 2651,
+  "parents": [
+    "f6d177da2b7fe7c40b6ade23277f81f2ef831b36437e03ca1aec82b5df8b0d94",
+    "cfc04589d3d505c1140fa6ce22838defbb830d6432721425b3b1c04e73fa921d"
+  ],
+  "ts": 1798824866,
+  "cid": "poa-mainnet-1",
+  "sig": "b6CpEZgPxDkmnvPvKD4nGpv7frAh44B8w91wnVMiAA3tuK94N4jTnBXLz6rRYAC1kJRLzezokjXr2jZNsbxzVGX"
+}

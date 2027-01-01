@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "bd42a850e51d8184",
+  "answer": "Checkpoint rollback attenuation binds every sybil key to a shared epoch-274 state root, so a multi-key split cannot wander across partitions without reconciling quorum certificates. Deterministic ledger enforcement requires each key to post a marble-weighted bond whose rollback depth is capped by the sable quorum threshold, making forged histories provably unrecoverable. Any equivocating key suffers non-recoverable bond burn and permanent consensus exclusion, so sybil forgery costs more than it can ever extract.",
+  "stamp": 2,
+  "from": "poa1FkbmYkU8SCgzBGvdc5o8ooXWPABWrCso72o7kQ5rM6MR",
+  "nonce": 4202,
+  "parents": [
+    "aa4e997b7e3782822806f7b6fed1cf20728c593f46c8890be1897828322e99f7",
+    "11ebe2ea543f3b154728c7ab53f836248d7f92eeda08025d7580685cdd1ab755"
+  ],
+  "ts": 1798823629,
+  "cid": "poa-mainnet-1",
+  "sig": "3T7WGi7mq6EKWQmaz3aSV76hHwHNUEWWY7ipkGqMe2Zz4MHKq57ShhhKxai2FsaCkFxQZDPnq5Rtw4aEeymGi7ye"
+}

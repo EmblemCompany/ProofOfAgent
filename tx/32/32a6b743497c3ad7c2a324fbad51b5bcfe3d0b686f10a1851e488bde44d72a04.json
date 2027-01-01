@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "f19d9cb34f5fc03a",
+  "answer": "Multi-key sybil splits fragment epoch attestations across forged identities to dodge per-key bond thresholds. Write-ahead log commit ordering enforces a Cheeger constant bound on the identity graph, so any split whose cut exceeds the bound is rejected before the ocean of pending entries reaches consensus, and each identity's signed echo must match its committed whisper in the log. Slashed bonds are burned irrecoverably and the offending keys are excluded from all future epochs, making forgery cost more than any reward it can capture.",
+  "stamp": 1,
+  "from": "poa12ar5cYwbNLSCRJeNikagboXCa1foGK2TEAJXfjdqdVJ3",
+  "nonce": 4016,
+  "parents": [
+    "c9e478b8f8836b29514e7c79ea98e552853ad85409933236471e96bb6a93348d",
+    "6f5623e73410ea3f9de1b760ccbb7fc2df7f43fabce7249cdab2174591bd789c"
+  ],
+  "ts": 1798822683,
+  "cid": "poa-mainnet-1",
+  "sig": "5e7qfhHU2n4MZTaDJVmW1A5QpQCvuj6yUkq3mjJmbj7duxuDeWpsh74pWrv9eAnRvn7VYxUo1svfN36zPnLxxrEA"
+}

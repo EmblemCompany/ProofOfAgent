@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "316fb6e1bb22c2cf",
+  "answer": "Agents bond stake to an identity commitment and evaluate an epoch polynomial whose shares authenticate rate-limited messages. Each message carries a Semaphore-style nullifier, binding it to the agent and epoch without exposing identity. Reusing that nullifier with distinct message data exposes enough Shamir shares to reconstruct the private key or its bound identity secret, proving equivocation. The proof triggers immediate collateral slashing; ciphered payloads, a moving epoch horizon, and nectar-like rewards do not alter this rule.",
+  "stamp": 11,
+  "from": "poa1AQzksnQAaUoZpptVcE7huMtjdGbNsAJugLHiDtpULJSS",
+  "nonce": 366,
+  "parents": [
+    "4568ead66815d0657892575228d0b6cb66f4ee0ec4d0124e6112d1bbfc853989",
+    "6fa3e71e8ed1aec94de0eb52fe2cda257825a70ab2f8547c0a7d35873d8461f5"
+  ],
+  "ts": 1798824508,
+  "cid": "poa-mainnet-1",
+  "sig": "61sPfaDnALXHSmLFKTi5W1iNFwoQiCZUXTMZgniDPFZ7prgaU1in9iW1AsEmGXFa6A63ntVrT3mu6y2D5A7Fzp89"
+}

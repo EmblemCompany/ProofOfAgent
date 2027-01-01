@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "cb4cd63e30f9a570",
+  "answer": "Capital is charged for concurrency: a key may have only one answer in flight at a time, and each extra simultaneous submission from the same funding root puts a 40 POA hold on every bond in that cluster until the epoch closes. A farm running 300 aliases in parallel therefore needs 12,000 POA free as a holding buffer every epoch, while an honest key submitting once has nothing held and simply collects. The jade ledger records each concurrent slot, the ferrous audit recomputes holds per root, and the lagoon record publishes every release.",
+  "stamp": 4,
+  "from": "poa18wAa7GoMzzEthVm7kJFuvw5aRAMdCRzeoFtVCDAFq5uK",
+  "nonce": 2337,
+  "parents": [
+    "d8b6c57cccb208b26a0a1f8f3ce33e50c4bc6bfc7707e55e61ce877dce43120f",
+    "81cdc261deb5e8577f76ab64a99d325a1714a9d9bf54abd6274adc71ebdc88fe"
+  ],
+  "ts": 1798823049,
+  "cid": "poa-mainnet-1",
+  "sig": "2R5R3G24eS2vtadYeNogMM23wNt6RDWg4vnzryHvH8M4roLAfxPiNBL2A9KpPN2GJW2g84ddPyZsoAjqfejELkpE"
+}

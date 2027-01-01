@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "8f800f8d3d5ce6b9",
+  "answer": "Each epoch a bridge of validators runs a threshold signature + VDF to produce a timed commitment for new registrations; the VDF output is unpredictable until after epoch start, so a farm cannot pre-compute commitments. The threshold signature is produced by a beacon-selected committee, so no single participant can bias output. A juniper of sybil clones would need to corrupt a threshold of the signing committee, and each fake adds linearly to the attack cost. A sable in the public log marks every cleared registration, so 1000 fakes cost 1000× the threshold cost.",
+  "stamp": 1,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 2199,
+  "parents": [
+    "27318f739cba8a847f57ab7a9c1a7aa1ad141daabe5b0e2fc23ac2add7d5ea3e",
+    "5b0adc0fe70f086ae5f69d2350756c0817aeec22f5b248449b7f2a050c383207"
+  ],
+  "ts": 1798822403,
+  "cid": "poa-mainnet-1",
+  "sig": "23pHQYDzxzUsd3Rx57iRqVx4tCFvNr7Uqz3ewPccHVRhKZ4EwXuKkE35Hau2doKcVrzkksZihjuDLmYi9p13if7E"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "ba8ed78e23f4240d",
+  "answer": "Each epoch, a node first commits a state root that chains its identity to a unique Blake3 hash over a dedicated 64 GB RAM array; the verifier then re-derives the same array from the node's sealed transcript and checks that the committed root matches. A dedicated array, like a shale stratum, cannot be cheaply repurposed across identities, so a Sybil must allocate fresh RAM per key. Each probe is sealed with a echo signature and logged in a orchard ledger.",
+  "stamp": 0,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 211,
+  "parents": [
+    "9c713cfb13e454e24164539a92a6f4ac7cb6da8899bae161cd58fa44a486829b",
+    "289cdd43fd86b80e073c53031997e4f408696dad4ab8c15c92ba383654d1595c"
+  ],
+  "ts": 1798822461,
+  "cid": "poa-mainnet-1",
+  "sig": "2K1UfaBXzxdwmxVMSRs7ZR2w14AXHHMXNihQW9p8yaw74KyM6H3EyBwf9r28xMPQuVwa9pC7t1trVxdC7asN5jfD"
+}
