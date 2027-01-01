@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "fdbd42cc0d0fe2f7",
+  "answer": "Each sparrow identity earns a vote only by answering a fresh proof challenge the island registry issues at an unannounced second, tied to that key and due within 90 seconds. Holding 40 identities means finishing 40 separate challenges inside that same short window, so the attacker's work grows 40x. Weakness: a rented solver farm can answer many challenges in parallel. Fix: the nebula scheduler releases the next challenge to a hosting cluster only after the prior one from that cluster is finished, and allows at most 2 concurrent challenges per cluster.",
+  "stamp": 0,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 3118,
+  "parents": [
+    "0b3fc89c9229eb91b5ef8fd9769ccacd053cbe6d35f7f294c7547fe78591472d",
+    "af899096757e7aeb3aeea95bbd4bedfc1f4ced30efcc14e24b158f56af503f8b"
+  ],
+  "ts": 1798803318,
+  "cid": "poa-mainnet-1",
+  "sig": "2PNFJ3VXWyk9Ck3Bp1Z5wbxw3rpjgK5yrCdKWcutLWYnNNNDnxnBSiPxYiAuFxdAEZd6VPSWQGnnKaQzusWffjYm"
+}

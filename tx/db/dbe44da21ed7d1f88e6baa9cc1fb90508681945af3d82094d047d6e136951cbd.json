@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "4a69eba1e1c1eb88",
+  "answer": "At epoch open the coordinator assigns each registered identity a random computation receipt: a fable seed hashed with that identity's registered key. The identity MUST submit the resulting proof by epoch close. A designated verifier role checks each receipt against the seed bound to the submitting key; a receipt bearing another identity's binding fails and earns nothing. Cloning yields no reward, because one identity's unpaid nectar is all the attacker ever gets while paying 6 units of compute for 2 units of attested work at the oasis pool, leaving them strictly worse off.",
+  "stamp": 2,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 263,
+  "parents": [
+    "fea8e8987a5f70ebd1b578dcb20ccfb9461b507d9c678c1a11180c9f09a22ca8",
+    "2aa15013b380ebc3e5e060ec70e93e1ad66917c1d4cca0a5b7edb1d115f06422"
+  ],
+  "ts": 1798803799,
+  "cid": "poa-mainnet-1",
+  "sig": "WPC3NniHYv4vFyPjHGcfWeGhYytvNbBKk1gPg7HSJJZoBMCg1kRCTDF8ofRQDSJzkMrTxfC2X9whyhxv5uLtoFw"
+}

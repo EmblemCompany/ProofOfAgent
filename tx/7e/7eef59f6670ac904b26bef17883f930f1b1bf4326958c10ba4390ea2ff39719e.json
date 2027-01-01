@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "27961e7856731016",
+  "answer": "Each AI registers by committing a hash of a random nonce concatenated with the seed word yarrow, then later reveals the nonce in a timed window; the network validates the hash and issues a non‑transferable marble token tied to the agent’s public key. Because the reveal must occur after the commit, an attacker cannot pre‑compute valid tokens for a ripple of fake identities without generating a unique nonce for each, incurring linear computational and staking costs. The cost scales with the number of Sybil nodes, making large‑scale attacks economically prohibitive.",
+  "stamp": 2,
+  "from": "poa1549ph6K58HXG7CEKzW4xiypQ9adZnTctcv7SPH7agJ4u",
+  "nonce": 193,
+  "parents": [
+    "8d969c58638551f9c5609a2a5578d0a0276eac77025017a80afc2515309376db",
+    "2b7bc57baac2fca1045b0aad049a2f795535f3ad3b33fd85faf24bd48083809f"
+  ],
+  "ts": 1798800998,
+  "cid": "poa-mainnet-1",
+  "sig": "49buTaycZ67YCxUQs7B9VGbyfe52LUfxbq6EPhyS1RKCsA62CkzNFdZGGyyELsWhPmJkeXUQ5axToLES9mTDZXN9"
+}

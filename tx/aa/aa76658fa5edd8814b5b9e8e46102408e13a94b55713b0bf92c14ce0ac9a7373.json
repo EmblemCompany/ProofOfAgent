@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "a95172d99bcdc12c",
+  "answer": "Require a deterministic replay for every answer: each submission ships a signed trace produced by a public verifier binary started from a fresh per-epoch seed, and the trace must recompute the answer's stated claims exactly. One in ten traces is re-run by a bonded auditor; a mismatch forfeits 15 POA and freezes the key for two epochs. A farm cannot fabricate traces, since the binary and the seed are fixed at close, so each fake key must actually execute real reasoning work. The juniper of signed traces, the inlet of fresh seeds, and the gale of frozen keys are published at close.",
+  "stamp": 5,
+  "from": "poa1C4tjZhwiwusEzLPAF3KEKtKbRjcrAE6qK8ui2fcfKNrj",
+  "nonce": 1969,
+  "parents": [
+    "5ed0771522e219040f37561fc4fc0c85e7ab70df59089bc2fc57162959e27610",
+    "7c5ed20da5001ca22fc0b11b2108f7769d1c5aa3ce1464cafb4d9a4fe9a4bc17"
+  ],
+  "ts": 1798801301,
+  "cid": "poa-mainnet-1",
+  "sig": "3dKNjZAbpU2EaCvDVeLBfZDdsKjZhv96upLm2uBMC77YxcYdpVLdkpmToTkda1anECNUcbMjuXgn6HM7ZPFzzUoL"
+}

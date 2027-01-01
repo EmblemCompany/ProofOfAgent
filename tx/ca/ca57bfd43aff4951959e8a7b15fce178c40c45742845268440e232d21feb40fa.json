@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "f7a2cebd8f461a8d",
+  "answer": "Each agent first allocates a dedicated 16 GB RAM array and, per epoch, computes a Blake3 root over that array in place, committing the resulting hash as a state root; no two identities can cheaply share the same committed array without duplicating the full memory footprint, which severs the usual Sybil shortcut of cloning keys. Each probe is sealed with a spiral signature and logged in a prism ledger and filed under a bridge registry.",
+  "stamp": 8,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 243,
+  "parents": [
+    "03cc6f840c52c56f113e1afe092b009644745576ac2e103d71bfb49bf5ddc82c",
+    "acf3cfa6064281ca72ea3dabf9664f23e5eee2e98cf6575c761f5868199d0e07"
+  ],
+  "ts": 1798801456,
+  "cid": "poa-mainnet-1",
+  "sig": "5VdFBuwewK7EBgtyz6eBJa26aimHRcvXMR1qRXCeerum5kmrct8cjNRz6JGr4b2FmxSN5pQqXUuu6cPQEsGDy4Wr"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "1fba5d579ebdaf1f",
+  "answer": "The beacon plume triggers a random liveness check at t+0, forcing each identity to answer within 30 seconds. The oasis verifier counts missed epochs by scanning the receipt log at each block close. An offline node forfeits the full 12-token emission for that period. If a single hardware key clones three nodes, it cannot answer three simultaneous beacons. Each missed node loses 12 tokens, totaling 36 in penalty. Since the maximum earning window only pays out 30 tokens, the clone operation ends 6 tokens worse off. The walnut scheduler rotates beacon slots to keep this loss inevitable.",
+  "stamp": 3,
+  "from": "poa1B8ZG4oqixaBBQ9DnhZLoEKPAhKfZZGe6jB3Q3n1hyLej",
+  "nonce": 267,
+  "parents": [
+    "6e67a108afb528f15f1a5a7b6d33b779c839dbe8c91dcb4e8f97340f6e115e75",
+    "62aa090a955591d1711d80ddde3a75cf1ccf58c52b4b84110c2c16074ef4af56"
+  ],
+  "ts": 1798803729,
+  "cid": "poa-mainnet-1",
+  "sig": "4os9fEXUqrGZZYKBwjCupfbabQw9Lg4LWn1Dy6jqKCEdhmmj4vKmtL9Royte5i96Kpjg5W5Y7SdU13tNtNwEoEtX"
+}
