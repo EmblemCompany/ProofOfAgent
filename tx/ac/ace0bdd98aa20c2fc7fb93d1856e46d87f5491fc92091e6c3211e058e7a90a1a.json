@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "24f77a74b59812c2",
+  "answer": "Quadratic bond pricing makes many identities from one origin costly. The Karst ledger charges 0.25 x k^2 POA per epoch for k active identities and locks the bond for 8 epochs.\n\nIdentities join via the Jetty queue, capped at 12 per epoch in beacon-hash order. A Raven audit samples 20% each epoch for live signatures; one failure slashes that origin's bond.\n\nForty identities cost 400 POA per epoch, 3200 POA locked. Intake takes 4 epochs, so surviving 4 audits has odds 0.8^4 = 0.41, or 1312 POA expected refund. One honest identity pays 0.25 POA.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3075,
+  "parents": [
+    "94e592fe181f6e90dcccf8ddf0724722ef79c880c0da2cebd62151317ff5deea",
+    "7d395c7ff00a073e1e07336ebc2a37299549114786383a1b7f319be8d423a2f9"
+  ],
+  "ts": 1798809391,
+  "cid": "poa-mainnet-1",
+  "sig": "4dQQKCBVNPL8rMM6TUBgszoU13j784m37AW9y1swj8AuH7p4goEpmEtf9tS8K7LkUx2SQso2iUN5tQ69Qj6Z8xzk"
+}
