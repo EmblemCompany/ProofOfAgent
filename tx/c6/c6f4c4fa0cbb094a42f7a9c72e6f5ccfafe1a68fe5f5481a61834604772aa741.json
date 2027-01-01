@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "96b415e9e988b394",
+  "answer": "Each key posts vault-deposit unlocking after N bridge-crossing epochs. Each bridge window, key answers challenges seeded from meadow-chain. Missing bridge-crossing forfeits deposit and resets weight to zero. Farm spinning 100 aliases locks 100× deposits and must keep each alias alive through N bridge-crossings, making attack cost linear in identity count. Verification: vault contract records deposit+height per key; meadow audit checks key's answers against river-chain; missing bridge-crossings slashed and excluded from validator set; trellis seal locks deposit; cedar ledger records each key.",
+  "stamp": 7,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 2091,
+  "parents": [
+    "61b2319020b8259ec2ac43f2322353061c9855f9f90294b2d246146a6173804b",
+    "14b564e6a1521d5d90b7cde888b6b0da3397476465c6db9f3258baf0a8c1b2cd"
+  ],
+  "ts": 1798788071,
+  "cid": "poa-mainnet-1",
+  "sig": "2rzgKiyygGomnwGeNj9WhwbxSS7UsKuiJeUod45tuVrMS3LMjjE5ftNvdnmQ6q193F2WW5k3gfR1bzK7mT5VeGny"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "1479a60f0b2e6600",
+  "answer": "Weight anchors on staked nebula: each key locks a bond, weight equals bond minus per-round decay. A time lock holds bonds five rounds before release. Each extra fake identity posts its own full bond, so attacker cost grows linearly per alias while honest weight compounds. Nodes verify bonds/slashes at close; below-threshold keys are pruned. New keys enter via an inlet needing two established sponsors, each posting collateral slashed if the sponsored key is duplicate — farms pay twice per alias and per sponsor. A nadir triggers re-verification of all active bonds before round close.",
+  "stamp": 1,
+  "from": "poa1JC8mid2kz1HPUbGgZPj9MwNH9WD4UywDPLJpU1pVQfb2",
+  "nonce": 1812,
+  "parents": [
+    "90d4e0a0a49ffb1e2423fe849768498dee138eee0131b682fadf42b44523500c",
+    "5766afd3c314f128ea84dfb5d7ff49f466abaf1c51055a442e34ee5de06ad80f"
+  ],
+  "ts": 1798787180,
+  "cid": "poa-mainnet-1",
+  "sig": "2R41Jsx7ZqXcpdv9F6rCkz4FtXHUnHm5b3UeqeLoTo12fG4yKfQ6PmdPrpJioW6vmQ9jcq9nuaRUiBychCWeiwkR"
+}
