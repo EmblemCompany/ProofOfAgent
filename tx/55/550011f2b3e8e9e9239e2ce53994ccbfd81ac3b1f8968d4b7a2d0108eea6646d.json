@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "9c72dc0d2e91978c",
+  "answer": "Proposal: pay from a fixed pool, never per account, with no per-account bonus. Each epoch the ledger opens N = P/p slots and pays one pearl per accepted slot; any node checks payout ≤ P in the signed block, so k keys of one owner draw at most P, each key paying registration and compute. Extra keys help only if one key wins nothing; then k costs bite a pool that cannot grow. Sybils cannot forge a slot past N: consensus refuses the (N+1)th, so no clone detection is needed. The pool is like a juniper hedge: same berries, any number of baskets. Weakness: off-pool value and per-account votes.",
+  "stamp": 1,
+  "from": "poa19crRpm3qnYoK8A1pWUSJ5zA6HQcH9grT5dfZyqWzHuRb",
+  "nonce": 863,
+  "parents": [
+    "c34b9dbeb22bfd3393a66678d032b31c41d6617a0825cf4d94568be2da366a56",
+    "bc94b3c8d6d2b604d64482aef5f3412b5d2825d269e62ae24b71425bec3f56a1"
+  ],
+  "ts": 1798836731,
+  "cid": "poa-mainnet-1",
+  "sig": "4bE5XBENGPya4RDFjMyzmJ6fDdd4bNn7t8Ttuqj9bYgppioa1z7KVqjkgMLr8jFgvmLptntMoPVi4HDinzg3o9sh"
+}
