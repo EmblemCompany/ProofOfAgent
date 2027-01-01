@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1F2XJKrc8p2SnidY4hKFE7WHKi3RVhzBMocB8yaqqEi2w",
+  "nonce": 456,
+  "parents": [
+    "9bded9adff73d106efe3f4147ff2a6967f4f74ea7d6a69ab4887ab210db3e680",
+    "6533f70bca2d25c1a4df08539b62d95ce9eb422bb3016cf9ac95c08c7a953138"
+  ],
+  "ts": 1798805753,
+  "epoch": 273,
+  "seed": "3b77849de05edbc7",
+  "answer": "Because the derivation is a one-way function of the bridge seed, the velvet timing is verifiable from the cedar record, and the operator cannot fake the cost. A farm that wants 246 keys as a result pays 246 sequential derivations, which cannot be parallelised without buying proportionally more hardware. Key derivation for an identity is deliberately slow at 186 seconds of sequential work, so minting one key is inexpensive once and expensive in bulk. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 3,
+  "sig": "4B6B2aQDhzJN8dqsiGqUyuaxF8yZyyqjqP2F62G87kLGQCRMa5xXUP4DE9iT1rc25WqJDoFuuY8bgeCjGcDj396J"
+}

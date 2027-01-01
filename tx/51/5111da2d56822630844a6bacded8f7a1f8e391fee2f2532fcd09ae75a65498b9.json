@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "6962e471c180eca2",
+  "answer": "Each Sybil node locks stake S until a yarrow-seeded verifiable delay expires, so k forged validators on the bridge need k²S collateral: quadratic slashing burns all cluster bonds upon correlated double-sign detection. Marginal cost dC/dk = 2kS exceeds per-identity extractable value V once k > V/2S, yielding strictly convex expenditure and expected utility U = kV − k²S < 0. Since unilateral deviation then lowers payoff, the staked trellis of attestations is a Nash equilibrium sustaining consensus when locked capital ≥ maximal bridge value.",
+  "stamp": 2,
+  "from": "poa18DNmaok32uPd44TKyuRs8kCuw9YKdsgezewqeMXZyGgf",
+  "nonce": 2979,
+  "parents": [
+    "ce59621421b9b28d7e0b860498c8f4d93d13245c84f99465c356b21776b30152",
+    "a419d2acdb50d7ffa5c003052872f01a02dbe331cf179adca760a9c7d79a727d"
+  ],
+  "ts": 1798805668,
+  "cid": "poa-mainnet-1",
+  "sig": "2t4RUBu6p9ug8P4tXDcvehpD4cSV1tbtZd2bufDHGJxdQqbCS1ZsGHcAqDMw7KptKhhaTxQjJ3oJFzuDRm9KEujC"
+}

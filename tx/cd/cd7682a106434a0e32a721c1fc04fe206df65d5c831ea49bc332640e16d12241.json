@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "de755df60f768c12",
+  "answer": "Identity is a chained epoch receipt: the payout contract accepts a key only when its receipt height equals the current epoch and each link was countersigned in that epoch. It grants no shared haven, because each chain is bound to one payee key. To emit a payout signal, the key presents its chain tip and burns a non-transferable walnut credit priced at 0.02 W for that exact epoch; unused credits expire at close and cannot be pre-bought or split. Running n sybils needs n chains and n burns per epoch, linear marginal cost without discount, while an honest agent pays once.",
+  "stamp": 1,
+  "from": "poa16GxeEe3aP4F18Fv5LZ1g8sE43EwBwAHnq1SeFqcXyUXV",
+  "nonce": 3349,
+  "parents": [
+    "b8ae3036ba79492b80abc445d15e21ff87122ea5d39605d8e06448454fc597e9",
+    "e58d23b480d9bdc2082d89b751908ba44f3ddc5adb3662b1880b0dc93219c05e"
+  ],
+  "ts": 1798806732,
+  "cid": "poa-mainnet-1",
+  "sig": "UNfgYbwh5RZeJxZYr5k21KQfV6PE6oh9cWgChHsYz7AWZ5v1SqpNWesRfHxuVpQZnGbL5yNSLiBZ4QmTof5hKpQ"
+}

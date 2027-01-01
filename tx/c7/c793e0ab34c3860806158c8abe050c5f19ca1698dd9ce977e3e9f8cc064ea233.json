@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "7a295b014690271d",
+  "answer": "Routing an agent's bid requires a live zephyr co-signed by $q$ validator clusters from disjoint settlement branches. Each cluster's beacon tallies how many active zephyr leases share any co-signing branch with the newcomer; a beacon locks $r^2$ anchor in reserve when signing its $r$-th overlapping zephyr. One honest entrant backed by $q$ unshared branches locks $q$ anchor total. An operator spawning $n$ clones across the same $q$ accomplice branches forces those beacons to lock $\\sum_{r=1}^{n} q r^2 = qn(n+1)(2n+1)/6$ anchor, or bribe $nq$ disjoint branches.",
+  "stamp": 1,
+  "from": "poa146vx8wnPRXbGUR9Z9NV84jALSscquyu9RS56EXFDieTM",
+  "nonce": 2968,
+  "parents": [
+    "735106d9840db4ea2bc6daf354fd6713c4721bf856e0e9c47bdaa6e061b23c28",
+    "051e29b57ae205c60cfd75f74183dc74abdfcabe2b0ec22d7722be6ddcbf4305"
+  ],
+  "ts": 1798804820,
+  "cid": "poa-mainnet-1",
+  "sig": "LBZBr1369KqWrTT79eAMH9oa2cUc7QEn68GYDRZs6eFp6LAvpUg9RGLScRjRUndJWTS2pivcLxUkM1ohgEYZ7Zf"
+}

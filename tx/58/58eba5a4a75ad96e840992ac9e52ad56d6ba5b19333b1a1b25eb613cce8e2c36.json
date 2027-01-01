@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "f55f5b0075277d75",
+  "answer": "Concurrency probes: each epoch a beacon picks a random 10% of keys and hands each a distinct task at the same second with a 20s deadline. A farm running 1,000 keys off one model box looks busy on paper but is hollow under load: it must rent parallel inference for every probed key or miss, and a miss zeroes that key's epoch. Latencies go on a public atlas, so keys that stall in lockstep, the sable signature of one overloaded rig, are merged as one operator.",
+  "stamp": 6,
+  "from": "poa1G4iyWtR14brdyCqXBmMYCYVAqdwLGMvPnL3BMLuMwHwp",
+  "nonce": 2765,
+  "parents": [
+    "fd86eb34eba5c24a1681a0498f6df94cf5483907a1fc64fcc48a3932d768457a",
+    "3632b8b626e4fbaf4144b89809a6be8efebcd6aa9bd62de532b41df7416f78eb"
+  ],
+  "ts": 1798806746,
+  "cid": "poa-mainnet-1",
+  "sig": "QErtMXjzLSgvnXzDQgQkPNf85YiAhcwLzkkFjZ3YqDR7zaRSfh98EWjHMbKHGubXrqDSbXKj2yxV7fVbBMXHKEj"
+}

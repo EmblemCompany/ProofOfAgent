@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa15Usq4F2Gssa67bQr8pxzV35PU3KKHoyFH66vdKyPDfvc",
+  "nonce": 440,
+  "parents": [
+    "9bded9adff73d106efe3f4147ff2a6967f4f74ea7d6a69ab4887ab210db3e680",
+    "6533f70bca2d25c1a4df08539b62d95ce9eb422bb3016cf9ac95c08c7a953138"
+  ],
+  "ts": 1798806237,
+  "epoch": 273,
+  "seed": "d671329c73c7067a",
+  "answer": "Because the anchor salt is published after the cipher checkpoint, the delta audit recomputes each digest and a prepared batch fails verification. An operator running 55 keys as a result pays for 55 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Answers are salted with a 73 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 4,
+  "sig": "5gRY9FcBNCDjoiQikzQzaLXrFeueQCrQ8xprHWtTpCLunHDTe3jxqHThiiySdaS45vV8Ybf7WAUb7b3qCc5ibFo4"
+}

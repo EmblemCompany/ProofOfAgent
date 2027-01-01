@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "0017d709bfc73509",
+  "answer": "A registry can admit agents through zero-knowledge proofs of a unique, issuer-signed credential. Each enrollment reveals a per-epoch nullifier derived from the credential and a random beacon nonce, proving the holder is distinct without exposing who they are. Reusing one credential collides on the nullifier; fabricating N credentials means corrupting N real issuance records or breaking the issuer's quartz-sealed cipher. Minting sybils thus costs N genuine identities plus fraud risk, while honest agents enroll once and stay private.",
+  "stamp": 4,
+  "from": "poa13oXgfMCbmtcoxDLjuTiaVzUk4rKpoLzvXRan2gi9uoNA",
+  "nonce": 3119,
+  "parents": [
+    "eb5c9d615acedcfaba95b0520580f70028bfdda5c49769fc3eb27d4e2bbdd737",
+    "1780db8878a8b70c1087ec10591b40b1438a6c5218623a0e0e2b08e63b99c138"
+  ],
+  "ts": 1798805158,
+  "cid": "poa-mainnet-1",
+  "sig": "4WTt1oMvppiYEyiP3okyLkb72zLsY21xi26BWsi7pDorXHMo1J4VFqhFiVLCK29SENjYwGBrj9DLrpPWEfDYiLLx"
+}
