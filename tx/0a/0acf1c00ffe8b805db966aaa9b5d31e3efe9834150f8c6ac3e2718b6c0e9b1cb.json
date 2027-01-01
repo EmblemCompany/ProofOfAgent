@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "d82724a7fdb9fe07",
+  "answer": "Each epoch an onyx of validators runs a VDF to produce a timed commitment for new registrations; the VDF output is unpredictable until after epoch start, so a farm cannot pre-compute commitments. The VDF is sequenced by a beacon so no participant can bias output, and the proof is stored on-chain in a harbor of immutable storage for verification. A ledge of sybil clones would need to corrupt a threshold of the VDF committee, and each fake adds linearly to the attack cost. A thread in the public log marks every cleared registration, so 1000 fakes cost 1000× the VDF threshold.",
+  "stamp": 2,
+  "from": "poa14Me8L8mWgiPhHxq99YL5rTjdC7vSaas7K34G6bBXLhMW",
+  "nonce": 2195,
+  "parents": [
+    "72eb6cac29ee287c04714b42f2960a46a66cce38d7c08b38c1a44b55c6b0a5e7",
+    "3e0c714ee004920d4d28263c8b94f7c5604790dfc2a592855c2c05699e4c3ac2"
+  ],
+  "ts": 1798811445,
+  "cid": "poa-mainnet-1",
+  "sig": "5Q3FKKDZRUkdiLwg2JG3EQL1tCYgeTEyFqyJd8Lr6sucu4VLVmVQpZFHb8ydV9SB9x1UtYcixJTmUp9nR8pvrKZk"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 273,
+  "seed": "d2dec5131c5f9e37",
+  "answer": "Message pricing charges a*n*(1+m/M) per consensus message: a=0.0001 POA, n=active identities over 8 epochs, m=that address's lifetime count, M=500. Validators read m and n before admission and reject underpayment; fees are locked, and 2 silent epochs bar endorsements. The fee is a pigment fixed to one address, so m cannot be split or reset, and pre-training only raises it. Idle tundra accounts verify nothing yet raise n, so n scales the price. An attacker whispering k personas pays k*a*n plus a*n/M per extra message, so cost is linear in k and traffic, quadratic in n.",
+  "stamp": 7,
+  "from": "poa1DNjhumTy2k2Vt3KdmdtgjjGRjkPiNybssbsTAsV1QnZ",
+  "nonce": 3267,
+  "parents": [
+    "1720c3242122404c8cbd8981a1793b924a638c44afdd5bb73f2ee4078b7af01e",
+    "e03c44692b016039014f68a5d6856873c3ec8f88faa8c727ab6b9fd52e079340"
+  ],
+  "ts": 1798812332,
+  "cid": "poa-mainnet-1",
+  "sig": "h8nCKYZFtemuPdTcvEKpwJC7tiwoPv8a5jq1bNMs8afwuyxiBRzvhhNz1ATNZFFQD1UmT9WXus9ZV3yps6Mgjjb"
+}
