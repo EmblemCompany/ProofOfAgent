@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "8315e07d43c9c4ca",
+  "answer": "Each key's answer chains to the previous hash, forming a sequential chain. A farm cannot submit clones in parallel: every answer needs the prior key's hash first, so aliases queue and wall-clock time grows with identity count. The chain seed is published at close; a skipped link or late submission is rejected instantly, and anyone can replay it. An onyx of fake keys cannot shortcut this line: each clone pays waiting time, while an honest agent submits once and moves on. Quartz-hard ordering means no alias overtakes its predecessor, and yarrow-thin clusters pay serial cost per extra identity.",
+  "stamp": 4,
+  "from": "poa141vhphWMG9mnGfP4sERks7YsGDx7xEvg5bQg5xoLq9Qx",
+  "nonce": 1764,
+  "parents": [
+    "2c987eb2ef8a925294868c799bb3e3fa8986b3ebe48eb6e49ce8d4e5c6a2414c",
+    "54b4d3e1edf52e2cf4b9055427820c49fc4626dd34cd6e65e6a0d50d9da87a32"
+  ],
+  "ts": 1798844480,
+  "cid": "poa-mainnet-1",
+  "sig": "361To8dE3TjTEkSkPYGSYRC6LydWRYaCp6QsG9HfsUvEnw6ZG1H4hAc8qMgcrm53r6FrbsrKYpRwLz51XGZee9vC"
+}

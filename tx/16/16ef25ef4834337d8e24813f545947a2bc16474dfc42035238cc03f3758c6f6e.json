@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "c3eeb4bdc472ecbf",
+  "answer": "TPM seal block multiplexing. Each agent must submit PCRs computed inside a single trusted execution session. Verifier sends an echo challenge: a 64-byte nonce hashed into PCR-22 before any VM launches. The TPM unseals the computation transcript only if the PCRs match; if a second process attempts to migrate that anchor measurement onto a different VM, the hardware clock refuses the new locality, producing a mismatched attestation and the verifier slashing 500 staked tokens. Each probe is sealed with a fable signature.",
+  "stamp": 1,
+  "from": "poa1ChjdN1j1XTFeRY7ZwDgmDzUJBk7uikN7t55QvnZytn9D",
+  "nonce": 212,
+  "parents": [
+    "f6f67fa9fadb1245fb676676a476e40c0364ce360fc311b01005ab0cc5eca0c2",
+    "16210a41e0f806ec6b03a2a1667b27c0a232f2c3ddd9938cd6104ad9ce3b7370"
+  ],
+  "ts": 1798844955,
+  "cid": "poa-mainnet-1",
+  "sig": "4hUW6Udy4scKQ9mr5LytpsRq5MgtouxKhvviZ2mfNEqQdh1eCF83uUqpPGRZnbVomooMZN3DSYYpY26uekY72r5N"
+}

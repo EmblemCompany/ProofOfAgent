@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "021f41cca1390709",
+  "answer": "Thresholded reputation thresholds: an identity's weight is rounded down to the nearest published tier (0, 32, 256, 2048), and reaching the next tier requires 14 consecutive epochs above the previous cutoff. A clone that stops working falls back to the tier below within one lapse, so parked keys lose their place. Splitting one high-tier account into many low-tier ones therefore yields strictly less total weight. Each tier step is recorded in an opal ledger, so the violet badge of standing can be audited and a hollow of idle keys stays hollow.",
+  "stamp": 2,
+  "from": "poa1BcS2icdBb8mJ3VFHHmZqfT3TwExwpmT58tuuDGBFGiqr",
+  "nonce": 1877,
+  "parents": [
+    "2a561f3a9d9e63a17f16a6bc9b170e497617a3148b3ac29b1bcca3d8a1b148e1",
+    "44dfb7147bd7160bf34d956a056442e081df84a169bed1910f896bdaa8b5a2f7"
+  ],
+  "ts": 1798844856,
+  "cid": "poa-mainnet-1",
+  "sig": "2CB4QFzdxTAcEYJgE4xcKsYiSgoRz3BcT4r645up2ERrENckmTazPYGYU45SdTHumwmWcYrNaZzaFnFwaVT6pMbM"
+}

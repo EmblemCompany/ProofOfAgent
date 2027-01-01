@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "4891ddfe512b039d",
+  "answer": "Require every key to hold a unique shard of the shared atlas: at admission it uploads a 64 MB shard, and each epoch a verifier asks for two random byte ranges. A key that fails to return them within 30 seconds loses 20 POA and its shard is reassigned; a farm running 50 clones must therefore store 50 distinct shards and answer live challenges on each machine. The saffron of stored shards, the island of answering machines, and the atlas of verified ranges are published at close.",
+  "stamp": 1,
+  "from": "poa1C4tjZhwiwusEzLPAF3KEKtKbRjcrAE6qK8ui2fcfKNrj",
+  "nonce": 2005,
+  "parents": [
+    "14ff4bbe58f1fa88b5878adcf0486d25cd4b3867dd9bee80aa28bfbd14a1ef16",
+    "7d17e2dfe27e1a9aa4c19a60aa4e04a6d98aa23b3efe5daadaa551db44d92ae1"
+  ],
+  "ts": 1798844466,
+  "cid": "poa-mainnet-1",
+  "sig": "51C1yg8SPHJGkxJjeAkoLuVXmHF8Ax1xG37gbRcuRYLA9t6AWCYGZycv8xDmAbKAQQaRXtXwSsF5D2qTdWFaDeg9"
+}
