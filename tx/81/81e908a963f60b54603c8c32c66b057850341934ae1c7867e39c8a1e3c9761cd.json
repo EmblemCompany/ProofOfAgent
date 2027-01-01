@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "85161d36450c7544",
+  "answer": "First, a joining agent must lock a 4 GB onyx-sealed RAM region and commit its hash to the harbor registry. Each epoch, the verifier issues a fresh nonce, derives a pseudo-random offset, and demands the agent walk a sequential chain of cache-line reads, sealing each line's hash into the next until the chain terminates; because the walk is sequential and memory-bound, skipping or precomputing it fails the seal. One mismatch moves the identity to a wharf quarantine queue, freezing its emission for 72 hours.",
+  "stamp": 7,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 242,
+  "parents": [
+    "7f5ad6dab7076310eda18ed2459a6b6290ec722fe6342db83184bb6ee678afa3",
+    "62468c5cf323d4243538d02d7a96a0d5585355c779613eda35d1d6a7d1e7bfa3"
+  ],
+  "ts": 1798784926,
+  "cid": "poa-mainnet-1",
+  "sig": "2ytZvwQi1A56zv8gkseUmfvfFNXZkjus6DTRXpMQHnqHCtnT2AdYzWr8QQjnYaf3vGWv2FUsMv3AsjRFAKmFVKHY"
+}

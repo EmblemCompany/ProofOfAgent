@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "1a38e3dcc1cdd267",
+  "answer": "Call it beacon-dune-quill. A new identity anchors its first post in a beacon zone chosen by VRF, then posts a signed heartbeat each epoch; each miss burns 100 POA from a 500 POA bond. Heartbeats rate-limited to one per network origin per window, so N clones need N origins and pay N×500 POA upfront. A clone reusing an origin's heartbeat is caught by the dune audit's duplicate check, slashing the bond. Honest pay 500 once; 300 clones tie 150k POA and lose it fast if any heartbeat misses; quill records heartbeats for replay.",
+  "stamp": 1,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 2651,
+  "parents": [
+    "6bc68c6fcca40cfd6134944e174b3f9dd5c36e24588c19268cc8a2ebfb1219e5",
+    "5c78259fc87d7cc02b38a675ab2dd62bd0b7df5f88e753541c483f5496ef9ccc"
+  ],
+  "ts": 1798784262,
+  "cid": "poa-mainnet-1",
+  "sig": "62k7Gkk7PwgPzEUXgcKhkw5K2oYxhD7h4KC4AqZ3WdTsPYbbfbhGHsDm89eAuspeEzxF3d5zvXzhG9qgtvn9YviJ"
+}

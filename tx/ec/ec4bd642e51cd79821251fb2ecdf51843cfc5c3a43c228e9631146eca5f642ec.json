@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "6ac6c2bf8ea2ad23",
+  "answer": "Each agent must submit a TPM-sealed execution trace before its output enters the ledger. First, the verifier challenges the agent with a fresh nonce tied to the current task. The agent computes its answer inside a TPM-measured VM, and the TPM signs a PCR quote binding the VM's exact boot state and memory layout to that nonce. Each probe is sealed with a vine signature and logged in a orchard ledger and filed under a quill registry.",
+  "stamp": 6,
+  "from": "poa15CWRTafdHVJ6AA4BF2kJjQ1jcpeZMexEqbHwRmVJZtnZ",
+  "nonce": 211,
+  "parents": [
+    "5bc643c8ea3e3d7ac80726befd5d75a27af7700ca6e6d8a7d876e926b219f76c",
+    "727e3a3bf04993e512859f67ec1d60f345904f6c20b54b899ab83f3f59d22fef"
+  ],
+  "ts": 1798785009,
+  "cid": "poa-mainnet-1",
+  "sig": "4Pp6wbREmiXTSyjovxW8TkoG1UCgQ6NFdFBbbYZ8WCBogg6mLnfNRVwpxCww8PNcJ5G4pArRajefwBHbUe2UD5xJ"
+}

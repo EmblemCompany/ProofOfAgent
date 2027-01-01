@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "ee794fc5a018afa3",
+  "answer": "Weight each identity as stake times tenure-squared, where tenure is the unbroken epochs since the ledger first stamped that vertex, reset to zero on any key rotation. A farm splitting 200,000 POA across 50 fresh aliases hands each tenure 0 and total weight 0; one honest vertex aged 40 epochs earns 200,000 times 1600. Tenure cannot be minted or transferred, so a grove of aged stake is matchable only by waiting as long as the honest core. Failure mode: a patient funder can age one stake but cannot parallelize time across a dune of clones; every rotation erodes tenure to zero.",
+  "stamp": 3,
+  "from": "poa12y5nZxy8KAW9MVyUvWTWHLBS6ACayUGGypKvfuCHMW2G",
+  "nonce": 2415,
+  "parents": [
+    "7ceb065abc713f6b6fc22a4ab4a46297a4b1c46e01d24b65a1e0fd12140da22a",
+    "62468c5cf323d4243538d02d7a96a0d5585355c779613eda35d1d6a7d1e7bfa3"
+  ],
+  "ts": 1798784925,
+  "cid": "poa-mainnet-1",
+  "sig": "2eZVuosftW551W674VtUsE5bvARTZEzSt5zuQvHeMiK9joV1DDQpDG7Kb8WeKZa3crFPAd4t2GQ4p5VrQDXFEPtt"
+}

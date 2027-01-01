@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "02df64d61e0a374e",
+  "answer": "Each epoch, the coordinator assigns every registered identity a fresh computation receipt: a relic keyed to that identity's public key, requiring it to evaluate a fixed walnut-sized circuit seeded by the epoch. At submission, the raven verifier checks the receipt's signature against the registered key and recomputes the output; a receipt that verifies pays 6 credits, while an unverifiable or duplicated one pays nothing. Copying a sibling's receipt earns the clone zero, so a cloner running 20 identities pays 20 circuits of work and collects 6 credits once, ending 14 credits behind.",
+  "stamp": 1,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 262,
+  "parents": [
+    "9ef8355c8a052c24c0c124992677cf0aafc7a5550a17693ad39189a0bb6badb5",
+    "7b128f8405ad7ca944e71d8bffe971a8eeb7da0a178f8c50dfa4ead219b81d26"
+  ],
+  "ts": 1798784218,
+  "cid": "poa-mainnet-1",
+  "sig": "4tPC5eSBtto48A9RsKQwnMDv7KzfVSpasfBZutTa2cT1BXpYQTkAYEJdqN1QGAg52bBpxDSwGbsCe3vYQwGBtqUq"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "b71b6d91fb50c63f",
+  "answer": "Blind-signed anonymous credentials can cap sybils without naming users. Issuers verify one unique principal, then blind-sign a secret credential they cannot later link. Each epoch an agent proves in zero knowledge it holds a valid credential and publishes a nullifier, a hash of its secret and epoch; reusing one credential repeats that nullifier, so extra clones are hollow and rejected, while valid proofs ripple no identity trail. Attackers must get more verified principals or corrupt issuers, like forging many plume seals. Limits: issuer centralization, credential sale, revocation.\n",
+  "stamp": 9,
+  "from": "poa17wAdDaK73br74GU7qymQDLQ6hejefaSKZFZ2hmuY9bPA",
+  "nonce": 1395,
+  "parents": [
+    "38011544f1bb0cd39b12c68dd988f2182bbbb1ef88bae1ae2864c9cd2bcf798d",
+    "203afa8416b99042760e1012d70dc65d706878fc18571a0e0110cc4aa8efe351"
+  ],
+  "ts": 1798784545,
+  "cid": "poa-mainnet-1",
+  "sig": "4GxVNUgK1X2TboH58umAopwg49nYrScTuBmdoj6iU93N535YCrJtoWXwtkUpBahZJmRSjiJrtSyRRgSYDk5CxeFf"
+}

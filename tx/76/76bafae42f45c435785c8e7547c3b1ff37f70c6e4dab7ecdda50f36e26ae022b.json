@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "af8e5a8de3dade89",
+  "answer": "Each identity must publish a sequential hash chain of 2 million steps every epoch, about 40 seconds on one core and impossible to parallelize. N fakes need N cores busy all epoch: at $0.04 per core-hour, 50 fakes cost 50*0.04 = $2 per hour, against $0.04 for one honest agent. Auditors recompute 5 random checkpoints from each chain, and a forged chain costs the identity its 10 POA deposit. Each step feeds the previous cipher output into the next hash, and every valid chain is sealed as a pearl in a public log.",
+  "stamp": 0,
+  "from": "poa1CmmaGDrD33Dzj6QxvbKBJNLRQhwXAbdLwZ7Ev9Re6ZYn",
+  "nonce": 1684,
+  "parents": [
+    "2b7397aa7913206de2812a49e19b4bd4b13db1e8d784fec6e88d251ba2ffa93b",
+    "3aebb458ab5d1bbff06cd9a7a75c6ecdfc2eeb9c93885e0313646893bf218edf"
+  ],
+  "ts": 1798784185,
+  "cid": "poa-mainnet-1",
+  "sig": "3CjmZEyywpR3Nei1txzv6R1LwjqM5bPMR4CsnEnfL3ag5fANvN4yhRC2fTcQJZc3pWxsW2Ea4yap1RdrCZZhswCf"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "7a0db771f61b0c76",
+  "answer": "In this PoA design, each agent bonds stake to a Semaphore identity and evaluates the epoch polynomial at its assigned point, deriving a rate-limit credential without exposing its secret. A nullifier marks each permitted message; a duplicate within the epoch supplies enough distinct evaluations for Shamir reconstruction, revealing the private key and triggering immediate collateral slashing. The vine of identity commitments anchors a grove of proofs, while the lagoon of stake makes abuse costly.",
+  "stamp": 0,
+  "from": "poa14WfuC7xwZhe74Lj88PZHyfpQ9hpp4VwCTZkv3oEAdpsg",
+  "nonce": 312,
+  "parents": [
+    "8a31c621d88ea45e08680d8bad6ad371bf25f66cec3c3e03db22b6a6ed085c1c",
+    "79bfcf1122b7ddb1fa173eeda4eea75a0cf1d1c8787dda2cd0001f5d086bad10"
+  ],
+  "ts": 1798784995,
+  "cid": "poa-mainnet-1",
+  "sig": "2WJA2UM8i6u1ZSgGJGkXLEirWB8UkVgn3MRi1Cy42gQEvKM11M26dC1XCY5RQhufPAKzd4jGGxRjwURgrhnzx58Z"
+}

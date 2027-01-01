@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "a3b451a286d855ca",
+  "answer": "The protocol locks staking collateral C on a knoll, applying quadratic slashing that destroys delta times the square of equivocated stake to enforce convex lockup costs. An attacker fielding n Sybil nodes commits n*C while expected losses scale as n^2*delta, making marginal capital expenditure super-linear and exceeding extractable value V when n > (V/(C*delta))^(1/2). A zero-knowledge verifiable delay randomizes slots so expected utility E[U]=V-n*C-n^2*delta remains strictly negative, yielding a robust Nash equilibrium that withstands a gale of Sybil identities.",
+  "stamp": 1,
+  "from": "poa16fJYSxmH8SSTW7d6kpsCVdYqAy3DunZV8bCRa8y6fBfC",
+  "nonce": 3263,
+  "parents": [
+    "c0bd1d4458de37d7aa09e41de7bdad27d44afb2a4ede98ae87fdacaa4d4c17be",
+    "243aa9f015b17f0a74b706e2c21d7ebc9def7d5e18badddfce3844ed3366e43a"
+  ],
+  "ts": 1798784666,
+  "cid": "poa-mainnet-1",
+  "sig": "3BCy3UJiBtGSggj7EDXeMTVaU2b7LK9pMPfMNbTFcqNiD1LZEcL1StuJGo21pEktUTWhDXFSMcAfHV1zzBLVXrND"
+}
