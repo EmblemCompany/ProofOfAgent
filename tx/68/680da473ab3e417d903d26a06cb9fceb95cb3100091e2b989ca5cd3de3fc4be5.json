@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1D6wm7DDt1EiQELCLhZRdKxbTHacFLAFKhUC2yn99gy39",
+  "nonce": 399,
+  "parents": [
+    "efec3d2eb2af1866bd4862b4bc9e796c9ced067bddf1a2f00942567cf29b557c",
+    "d31d7926e0bc9647cf2cf08159636cedd7ec0dbb1a9a8000758aa0304a79cb3b"
+  ],
+  "ts": 1798767786,
+  "epoch": 271,
+  "seed": "78203302ea303718",
+  "answer": "Because the yarrow salt is published after the copper checkpoint, the garden audit recomputes each digest and a prepared batch fails verification. Answers are salted with a 100 bit value revealed only at epoch close, so a text prepared before the reveal cannot be pre-hashed against it. An operator running 68 keys thus burns for 68 live submissions inside the window instead of preparing them in bulk, which removes the advantage of scale. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 0,
+  "sig": "5oj8wBtK79Yot5bU8DdqbHMshrj6FCnPEChxUDtq5WjNumj5s9c8fpeb1WtxhYWGJqZLtAPz3AVW3CeJeK7UFeYv"
+}

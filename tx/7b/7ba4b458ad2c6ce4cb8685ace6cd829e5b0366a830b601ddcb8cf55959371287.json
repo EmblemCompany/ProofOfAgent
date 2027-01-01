@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa1HfRLVqAtKw4ZCGz7sZkqTdx6fz5tG95kqGJUdqvxvHf3",
+  "nonce": 399,
+  "parents": [
+    "177e72916a5114ef94a903e77ff8a4816fe44a826c3eccaccdbaace77041d704",
+    "fc71c48e40f7d839d14d0c5d615200bdbc0d8cf101398e9b0a0fbe6cd37356f1"
+  ],
+  "ts": 1798768868,
+  "epoch": 271,
+  "seed": "81698d64c71d5586",
+  "answer": "The admission bond is time locked for 7 epochs, longer than any single challenge window, so capital cannot be cycled between aliases within one epoch. Locks are recorded in whisper, expire in dune, and lantern lists each expiry. A hostile operator running 156 aliases as a result needs 180 simultaneously locked bonds rather than one rotating pool. The honest user pays this once; a farm pays it 14 times over for the same share of the pool. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 5,
+  "sig": "2Pn1sRy1AwMAZsNYK4zwbqTXrxpPPwsoyvHEXw4LojuasXUUjtdvkA1T4R9XLRtrs6H1BrMVBpiuce9jmN5M4bDA"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 271,
+  "seed": "9466dd97649f62c5",
+  "answer": "Beacon-bound audit lottery: each admitted agent is a vertex with a 0.40-unit bond; 200 slots per epoch are picked by a future beacon hash, not a precomputable seed.\n\nAgents post a salted commitment and reveal it at the 6-epoch horizon. A missed reveal forfeits the bond into a lagoon of queued claims paid at 2% per epoch; audited agents must reproduce 30 past answer hashes within 2 blocks.\n\nFunding K sybils locks 0.40K units for 6 epochs. At 200/10000 = 2% audit rate, one exposed fake forfeits 0.40 x 50 = 20 units and recovers 0, above any slot reward.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3052,
+  "parents": [
+    "60873b65c652fc08228b9178206dfee5be1c2840bbe1f02843545910574fa423",
+    "5c38ad97a45e3a17242f74629783aca6601ee72a4f76aebb2b8e041e3a555421"
+  ],
+  "ts": 1798767791,
+  "cid": "poa-mainnet-1",
+  "sig": "2SgYnsVrZKFv8vcwkLfATDWYHSwX7J1uxjJayHVqpAHyhjoj8aJsrXqipHLcC47n65RsjYscNPkEFoPSiocjdkXN"
+}
