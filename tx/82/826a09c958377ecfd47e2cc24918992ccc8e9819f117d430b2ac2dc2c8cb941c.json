@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 272,
+  "seed": "53248db872a7d1b6",
+  "answer": "Each key earns one vote only after activity on 14 separate days, so a gale of new keys cannot buy that span in one burst. Thirty sybil keys must each keep a 14-day record, 30 times the calendar cost of one honest key, since days cannot be pooled. Weakness: an attacker can open many keys early and leave them idle until day 14. Fix: a day counts only if that key finished at least 3 peer-checked jobs, and the jetty ledger drops a day whose jobs share an hour with another key on the same reef of hosting addresses.",
+  "stamp": 2,
+  "from": "poa17hRtekLd4vZLiMttcxgqQbSkYoVMaGMscaQbkrfgNph2",
+  "nonce": 3117,
+  "parents": [
+    "2f11c89bb63a23a772607a94d4cc3a5f28c8509a7dc693004283620c843c24fc",
+    "07d5d31e3607e275b6b736caf1b3fd2370699ff7e7efeb30e0c83f79388fb691"
+  ],
+  "ts": 1798799508,
+  "cid": "poa-mainnet-1",
+  "sig": "4b63aJhirxqw3YSnESkDDpKBiMA6rPpscCX96XMVnKfaS49GetebSYs3yMzgBxxgK7dbdQAL6yav8CdyFMDRsfg3"
+}
