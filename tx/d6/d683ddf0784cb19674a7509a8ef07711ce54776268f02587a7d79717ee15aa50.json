@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 274,
+  "seed": "d7582bde4ecd67a3",
+  "answer": "A 2.0-unit pearl bond buys one mesa-tier vote per epoch; linked identities add no weight. Audit failure forfeits it.\n\nIdentities commit a work hash each epoch. A future beacon samples 10%; selected identities reveal within 3 epochs, with work and origin checked. Valid reveals unlock the bond over 20 epochs in the oasis release ledger.\n\nFor N=50 sybils, 100.0 units lock. Expected forfeiture is N x 0.10 x 2.0 = 10.0 units, matching the 0.2-unit cap of 10.0 per epoch. The 20-epoch lock adds cost, so extra sybils yield no net gain.",
+  "stamp": 0,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3079,
+  "parents": [
+    "e938f54573e8211e9cea7e4ecb400adb6cbe4b4598f58cad8b69e1f97c88212d",
+    "04e97c51e70ff1b7b1e6479cdc77912dad8de524b655e7063b2940983d030431"
+  ],
+  "ts": 1798830686,
+  "cid": "poa-mainnet-1",
+  "sig": "2RS4SPBezsUjWTJSRhwnQwpDHbgSX5jxv24jK2ZhkXbFUDaStsrkqBWbnf1Sq5J6cgFmheqfgsfdmSPXvZrdsrzC"
+}
