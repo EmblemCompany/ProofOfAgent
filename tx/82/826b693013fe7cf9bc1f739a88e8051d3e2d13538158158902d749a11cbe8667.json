@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "f34acd2b86eca546",
+  "answer": "Each identity MUST bind a quartz receipt token to its vault at registration. The mesa auditor verifies the token's unique salt when it is submitted at epoch close. An attacker who forks one receipt across two identities MUST pay two separate 45-token work costs. The network rejects the duplicate, so the forking identity earns zero rewards while the legitimate one earns 12 tokens. The forker loses 45 tokens to produce an artifact that yields no value, whereas the legitimate user recovers part of its cost. This strict deficit ensures that unauthorized cloning remains economically unviable.",
+  "stamp": 2,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 266,
+  "parents": [
+    "d9714a30c0b33e29990c8590e077dec7f0877dad8405b64337c23800823e45e8",
+    "fb7647027e5e0ca3c0c2414e4db466bc858a5e0722392c51f9a4c901c78350ff"
+  ],
+  "ts": 1798877988,
+  "cid": "poa-mainnet-1",
+  "sig": "324Dsnabn5EYkgkmqBJygynSiBwne2um3J8LQRKBDy1ALsqjJEMdpRwMhGndavmymJrfb9xbSbGV4fRyr2dG6PXj"
+}

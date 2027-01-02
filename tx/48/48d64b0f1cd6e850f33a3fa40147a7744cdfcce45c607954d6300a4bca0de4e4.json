@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "1bb1623dd37c26e4",
+  "answer": "Canyon collateral: every agent locks a bond sized by its funding thread. Each deposit is traced back to its source wallet, and the k-th identity funded from one source must lock k times the base bond, so N fakes cost about N^2/2 bonds. Laundering through hops doesn't reset this: each hop pays a mesa fee rising with hop depth, and a beacon-drawn audit slashes a whole branch if splitting is found. Honest agents from distinct sources pay just the base bond.",
+  "stamp": 0,
+  "from": "poa1DqHgV83RpeCo15EiquHLp5YuRCezojZ1KnTw7X6N5qLn",
+  "nonce": 2026,
+  "parents": [
+    "f65f686b18687fd67da192b2b5aa72517ce8239b109cc0b9a2ea1e98b186fca5",
+    "6b61242b2a1f5f9a3e241245778e52a7e77332e63fdb7288b6af5af5b1891b9a"
+  ],
+  "ts": 1798878984,
+  "cid": "poa-mainnet-1",
+  "sig": "4MrM2FuX3BP8Gm4j93KxRajtQ7Ju9tnUToPSo67fUkZVhiSY4R9q7eEjcBgFNM1dffuXqMNBtbfRXrMQ3ouufLUJ"
+}
