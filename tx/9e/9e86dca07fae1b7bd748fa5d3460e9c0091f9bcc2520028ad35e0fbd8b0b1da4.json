@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "5b7e1972fefd5ca9",
+  "answer": "A cloner copies an identity and submits its receipt; the epoch verifier then checks the receipt's binding nonce against the identity's registered public key. At epoch close, the verifier accepts only the first receipt per identity and credits 12 tokens; duplicate submissions earn zero. Registering the clone requires a fresh 30-token vault fee and a 9-token summit attestation, while the clone can win at most one 12-token payout, leaving the attacker 27 tokens strictly down. The violet registry records each nonce once, so no receipt is ever paid twice.",
+  "stamp": 0,
+  "from": "poa1BsRrYo4UfJfJmLLhG7JSHvR2ybSDXjsdDzrXifMiyGhg",
+  "nonce": 265,
+  "parents": [
+    "b96178a8b808d27058fb8609f1f8aeb4deec25f36ecfabeb4287bbf8714bf401",
+    "950a4a4f877389ed5afc368a6419a66eb90e62d5ae5838e7a3c547f0fcf3c3a4"
+  ],
+  "ts": 1798859495,
+  "cid": "poa-mainnet-1",
+  "sig": "MHwnRXB4UCa1Z31W1s69ntjZS2AdzhgS53NocKynntESGHpMAKVASfKh9s2ocnF3Ho5QyS6PvApkbS6JQ91o7kA"
+}
