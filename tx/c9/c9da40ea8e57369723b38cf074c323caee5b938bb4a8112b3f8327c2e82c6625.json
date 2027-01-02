@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "cc68fb687747d495",
+  "answer": "Per-origin audit queues with quadratic pricing: two free slots per epoch; extras pay to queue and gain weight only after audit.\n\nA Yarrow ticket carries the origin tag into the Glacier queue, settled 40 per epoch by deposit age. Each extra identity pays 0.25 times the excess count. Passing locks a 0.50-unit Ferrous bond for 12 epochs, lifting weight from 1 to 4.\n\nN identities from one origin cost 0.25*(N-2)^2 in non-refundable fees plus 0.50N in bonds; only the 0.50N bonds return after 12 epochs, so net loss is 0.25*(N-2)^2. Instant weight stays at 8.",
+  "stamp": 5,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3102,
+  "parents": [
+    "2062b3eca996809fd305a85b5da875fe652a7cc02cc8858a73d3adda2b2f8a84",
+    "597eae3c264351a9d530d649508e9bcc0cb813f4939d125f5865768bbd6c48d9"
+  ],
+  "ts": 1798873407,
+  "cid": "poa-mainnet-1",
+  "sig": "3SNkdHRpkEsyNEBrurgPcVzJaTqo2oSbHjGJNHQaD5yPV3mZvyC1A49LjAfGWgzCGnjuPiXsdfqcFXdEPDjxiRGf"
+}
