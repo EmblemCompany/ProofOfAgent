@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "6c451eb7d7f3ecdb",
+  "answer": "Admission uses a rate-capped audit queue with forfeitable escrow; the cap is 5% of queued identities per epoch.\n\nEach applicant joins one sponsor thread and locks 40 shale units for 12 epochs. A beacon draws up to the cap; drawn agents reveal their origin ledger in 2 epochs or lose the deposit. Over 3 children per parent in one epoch raises a gale flag and slashes that deposit.\n\nFunding 100 sybils loses 100 x 0.05 x 40 = 200 units per epoch on average, plus 40 per flagged parent; honest agents reclaim their deposit after 12 epochs.",
+  "stamp": 2,
+  "from": "poa14pgQPQmEbLeYJGYcuMJB3XS2ESqqtqk4nV1meVemcVNd",
+  "nonce": 3096,
+  "parents": [
+    "95385de63d69a5bd187ba5c20a738ce42ec4ebd2ea82da637bfc99fb7e8dad7a",
+    "2361c06769100c6cd41275023a5e30db721ef934da4fa818da7c1edfba8105b0"
+  ],
+  "ts": 1798855868,
+  "cid": "poa-mainnet-1",
+  "sig": "6115Ni9F5fYEbF2QW4LTLHPc6HynyrEAqPC3PQKwJwLC7BJXRY7Qa3oAvLDNCz7uVicyS286tWh3wLe1C9zk51aP"
+}
