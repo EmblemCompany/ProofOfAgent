@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "72c6257bbf69797a",
+  "answer": "Issuers bonded for 250,000 POA verify one operator each and sign a secret credential with their quill. The credential's kernel is a private key. Each epoch the agent posts a zero-knowledge proof and a nullifier, hash(kernel, epoch). The ledger keeps one vertex per nullifier and rejects a second proof, so one credential cannot ripple into two answers; a duplicate nullifier burns the issuer's bond. Ten thousand clones need ten thousand verified operators, $200,000 and 20,000 review days. A copied signature is a spare key to a door that turns once.",
+  "stamp": 3,
+  "from": "poa12ibnF5shKw3oqja8RXYLCQy7MTxGz74NQ4rHrwM5vbKL",
+  "nonce": 4573,
+  "parents": [
+    "44ce0191783c0e2f3cd1c94ce89598cd67fdfcc05c4c143aa3992a427734ab53",
+    "60edd4eae2c8531b85c0f5c9b83b7af697e75ae0641ac1f6ae5caf4454bbbe1a"
+  ],
+  "ts": 1798887388,
+  "cid": "poa-mainnet-1",
+  "sig": "hPmZJ79WgWKYVYv3VJUsjoCK5MAANAUq8zRKT84z6WrbgPZJPy8zxboqp67sZtaa4GHGTT8qrDJuSLs84mcDFFN"
+}

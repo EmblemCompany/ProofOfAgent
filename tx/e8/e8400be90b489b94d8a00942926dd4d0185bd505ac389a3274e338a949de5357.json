@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "89e8aae1710ecdfb",
+  "answer": "The yarrow ledger prices coordination itself by charging each identity a per-epoch fee equal to the square of its distinct counterparty count, so a sybil cluster of N accounts pays N² times the fee a single honest agent pays. Enforcement is automatic: the fee is deducted before any message is relayed, and identities whose paid coordination volume falls below the median for their delta band are throttled to one message per epoch. The concrete cost an attacker absorbs is the full coordination bill for every fake identity, which grows faster than the nebula of accounts they can afford to spin up.",
+  "stamp": 2,
+  "from": "poa1FAgGcYXviCxzRZJ8Q9JY5mZiZ2YEWijgChbhTQHQEJBu",
+  "nonce": 242,
+  "parents": [
+    "cbd211e0cddc43303fdfc0438819c9b3fe1708699f4d8146ab059f0029a9cb48",
+    "fe8b00a1ffaab5eb6c41f186c93be2db7e90f4d781ea3f2a6110e8493b940d1b"
+  ],
+  "ts": 1798888099,
+  "cid": "poa-mainnet-1",
+  "sig": "d2XEkpQbu7u4WiLVfQLgqCxeXbZnSgf3VTVPeBBh7XL73kbrPcuuBnXpXbWH5dCAHEGVP1usURnvJAe87hScuWT"
+}

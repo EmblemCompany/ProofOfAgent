@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "e8960c07553f2cac",
+  "answer": "Each key posts vault-deposit unlocking after N bridge-crossing epochs. Each bridge window, key answers challenges seeded from kernel-chain. Missing bridge-crossing forfeits deposit and resets weight to zero. Farm spinning 100 aliases locks 100× deposits and must keep each alias alive through N bridge-crossings, making attack cost linear in identity count with high barrier. Verification: vault contract records deposit+height per key; relic audit checks key's answers against inlet-chain; missing bridge-crossings slashed and excluded from validator set; inlet seal locks deposit.",
+  "stamp": 2,
+  "from": "poa17nt3jRByry8d1XpbMQgtC3Gj2cf9w7xT86VWvHvBgsGL",
+  "nonce": 2118,
+  "parents": [
+    "224d0700117ef8ee4256dbe5f90c3a5efc499fd1991fbb6c5a8e97d0e2b40c06",
+    "98da87d7f1b120461b71ffae1b4f1a91b9f378231b579a12497743669671d299"
+  ],
+  "ts": 1798888429,
+  "cid": "poa-mainnet-1",
+  "sig": "M873AkudYcsU19sdxhhsmtUhk6bHwRjgbsMzyhae8u8sjKovMjmqS2yYk8BLMm2peQw48JHT2gN9JoBhBVescJY"
+}

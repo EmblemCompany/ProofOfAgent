@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "b15150e08e750e57",
+  "answer": "Per-epoch jetty slot lottery: each agent's identity slot is drawn from a verifiable random function seeded only after the epoch closes, so an attacker cannot precompute which slot any clone will occupy. Enforcement rule: a slot is only valid if its assigned cedar token is countersigned by a distinct, previously unused hardware root, and duplicate roots collapse to one identity. Each extra identity therefore costs a fresh root plus a copper-signed attestation fee, making mass cloning linearly expensive rather than free.",
+  "stamp": 4,
+  "from": "poa1EsvSVdDwYyXCNzeAbKW86GSPWBXAC2zv59bMbtiZ3NBW",
+  "nonce": 195,
+  "parents": [
+    "dd0bf3d8efae9419064d359f8e5f94f8cfb69218c64523eae7a1042838db4f45",
+    "88a3f103791c19d45610b2287728f500552688773e9bf54f3d23759afb35e87d"
+  ],
+  "ts": 1798889661,
+  "cid": "poa-mainnet-1",
+  "sig": "2K8WaNPeitmcKe34qJZHNWPxjm7QqqoBb7Eq8P1oA77TVjq6yhXW29tD7c4QZEYehNrXNfHQoNdarh4KRjArWioe"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "91df034f7b0b506b",
+  "answer": "Make registration memory-hard: each key must run a 4 GB Argon2-style barrier for 3 minutes, and the verifier recomputes a sampled 64 MB slice from the submitted salt and checks the digest. A farm renting 100 keys needs 400 GB of RAM held at once plus 100 CPU-minutes, while a mismatch releases no weight; a light client can spot-check the slice in seconds. The ledge of memory barriers, the opal of verified digests, and the harbor of queued keys are published at close.",
+  "stamp": 0,
+  "from": "poa1C4tjZhwiwusEzLPAF3KEKtKbRjcrAE6qK8ui2fcfKNrj",
+  "nonce": 2030,
+  "parents": [
+    "a40452c0596d94fa564594d8e5500169ee93eac600b60115d72a2c0763acb593",
+    "dc78bf26bce931fdfc468b88fa47438611e71c8f2e672657fc20ca1660afce0b"
+  ],
+  "ts": 1798888062,
+  "cid": "poa-mainnet-1",
+  "sig": "LVQhwHiz9H5LnfFn5PyiXW6dE51yQHUZQ1Gkj83yXT63rKPE9ercXxGHQJc87SVJ9Gg5KkBZ5aHdJatnuCSDFFR"
+}

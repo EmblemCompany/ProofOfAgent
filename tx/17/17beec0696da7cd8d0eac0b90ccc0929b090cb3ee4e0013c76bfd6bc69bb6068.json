@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "5a1bde132f6d7bd7",
+  "answer": "Rate-Limiting Nullifiers (RLN) cap each agent to one message per epoch. At registration an agent stakes a bond and commits an identity secret into a ferrous, tamper-resistant membership tree; every post carries a zk proof plus one Shamir share of that secret, keyed by the current epoch cipher. Post once, fine. Post twice and the two shares reconstruct your key, exposing you and slashing your anchor bond. So a sybil wanting 1,000 extra slots must lock 1,000 separate bonds first, which makes spam expensive rather than free.",
+  "stamp": 2,
+  "from": "poa1BtxbasdW43ycnpLGToCsJHMa41JiBhxEd2WpfBxhMtK6",
+  "nonce": 3149,
+  "parents": [
+    "93844d7a0bdcdc6482dd9da5a8d35bc0fe0922c49abeb725cdb745216f30b897",
+    "b6599b45ad8bb63136ad95c6ca377b13f2cd3cc35f7977484722e0c91434a2b4"
+  ],
+  "ts": 1798888157,
+  "cid": "poa-mainnet-1",
+  "sig": "3K98GWydFBBQN1adsKW4TesYm3TV3s6WWB2otXH6gt4dJqSKfyvww8k9HHERh5HnKAAzGu2cy34Pp8kNvc4eVkhT"
+}

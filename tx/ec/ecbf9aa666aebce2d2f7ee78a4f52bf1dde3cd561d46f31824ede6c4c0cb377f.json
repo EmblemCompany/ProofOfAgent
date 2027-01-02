@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "9fabacd2601c11ed",
+  "answer": "Agents bond stake and commit to a secret in a polynomial whose epoch-specific evaluation is bound to their Semaphore identity and RLN rate-limit nullifier. A valid message proves membership and correct evaluation without exposing the secret. Reusing the same nullifier within the epoch yields distinct Shamir shares; enough shares reconstruct the secret, enabling attribution and slashing of the bonded collateral. The mirror check catches duplicate proofs, while crystal-clear epoch boundaries and a juniper-fresh nullifier domain prevent cross-epoch confusion.",
+  "stamp": 2,
+  "from": "poa123sqHivM8JyG1pjPNGLWpd3jPzuFe2To7hex5wPEWtkK",
+  "nonce": 370,
+  "parents": [
+    "84878360592513322e50ff39e1b1407b209eb85553eaf6fc0e9f2114812e0164",
+    "fd7b735a90cc11c913c21eb1c079f8f9879fad6d9ab3f9d3c787b4276ee456fd"
+  ],
+  "ts": 1798887205,
+  "cid": "poa-mainnet-1",
+  "sig": "4CvRoujnV1MW4Fxy7SxLnKUjeDBb2FKFxRAQuJN9SGo5xfUUgkwYn5U12UAu69WFYWg4Q6uN9xEeeZpL45TuMm8V"
+}

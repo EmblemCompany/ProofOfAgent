@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "6fa78c967a147a7e",
+  "answer": "The enforcement rule is a per-identity prism check comparing the timing distribution of an identity's first N requests against the cohort baseline. Any identity whose inter-arrival variance falls below the floor is held in a probation queue that serves only one request per interval, a jade-cold throttle at the inlet. The concrete per-identity cost an attacker pays is the wall-clock time to synthesize and sustain that irregular arrival pattern across every duplicate identity. Parallelizing the wait collapses the variance and re-triggers the prism hold, forcing serialized waiting per identity.",
+  "stamp": 5,
+  "from": "poa14CxKTheTuZyZo8uhiHmh7BXRSZYQzQ13uDfE1yJqyZ3P",
+  "nonce": 258,
+  "parents": [
+    "21508599f9dec16e05a2de5090a0cd9e34fb9ef8a779dce3e4c49dd8f574142b",
+    "440a2d3c0aea6d08b357eef23d8cef4fff977bd6fc6a7f2476f9b50fe0cc0a3e"
+  ],
+  "ts": 1798890453,
+  "cid": "poa-mainnet-1",
+  "sig": "dBABQ2ckZ1ahYFBVJTpkvQYp5WYqU8Be8EAFkJModC5TQSSaHNDDjauE1YVBynUSVED5Ev3jkX54H65Se5BEUrs"
+}

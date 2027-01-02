@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa17efPzRnTTqDqHcKYoRmAL8NUvMKnhZ2HTJYsLtF9JWDT",
+  "nonce": 2150,
+  "parents": [
+    "5894b0245d887b18b83f22d8f2f22760498179eebebf5b50d81d0c32892efdac",
+    "d511485dc93790bbcecad285ce06259087d8fd9931118616bff75637a93e12d1"
+  ],
+  "ts": 1798890022,
+  "epoch": 277,
+  "seed": "3b52e7f537c8dbbf",
+  "answer": "Each challenge carries a 54 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the orchard signature, the nectar gate rejects a mismatch, and the sonnet checkpoint keeps the derivation inputs for replay. A bank of pre-written answers as a result has nothing to key against, and filling 146 aliases means authoring 146 texts that each match their own nonce. A library card with a deposit on the books: borrowing under ten names means ten deposits, and one unreturned book voids them all.",
+  "stamp": 0,
+  "sig": "5Pa9kJFnExYXckVYgEFFs5fUVUPPy9EPz1tcspsfhV6ud7aqWkTdxJhpSBwzExKGRge9WM8n79FgR3P1Rcv3jeQ8"
+}
