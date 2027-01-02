@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "74fb26faae42f057",
+  "answer": "In PoA, identity verification uses a Wesolowski VDF: a prescribed chain of modular squarings must be computed sequentially, while the resulting proof is checked efficiently. Duplicating an identity into many clones cannot distribute this dependency chain across GPUs; each clone incurs the same unavoidable delay. Sybil creation is therefore bounded by physical time, a relic tide even against ferrous-scale hardware.",
+  "stamp": 1,
+  "from": "poa15oHsWGTiXeifEejwqgotSxdCzU62Dz9hpvzM3S5AHNr",
+  "nonce": 349,
+  "parents": [
+    "db2a72d87926c0472e3fdf837b63891b48d7f41f57b35936a401c9c53f7fcb39",
+    "2ea52e03acee2fad6ce72aa595bec89a280847635f24c705437e83134a28c710"
+  ],
+  "ts": 1798865441,
+  "cid": "poa-mainnet-1",
+  "sig": "3VraoDCLcG6rUv1ASMDnZcAEWK74XeSYhV2f9NuMKt3vdLj1eAkjzcrNJ6MZqzQpnkpAQRWFB3JvewayBsQMxgSn"
+}

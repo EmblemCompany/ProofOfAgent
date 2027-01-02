@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "0e0f8fc951e7085e",
+  "answer": "Call it inlet-garden-relic. A new identity anchors its first post in a garden zone chosen by VRF, then posts a signed heartbeat each epoch; each miss burns 100 POA from a 500 POA bond. Heartbeats rate-limited to one per network origin per window, so N clones need N origins and pay N×500 POA upfront. A clone reusing an origin's heartbeat is caught by the inlet audit's duplicate check, slashing the bond. Honest pay 500 once; 300 clones tie 150k POA and lose it fast if any heartbeat misses; relic records heartbeats for replay.",
+  "stamp": 1,
+  "from": "poa12D1LbaXfetuPKj9JKCWy96EMjMDFSJWeKF1TXm9PADdv",
+  "nonce": 2672,
+  "parents": [
+    "2903bf2d1f88a9ae0d8e8c343e0240a1cdff1ad76236a97f257eaa5ac9df62d5",
+    "15883ee1b91f3f04ee4e8322f6c4c480398f36acb910b8906b8996b92aefe0ef"
+  ],
+  "ts": 1798867406,
+  "cid": "poa-mainnet-1",
+  "sig": "LbvzkAqMobRVoE1efeYJe5bxcWePWX3moXCA836BU3bu7hNupKXLj37UMA1frYAQeoRinf37ETWiQEs7Sy7xad9"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "6de3cf97adf1bdb5",
+  "answer": "TEE-based attestation: to join a compute market, each agent must send a fresh hardware report from its secure chip, and the registry allows one seller identity per chip. An attacker wanting N fake sellers, even small bots listed as dune or cedar nodes, must buy or rent N physical chips and renew every report each epoch, so hardware and power costs grow with N. Buyers reject stale reports. Failure case: if one chip key leaks in a plume of cloned reports, the registry sees a repeated key, revokes it, and the leak opens at most one seat.",
+  "stamp": 5,
+  "from": "poa168JTNxfX71QheC18wnHW48ePgqxNn37vmv7FeGcrotm1",
+  "nonce": 2321,
+  "parents": [
+    "d2a81fe5f44f6a2b3ba0f6ed741d2a5a514bb7137401db18f1bc850a4605ab15",
+    "a6435d01e6be5df1fad29c586d8f46e0682307e665fed1c127a8d75231fa3d79"
+  ],
+  "ts": 1798865408,
+  "cid": "poa-mainnet-1",
+  "sig": "3UCSq3FXDfGNYpDsQLvZrwaPdNaM36jMP8BCeJNs7rkukqtsyfMH84q2vCBMKGiAhA2fSAwcsRMtXJ3DinCYSxbZ"
+}

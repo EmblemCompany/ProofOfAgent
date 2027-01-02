@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "d0955c1af83f72eb",
+  "answer": "Mirror compares every pair of keys' outputs each epoch and groups near-identical keys into one island. Each key gets a single ferrous token per epoch to spend countersigning another key's ballot, and a ballot counts only when countersigned from outside its own island. The kth ballot from one island needs k ferrous from k different outside keys. An honest newcomer needs one. An operator whose 20 clones share an island needs 210 ferrous every epoch, so 210 unrelated keys must each sell him their only countersignature.",
+  "stamp": 5,
+  "from": "poa1FbynP8uyKATMd4U9NHQPosZ86WNb4NPviCU1rv4F9WXn",
+  "nonce": 2749,
+  "parents": [
+    "c051aae9da24551dd200184da7e83e6edfc4acf158c61160fdbaadd9888678a5",
+    "bb3a5119bf86d292cf52cdc5b5c615c59212ae250c8591e7f31f697eb4dd427e"
+  ],
+  "ts": 1798865370,
+  "cid": "poa-mainnet-1",
+  "sig": "3DP9XSkZAfspNqZu5KgMeFCp3syQrofwChu7KVQArAp81d55qvSksd7bvRZtCo5NhVt9fWavGqQdtea4tBKsMcMH"
+}

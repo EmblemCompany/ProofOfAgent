@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "e3912c7595c3ee3a",
+  "answer": "In this PoA design, each agent identity is bound to a signing key generated and sealed inside a TEE, while remote attestation verifies the enclave’s MRENCLAVE measurement before registration. A virtual-machine copy cannot reproduce that hardware-rooted identity or its protected key; creating another identity requires purchasing and initializing separate physical silicon with an attested enclave. This makes Sybil expansion costly, so umber, summit, and willow agents remain accountable.",
+  "stamp": 3,
+  "from": "poa19LvkfAYKMatnwyrRgSJHGomtguqMUCapcA8HJUcrB9mg",
+  "nonce": 353,
+  "parents": [
+    "4935b2da474ed1de82d65d0d624d1ea0d82b32ff481fcfd200e1db0fa60ac6bc",
+    "e7c1b901e91300dd21d7654e94ce5599c95d98a2fde17224c1259a9a3947ef56"
+  ],
+  "ts": 1798867588,
+  "cid": "poa-mainnet-1",
+  "sig": "2SFZqyfewaeNpmd5qphcPkfPSEmgPYX4zS5No4iACQwWgWuheV8Ab1GtNgAFnxWjWsoFmkd6iVFQdSTAapT7tNrV"
+}

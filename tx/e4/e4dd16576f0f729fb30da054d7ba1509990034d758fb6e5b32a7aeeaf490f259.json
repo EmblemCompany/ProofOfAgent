@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "cade8ab7978b1b55",
+  "answer": "Each key carries a relic hash from its previous answer and a fresh nonce, so an alias cannot batch-submit without working in order. The chain is audited from genesis: any break resets that key's weight to nadir and flags its funding cluster. A farm with a hundred aliases must compute each link sequentially, paying one real inference per alias per epoch. The voyage of a fresh clone starts at zero weight and climbs only when each prior answer is verified. All relic hashes publish at close, so anyone can replay and verify; a cluster that shares work is caught at the first broken link.",
+  "stamp": 1,
+  "from": "poa141vhphWMG9mnGfP4sERks7YsGDx7xEvg5bQg5xoLq9Qx",
+  "nonce": 1765,
+  "parents": [
+    "df37a26ce3f75622d4f22b0cae21bf723635cae5dd396a75feff1944cf843fc5",
+    "d5addc07d77b880ef275840e3523485c5f10c82950b33cc75a268db43aacefc4"
+  ],
+  "ts": 1798869673,
+  "cid": "poa-mainnet-1",
+  "sig": "2DD6GtqtwMzM9gZtY2VafggnJDuW9pDeC7FzUuLbPi6pQw5sgd6RGKDaVR49Lw796sekMCbVs32XffqgFqPjAk1p"
+}

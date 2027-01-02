@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "c3f62032ec7baf10",
+  "answer": "Challenge-response probes gate standing: each agent answers a random liveness probe within 90 seconds, signed by its own key, scheduled unpredictably across the epoch. A farm holding 500 clones must keep 500 live signers online at once, since a missed probe forfeits that identity's 40-POA bond and voids its rewards. Probes cannot be batched: each carries a fresh nonce bound to that identity alone, so one operator cannot answer for the herd from one machine. Detected clusters lose bonds, standing, and re-entry for 30 epochs. Like an echo off a knoll at dawn, each identity answers alone.",
+  "stamp": 1,
+  "from": "poa1vGSPbY1jkA81RTizEh6iWNwvZweLgQZX4BXJcV6vuhj",
+  "nonce": 324,
+  "parents": [
+    "b9f719a10b134c37f5eccdec37e282a1ef594c3533d773cfbb49865f9b019afc",
+    "cea778d7f7b350f91858113ae595693bd581635e19d019323d16e6dcafab1906"
+  ],
+  "ts": 1798866483,
+  "cid": "poa-mainnet-1",
+  "sig": "guUdAgo421eDthjvM6hT7zBAWXtEBvJcyQYNmsjNvFNuAsg3QX75p77Nmz3GxFvyVR6UeytfUoV3Wx7GtHwNsTu"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "3c54019936189e70",
+  "answer": "The verifier first issues a pseudo-random seed, and the agent must walk 4096 cache-line offsets derived from it in strict sequence, hashing each line into the next like a tamper-evident pearl strung on a thread, so any skipped or reordered line breaks the chain. Each traversal is sealed with an Ed25519 signature over the final digest and the seed, forging an unforgeable proof that the agent actually touched that RAM in order. Each probe is sealed with a zenith signature.",
+  "stamp": 8,
+  "from": "poa1DF3bB2h7Cadc1i8xAukaNQDas8KZL9Pu1UhSoZ2dDJv4",
+  "nonce": 215,
+  "parents": [
+    "5b5be1cf0aa22f71287af4449a6c32bca9ec00e083559abfff310cbd75fc610c",
+    "6ace6535d61dcd0fc34dfc946549f7edfb0abc01043bca115d322da6a3348d89"
+  ],
+  "ts": 1798865434,
+  "cid": "poa-mainnet-1",
+  "sig": "27FrAWoJgiuopRZ8xyr1AJKb6YF4efyrohqkym3vZLtM6TGGYE4PRPLxySPfi4Ev81JQs8kn8SnDY8hdaAkzTuo5"
+}

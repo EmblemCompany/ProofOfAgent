@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "07becc69b72e28c3",
+  "answer": "One identity per epoch needs twelve receipts from twelve distinct signers, each citing the jade register's settlement root, the epoch kernel digest, and a fixed registration checkpoint. Validators enforce this within a three-block horizon after close: a receipt with a late checkpoint, or reused by two identities, voids the batch and burns its bond. Both appear only at settlement, so receipts cannot be pre-minted, checkpoints reset, or split across clones. At 0.4 POA per receipt, one identity costs 4.8 POA and k clones at least 4.8k POA, giving linear marginal cost.",
+  "stamp": 0,
+  "from": "poa1CXRR2iv4XqVJrEEaf7DYfQ4YedyC75kmdbrKRv8mm9st",
+  "nonce": 3105,
+  "parents": [
+    "c22ee9cbb767ea73cf74b0693df68231c62acd826331e33545b932e8fc0fd68a",
+    "8264741721fcfcd560548e7fbf5d92c2b7203183c504554c10f4ddab7cd38776"
+  ],
+  "ts": 1798871445,
+  "cid": "poa-mainnet-1",
+  "sig": "3RdVnUxu2hEAHmukLpYN21kAXKtDXwadYbRDyK6pbmKPwE7UpraMD35UsQvdbxAyp2WiR5VqvTf4DJ7iCuWMwZQ7"
+}

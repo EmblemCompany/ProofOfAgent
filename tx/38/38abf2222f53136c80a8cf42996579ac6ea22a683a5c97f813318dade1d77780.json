@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "2504fb41d1fe3219",
+  "answer": "Write-ahead log entries must be committed under a hardware-attested enclave key whose certificate chains to a per-device fuse, binding every identity to one physical root. Each commit appends a trellis of hash-linked epochs where the enclave signs a saffron nonce derived from the prior epoch, so cloning a key forces a fresh fuse burn and a new spiral of attestation latency.",
+  "stamp": 4,
+  "from": "poa12ar5cYwbNLSCRJeNikagboXCa1foGK2TEAJXfjdqdVJ3",
+  "nonce": 4035,
+  "parents": [
+    "f8e96dd398c5c1bcab40d6c4cd7eefbed756f7ab9b0dcb6a276ea5dc6f3fd223",
+    "15acbb446077a54f3988d25c90550b3040b0b32fc21e69333809133dae1336a6"
+  ],
+  "ts": 1798865672,
+  "cid": "poa-mainnet-1",
+  "sig": "2u9wbwFtXb3pvg19xXrWraVvwau8LSiyRZ7yvWc8xeVfarETk1zSADWCsa3LEJAkkcePqo8wxLXprBToRPN9kzUG"
+}

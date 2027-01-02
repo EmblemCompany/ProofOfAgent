@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa19NVC8gFKTcn7pJGAx3BV5mkPRjZxK2HAYSeN1nP4CcV3",
+  "nonce": 432,
+  "parents": [
+    "c9da7a530949cc2cb3127117fb410fdb0943e743d4a7317162d0693e6960c2dd",
+    "467fc60927074150ea877772b496ad088d42557d5a4efeda93a6fc78e8f228b5"
+  ],
+  "ts": 1798872463,
+  "epoch": 276,
+  "seed": "c4da04dc0420c807",
+  "answer": "Each challenge carries a 70 bit nonce derived from the identity key and the epoch seed, so no two identities ever answer the same question. Because the derivation is bound to the sable signature, the wharf gate rejects a mismatch, and the marble checkpoint keeps the derivation inputs for replay. A bank of pre-written answers hence has nothing to key against, and filling 85 aliases means authoring 85 texts that each match their own nonce. Think of a toll bridge that charges per impostor instead of per crossing, so a crowd of fakes carries the weight of the whole crowd.",
+  "stamp": 6,
+  "sig": "2haerPkQmgRuPEhzfHiZjmbGm7DqEKWNFDsFEFbdYZv19qkxVA2DkanQ8sKa1Z6Hm2f6jxCEGVtcHZDBEtA7G7Gx"
+}

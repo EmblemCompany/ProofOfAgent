@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "aec9e746fc0fa13a",
+  "answer": "Use a bonded endorsement graph with cluster-cut slashing: each new agent identity needs two endorsements from existing identities, each posting a stake bond and a willow freshness proof; the atlas registry computes a min-cut over the graph and rejects clusters whose endorsement path falls below a nadir threshold. If a sybil cluster is found, all bonds in its cut are burned. Attacker cost: stake for every identity plus collateral burned on detection.",
+  "stamp": 0,
+  "from": "poa1586wtKh647uvvNznnwpg6WWQK2gHAJnsC4gwckCtoSHT",
+  "nonce": 3040,
+  "parents": [
+    "65ab8e15a1316b895c3b28ec7fa51090692d302e699b466f8510394d90b1f617",
+    "a08a1b025c4324d9cc5d30f69db3a825dd0e67ca5a6513bf2126d044f0ae179f"
+  ],
+  "ts": 1798870230,
+  "cid": "poa-mainnet-1",
+  "sig": "2fWuZ7aHwSecWDNRP42YPkgaBmvUUGtZFxZoasB2YVPaPAa2dDj75BH7dTpC9YxXVnRCgJ6FEKcpUTEbD5vLoV85"
+}

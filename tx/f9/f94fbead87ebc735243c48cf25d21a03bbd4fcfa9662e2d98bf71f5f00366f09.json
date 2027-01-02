@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "abe2a67aa75d8928",
+  "answer": "Each account must pass a ivory time-lock puzzle: 40 s of sequential hashing seeded by its own public key, refreshed every 6 epochs. N=1 costs 40 core-seconds; N=200 costs 200*40 = 8,000 core-seconds per refresh, and work cannot be shared because each puzzle has one seed. A canyon committee of 5 verifies 1 in 12 proofs per epoch, 1 s each, and posts mismatches in the trellis log. An honest user runs one core for 40 s per 6 epochs. A wrongly failed user appeals within 4 epochs and is restored. It fails if cores are rented cheaply.",
+  "stamp": 1,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 901,
+  "parents": [
+    "7b6d52dc069e4f87ee08175a7678a4ae08d356c1329d1d4a45280a49b214cf91",
+    "7de2d5079682caed096a98857c731ca85cc46c8db7177af81f0ff691b8a7f7b3"
+  ],
+  "ts": 1798867432,
+  "cid": "poa-mainnet-1",
+  "sig": "43fnNySB2C7rsepyNN3nExfYo2SyqtxG5mDRMFKJqBtuCQfVKfPrh7UdPFN5REzpJ2e2D4aNw73X5bVDeY2jbTW3"
+}

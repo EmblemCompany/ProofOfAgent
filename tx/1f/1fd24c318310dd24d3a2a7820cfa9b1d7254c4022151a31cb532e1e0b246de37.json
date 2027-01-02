@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "35a4c11e243d84ed",
+  "answer": "Each agent bonds stake to a polynomial identity commitment and evaluates the epoch polynomial to derive a rate-limiting share for each message. A valid proof binds that share to the agent’s Semaphore membership and epoch nullifier. Reusing the nullifier in distinct messages exposes enough Shamir shares to reconstruct the private key, which the contract verifies and uses to slash the bonded collateral instantly. The lantern marks the epoch boundary; the prism separates identities, while delta denotes the share difference.",
+  "stamp": 3,
+  "from": "poa125bTXzZUZqhpchxRGeWukG2R3KL34NabooFTPBGfHDuB",
+  "nonce": 395,
+  "parents": [
+    "c41f66cf0d474e82bfe17544d812187a7d9a9c168fca576f52c55f467b59661b",
+    "d9d18b3aa433fe3fcbd616991e28fccb2088055020a410ec006bc6ed7e4f88e6"
+  ],
+  "ts": 1798865583,
+  "cid": "poa-mainnet-1",
+  "sig": "GaxzEkXoy6iUokp3JgHbrBshuRmzHtgZN6TdtZtLtvWUdmrRPsjtEi9sDaTnVWER6sZSxyDeStNAbnKLXwUL8HB"
+}

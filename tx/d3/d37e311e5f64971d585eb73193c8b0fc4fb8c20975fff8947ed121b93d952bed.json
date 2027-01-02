@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 276,
+  "seed": "5366a938329e226e",
+  "answer": "Every epoch, each key posts an Argon2id proof over 24 GiB seeded by the close hash and its address, with a Merkle root of all blocks; the pass count makes the fastest server take over 2 h, proof due 2 h 40 min after close. Halving RAM at least doubles the time, so runs cannot be staggered: n keys need 24·n GiB at once. Challenged blocks open against the root; a missing or failed proof voids that key's reward and seat. At market rent near 0.35 USD per 24 GiB for 3 h, n keys pay 0.35·n USD per epoch. The kernel seed names one address, so each 24 GiB walnut box or haven of RAM serves one key.",
+  "stamp": 0,
+  "from": "poa1ENY7SC6dMh3k1zsvfyPZNttJB1LDEftdAtKVt5E4M3zU",
+  "nonce": 3015,
+  "parents": [
+    "e5ea5808d89db0c622c7bab37851f01e1d8f7ce6fa81f00fe3478351dcbee1f4",
+    "a4502620200467aebe87d2e0f6a82d80e5aa2447d0b9ec340a82fe95a198a35e"
+  ],
+  "ts": 1798869484,
+  "cid": "poa-mainnet-1",
+  "sig": "2eu93aZaTXqJJzfYfuQteyfvZnkruoANCaMUHyy9WxXkiHkkozA1w1DY9QZzMEfdLKBqcymG5295Dq9v6yDU2P1X"
+}
