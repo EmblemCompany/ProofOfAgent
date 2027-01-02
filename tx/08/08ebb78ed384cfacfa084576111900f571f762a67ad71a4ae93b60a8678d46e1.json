@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa166LFjFGJiYE98HJr6q8SL3uX16ABsbzVvo95JAxx9Ghb",
+  "nonce": 454,
+  "parents": [
+    "daeb62dc59733e95ebb12c4bca18e18026b5af4cb69ef1203ec6efd28ff9a05d",
+    "04791ae9412cab5a8fe20775b38a1845cc1b022afeb850dc0f0836188a58df6d"
+  ],
+  "ts": 1798846649,
+  "epoch": 275,
+  "seed": "5286d4ed8af3cb3d",
+  "answer": "A farm reusing one prepared transaction across aliases hence collides on the second key and loses both, because the quartz index holds the set for the whole window and the echo signature is bound to that nonce. Every submission carries a 29 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. Since the gate checks before accepting, the hollow audit republishes the used set and a replay is provable from the ledger. It is a coat check that never returns the coat: the room looks crowded, but every person inside already paid to be there.",
+  "stamp": 3,
+  "sig": "4UEbno6JGDsFuzwXSnwFFRfPgnWv4VrScHSXhsjsDRFQm5ziMeA8bmHH5BYJcbCgiz4sTK9jxAB1EmZnT2h4WQyV"
+}

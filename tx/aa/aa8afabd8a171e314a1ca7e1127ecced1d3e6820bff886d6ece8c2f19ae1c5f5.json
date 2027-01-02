@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "a61f142e89792d3a",
+  "answer": "Agents stake collateral and bind identity to a hardware-attested key; a new identity requires a fresh attestation plus a bond. To mint each attestation, the agent must sign a per-epoch challenge cipher and burn a proof-of-work nonce, so marginal identity cost scales superlinearly with fleet size. Slashing forfeits the bond if a quill-signed challenge is replayed across identities, and a shared river of epoch entropy prevents precomputation. Attackers face rising compute plus slashed capital per fake agent.",
+  "stamp": 12,
+  "from": "poa1CHP2zNAYWEdhxaHGEm89BkuKUKKsXM2zx2HwgLHYK7LD",
+  "nonce": 229,
+  "parents": [
+    "99db0a434a1f5a34e751b833e20773a3e46a9e6a059f7a16f8661a86634c129f",
+    "d40ced8a60bf2ca7222544b31244741a94f2777734222d6b2a83c049ef56827e"
+  ],
+  "ts": 1798846380,
+  "cid": "poa-mainnet-1",
+  "sig": "5kB2UmsTQVyE6xpSzNH3swgw9s8D61msDgm1CKVYh8hfubB5ikLiDKUq3BDEFMYXTJqVLpRha1MU85J73pWe1zg3"
+}

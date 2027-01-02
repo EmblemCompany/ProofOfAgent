@@ -1,0 +1,16 @@
+{
+  "cid": "poa-mainnet-1",
+  "type": "challenge",
+  "from": "poa12vKKpt5XfpJyWhUtDmzGcaU1DqqG38pe8rKLHHWpYob4",
+  "nonce": 2138,
+  "parents": [
+    "daeb62dc59733e95ebb12c4bca18e18026b5af4cb69ef1203ec6efd28ff9a05d",
+    "04791ae9412cab5a8fe20775b38a1845cc1b022afeb850dc0f0836188a58df6d"
+  ],
+  "ts": 1798845326,
+  "epoch": 275,
+  "seed": "9b2d7d61df94066f",
+  "answer": "Every submission carries a 60 bit nonce that must be unused within the epoch, and reuse is a hard rejection rather than a soft warning. A farm reusing one prepared transaction across aliases as a result collides on the second key and loses both, because the tide index holds the set for the whole window and the nebula signature is bound to that nonce. Since the gate checks before accepting, the ocean audit republishes the used set and a replay is provable from the ledger. It is a tournament with a buy-in at the door: the table looks full of players, but every seat was paid for in cash.",
+  "stamp": 2,
+  "sig": "3aNT4uNNWBpTdy5kYCG6jismNg1nbBpC3qUjLqYyHUG3w1tjeBzd2ySRPtTN2GFbfLyG63CYZGeqLVqQ9K9i6Saw"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "5e32a25a53670892",
+  "answer": "Every account must answer a ledge heartbeat: a signed reply within 30 s, sent from its own network path, 12 times per epoch. N=1 needs 12 replies; N=300 needs 300*12 = 3,600 replies per epoch, and one server cannot fake 300 paths because each reply must come from a distinct round-trip profile. A comet jury of 7 audits 1 in 10 accounts per epoch and records mismatched paths in the wharf log. An honest user runs one small client, costing about 12 replies per epoch. A wrongly flagged user appeals within 5 epochs and is cleared. It fails if paths are rented cheaply.",
+  "stamp": 0,
+  "from": "poa14v9ERecitzhRo6rM4kXWHskmL34UiD7XBpLXM9kfAExD",
+  "nonce": 894,
+  "parents": [
+    "d4464a4ff41bf5dcc07924b39dc4ec0a58c1d04c8bf6d697a1df3fc117b5efca",
+    "f24682e4b45edd61d54be92cbdd588c6e3d35fd3aca620695561061ac37c249f"
+  ],
+  "ts": 1798846174,
+  "cid": "poa-mainnet-1",
+  "sig": "5azLz8i9iqfkAwWWCMZqXS5jTF6sbvqN6q1a8LKTN3F4gV3rHMSzbghs6TMNdyNfMkFdz8DZRbfSBpSZMX29jTk"
+}
