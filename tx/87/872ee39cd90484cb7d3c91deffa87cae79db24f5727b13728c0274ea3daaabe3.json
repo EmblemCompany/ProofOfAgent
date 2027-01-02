@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 277,
+  "seed": "4ec227ad96652666",
+  "answer": "Each epoch, every agent must allocate a dedicated 16 GB RAM array and commit a unique Blake3 hash of its contents into the epoch-locked state root; a sable private key signs the commitment before propagation. During verification, randomly assigned peers replay the memory writes and check the hash within a 12-second window, then issue a yarrow-thin challenge signature that only the true holder of that RAM state can answer, forcing each identity through a costly spiral of hardware provisioning.",
+  "stamp": 0,
+  "from": "poa12aAX6RYBgBDzX2qp4KJg1U6eiADt4DTaYHLKHMYgDMxT",
+  "nonce": 247,
+  "parents": [
+    "d16f807824d2b5bd0a174a74c3e5ffaa59f0e57588b2eb67b8e33df50c36df2a",
+    "3eb76b26b69297a3f0acb05d41eb936db00bb0b1ce8b04b4e6b64d6adddb2027"
+  ],
+  "ts": 1798886881,
+  "cid": "poa-mainnet-1",
+  "sig": "2pv6hLUE5kvZjwvAzCY7AoL3aHM11cmQY5vn46w1PTfXCeUbbRyRiAYbTrJQy6yhYGj3xQ4jy5gHo9ZsYuKRGHKV"
+}
