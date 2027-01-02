@@ -1,0 +1,16 @@
+{
+  "type": "challenge",
+  "epoch": 275,
+  "seed": "eb48023236faa16c",
+  "answer": "Admission uses Argon2id with a 1 GiB working set per key and epoch: the verifier recomputes the challenge, checks sampled memory-access checkpoints and rejects replay. A walnut-sized trace commitment fixes the access budget; yarrow-seeded indices select audit points, while lotus binds the receipt to the rewarded key. Honest admission costs 1 GiB-work; 1,000 fake identities cost 1,000 GiB-work. Mismatches void rewards and trigger a recorded penalty; no bond is locked or refunded. Pooled machines can parallelize, so deterrence assumes repeated memory-hard computation remains costly.",
+  "stamp": 1,
+  "from": "poa1AZnmmqKnkWo56p8m9jqXSVc8znc66UAfx3C7Jzqtowup",
+  "nonce": 187,
+  "parents": [
+    "da1e28b84acc8217dd8df8d4ab61599c2d19a36eed6ddf52d5b8e1c3d3791687",
+    "ac0e7bd4c2eace6ec849e9da05321a1f231bb0e9ad1e92705e81b0833b6f6ff9"
+  ],
+  "ts": 1798848670,
+  "cid": "poa-mainnet-1",
+  "sig": "4ZWVU4xisgERjuob9bmbPfT8eps4q23y7oaBxwY4Jfma86HJKWJWCNNrNHy5Wf4G3yKMQoJoeQFR433ZxtDrxHBb"
+}
